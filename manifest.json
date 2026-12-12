@@ -1,12 +1,12 @@
 {
  "format": 1,
- "version": 8,
+ "version": 11,
  "generated": "2026-12-12",
  "minAppVersion": "0.4.0",
- "contentHash": "ae0a3f103f3bf696202615bb65b5fe6ecda7efcabef8e71cc479ae29ce978a2a",
+ "contentHash": "7095ffd46136970334f94d4de89687000406f40418dd309eef24718731782cf6",
  "categories": {
   "file": "categories.json",
-  "sha256": "3657cdcc5093716b91a5a0949380f5365b9714a2b8137488553ca966c3a5071c"
+  "sha256": "6fcb1b1eb48a1e96678fd2af25d789e0447fd36d003ae244e34336df89a44f2c"
  },
  "packs": [
   {
@@ -57,6 +57,27 @@
    "title": "Kinderfragen 1",
    "count": 60,
    "sha256": "b8b586b6c0758e816a3d3113883dbc72e449a393e091e44502aadbcd4c12a61c"
+  },
+  {
+   "id": "niederlande-01",
+   "file": "packs/niederlande-01.json",
+   "title": "Niederlande & Rotterdam",
+   "count": 50,
+   "sha256": "296d7651df4256cb21f2e7a6df04ec8491b23a947c99df4280fca2df4f438820"
+  },
+  {
+   "id": "oesterreich-01",
+   "file": "packs/oesterreich-01.json",
+   "title": "Österreichische Geschichte",
+   "count": 50,
+   "sha256": "fba58b7f1037f4d77ddb0d1d4208a8edcb68f867a014887ce80ca892b488a699"
+  },
+  {
+   "id": "triest-01",
+   "file": "packs/triest-01.json",
+   "title": "Triest & Umgebung",
+   "count": 50,
+   "sha256": "b60a966053398d6fe34378f341204ebf6ab749e455d89d053cd3bcb4b2c836bc"
   }
  ]
 }

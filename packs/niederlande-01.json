@@ -1,0 +1,2057 @@
+{
+ "id": "niederlande-01",
+ "title": "Niederlande & Rotterdam",
+ "questions": [
+  {
+   "id": "nl-0001",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Rotterdam",
+    "Architektur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the nickname of the Erasmus Bridge in Rotterdam?",
+    "answer": "The Swan (De Zwaan)",
+    "wrong": [
+     "The Harp",
+     "The Crane",
+     "The Seagull"
+    ],
+    "explanation": "The cable-stayed bridge opened in 1996. Its bent white pylon resembles a swan’s neck."
+   },
+   "de": {
+    "question": "Welchen Spitznamen hat die Erasmusbrücke in Rotterdam?",
+    "answer": "Der Schwan (De Zwaan)",
+    "wrong": [
+     "Die Harfe",
+     "Der Kranich",
+     "Die Möwe"
+    ],
+    "explanation": "Die Schrägseilbrücke wurde 1996 eröffnet. Ihr geknickter weißer Pylon erinnert an einen Schwanenhals."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0002",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Rotterdam",
+    "Hafen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which is the largest seaport in Europe?",
+    "answer": "Rotterdam",
+    "wrong": [
+     "Antwerp",
+     "Hamburg",
+     "Marseille"
+    ]
+   },
+   "de": {
+    "question": "Welcher ist der größte Seehafen Europas?",
+    "answer": "Rotterdam",
+    "wrong": [
+     "Antwerpen",
+     "Hamburg",
+     "Marseille"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0003",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Architektur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which architect designed the tilted cube houses (Kubuswoningen) in Rotterdam?",
+    "answer": "Piet Blom",
+    "wrong": [
+     "Rem Koolhaas",
+     "Gerrit Rietveld",
+     "Hendrik Petrus Berlage"
+    ]
+   },
+   "de": {
+    "question": "Welcher Architekt entwarf die schrägen Würfelhäuser (Kubuswoningen) in Rotterdam?",
+    "answer": "Piet Blom",
+    "wrong": [
+     "Rem Koolhaas",
+     "Gerrit Rietveld",
+     "Hendrik Petrus Berlage"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0004",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Architektur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is special about Rotterdam’s Markthal (2014)?",
+    "answer": "The market hall sits under a huge arch made of apartments",
+    "wrong": [
+     "It floats on the water",
+     "It is entirely underground",
+     "It is made of glass with no roof"
+    ],
+    "explanation": "The inside of the arch is covered by a huge artwork called “Horn of Plenty”."
+   },
+   "de": {
+    "question": "Was ist das Besondere an der Markthal in Rotterdam (2014)?",
+    "answer": "Die Markthalle liegt unter einem riesigen Bogen aus Wohnungen",
+    "wrong": [
+     "Sie schwimmt auf dem Wasser",
+     "Sie liegt komplett unter der Erde",
+     "Sie ist ganz aus Glas und ohne Dach"
+    ],
+    "explanation": "Die Innenseite des Bogens ist mit dem riesigen Kunstwerk „Füllhorn“ bemalt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0005",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Rotterdam",
+    "Zweiter Weltkrieg"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What happened to Rotterdam’s city centre on 14 May 1940?",
+    "answer": "It was almost completely destroyed by German bombers",
+    "wrong": [
+     "It was flooded by a storm surge",
+     "It burned down in a harbour accident",
+     "It was liberated by the Allies"
+    ],
+    "explanation": "That is why Rotterdam is now the Netherlands’ city of modern architecture."
+   },
+   "de": {
+    "question": "Was geschah am 14. Mai 1940 mit der Rotterdamer Innenstadt?",
+    "answer": "Sie wurde von deutschen Bombern fast vollständig zerstört",
+    "wrong": [
+     "Sie wurde von einer Sturmflut überschwemmt",
+     "Sie brannte bei einem Hafenunglück ab",
+     "Sie wurde von Alliierten befreit"
+    ],
+    "explanation": "Deshalb ist Rotterdam heute die Stadt der modernen Architektur in den Niederlanden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0006",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Kunst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Ossip Zadkine’s bronze sculpture in Rotterdam that commemorates the 1940 bombing?",
+    "answer": "The Destroyed City",
+    "wrong": [
+     "The Scream",
+     "The Thinker",
+     "The Mourner"
+    ],
+    "explanation": "The figure, with a hole where its heart should be, stretches its arms to the sky in despair."
+   },
+   "de": {
+    "question": "Wie heißt die Bronzeskulptur von Ossip Zadkine in Rotterdam, die an die Bombardierung von 1940 erinnert?",
+    "answer": "Die zerstörte Stadt",
+    "wrong": [
+     "Der Schrei",
+     "Der Denker",
+     "Die Trauernde"
+    ],
+    "explanation": "Die Figur ohne Herz streckt verzweifelt die Arme zum Himmel."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0007",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Wahrzeichen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which observation tower was built in Rotterdam in 1960 for a horticultural exhibition?",
+    "answer": "The Euromast",
+    "wrong": [
+     "The Maastoren",
+     "The Erasmus Tower",
+     "De Rotterdam"
+    ]
+   },
+   "de": {
+    "question": "Welcher Aussichtsturm wurde 1960 in Rotterdam für eine Gartenbauausstellung gebaut?",
+    "answer": "Der Euromast",
+    "wrong": [
+     "Der Maastoren",
+     "Der Erasmustoren",
+     "De Rotterdam"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0008",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Rotterdam",
+    "Fußball"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the nickname of Feyenoord Rotterdam’s stadium?",
+    "answer": "De Kuip (“the tub”)",
+    "wrong": [
+     "De Arena",
+     "De Klok",
+     "De Ketel"
+    ]
+   },
+   "de": {
+    "question": "Welchen Spitznamen hat das Stadion von Feyenoord Rotterdam?",
+    "answer": "De Kuip („die Wanne“)",
+    "wrong": [
+     "De Arena",
+     "De Klok",
+     "De Ketel"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0009",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which famous Renaissance humanist was born in Rotterdam?",
+    "answer": "Erasmus of Rotterdam",
+    "wrong": [
+     "Hugo Grotius",
+     "Baruch Spinoza",
+     "Thomas More"
+    ],
+    "explanation": "The Erasmus Bridge, Erasmus University and the EU exchange programme Erasmus are named after him."
+   },
+   "de": {
+    "question": "Welcher berühmte Humanist der Renaissance wurde in Rotterdam geboren?",
+    "answer": "Erasmus von Rotterdam",
+    "wrong": [
+     "Hugo Grotius",
+     "Baruch de Spinoza",
+     "Thomas Morus"
+    ],
+    "explanation": "Nach ihm sind die Erasmusbrücke, die Erasmus-Universität und das EU-Austauschprogramm Erasmus benannt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0010",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Flüsse"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "On which river does Rotterdam’s city centre lie?",
+    "answer": "The Nieuwe Maas",
+    "wrong": [
+     "The Amstel",
+     "The Scheldt",
+     "The IJssel"
+    ],
+    "explanation": "The name Rotterdam comes from a dam in the small River Rotte."
+   },
+   "de": {
+    "question": "An welchem Fluss liegt das Zentrum von Rotterdam?",
+    "answer": "An der Nieuwe Maas",
+    "wrong": [
+     "An der Amstel",
+     "An der Schelde",
+     "An der IJssel"
+    ],
+    "explanation": "Der Name Rotterdam kommt vom Damm im kleinen Fluss Rotte."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0011",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Architektur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Rotterdam building, built in 1898, is one of Europe’s first high-rise buildings?",
+    "answer": "Het Witte Huis (The White House)",
+    "wrong": [
+     "The Euromast",
+     "The City Hall",
+     "Hotel New York"
+    ],
+    "explanation": "It is about 43 metres tall and survived the bombing of 1940."
+   },
+   "de": {
+    "question": "Welches 1898 gebaute Rotterdamer Gebäude zählt zu den ersten Hochhäusern Europas?",
+    "answer": "Het Witte Huis (Das Weiße Haus)",
+    "wrong": [
+     "Der Euromast",
+     "Das Rathaus",
+     "Hotel New York"
+    ],
+    "explanation": "Es ist rund 43 Meter hoch und überstand die Bomben von 1940."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0012",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Wasserbau"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the huge storm surge barrier near Hoek van Holland that protects Rotterdam from the sea?",
+    "answer": "Maeslantkering",
+    "wrong": [
+     "Afsluitdijk",
+     "Oosterscheldekering",
+     "Haringvlietdam"
+    ],
+    "explanation": "It was completed in 1997 and closes automatically during extreme storm surges."
+   },
+   "de": {
+    "question": "Wie heißt das riesige Sturmflutwehr bei Hoek van Holland, das Rotterdam vor dem Meer schützt?",
+    "answer": "Maeslantkering",
+    "wrong": [
+     "Afsluitdijk",
+     "Oosterscheldekering",
+     "Haringvlietdam"
+    ],
+    "explanation": "Es wurde 1997 fertiggestellt und schließt sich bei extremer Sturmflut automatisch."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0013",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "hard",
+   "tags": [
+    "Rotterdam",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "From which Rotterdam district did the Pilgrim Fathers set off on their journey to America in 1620?",
+    "answer": "Delfshaven",
+    "wrong": [
+     "Kralingen",
+     "Charlois",
+     "Feijenoord"
+    ],
+    "explanation": "They sailed on the “Speedwell” to England, and from there on the “Mayflower”."
+   },
+   "de": {
+    "question": "Aus welchem Rotterdamer Stadtteil brachen die Pilgerväter 1620 zu ihrer Reise nach Amerika auf?",
+    "answer": "Delfshaven",
+    "wrong": [
+     "Kralingen",
+     "Charlois",
+     "Feijenoord"
+    ],
+    "explanation": "Mit der „Speedwell“ fuhren sie nach England und von dort mit der „Mayflower“ weiter."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0014",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Schiffe"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which former flagship of the Holland America Line is now a hotel in Rotterdam?",
+    "answer": "The SS Rotterdam",
+    "wrong": [
+     "The Queen Mary",
+     "The Nieuw Amsterdam",
+     "The Titanic"
+    ]
+   },
+   "de": {
+    "question": "Welches frühere Flaggschiff der Holland-America Line liegt heute als Hotel in Rotterdam?",
+    "answer": "Die SS Rotterdam",
+    "wrong": [
+     "Die Queen Mary",
+     "Die Nieuw Amsterdam",
+     "Die Titanic"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0015",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Kunst",
+    "Architektur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Depot Boijmans Van Beuningen in Rotterdam?",
+    "answer": "A publicly accessible art storage building shaped like a mirrored bowl",
+    "wrong": [
+     "A railway station",
+     "A container terminal",
+     "A football stadium"
+    ],
+    "explanation": "When it opened in 2021 it was the world’s first art storage facility open to visitors."
+   },
+   "de": {
+    "question": "Was ist das Depot Boijmans Van Beuningen in Rotterdam?",
+    "answer": "Ein öffentlich zugängliches Kunstdepot in einer verspiegelten Schüssel",
+    "wrong": [
+     "Ein Bahnhof",
+     "Ein Containerterminal",
+     "Ein Fußballstadion"
+    ],
+    "explanation": "Es war 2021 das erste Kunstdepot der Welt, in das Besucher hineinschauen können."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0016",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Rotterdam"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does Rotterdam rank among the largest cities in the Netherlands?",
+    "answer": "Second largest",
+    "wrong": [
+     "Largest",
+     "Third largest",
+     "Fourth largest"
+    ],
+    "explanation": "Only Amsterdam is bigger."
+   },
+   "de": {
+    "question": "Die wievielt größte Stadt der Niederlande ist Rotterdam?",
+    "answer": "Die zweitgrößte",
+    "wrong": [
+     "Die größte",
+     "Die drittgrößte",
+     "Die viertgrößte"
+    ],
+    "explanation": "Nur Amsterdam ist größer."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0017",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which famous jazz festival has taken place in Rotterdam every summer since 2006?",
+    "answer": "The North Sea Jazz Festival",
+    "wrong": [
+     "The Montreux Jazz Festival",
+     "The Vienna Jazz Fest",
+     "The Moers Festival"
+    ],
+    "explanation": "Before that it was held in The Hague."
+   },
+   "de": {
+    "question": "Welches berühmte Jazzfestival findet seit 2006 jeden Sommer in Rotterdam statt?",
+    "answer": "Das North Sea Jazz Festival",
+    "wrong": [
+     "Das Montreux Jazz Festival",
+     "Das Jazz Fest Wien",
+     "Das Moers Festival"
+    ],
+    "explanation": "Vorher fand es in Den Haag statt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0018",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which band won the Eurovision Song Contest 2021 in Rotterdam?",
+    "answer": "Måneskin",
+    "wrong": [
+     "Duncan Laurence",
+     "Abba",
+     "Lordi"
+    ],
+    "explanation": "Duncan Laurence had won for the Netherlands in 2019 – that is why the contest was held in Rotterdam."
+   },
+   "de": {
+    "question": "Welche Band gewann den Eurovision Song Contest 2021 in Rotterdam?",
+    "answer": "Måneskin",
+    "wrong": [
+     "Duncan Laurence",
+     "Abba",
+     "Lordi"
+    ],
+    "explanation": "Duncan Laurence hatte 2019 für die Niederlande gewonnen – deshalb fand der Wettbewerb in Rotterdam statt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0019",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What nickname does Rotterdam have because of its skyscrapers by the river?",
+    "answer": "Manhattan on the Maas",
+    "wrong": [
+     "Little Chicago",
+     "Venice of the North",
+     "Hong Kong by the Sea"
+    ],
+    "explanation": "“Venice of the North” usually refers to Amsterdam."
+   },
+   "de": {
+    "question": "Welchen Spitznamen hat Rotterdam wegen seiner Hochhäuser am Fluss?",
+    "answer": "Manhattan an der Maas",
+    "wrong": [
+     "Klein-Chicago",
+     "Venedig des Nordens",
+     "Hongkong am Meer"
+    ],
+    "explanation": "„Venedig des Nordens“ nennt man eher Amsterdam."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0020",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Architektur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which star architect has his office OMA in Rotterdam and designed the “De Rotterdam” tower there?",
+    "answer": "Rem Koolhaas",
+    "wrong": [
+     "Renzo Piano",
+     "Norman Foster",
+     "Zaha Hadid"
+    ]
+   },
+   "de": {
+    "question": "Welcher Stararchitekt hat sein Büro OMA in Rotterdam und entwarf dort das Hochhaus „De Rotterdam“?",
+    "answer": "Rem Koolhaas",
+    "wrong": [
+     "Renzo Piano",
+     "Norman Foster",
+     "Zaha Hadid"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0021",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Rotterdam",
+    "Windmühlen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which UNESCO World Heritage Site with 19 windmills lies near Rotterdam?",
+    "answer": "Kinderdijk",
+    "wrong": [
+     "Zaanse Schans",
+     "Schiedam",
+     "Keukenhof"
+    ],
+    "explanation": "The mills used to pump water out of the polders."
+   },
+   "de": {
+    "question": "Welche UNESCO-Welterbestätte mit 19 Windmühlen liegt in der Nähe von Rotterdam?",
+    "answer": "Kinderdijk",
+    "wrong": [
+     "Zaanse Schans",
+     "Schiedam",
+     "Keukenhof"
+    ],
+    "explanation": "Die Mühlen pumpten früher Wasser aus den Poldern."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0022",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Rotterdam",
+    "Handwerk"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city near Rotterdam is famous for its blue-and-white pottery?",
+    "answer": "Delft",
+    "wrong": [
+     "Gouda",
+     "Leiden",
+     "Haarlem"
+    ],
+    "explanation": "Strictly speaking, “Delft Blue” is glazed earthenware, not real porcelain."
+   },
+   "de": {
+    "question": "Welche Stadt nahe Rotterdam ist für ihr blau-weißes Porzellan berühmt?",
+    "answer": "Delft",
+    "wrong": [
+     "Gouda",
+     "Leiden",
+     "Haarlem"
+    ],
+    "explanation": "Eigentlich ist „Delfter Blau“ glasierte Keramik (Fayence), kein echtes Porzellan."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0023",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where is the lowest point of the Netherlands – almost seven metres below sea level?",
+    "answer": "In the Zuidplaspolder near Rotterdam",
+    "wrong": [
+     "In Amsterdam-Zuid",
+     "On the island of Texel",
+     "In the port of Den Helder"
+    ]
+   },
+   "de": {
+    "question": "Wo liegt der tiefste Punkt der Niederlande – fast sieben Meter unter dem Meeresspiegel?",
+    "answer": "Im Zuidplaspolder bei Rotterdam",
+    "wrong": [
+     "In Amsterdam-Zuid",
+     "Auf der Insel Texel",
+     "Im Hafen von Den Helder"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0024",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Städte",
+    "Politik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city is the seat of the Dutch government?",
+    "answer": "The Hague",
+    "wrong": [
+     "Amsterdam",
+     "Rotterdam",
+     "Utrecht"
+    ],
+    "explanation": "According to the constitution, however, the capital is Amsterdam."
+   },
+   "de": {
+    "question": "Welche Stadt ist Regierungssitz der Niederlande?",
+    "answer": "Den Haag",
+    "wrong": [
+     "Amsterdam",
+     "Rotterdam",
+     "Utrecht"
+    ],
+    "explanation": "Hauptstadt laut Verfassung ist aber Amsterdam."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0025",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Symbole"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does the Dutch national colour orange come from?",
+    "answer": "From the royal House of Orange-Nassau",
+    "wrong": [
+     "From the colour of tulips",
+     "From carrots",
+     "From the flag of the East India Company"
+    ]
+   },
+   "de": {
+    "question": "Woher kommt die Nationalfarbe Orange der Niederlande?",
+    "answer": "Vom Königshaus Oranien-Nassau",
+    "wrong": [
+     "Von der Farbe der Tulpen",
+     "Von den Karotten",
+     "Von der Flagge der Ostindien-Kompanie"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0026",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Feiertage",
+    "Königshaus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "On which day does the Netherlands celebrate King’s Day (Koningsdag)?",
+    "answer": "27 April",
+    "wrong": [
+     "30 April",
+     "5 May",
+     "5 December"
+    ],
+    "explanation": "It is King Willem-Alexander’s birthday. Until 2013 it was celebrated as Queen’s Day on 30 April."
+   },
+   "de": {
+    "question": "An welchem Tag feiern die Niederlande den Königstag (Koningsdag)?",
+    "answer": "Am 27. April",
+    "wrong": [
+     "Am 30. April",
+     "Am 5. Mai",
+     "Am 5. Dezember"
+    ],
+    "explanation": "Es ist der Geburtstag von König Willem-Alexander. Bis 2013 war es als Königinnentag der 30. April."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0027",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Wasserbau"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which 32-kilometre dyke turned the Zuiderzee into the IJsselmeer in 1932?",
+    "answer": "The Afsluitdijk",
+    "wrong": [
+     "The Maeslantkering",
+     "The Houtribdijk",
+     "The Oosterscheldekering"
+    ]
+   },
+   "de": {
+    "question": "Welcher 32 Kilometer lange Deich machte 1932 aus der Zuiderzee das IJsselmeer?",
+    "answer": "Der Afsluitdijk",
+    "wrong": [
+     "Der Maeslantkering",
+     "Der Houtribdijk",
+     "Der Oosterscheldekering"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0028",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Geografie",
+    "Wasser"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much of the Netherlands lies below sea level?",
+    "answer": "About a quarter",
+    "wrong": [
+     "Almost none",
+     "About three quarters",
+     "The whole country"
+    ]
+   },
+   "de": {
+    "question": "Wie viel der Niederlande liegt ungefähr unter dem Meeresspiegel?",
+    "answer": "Rund ein Viertel",
+    "wrong": [
+     "Fast nichts",
+     "Rund drei Viertel",
+     "Das ganze Land"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0029",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Geografie",
+    "Rekorde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the highest hill in the European Netherlands (322 metres)?",
+    "answer": "Vaalserberg",
+    "wrong": [
+     "Sint-Pietersberg",
+     "Amerongse Berg",
+     "Posbank"
+    ],
+    "explanation": "The Netherlands, Belgium and Germany meet there."
+   },
+   "de": {
+    "question": "Wie heißt der höchste Berg der europäischen Niederlande (322 Meter)?",
+    "answer": "Vaalserberg",
+    "wrong": [
+     "Sint-Pietersberg",
+     "Amerongse Berg",
+     "Posbank"
+    ],
+    "explanation": "Dort treffen die Niederlande, Belgien und Deutschland aufeinander."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0030",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Wasserbau",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which natural disaster led to the construction of the Delta Works?",
+    "answer": "The great North Sea flood of 1953",
+    "wrong": [
+     "An earthquake in 1932",
+     "The Elbe flood of 2002",
+     "A Rhine dyke breach in 1995"
+    ],
+    "explanation": "In the night of 1 February 1953 more than 1,800 people died in the Netherlands."
+   },
+   "de": {
+    "question": "Welche Naturkatastrophe führte zum Bau der Deltawerke?",
+    "answer": "Die große Sturmflut von 1953",
+    "wrong": [
+     "Ein Erdbeben 1932",
+     "Die Elbe-Flut 2002",
+     "Ein Dammbruch am Rhein 1995"
+    ],
+    "explanation": "In der Nacht zum 1. Februar 1953 starben in den Niederlanden über 1.800 Menschen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0031",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Blumen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which famous garden near Lisse do millions of tulips bloom every spring?",
+    "answer": "Keukenhof",
+    "wrong": [
+     "Vondelpark",
+     "Kinderdijk",
+     "Hortus Botanicus"
+    ]
+   },
+   "de": {
+    "question": "In welchem berühmten Garten bei Lisse blühen jedes Frühjahr Millionen Tulpen?",
+    "answer": "Im Keukenhof",
+    "wrong": [
+     "Im Vondelpark",
+     "In Kinderdijk",
+     "Im Hortus Botanicus"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0032",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Blumen",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "From where did tulips originally come to the Netherlands?",
+    "answer": "From the Ottoman Empire",
+    "wrong": [
+     "From South America",
+     "From Japan",
+     "From Scandinavia"
+    ],
+    "explanation": "Around 1637 the “tulip mania” occurred, one of the first speculative bubbles in history."
+   },
+   "de": {
+    "question": "Aus welcher Gegend kamen die Tulpen ursprünglich in die Niederlande?",
+    "answer": "Aus dem Osmanischen Reich",
+    "wrong": [
+     "Aus Südamerika",
+     "Aus Japan",
+     "Aus Skandinavien"
+    ],
+    "explanation": "Um 1637 kam es zur „Tulpenmanie“, einer der ersten Spekulationsblasen der Geschichte."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0033",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Kunst",
+    "Den Haag"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which museum in The Hague does Vermeer’s “Girl with a Pearl Earring” hang?",
+    "answer": "The Mauritshuis",
+    "wrong": [
+     "The Rijksmuseum",
+     "The Van Gogh Museum",
+     "The Louvre"
+    ]
+   },
+   "de": {
+    "question": "In welchem Museum in Den Haag hängt Vermeers „Das Mädchen mit dem Perlenohrring“?",
+    "answer": "Im Mauritshuis",
+    "wrong": [
+     "Im Rijksmuseum",
+     "Im Van Gogh Museum",
+     "Im Louvre"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0034",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which Dutch village was Vincent van Gogh born?",
+    "answer": "Zundert",
+    "wrong": [
+     "Nuenen",
+     "Amsterdam",
+     "Delft"
+    ]
+   },
+   "de": {
+    "question": "In welchem niederländischen Ort wurde Vincent van Gogh geboren?",
+    "answer": "In Zundert",
+    "wrong": [
+     "In Nuenen",
+     "In Amsterdam",
+     "In Delft"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0035",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Essen",
+    "Käse"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Dutch cheese is usually coated in red wax for export?",
+    "answer": "Edam",
+    "wrong": [
+     "Gouda",
+     "Leerdammer",
+     "Maasdam"
+    ]
+   },
+   "de": {
+    "question": "Welcher niederländische Käse ist für Export meist mit rotem Wachs überzogen?",
+    "answer": "Edamer",
+    "wrong": [
+     "Gouda",
+     "Leerdammer",
+     "Maasdamer"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0036",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do the Dutch like to sprinkle on their bread and butter as “hagelslag”?",
+    "answer": "Chocolate sprinkles",
+    "wrong": [
+     "Sugar cubes",
+     "Grated cheese",
+     "Coconut flakes"
+    ]
+   },
+   "de": {
+    "question": "Was streuen Niederländer gern als „Hagelslag“ aufs Butterbrot?",
+    "answer": "Schokoladenstreusel",
+    "wrong": [
+     "Zuckerwürfel",
+     "Geriebenen Käse",
+     "Kokosflocken"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0037",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Essen",
+    "Süßes"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city do stroopwafels (syrup waffles) originally come from?",
+    "answer": "Gouda",
+    "wrong": [
+     "Edam",
+     "Rotterdam",
+     "Leiden"
+    ]
+   },
+   "de": {
+    "question": "Aus welcher Stadt stammen ursprünglich die Stroopwafels (Sirupwaffeln)?",
+    "answer": "Aus Gouda",
+    "wrong": [
+     "Aus Edam",
+     "Aus Rotterdam",
+     "Aus Leiden"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0038",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Bräuche",
+    "Feste"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does Sinterklaas come from by steamboat every year, according to Dutch tradition?",
+    "answer": "From Spain",
+    "wrong": [
+     "From the North Pole",
+     "From Turkey",
+     "From Finland"
+    ],
+    "explanation": "Presents are given on the evening of 5 December (“pakjesavond”)."
+   },
+   "de": {
+    "question": "Woher kommt Sinterklaas laut niederländischer Tradition jedes Jahr mit dem Dampfschiff?",
+    "answer": "Aus Spanien",
+    "wrong": [
+     "Vom Nordpol",
+     "Aus der Türkei",
+     "Aus Finnland"
+    ],
+    "explanation": "Die Geschenke gibt es am Abend des 5. Dezember („Pakjesavond“)."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0039",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Alltag",
+    "Fahrrad"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Netherlands have more of than inhabitants?",
+    "answer": "Bicycles",
+    "wrong": [
+     "Windmills",
+     "Cows",
+     "Tulip bulbs"
+    ],
+    "explanation": "There are more than 20 million bicycles for around 18 million inhabitants."
+   },
+   "de": {
+    "question": "Was gibt es in den Niederlanden mehr als Einwohner?",
+    "answer": "Fahrräder",
+    "wrong": [
+     "Windmühlen",
+     "Kühe",
+     "Tulpenzwiebeln"
+    ],
+    "explanation": "Auf rund 18 Millionen Einwohner kommen über 20 Millionen Fahrräder."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0040",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte",
+    "Handel"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which trading company was founded in 1602 and is regarded as the world’s first public company?",
+    "answer": "The Dutch East India Company (VOC)",
+    "wrong": [
+     "The Hanseatic League",
+     "The Hudson’s Bay Company",
+     "The Fugger bank"
+    ]
+   },
+   "de": {
+    "question": "Welche Handelsgesellschaft wurde 1602 gegründet und gilt als erste Aktiengesellschaft der Welt?",
+    "answer": "Die Niederländische Ostindien-Kompanie (VOC)",
+    "wrong": [
+     "Die Hanse",
+     "Die Hudson’s Bay Company",
+     "Die Fugger-Bank"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0041",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte",
+    "Namen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "After which Dutch province is New Zealand named?",
+    "answer": "Zeeland",
+    "wrong": [
+     "Holland",
+     "Friesland",
+     "Utrecht"
+    ],
+    "explanation": "The navigator Abel Tasman reached the islands in 1642."
+   },
+   "de": {
+    "question": "Nach welcher niederländischen Provinz ist Neuseeland benannt?",
+    "answer": "Nach Zeeland",
+    "wrong": [
+     "Nach Holland",
+     "Nach Friesland",
+     "Nach Utrecht"
+    ],
+    "explanation": "Der Seefahrer Abel Tasman erreichte die Inseln 1642."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0042",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Friesland",
+    "Bräuche"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the legendary 200-kilometre skating race through eleven towns in Friesland?",
+    "answer": "Elfstedentocht",
+    "wrong": [
+     "Tour de Glace",
+     "Friesian Run",
+     "Canal Race"
+    ],
+    "explanation": "It only takes place when the ice is thick enough everywhere – the last time was in 1997."
+   },
+   "de": {
+    "question": "Wie heißt das legendäre Eisschnelllauf-Rennen über rund 200 Kilometer durch elf Städte in Friesland?",
+    "answer": "Elfstedentocht",
+    "wrong": [
+     "Tour de Glace",
+     "Friesenlauf",
+     "Grachtenrennen"
+    ],
+    "explanation": "Es findet nur statt, wenn das Eis überall dick genug ist – zuletzt 1997."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0043",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Friesland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which language is an official language in the province of Friesland alongside Dutch?",
+    "answer": "Frisian (West Frisian)",
+    "wrong": [
+     "Low German",
+     "Flemish",
+     "English"
+    ]
+   },
+   "de": {
+    "question": "Welche Sprache ist neben Niederländisch in der Provinz Friesland Amtssprache?",
+    "answer": "Friesisch (Westfriesisch)",
+    "wrong": [
+     "Plattdeutsch",
+     "Flämisch",
+     "Englisch"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0044",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Firmen",
+    "Technik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city was the electronics company Philips founded in 1891?",
+    "answer": "Eindhoven",
+    "wrong": [
+     "Rotterdam",
+     "Utrecht",
+     "Groningen"
+    ]
+   },
+   "de": {
+    "question": "In welcher Stadt wurde 1891 der Elektronikkonzern Philips gegründet?",
+    "answer": "In Eindhoven",
+    "wrong": [
+     "In Rotterdam",
+     "In Utrecht",
+     "In Groningen"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0045",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "easy",
+   "tags": [
+    "Kinderbuch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the original Dutch name of Dick Bruna’s little white rabbit?",
+    "answer": "Nijntje",
+    "wrong": [
+     "Miffy",
+     "Bolle",
+     "Pluis"
+    ],
+    "explanation": "In English she is called Miffy."
+   },
+   "de": {
+    "question": "Wie heißt die kleine weiße Häsin von Dick Bruna im Original?",
+    "answer": "Nijntje",
+    "wrong": [
+     "Miffy",
+     "Bolle",
+     "Pluis"
+    ],
+    "explanation": "Auf Deutsch heißt sie Miffy oder Nijntje."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0046",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Geografie",
+    "Politik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many provinces does the Netherlands have?",
+    "answer": "12",
+    "wrong": [
+     "9",
+     "10",
+     "16"
+    ],
+    "explanation": "North and South Holland are just two of them – so “Holland” is not the whole country."
+   },
+   "de": {
+    "question": "Wie viele Provinzen haben die Niederlande?",
+    "answer": "12",
+    "wrong": [
+     "9",
+     "10",
+     "16"
+    ],
+    "explanation": "Nord- und Südholland sind nur zwei davon – „Holland“ ist also nicht das ganze Land."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0047",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Geld"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which currency did the Netherlands use before the euro?",
+    "answer": "The guilder",
+    "wrong": [
+     "The thaler",
+     "The krone",
+     "The franc"
+    ]
+   },
+   "de": {
+    "question": "Welche Währung hatten die Niederlande vor dem Euro?",
+    "answer": "Den Gulden",
+    "wrong": [
+     "Den Taler",
+     "Die Krone",
+     "Den Franken"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0048",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Wissenschaft",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Dutchman was the first to see bacteria through his self-made microscopes?",
+    "answer": "Antonie van Leeuwenhoek",
+    "wrong": [
+     "Christiaan Huygens",
+     "Hendrik Lorentz",
+     "Baruch Spinoza"
+    ],
+    "explanation": "Christiaan Huygens, on the other hand, invented the pendulum clock in 1656."
+   },
+   "de": {
+    "question": "Welcher Niederländer entdeckte mit seinen selbst gebauten Mikroskopen als Erster Bakterien?",
+    "answer": "Antoni van Leeuwenhoek",
+    "wrong": [
+     "Christiaan Huygens",
+     "Hendrik Lorentz",
+     "Baruch de Spinoza"
+    ],
+    "explanation": "Christiaan Huygens erfand dagegen 1656 die Pendeluhr."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0049",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "EU",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which Dutch city was the Treaty on European Union signed in 1992?",
+    "answer": "Maastricht",
+    "wrong": [
+     "The Hague",
+     "Rotterdam",
+     "Amsterdam"
+    ]
+   },
+   "de": {
+    "question": "In welcher niederländischen Stadt wurde 1992 der Vertrag über die Europäische Union unterzeichnet?",
+    "answer": "In Maastricht",
+    "wrong": [
+     "In Den Haag",
+     "In Rotterdam",
+     "In Amsterdam"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "nl-0050",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Rotterdam",
+    "Auswanderung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was today’s “Hotel New York” in Rotterdam originally?",
+    "answer": "The head office of the Holland America Line",
+    "wrong": [
+     "A prison",
+     "The old city hall",
+     "A cigar factory"
+    ],
+    "explanation": "Hundreds of thousands of Europeans emigrated to America from here."
+   },
+   "de": {
+    "question": "Was war das heutige „Hotel New York“ in Rotterdam früher?",
+    "answer": "Der Hauptsitz der Holland-America Line",
+    "wrong": [
+     "Ein Gefängnis",
+     "Das alte Rathaus",
+     "Eine Zigarrenfabrik"
+    ],
+    "explanation": "Von hier aus wanderten Hunderttausende Europäer nach Amerika aus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}

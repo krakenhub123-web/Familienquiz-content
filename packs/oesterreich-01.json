@@ -1,0 +1,2064 @@
+{
+ "id": "oesterreich-01",
+ "title": "Österreichische Geschichte",
+ "questions": [
+  {
+   "id": "at-g-0001",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Urgeschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year was the glacier mummy “Ötzi” discovered in the Ötztal Alps?",
+    "answer": "1991",
+    "wrong": [
+     "1981",
+     "1996",
+     "2001"
+    ],
+    "explanation": "Ötzi was found on 19 September 1991 – just on the Italian side of the border. He lived about 5,300 years ago."
+   },
+   "de": {
+    "question": "In welchem Jahr wurde die Gletschermumie „Ötzi“ in den Ötztaler Alpen entdeckt?",
+    "answer": "1991",
+    "wrong": [
+     "1981",
+     "1996",
+     "2001"
+    ],
+    "explanation": "Ötzi wurde am 19. September 1991 gefunden – knapp auf der italienischen Seite der Grenze. Er lebte vor rund 5.300 Jahren."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0002",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Urgeschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which region of Lower Austria was the “Venus of Willendorf” found in 1908?",
+    "answer": "In the Wachau",
+    "wrong": [
+     "In the Waldviertel",
+     "In the Weinviertel",
+     "In the Mostviertel"
+    ],
+    "explanation": "The figurine, about 30,000 years old, is on display in the Natural History Museum in Vienna."
+   },
+   "de": {
+    "question": "In welcher Region Niederösterreichs wurde 1908 die „Venus von Willendorf“ gefunden?",
+    "answer": "In der Wachau",
+    "wrong": [
+     "Im Waldviertel",
+     "Im Weinviertel",
+     "Im Mostviertel"
+    ],
+    "explanation": "Die rund 30.000 Jahre alte Figur ist heute im Naturhistorischen Museum Wien ausgestellt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0003",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Urgeschichte",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Austrian village gave its name to an entire period of the early Iron Age?",
+    "answer": "Hallstatt",
+    "wrong": [
+     "Hallein",
+     "Bad Ischl",
+     "Altaussee"
+    ],
+    "explanation": "So many finds were made in the burial ground by the Hallstatt salt mine that the period is called the “Hallstatt culture”."
+   },
+   "de": {
+    "question": "Nach welchem Ort ist eine ganze Epoche der älteren Eisenzeit benannt?",
+    "answer": "Hallstatt",
+    "wrong": [
+     "Hallein",
+     "Bad Ischl",
+     "Altaussee"
+    ],
+    "explanation": "Im Gräberfeld beim Salzbergwerk Hallstatt wurden so viele Funde gemacht, dass man von der „Hallstattzeit“ spricht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0004",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "hard",
+   "tags": [
+    "Römer"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Carnuntum on the Danube was the capital of which Roman province?",
+    "answer": "Pannonia (Upper Pannonia)",
+    "wrong": [
+     "Noricum",
+     "Raetia",
+     "Dacia"
+    ]
+   },
+   "de": {
+    "question": "Carnuntum an der Donau war Hauptstadt welcher römischen Provinz?",
+    "answer": "Pannonien (Pannonia superior)",
+    "wrong": [
+     "Noricum",
+     "Rätien",
+     "Dakien"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0005",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Römer",
+    "Bregenz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was Bregenz called in Roman times?",
+    "answer": "Brigantium",
+    "wrong": [
+     "Vindobona",
+     "Iuvavum",
+     "Lauriacum"
+    ],
+    "explanation": "Vindobona was Vienna, Iuvavum Salzburg and Lauriacum Enns."
+   },
+   "de": {
+    "question": "Wie hieß Bregenz zur Römerzeit?",
+    "answer": "Brigantium",
+    "wrong": [
+     "Vindobona",
+     "Iuvavum",
+     "Lauriacum"
+    ],
+    "explanation": "Vindobona war Wien, Iuvavum Salzburg und Lauriacum Enns."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0006",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Mittelalter",
+    "Namen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year does the name “Ostarrîchi” first appear in a document?",
+    "answer": "996",
+    "wrong": [
+     "803",
+     "1156",
+     "1278"
+    ],
+    "explanation": "The deed by Emperor Otto III is regarded as the “birth certificate” of the name Austria."
+   },
+   "de": {
+    "question": "In welchem Jahr taucht der Name „Ostarrîchi“ zum ersten Mal in einer Urkunde auf?",
+    "answer": "996",
+    "wrong": [
+     "803",
+     "1156",
+     "1278"
+    ],
+    "explanation": "Die Urkunde Kaiser Ottos III. gilt als „Geburtsurkunde“ des Namens Österreich."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0007",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Mittelalter",
+    "Herrscher"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which dynasty ruled Austria before the Habsburgs?",
+    "answer": "The Babenbergs",
+    "wrong": [
+     "The Wittelsbachs",
+     "The Hohenstaufens",
+     "The Luxembourgs"
+    ],
+    "explanation": "The Babenbergs ruled from 976 to 1246."
+   },
+   "de": {
+    "question": "Welches Geschlecht herrschte vor den Habsburgern über Österreich?",
+    "answer": "Die Babenberger",
+    "wrong": [
+     "Die Wittelsbacher",
+     "Die Staufer",
+     "Die Luxemburger"
+    ],
+    "explanation": "Die Babenberger regierten von 976 bis 1246."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0008",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "hard",
+   "tags": [
+    "Mittelalter",
+    "Urkunden"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which charter raised Austria to a duchy in 1156?",
+    "answer": "The Privilegium Minus",
+    "wrong": [
+     "The Privilegium Maius",
+     "The Golden Bull",
+     "The Pragmatic Sanction"
+    ],
+    "explanation": "The Privilegium Maius was a forgery made for Duke Rudolf IV some 200 years later."
+   },
+   "de": {
+    "question": "Durch welche Urkunde wurde Österreich 1156 zum Herzogtum erhoben?",
+    "answer": "Das Privilegium minus",
+    "wrong": [
+     "Das Privilegium maius",
+     "Die Goldene Bulle",
+     "Die Pragmatische Sanktion"
+    ],
+    "explanation": "Das Privilegium maius war eine Fälschung, die Herzog Rudolf IV. rund 200 Jahre später anfertigen ließ."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0009",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Mittelalter",
+    "Wachau"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which English king was held captive at Dürnstein Castle in 1192/93?",
+    "answer": "Richard the Lionheart",
+    "wrong": [
+     "John Lackland",
+     "Henry II",
+     "Edward I"
+    ],
+    "explanation": "Duke Leopold V had him arrested on his way home from the crusade. Part of the ransom paid for founding Wiener Neustadt."
+   },
+   "de": {
+    "question": "Welcher englische König wurde 1192/93 auf der Burg Dürnstein gefangen gehalten?",
+    "answer": "Richard Löwenherz",
+    "wrong": [
+     "Johann Ohneland",
+     "Heinrich II.",
+     "Eduard I."
+    ],
+    "explanation": "Herzog Leopold V. ließ ihn auf der Rückreise vom Kreuzzug festnehmen. Mit dem Lösegeld wurde unter anderem Wiener Neustadt gegründet."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0010",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "hard",
+   "tags": [
+    "Mittelalter",
+    "Habsburger"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Whom did Rudolf of Habsburg defeat at the Battle on the Marchfeld in 1278?",
+    "answer": "Ottokar II of Bohemia",
+    "wrong": [
+     "Matthias Corvinus",
+     "Charles IV",
+     "Frederick the Quarrelsome"
+    ],
+    "explanation": "This victory began more than 600 years of Habsburg rule in Austria."
+   },
+   "de": {
+    "question": "Gegen wen gewann Rudolf von Habsburg 1278 die Schlacht auf dem Marchfeld?",
+    "answer": "Gegen Ottokar II. von Böhmen",
+    "wrong": [
+     "Gegen Matthias Corvinus",
+     "Gegen Karl IV.",
+     "Gegen Friedrich den Streitbaren"
+    ],
+    "explanation": "Mit diesem Sieg begann die über 600 Jahre lange Herrschaft der Habsburger in Österreich."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0011",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Mittelalter",
+    "Bildung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year was the University of Vienna founded?",
+    "answer": "1365",
+    "wrong": [
+     "1248",
+     "1450",
+     "1517"
+    ],
+    "explanation": "It was founded by Duke Rudolf IV “the Founder”. It is the oldest existing university in today’s German-speaking world."
+   },
+   "de": {
+    "question": "In welchem Jahr wurde die Universität Wien gegründet?",
+    "answer": "1365",
+    "wrong": [
+     "1248",
+     "1450",
+     "1517"
+    ],
+    "explanation": "Gründer war Herzog Rudolf IV. „der Stifter“. Sie ist die älteste bestehende Universität im heutigen deutschen Sprachraum."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0012",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Habsburger",
+    "Sprüche"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to the saying “Tu felix Austria nube”, how did the Habsburgs enlarge their realm?",
+    "answer": "Through marriages",
+    "wrong": [
+     "Through wars",
+     "By buying land",
+     "Through trade"
+    ],
+    "explanation": "“Let others wage war; you, happy Austria, marry!”"
+   },
+   "de": {
+    "question": "Womit vergrößerten die Habsburger laut dem Spruch „Tu felix Austria nube“ ihr Reich?",
+    "answer": "Durch Heiraten",
+    "wrong": [
+     "Durch Kriege",
+     "Durch Landkauf",
+     "Durch Handel"
+    ],
+    "explanation": "„Kriege mögen andere führen, du, glückliches Österreich, heirate!“"
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0013",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Habsburger",
+    "Tirol"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "For which ruler was the Golden Roof in Innsbruck built?",
+    "answer": "Maximilian I",
+    "wrong": [
+     "Maria Theresa",
+     "Frederick III",
+     "Charles V"
+    ],
+    "explanation": "Maximilian I is also called “the last knight”."
+   },
+   "de": {
+    "question": "Für welchen Herrscher wurde das Goldene Dachl in Innsbruck errichtet?",
+    "answer": "Für Maximilian I.",
+    "wrong": [
+     "Für Maria Theresia",
+     "Für Friedrich III.",
+     "Für Karl V."
+    ],
+    "explanation": "Maximilian I. wird auch „der letzte Ritter“ genannt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0014",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Türkenbelagerung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which sultan besieged Vienna in 1529?",
+    "answer": "Suleiman the Magnificent",
+    "wrong": [
+     "Mehmed II",
+     "Murad IV",
+     "Selim I"
+    ]
+   },
+   "de": {
+    "question": "Welcher Sultan belagerte 1529 Wien?",
+    "answer": "Süleyman der Prächtige",
+    "wrong": [
+     "Mehmed II.",
+     "Murad IV.",
+     "Selim I."
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0015",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Türkenbelagerung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did the second Ottoman siege of Vienna take place?",
+    "answer": "1683",
+    "wrong": [
+     "1529",
+     "1618",
+     "1715"
+    ]
+   },
+   "de": {
+    "question": "In welchem Jahr fand die zweite Wiener Türkenbelagerung statt?",
+    "answer": "1683",
+    "wrong": [
+     "1529",
+     "1618",
+     "1715"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0016",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Türkenbelagerung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which king led the relief army that freed Vienna at the Battle of Kahlenberg in 1683?",
+    "answer": "Jan III Sobieski of Poland",
+    "wrong": [
+     "Louis XIV of France",
+     "Emperor Leopold I",
+     "Charles XII of Sweden"
+    ]
+   },
+   "de": {
+    "question": "Welcher König führte 1683 das Entsatzheer an, das Wien in der Schlacht am Kahlenberg befreite?",
+    "answer": "Jan III. Sobieski von Polen",
+    "wrong": [
+     "Ludwig XIV. von Frankreich",
+     "Kaiser Leopold I.",
+     "Karl XII. von Schweden"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0017",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Barock",
+    "Wien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "For which military commander was the Belvedere Palace in Vienna built?",
+    "answer": "Prince Eugene of Savoy",
+    "wrong": [
+     "Ernst Rüdiger von Starhemberg",
+     "Field Marshal Radetzky",
+     "Archduke Charles"
+    ]
+   },
+   "de": {
+    "question": "Für welchen Feldherrn wurde das Schloss Belvedere in Wien erbaut?",
+    "answer": "Für Prinz Eugen von Savoyen",
+    "wrong": [
+     "Für Ernst Rüdiger von Starhemberg",
+     "Für Feldmarschall Radetzky",
+     "Für Erzherzog Karl"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0018",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Habsburger",
+    "Gesetze"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "With which law did Emperor Charles VI secure the succession for his daughter in 1713?",
+    "answer": "The Pragmatic Sanction",
+    "wrong": [
+     "The Golden Bull",
+     "The Privilegium Maius",
+     "The Patent of Toleration"
+    ],
+    "explanation": "His daughter was Maria Theresa."
+   },
+   "de": {
+    "question": "Mit welchem Gesetz sicherte Kaiser Karl VI. 1713 die Thronfolge auch für seine Tochter?",
+    "answer": "Mit der Pragmatischen Sanktion",
+    "wrong": [
+     "Mit der Goldenen Bulle",
+     "Mit dem Privilegium maius",
+     "Mit dem Toleranzpatent"
+    ],
+    "explanation": "Seine Tochter war Maria Theresia."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0019",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Maria Theresia",
+    "Bildung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did Maria Theresa introduce compulsory education?",
+    "answer": "1774",
+    "wrong": [
+     "1700",
+     "1810",
+     "1869"
+    ],
+    "explanation": "It was followed in 1869 by the Imperial Primary School Act with eight years of compulsory schooling."
+   },
+   "de": {
+    "question": "In welchem Jahr führte Maria Theresia die allgemeine Unterrichtspflicht ein?",
+    "answer": "1774",
+    "wrong": [
+     "1700",
+     "1810",
+     "1869"
+    ],
+    "explanation": "1869 folgte das Reichsvolksschulgesetz mit acht Jahren Schulpflicht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0020",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Maria Theresia",
+    "Habsburger"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many children did Maria Theresa have?",
+    "answer": "16",
+    "wrong": [
+     "8",
+     "12",
+     "21"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Kinder hatte Maria Theresia?",
+    "answer": "16",
+    "wrong": [
+     "8",
+     "12",
+     "21"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0021",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Maria Theresia",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which of Maria Theresa’s daughters became Queen of France?",
+    "answer": "Marie Antoinette",
+    "wrong": [
+     "Maria Carolina",
+     "Maria Christina",
+     "Maria Amalia"
+    ],
+    "explanation": "Maria Carolina became Queen of Naples."
+   },
+   "de": {
+    "question": "Welche Tochter Maria Theresias wurde Königin von Frankreich?",
+    "answer": "Marie Antoinette",
+    "wrong": [
+     "Maria Karolina",
+     "Maria Christina",
+     "Maria Amalia"
+    ],
+    "explanation": "Maria Karolina wurde Königin von Neapel."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0022",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Aufklärung",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which emperor issued the Patent of Toleration in 1781?",
+    "answer": "Joseph II",
+    "wrong": [
+     "Leopold II",
+     "Francis II",
+     "Charles VI"
+    ],
+    "explanation": "It allowed Protestants and Orthodox Christians to practise their faith."
+   },
+   "de": {
+    "question": "Welcher Kaiser erließ 1781 das Toleranzpatent?",
+    "answer": "Joseph II.",
+    "wrong": [
+     "Leopold II.",
+     "Franz II.",
+     "Karl VI."
+    ],
+    "explanation": "Es erlaubte Protestanten und orthodoxen Christen, ihren Glauben auszuüben."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0023",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Tirol",
+    "Napoleon"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who led the Tyrolean uprising against Bavaria and France in 1809?",
+    "answer": "Andreas Hofer",
+    "wrong": [
+     "Archduke John",
+     "Joseph Radetzky",
+     "Klemens von Metternich"
+    ],
+    "explanation": "Hofer was executed in Mantua in 1810."
+   },
+   "de": {
+    "question": "Wer führte 1809 den Tiroler Aufstand gegen Bayern und Frankreich an?",
+    "answer": "Andreas Hofer",
+    "wrong": [
+     "Erzherzog Johann",
+     "Joseph Radetzky",
+     "Klemens von Metternich"
+    ],
+    "explanation": "Hofer wurde 1810 in Mantua hingerichtet."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0024",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Tirol",
+    "Napoleon"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "On which hill near Innsbruck did the Tyrolean rebels fight in 1809?",
+    "answer": "The Bergisel",
+    "wrong": [
+     "The Patscherkofel",
+     "The Seegrube",
+     "The Hafelekar"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Berg bei Innsbruck kämpften 1809 die Tiroler Aufständischen?",
+    "answer": "Am Bergisel",
+    "wrong": [
+     "Am Patscherkofel",
+     "Auf der Seegrube",
+     "Am Hafelekar"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0025",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Napoleon",
+    "Schlachten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where was Napoleon defeated by Archduke Charles in 1809?",
+    "answer": "At Aspern (and Essling)",
+    "wrong": [
+     "At Austerlitz",
+     "At Wagram",
+     "At Leipzig"
+    ],
+    "explanation": "It was Napoleon’s first defeat in a major battle. A few weeks later he won at Wagram."
+   },
+   "de": {
+    "question": "Wo erlitt Napoleon 1809 gegen Erzherzog Karl eine Niederlage?",
+    "answer": "Bei Aspern (und Essling)",
+    "wrong": [
+     "Bei Austerlitz",
+     "Bei Wagram",
+     "Bei Leipzig"
+    ],
+    "explanation": "Es war Napoleons erste Niederlage in einer großen Feldschlacht. Wenige Wochen später siegte er bei Wagram."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0026",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Wiener Kongress"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Austrian statesman presided over the Congress of Vienna in 1814/15?",
+    "answer": "Klemens von Metternich",
+    "wrong": [
+     "Wenzel Anton Kaunitz",
+     "Felix Schwarzenberg",
+     "Friedrich von Gentz"
+    ]
+   },
+   "de": {
+    "question": "Welcher österreichische Staatsmann leitete den Wiener Kongress 1814/15?",
+    "answer": "Klemens von Metternich",
+    "wrong": [
+     "Wenzel Anton Kaunitz",
+     "Felix Schwarzenberg",
+     "Friedrich von Gentz"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0027",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Franz Joseph",
+    "1848"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How old was Franz Joseph when he became emperor in December 1848?",
+    "answer": "18",
+    "wrong": [
+     "14",
+     "21",
+     "25"
+    ]
+   },
+   "de": {
+    "question": "Wie alt war Franz Joseph, als er im Dezember 1848 Kaiser wurde?",
+    "answer": "18 Jahre",
+    "wrong": [
+     "14 Jahre",
+     "21 Jahre",
+     "25 Jahre"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0028",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Franz Joseph"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How long did Emperor Franz Joseph I reign?",
+    "answer": "68 years",
+    "wrong": [
+     "48 years",
+     "58 years",
+     "78 years"
+    ],
+    "explanation": "From 1848 until his death in 1916."
+   },
+   "de": {
+    "question": "Wie lange regierte Kaiser Franz Joseph I.?",
+    "answer": "68 Jahre",
+    "wrong": [
+     "48 Jahre",
+     "58 Jahre",
+     "78 Jahre"
+    ],
+    "explanation": "Von 1848 bis zu seinem Tod 1916."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0029",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Sisi"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city was Empress Elisabeth (“Sisi”) assassinated in 1898?",
+    "answer": "Geneva",
+    "wrong": [
+     "Vienna",
+     "Budapest",
+     "Trieste"
+    ],
+    "explanation": "The assassin was the Italian anarchist Luigi Lucheni."
+   },
+   "de": {
+    "question": "In welcher Stadt wurde Kaiserin Elisabeth („Sisi“) 1898 ermordet?",
+    "answer": "In Genf",
+    "wrong": [
+     "In Wien",
+     "In Budapest",
+     "In Triest"
+    ],
+    "explanation": "Der Attentäter war der italienische Anarchist Luigi Lucheni."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0030",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Österreich-Ungarn"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What created the Dual Monarchy of Austria-Hungary in 1867?",
+    "answer": "The Austro-Hungarian Compromise (Ausgleich)",
+    "wrong": [
+     "The Congress of Vienna",
+     "The Peace of Prague",
+     "The Congress of Berlin"
+    ]
+   },
+   "de": {
+    "question": "Wodurch entstand 1867 die Doppelmonarchie Österreich-Ungarn?",
+    "answer": "Durch den österreichisch-ungarischen Ausgleich",
+    "wrong": [
+     "Durch den Wiener Kongress",
+     "Durch den Prager Frieden",
+     "Durch den Berliner Kongress"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0031",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Schlachten",
+    "Preußen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which battle was Austria defeated by Prussia in 1866?",
+    "answer": "Königgrätz (Sadowa)",
+    "wrong": [
+     "Solferino",
+     "Custozza",
+     "Sedan"
+    ],
+    "explanation": "Austria lost Solferino (1859) to France and Sardinia, and won at Custozza (1866) against Italy."
+   },
+   "de": {
+    "question": "In welcher Schlacht unterlag Österreich 1866 Preußen?",
+    "answer": "Bei Königgrätz",
+    "wrong": [
+     "Bei Solferino",
+     "Bei Custozza",
+     "Bei Sedan"
+    ],
+    "explanation": "Solferino (1859) verlor Österreich gegen Frankreich und Sardinien, bei Custozza (1866) siegte es gegen Italien."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0032",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Habsburger",
+    "Kronprinz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which crown prince died at Mayerling in 1889?",
+    "answer": "Rudolf",
+    "wrong": [
+     "Franz Ferdinand",
+     "Charles",
+     "Otto"
+    ],
+    "explanation": "Rudolf was the only son of Franz Joseph and Sisi."
+   },
+   "de": {
+    "question": "Welcher Kronprinz starb 1889 in Mayerling?",
+    "answer": "Rudolf",
+    "wrong": [
+     "Franz Ferdinand",
+     "Karl",
+     "Otto"
+    ],
+    "explanation": "Rudolf war der einzige Sohn von Franz Joseph und Sisi."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0033",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Erster Weltkrieg"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where was the heir to the throne Franz Ferdinand assassinated on 28 June 1914?",
+    "answer": "In Sarajevo",
+    "wrong": [
+     "In Belgrade",
+     "In Vienna",
+     "In Prague"
+    ],
+    "explanation": "The assassination triggered World War I."
+   },
+   "de": {
+    "question": "Wo wurde der Thronfolger Franz Ferdinand am 28. Juni 1914 ermordet?",
+    "answer": "In Sarajevo",
+    "wrong": [
+     "In Belgrad",
+     "In Wien",
+     "In Prag"
+    ],
+    "explanation": "Das Attentat löste den Ersten Weltkrieg aus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0034",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Habsburger",
+    "Erster Weltkrieg"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was the last emperor of Austria-Hungary?",
+    "answer": "Charles I (Karl I)",
+    "wrong": [
+     "Franz Joseph I",
+     "Franz Ferdinand",
+     "Otto I"
+    ],
+    "explanation": "He reigned from 1916 to 1918 and was beatified in 2004."
+   },
+   "de": {
+    "question": "Wie hieß der letzte Kaiser von Österreich-Ungarn?",
+    "answer": "Karl I.",
+    "wrong": [
+     "Franz Joseph I.",
+     "Franz Ferdinand",
+     "Otto I."
+    ],
+    "explanation": "Er regierte von 1916 bis 1918 und wurde 2004 seliggesprochen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0035",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Erste Republik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "On which day in 1918 was the Republic of German-Austria proclaimed?",
+    "answer": "12 November",
+    "wrong": [
+     "11 November",
+     "3 November",
+     "1 December"
+    ]
+   },
+   "de": {
+    "question": "An welchem Tag wurde 1918 die Republik Deutschösterreich ausgerufen?",
+    "answer": "Am 12. November",
+    "wrong": [
+     "Am 11. November",
+     "Am 3. November",
+     "Am 1. Dezember"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0036",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Erste Republik",
+    "Verträge"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which peace treaty set the borders of the Republic of Austria in 1919?",
+    "answer": "The Treaty of Saint-Germain",
+    "wrong": [
+     "The Treaty of Versailles",
+     "The Treaty of Trianon",
+     "The Treaty of Sèvres"
+    ],
+    "explanation": "Versailles applied to Germany, Trianon to Hungary."
+   },
+   "de": {
+    "question": "Welcher Friedensvertrag legte 1919 die Grenzen der Republik Österreich fest?",
+    "answer": "Der Vertrag von Saint-Germain",
+    "wrong": [
+     "Der Vertrag von Versailles",
+     "Der Vertrag von Trianon",
+     "Der Vertrag von Sèvres"
+    ],
+    "explanation": "Versailles galt für Deutschland, Trianon für Ungarn."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0037",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Vorarlberg",
+    "Erste Republik",
+    "Schweiz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did about 80 percent of Vorarlberg’s voters support in the referendum of May 1919?",
+    "answer": "Negotiations to join Switzerland",
+    "wrong": [
+     "Joining Bavaria",
+     "An independent state",
+     "Joining Liechtenstein"
+    ],
+    "explanation": "It never happened – the Allies and Switzerland said no."
+   },
+   "de": {
+    "question": "Wofür stimmten rund 80 Prozent der Vorarlberger bei der Volksabstimmung im Mai 1919?",
+    "answer": "Für Verhandlungen über einen Anschluss an die Schweiz",
+    "wrong": [
+     "Für einen Anschluss an Bayern",
+     "Für einen eigenen Staat",
+     "Für einen Anschluss an Liechtenstein"
+    ],
+    "explanation": "Der Anschluss kam nicht zustande – die Siegermächte und die Schweiz lehnten ab."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0038",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Kärnten",
+    "Erste Republik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did the Carinthian plebiscite of 10 October 1920 decide?",
+    "answer": "Southern Carinthia stays with Austria",
+    "wrong": [
+     "Carinthia becomes part of Italy",
+     "Carinthia is divided",
+     "Carinthia becomes a separate state"
+    ],
+    "explanation": "The alternative was joining the Kingdom of Serbs, Croats and Slovenes."
+   },
+   "de": {
+    "question": "Was entschied die Kärntner Volksabstimmung vom 10. Oktober 1920?",
+    "answer": "Südkärnten bleibt bei Österreich",
+    "wrong": [
+     "Kärnten wird Teil Italiens",
+     "Kärnten wird geteilt",
+     "Kärnten wird ein eigener Staat"
+    ],
+    "explanation": "Zur Wahl stand der Anschluss an das Königreich der Serben, Kroaten und Slowenen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0039",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Burgenland",
+    "Erste Republik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Austrian state only became part of Austria in 1921?",
+    "answer": "Burgenland",
+    "wrong": [
+     "Vorarlberg",
+     "Carinthia",
+     "Salzburg"
+    ],
+    "explanation": "It previously belonged to Hungary."
+   },
+   "de": {
+    "question": "Welches Bundesland kam erst 1921 zu Österreich?",
+    "answer": "Das Burgenland",
+    "wrong": [
+     "Vorarlberg",
+     "Kärnten",
+     "Salzburg"
+    ],
+    "explanation": "Es gehörte vorher zu Ungarn."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0040",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "hard",
+   "tags": [
+    "Erste Republik",
+    "Wien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Vienna building was set on fire during riots on 15 July 1927?",
+    "answer": "The Palace of Justice",
+    "wrong": [
+     "The Parliament",
+     "The City Hall",
+     "The State Opera"
+    ]
+   },
+   "de": {
+    "question": "Welches Wiener Gebäude ging am 15. Juli 1927 bei Unruhen in Flammen auf?",
+    "answer": "Der Justizpalast",
+    "wrong": [
+     "Das Parlament",
+     "Das Rathaus",
+     "Die Staatsoper"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0041",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Ständestaat"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Austrian chancellor was murdered during a Nazi coup attempt in 1934?",
+    "answer": "Engelbert Dollfuss",
+    "wrong": [
+     "Kurt Schuschnigg",
+     "Ignaz Seipel",
+     "Karl Renner"
+    ]
+   },
+   "de": {
+    "question": "Welcher Bundeskanzler wurde 1934 bei einem Putschversuch der Nationalsozialisten ermordet?",
+    "answer": "Engelbert Dollfuß",
+    "wrong": [
+     "Kurt Schuschnigg",
+     "Ignaz Seipel",
+     "Karl Renner"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0042",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Nationalsozialismus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did German troops march into Austria (the “Anschluss”)?",
+    "answer": "1938",
+    "wrong": [
+     "1933",
+     "1936",
+     "1939"
+    ],
+    "explanation": "On 12 March 1938."
+   },
+   "de": {
+    "question": "In welchem Jahr marschierten deutsche Truppen in Österreich ein („Anschluss“)?",
+    "answer": "1938",
+    "wrong": [
+     "1933",
+     "1936",
+     "1939"
+    ],
+    "explanation": "Am 12. März 1938."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0043",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Erste Republik",
+    "Zweite Republik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was the first state chancellor in 1918 and the first federal president of the Second Republic in 1945?",
+    "answer": "Karl Renner",
+    "wrong": [
+     "Leopold Figl",
+     "Theodor Körner",
+     "Adolf Schärf"
+    ]
+   },
+   "de": {
+    "question": "Wer war 1918 erster Staatskanzler und 1945 erster Bundespräsident der Zweiten Republik?",
+    "answer": "Karl Renner",
+    "wrong": [
+     "Leopold Figl",
+     "Theodor Körner",
+     "Adolf Schärf"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0044",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Zweite Republik",
+    "Staatsvertrag"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "On which day was the Austrian State Treaty signed?",
+    "answer": "15 May 1955",
+    "wrong": [
+     "26 October 1955",
+     "8 May 1945",
+     "27 April 1945"
+    ],
+    "explanation": "It was signed at the Belvedere Palace in Vienna."
+   },
+   "de": {
+    "question": "An welchem Tag wurde der Österreichische Staatsvertrag unterzeichnet?",
+    "answer": "Am 15. Mai 1955",
+    "wrong": [
+     "Am 26. Oktober 1955",
+     "Am 8. Mai 1945",
+     "Am 27. April 1945"
+    ],
+    "explanation": "Unterzeichnet wurde im Schloss Belvedere in Wien."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0045",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Zweite Republik",
+    "Feiertage"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does Austria’s National Day on 26 October commemorate?",
+    "answer": "The passing of the Neutrality Act in 1955",
+    "wrong": [
+     "The signing of the State Treaty",
+     "The end of World War II",
+     "The proclamation of the republic in 1918"
+    ]
+   },
+   "de": {
+    "question": "Woran erinnert der Nationalfeiertag am 26. Oktober?",
+    "answer": "An den Beschluss des Neutralitätsgesetzes 1955",
+    "wrong": [
+     "An die Unterzeichnung des Staatsvertrags",
+     "An das Ende des Zweiten Weltkriegs",
+     "An die Ausrufung der Republik 1918"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0046",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Besatzungszeit",
+    "Vorarlberg",
+    "Tirol"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which occupying power was stationed in Tyrol and Vorarlberg after 1945?",
+    "answer": "France",
+    "wrong": [
+     "The USA",
+     "Britain",
+     "The Soviet Union"
+    ],
+    "explanation": "From 1945 to 1955 Austria was divided into four occupation zones."
+   },
+   "de": {
+    "question": "Welche Besatzungsmacht war nach 1945 in Tirol und Vorarlberg stationiert?",
+    "answer": "Frankreich",
+    "wrong": [
+     "Die USA",
+     "Großbritannien",
+     "Die Sowjetunion"
+    ],
+    "explanation": "Österreich war von 1945 bis 1955 in vier Besatzungszonen geteilt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0047",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Zweite Republik",
+    "UNO"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which later Austrian federal president had previously been UN Secretary-General?",
+    "answer": "Kurt Waldheim",
+    "wrong": [
+     "Rudolf Kirchschläger",
+     "Thomas Klestil",
+     "Heinz Fischer"
+    ],
+    "explanation": "Secretary-General 1972–1981, federal president 1986–1992."
+   },
+   "de": {
+    "question": "Welcher spätere österreichische Bundespräsident war vorher UNO-Generalsekretär?",
+    "answer": "Kurt Waldheim",
+    "wrong": [
+     "Rudolf Kirchschläger",
+     "Thomas Klestil",
+     "Heinz Fischer"
+    ],
+    "explanation": "Generalsekretär 1972–1981, Bundespräsident 1986–1992."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0048",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Zweite Republik",
+    "Atomkraft"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the outcome of the 1978 referendum on the Zwentendorf nuclear power plant?",
+    "answer": "It was not allowed to go into operation",
+    "wrong": [
+     "It was enlarged",
+     "It became a hydroelectric plant",
+     "It was sold abroad"
+    ],
+    "explanation": "A razor-thin majority of just under 50.5 percent voted no. The finished plant never went into operation."
+   },
+   "de": {
+    "question": "Was entschied die Volksabstimmung über das Atomkraftwerk Zwentendorf 1978?",
+    "answer": "Es durfte nicht in Betrieb gehen",
+    "wrong": [
+     "Es wurde vergrößert",
+     "Es wurde ein Wasserkraftwerk",
+     "Es wurde ans Ausland verkauft"
+    ],
+    "explanation": "Mit knapp 50,5 Prozent stimmte eine hauchdünne Mehrheit dagegen. Das fertig gebaute Kraftwerk ging nie ans Netz."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0049",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Zweite Republik",
+    "Umwelt"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which power plant project did protesters occupying the wetlands prevent in December 1984?",
+    "answer": "The Hainburg Danube power plant",
+    "wrong": [
+     "The Zwentendorf nuclear plant",
+     "The Kaprun storage plant",
+     "The Freudenau Danube power plant"
+    ],
+    "explanation": "Today the area is the Danube Floodplain National Park."
+   },
+   "de": {
+    "question": "Welches Kraftwerksprojekt verhinderten Au-Besetzer im Dezember 1984?",
+    "answer": "Das Donaukraftwerk Hainburg",
+    "wrong": [
+     "Das Atomkraftwerk Zwentendorf",
+     "Das Speicherkraftwerk Kaprun",
+     "Das Donaukraftwerk Freudenau"
+    ],
+    "explanation": "Heute liegt dort der Nationalpark Donau-Auen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "at-g-0050",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Erste Republik",
+    "Wahlrecht"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Since which year have women been allowed to vote in Austria?",
+    "answer": "1918",
+    "wrong": [
+     "1907",
+     "1945",
+     "1971"
+    ],
+    "explanation": "Women first voted in February 1919. In 1907 universal suffrage was granted to men only."
+   },
+   "de": {
+    "question": "Seit welchem Jahr dürfen Frauen in Österreich wählen?",
+    "answer": "1918",
+    "wrong": [
+     "1907",
+     "1945",
+     "1971"
+    ],
+    "explanation": "Zum ersten Mal gewählt haben Frauen im Februar 1919. 1907 bekamen nur die Männer das allgemeine Wahlrecht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}

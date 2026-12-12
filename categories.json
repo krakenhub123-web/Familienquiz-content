@@ -1,94 +1,109 @@
 {
-  "version": 1,
-  "note": "Farben stehen NICHT hier, sondern im Theme (app/src/theme/tokens.css → --cat-<id>).",
-  "categories": [
-    {
-      "id": "allgemein",
-      "de": "Allgemeinwissen",
-      "en": "General knowledge",
-      "icon": "💡"
-    },
-    {
-      "id": "geschichte",
-      "de": "Geschichte",
-      "en": "History",
-      "icon": "🏛️"
-    },
-    {
-      "id": "geografie",
-      "de": "Geografie",
-      "en": "Geography",
-      "icon": "🗺️"
-    },
-    {
-      "id": "wissenschaft",
-      "de": "Wissenschaft",
-      "en": "Science",
-      "icon": "🔬"
-    },
-    {
-      "id": "natur",
-      "de": "Natur",
-      "en": "Nature",
-      "icon": "🌿"
-    },
-    {
-      "id": "technik",
-      "de": "Technik",
-      "en": "Technology",
-      "icon": "⚙️"
-    },
-    {
-      "id": "musik",
-      "de": "Musik",
-      "en": "Music",
-      "icon": "🎵"
-    },
-    {
-      "id": "film",
-      "de": "Film & Fernsehen",
-      "en": "Film & TV",
-      "icon": "🎬"
-    },
-    {
-      "id": "literatur",
-      "de": "Literatur",
-      "en": "Literature",
-      "icon": "📚"
-    },
-    {
-      "id": "sport",
-      "de": "Sport",
-      "en": "Sport",
-      "icon": "⚽"
-    },
-    {
-      "id": "essen",
-      "de": "Essen & Trinken",
-      "en": "Food & drink",
-      "icon": "🍽️"
-    },
-    {
-      "id": "oesterreich",
-      "de": "Österreich",
-      "en": "Austria",
-      "icon": "🇦🇹"
-    },
-    {
-      "id": "vorarlberg",
-      "de": "Vorarlberg",
-      "en": "Vorarlberg",
-      "icon": "⛰️"
-    }
-  ],
-  "regionalTags": [
-    "Österreich",
-    "Vorarlberg",
-    "Geschichte Österreichs",
-    "Geschichte Vorarlbergs",
-    "Geografie",
-    "Kultur und Traditionen",
-    "Persönlichkeiten",
-    "Lokales Wissen"
-  ]
+ "version": 1,
+ "note": "Farben stehen NICHT hier, sondern im Theme (app/src/theme/tokens.css → --cat-<id>).",
+ "categories": [
+  {
+   "id": "allgemein",
+   "de": "Allgemeinwissen",
+   "en": "General knowledge",
+   "icon": "💡"
+  },
+  {
+   "id": "geschichte",
+   "de": "Geschichte",
+   "en": "History",
+   "icon": "🏛️"
+  },
+  {
+   "id": "geografie",
+   "de": "Geografie",
+   "en": "Geography",
+   "icon": "🗺️"
+  },
+  {
+   "id": "wissenschaft",
+   "de": "Wissenschaft",
+   "en": "Science",
+   "icon": "🔬"
+  },
+  {
+   "id": "natur",
+   "de": "Natur",
+   "en": "Nature",
+   "icon": "🌿"
+  },
+  {
+   "id": "technik",
+   "de": "Technik",
+   "en": "Technology",
+   "icon": "⚙️"
+  },
+  {
+   "id": "musik",
+   "de": "Musik",
+   "en": "Music",
+   "icon": "🎵"
+  },
+  {
+   "id": "film",
+   "de": "Film & Fernsehen",
+   "en": "Film & TV",
+   "icon": "🎬"
+  },
+  {
+   "id": "literatur",
+   "de": "Literatur",
+   "en": "Literature",
+   "icon": "📚"
+  },
+  {
+   "id": "sport",
+   "de": "Sport",
+   "en": "Sport",
+   "icon": "⚽"
+  },
+  {
+   "id": "essen",
+   "de": "Essen & Trinken",
+   "en": "Food & drink",
+   "icon": "🍽️"
+  },
+  {
+   "id": "oesterreich",
+   "de": "Österreich",
+   "en": "Austria",
+   "icon": "🇦🇹"
+  },
+  {
+   "id": "vorarlberg",
+   "de": "Vorarlberg",
+   "en": "Vorarlberg",
+   "icon": "⛰️"
+  },
+  {
+   "id": "niederlande",
+   "de": "Niederlande",
+   "en": "Netherlands",
+   "icon": "🇳🇱"
+  },
+  {
+   "id": "triest",
+   "de": "Triest",
+   "en": "Trieste",
+   "icon": "⚓"
+  }
+ ],
+ "regionalTags": [
+  "Österreich",
+  "Vorarlberg",
+  "Geschichte Österreichs",
+  "Geschichte Vorarlbergs",
+  "Geografie",
+  "Kultur und Traditionen",
+  "Persönlichkeiten",
+  "Lokales Wissen",
+  "Rotterdam",
+  "Niederlande",
+  "Triest"
+ ]
 }

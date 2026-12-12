@@ -1,0 +1,2073 @@
+{
+ "id": "triest-01",
+ "title": "Triest & Umgebung",
+ "questions": [
+  {
+   "id": "ts-0001",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "easy",
+   "tags": [
+    "Wetter",
+    "Wind"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the cold, often stormy wind that sweeps through Trieste?",
+    "answer": "Bora",
+    "wrong": [
+     "Mistral",
+     "Foehn",
+     "Sirocco"
+    ],
+    "explanation": "Gusts can exceed 150 km/h, which is why some steep streets have handrails and ropes."
+   },
+   "de": {
+    "question": "Wie heißt der kalte, oft stürmische Fallwind, der durch Triest fegt?",
+    "answer": "Bora",
+    "wrong": [
+     "Mistral",
+     "Föhn",
+     "Scirocco"
+    ],
+    "explanation": "Böen können über 150 km/h erreichen. An manchen steilen Gassen gibt es deshalb Haltegriffe und Seile."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0002",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "easy",
+   "tags": [
+    "Plätze",
+    "Wahrzeichen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Trieste’s great square that opens onto the sea?",
+    "answer": "Piazza Unità d’Italia",
+    "wrong": [
+     "Piazza San Marco",
+     "Piazza della Signoria",
+     "Piazza Navona"
+    ],
+    "explanation": "It is said to be the largest square open to the sea in Europe."
+   },
+   "de": {
+    "question": "Wie heißt der große Platz in Triest, der zum Meer hin offen ist?",
+    "answer": "Piazza Unità d’Italia",
+    "wrong": [
+     "Piazza San Marco",
+     "Piazza della Signoria",
+     "Piazza Navona"
+    ],
+    "explanation": "Er gilt als größter zum Meer hin offener Platz Europas."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0003",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Miramare",
+    "Habsburger"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "For whom was Miramare Castle near Trieste built?",
+    "answer": "Archduke Ferdinand Maximilian",
+    "wrong": [
+     "Empress Elisabeth",
+     "Emperor Franz Joseph",
+     "Napoleon"
+    ],
+    "explanation": "He was the younger brother of Emperor Franz Joseph."
+   },
+   "de": {
+    "question": "Für wen wurde das Schloss Miramare bei Triest erbaut?",
+    "answer": "Für Erzherzog Ferdinand Maximilian",
+    "wrong": [
+     "Für Kaiserin Elisabeth",
+     "Für Kaiser Franz Joseph",
+     "Für Napoleon"
+    ],
+    "explanation": "Er war der jüngere Bruder von Kaiser Franz Joseph."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0004",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Miramare",
+    "Habsburger",
+    "Mexiko"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which throne did Archduke Maximilian, who built Miramare Castle, take in 1864?",
+    "answer": "Emperor of Mexico",
+    "wrong": [
+     "King of Greece",
+     "Emperor of Brazil",
+     "King of Hungary"
+    ],
+    "explanation": "He was executed by firing squad in Querétaro in 1867."
+   },
+   "de": {
+    "question": "Welchen Thron bestieg Erzherzog Maximilian, der Bauherr von Schloss Miramare, im Jahr 1864?",
+    "answer": "Den Kaiserthron von Mexiko",
+    "wrong": [
+     "Den Königsthron von Griechenland",
+     "Den Thron von Brasilien",
+     "Den Königsthron von Ungarn"
+    ],
+    "explanation": "Er wurde 1867 in Querétaro erschossen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0005",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte",
+    "Habsburger"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Since which year did Trieste belong to the Habsburg lands?",
+    "answer": "1382",
+    "wrong": [
+     "1278",
+     "1526",
+     "1719"
+    ],
+    "explanation": "The city placed itself under the protection of Duke Leopold III voluntarily – mainly out of fear of Venice."
+   },
+   "de": {
+    "question": "Seit welchem Jahr gehörte Triest zum Herrschaftsgebiet der Habsburger?",
+    "answer": "1382",
+    "wrong": [
+     "1278",
+     "1526",
+     "1719"
+    ],
+    "explanation": "Die Stadt stellte sich freiwillig unter den Schutz Herzog Leopolds III. – vor allem aus Angst vor Venedig."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0006",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte",
+    "Hafen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which emperor made Trieste a free port in 1719?",
+    "answer": "Charles VI",
+    "wrong": [
+     "Joseph II",
+     "Leopold I",
+     "Franz Joseph I"
+    ],
+    "explanation": "This marked the start of its rise as the Habsburg monarchy’s most important port."
+   },
+   "de": {
+    "question": "Welcher Kaiser machte Triest 1719 zum Freihafen?",
+    "answer": "Karl VI.",
+    "wrong": [
+     "Joseph II.",
+     "Leopold I.",
+     "Franz Joseph I."
+    ],
+    "explanation": "Damit begann der Aufstieg zum wichtigsten Hafen der Habsburgermonarchie."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0007",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte",
+    "Stadtteile"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "After which ruler is the Borgo Teresiano district with its Canal Grande named?",
+    "answer": "Maria Theresa",
+    "wrong": [
+     "Empress Elisabeth",
+     "Teresa of Ávila",
+     "Queen Therese of Bavaria"
+    ]
+   },
+   "de": {
+    "question": "Nach welcher Herrscherin ist der Stadtteil Borgo Teresiano mit dem Canal Grande benannt?",
+    "answer": "Nach Maria Theresia",
+    "wrong": [
+     "Nach Kaiserin Elisabeth",
+     "Nach Theresa von Ávila",
+     "Nach Königin Therese von Bayern"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0008",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte",
+    "Erster Weltkrieg"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country did Trieste become part of after World War I?",
+    "answer": "Italy",
+    "wrong": [
+     "Yugoslavia",
+     "Austria",
+     "It became independent"
+    ]
+   },
+   "de": {
+    "question": "Zu welchem Land kam Triest nach dem Ersten Weltkrieg?",
+    "answer": "Zu Italien",
+    "wrong": [
+     "Zu Jugoslawien",
+     "Zu Österreich",
+     "Es wurde unabhängig"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0009",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "hard",
+   "tags": [
+    "Geschichte",
+    "Nachkriegszeit"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the name of the area around Trieste that was under international administration from 1947 to 1954?",
+    "answer": "Free Territory of Trieste",
+    "wrong": [
+     "Republic of Istria",
+     "Adriatic Mandate",
+     "Free State of Julian March"
+    ],
+    "explanation": "In 1954 the city returned to Italy."
+   },
+   "de": {
+    "question": "Wie hieß das Gebiet um Triest, das von 1947 bis 1954 unter internationaler Verwaltung stand?",
+    "answer": "Freies Territorium Triest",
+    "wrong": [
+     "Republik Istrien",
+     "Adriatisches Mandatsgebiet",
+     "Freistaat Julisch Venetien"
+    ],
+    "explanation": "1954 kam die Stadt wieder an Italien."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0010",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "easy",
+   "tags": [
+    "Geografie",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Trieste is the capital of which Italian region?",
+    "answer": "Friuli-Venezia Giulia",
+    "wrong": [
+     "Veneto",
+     "Lombardy",
+     "Emilia-Romagna"
+    ]
+   },
+   "de": {
+    "question": "Triest ist Hauptstadt welcher italienischen Region?",
+    "answer": "Friaul-Julisch Venetien",
+    "wrong": [
+     "Venetien",
+     "Lombardei",
+     "Emilia-Romagna"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0011",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "easy",
+   "tags": [
+    "Geografie",
+    "Grenzen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which neighbouring country does the municipality of Trieste border?",
+    "answer": "Slovenia",
+    "wrong": [
+     "Croatia",
+     "Austria",
+     "Switzerland"
+    ]
+   },
+   "de": {
+    "question": "An welches Nachbarland grenzt die Gemeinde Triest?",
+    "answer": "An Slowenien",
+    "wrong": [
+     "An Kroatien",
+     "An Österreich",
+     "An die Schweiz"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0012",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Slowenien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Trieste called in Slovene?",
+    "answer": "Trst",
+    "wrong": [
+     "Trsat",
+     "Tržič",
+     "Trbovlje"
+    ],
+    "explanation": "A Slovene minority lives in the Karst villages around Trieste, and many place-name signs are bilingual."
+   },
+   "de": {
+    "question": "Wie heißt Triest auf Slowenisch?",
+    "answer": "Trst",
+    "wrong": [
+     "Trsat",
+     "Tržič",
+     "Trbovlje"
+    ],
+    "explanation": "In den Karstdörfern um Triest lebt eine slowenische Minderheit, viele Ortsschilder sind zweisprachig."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0013",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "easy",
+   "tags": [
+    "Literatur",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Irish writer lived in Trieste for many years and now has a statue at the Ponte Rosso?",
+    "answer": "James Joyce",
+    "wrong": [
+     "Oscar Wilde",
+     "Samuel Beckett",
+     "W. B. Yeats"
+    ],
+    "explanation": "Joyce earned his living in Trieste as an English teacher."
+   },
+   "de": {
+    "question": "Welcher irische Schriftsteller lebte viele Jahre in Triest und hat dort heute eine Statue am Ponte Rosso?",
+    "answer": "James Joyce",
+    "wrong": [
+     "Oscar Wilde",
+     "Samuel Beckett",
+     "W. B. Yeats"
+    ],
+    "explanation": "Joyce verdiente sein Geld in Triest als Englischlehrer."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0014",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Literatur",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which writer from Trieste wrote “Zeno’s Conscience”?",
+    "answer": "Italo Svevo",
+    "wrong": [
+     "Umberto Saba",
+     "Claudio Magris",
+     "Italo Calvino"
+    ],
+    "explanation": "His English teacher was James Joyce, who also championed his work."
+   },
+   "de": {
+    "question": "Welcher Triestiner Schriftsteller schrieb „Zenos Gewissen“?",
+    "answer": "Italo Svevo",
+    "wrong": [
+     "Umberto Saba",
+     "Claudio Magris",
+     "Italo Calvino"
+    ],
+    "explanation": "Sein Englischlehrer war James Joyce, der ihn auch förderte."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0015",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "hard",
+   "tags": [
+    "Literatur",
+    "Pseudonyme"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was Italo Svevo’s real name?",
+    "answer": "Aron Hector Schmitz",
+    "wrong": [
+     "Ettore Mayer",
+     "Hector Svevo",
+     "Aron Weiss"
+    ],
+    "explanation": "His pen name means “Italian Swabian” – a nod to his Italian and German roots."
+   },
+   "de": {
+    "question": "Wie hieß Italo Svevo mit bürgerlichem Namen?",
+    "answer": "Aron Hector Schmitz",
+    "wrong": [
+     "Ettore Mayer",
+     "Hector Svevo",
+     "Aron Weiss"
+    ],
+    "explanation": "Sein Pseudonym bedeutet „italienischer Schwabe“ – ein Hinweis auf seine italienisch-deutschen Wurzeln."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0016",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Literatur",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Trieste poet ran an antiquarian bookshop in the city that still bears his name?",
+    "answer": "Umberto Saba",
+    "wrong": [
+     "Italo Svevo",
+     "Scipio Slataper",
+     "Gabriele D’Annunzio"
+    ]
+   },
+   "de": {
+    "question": "Welcher Triestiner Dichter führte in der Stadt eine Antiquariatsbuchhandlung, die noch heute seinen Namen trägt?",
+    "answer": "Umberto Saba",
+    "wrong": [
+     "Italo Svevo",
+     "Scipio Slataper",
+     "Gabriele D’Annunzio"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0017",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Duino",
+    "Literatur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which poet began his famous cycle of poems at Duino Castle near Trieste in 1912?",
+    "answer": "Rainer Maria Rilke",
+    "wrong": [
+     "Hugo von Hofmannsthal",
+     "Stefan Zweig",
+     "Georg Trakl"
+    ],
+    "explanation": "He did not complete the “Duino Elegies” until 1922. Today the Rilke Trail runs along the cliffs between Duino and Sistiana."
+   },
+   "de": {
+    "question": "Welcher Dichter begann 1912 auf Schloss Duino bei Triest seinen berühmten Gedichtzyklus?",
+    "answer": "Rainer Maria Rilke",
+    "wrong": [
+     "Hugo von Hofmannsthal",
+     "Stefan Zweig",
+     "Georg Trakl"
+    ],
+    "explanation": "Die „Duineser Elegien“ vollendete er erst 1922. Zwischen Duino und Sistiana führt heute der Rilke-Weg die Steilküste entlang."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0018",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Duino",
+    "Adel"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which noble family still owns Duino Castle today?",
+    "answer": "The Thurn und Taxis family",
+    "wrong": [
+     "The Habsburgs",
+     "The Esterházy family",
+     "The Medici"
+    ],
+    "explanation": "The Italian branch of the family is called della Torre e Tasso."
+   },
+   "de": {
+    "question": "Welcher Adelsfamilie gehört das Schloss Duino bis heute?",
+    "answer": "Den Thurn und Taxis",
+    "wrong": [
+     "Den Habsburgern",
+     "Den Esterházy",
+     "Den Medici"
+    ],
+    "explanation": "Der italienische Familienzweig heißt della Torre e Tasso."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0019",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "easy",
+   "tags": [
+    "Kaffee",
+    "Firmen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which well-known coffee brand was founded in Trieste in 1933?",
+    "answer": "Illy",
+    "wrong": [
+     "Lavazza",
+     "Segafredo",
+     "Kimbo"
+    ],
+    "explanation": "Lavazza is from Turin, Segafredo from Bologna and Kimbo from Naples."
+   },
+   "de": {
+    "question": "Welche bekannte Kaffeemarke wurde 1933 in Triest gegründet?",
+    "answer": "Illy",
+    "wrong": [
+     "Lavazza",
+     "Segafredo",
+     "Kimbo"
+    ],
+    "explanation": "Lavazza stammt aus Turin, Segafredo aus Bologna und Kimbo aus Neapel."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0020",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Kaffee",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do you get in a Trieste café if you order “un nero”?",
+    "answer": "An espresso",
+    "wrong": [
+     "A black tea",
+     "A glass of red wine",
+     "A hot chocolate"
+    ],
+    "explanation": "Trieste has its own coffee vocabulary: a “capo” is an espresso with a little milk foam, a “capo in b” is the same in a glass."
+   },
+   "de": {
+    "question": "Was bekommt man in einem Triestiner Café, wenn man „un nero“ bestellt?",
+    "answer": "Einen Espresso",
+    "wrong": [
+     "Einen schwarzen Tee",
+     "Ein Glas Rotwein",
+     "Eine heiße Schokolade"
+    ],
+    "explanation": "Triest hat seine eigene Kaffeesprache: Ein „capo“ ist ein Espresso mit etwas Milchschaum, ein „capo in b“ dasselbe im Glas."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0021",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Kaffee",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are you ordering in Trieste when you ask for “un capo in b”?",
+    "answer": "A small espresso with milk foam served in a glass",
+    "wrong": [
+     "A cappuccino to go",
+     "A large draught beer",
+     "A coffee with grappa"
+    ],
+    "explanation": "The “b” stands for “bicchiere” – glass."
+   },
+   "de": {
+    "question": "Was bestellt man in Triest, wenn man „un capo in b“ möchte?",
+    "answer": "Einen kleinen Espresso mit Milchschaum im Glas",
+    "wrong": [
+     "Einen Cappuccino zum Mitnehmen",
+     "Ein großes Bier vom Fass",
+     "Einen Kaffee mit Grappa"
+    ],
+    "explanation": "Das „b“ steht für „bicchiere“ – Glas."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0022",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Kaffee",
+    "Kaffeehäuser"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which historic Trieste café opened in 1914 and became a meeting place for writers?",
+    "answer": "Caffè San Marco",
+    "wrong": [
+     "Caffè Florian",
+     "Café Central",
+     "Caffè Greco"
+    ],
+    "explanation": "The Florian is in Venice, the Central in Vienna and the Greco in Rome."
+   },
+   "de": {
+    "question": "Welches historische Kaffeehaus in Triest wurde 1914 eröffnet und war Treffpunkt von Schriftstellern?",
+    "answer": "Caffè San Marco",
+    "wrong": [
+     "Caffè Florian",
+     "Café Central",
+     "Caffè Greco"
+    ],
+    "explanation": "Florian steht in Venedig, das Central in Wien und das Greco in Rom."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0023",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "hard",
+   "tags": [
+    "Kaffee",
+    "Kaffeehäuser"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which is the oldest café still operating in Trieste (1830)?",
+    "answer": "Caffè Tommaseo",
+    "wrong": [
+     "Caffè San Marco",
+     "Caffè degli Specchi",
+     "Caffè Torinese"
+    ]
+   },
+   "de": {
+    "question": "Welches ist das älteste noch bestehende Kaffeehaus Triests (1830)?",
+    "answer": "Caffè Tommaseo",
+    "wrong": [
+     "Caffè San Marco",
+     "Caffè degli Specchi",
+     "Caffè Torinese"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0024",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Segeln",
+    "Feste"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Barcolana?",
+    "answer": "A huge sailing regatta in the Gulf of Trieste",
+    "wrong": [
+     "A wine festival in the Karst",
+     "A coffee competition",
+     "A beach run along the promenade"
+    ],
+    "explanation": "It takes place every October and, often with more than 2,000 boats, is regarded as one of the largest regattas in the world."
+   },
+   "de": {
+    "question": "Was ist die Barcolana?",
+    "answer": "Eine riesige Segelregatta im Golf von Triest",
+    "wrong": [
+     "Ein Weinfest im Karst",
+     "Ein Kaffeewettbewerb",
+     "Ein Strandlauf an der Promenade"
+    ],
+    "explanation": "Sie findet jedes Jahr im Oktober statt und gilt mit oft über 2.000 Booten als eine der größten Regatten der Welt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0025",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Karst",
+    "Höhlen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the huge show cave in the Karst above Trieste?",
+    "answer": "Grotta Gigante",
+    "wrong": [
+     "Blue Grotto",
+     "Postojna Cave",
+     "Neptune’s Grotto"
+    ],
+    "explanation": "Its main chamber is so large that St Peter’s Basilica would fit inside."
+   },
+   "de": {
+    "question": "Wie heißt die riesige Tropfsteinhöhle im Karst oberhalb von Triest?",
+    "answer": "Grotta Gigante",
+    "wrong": [
+     "Grotta Azzurra",
+     "Postojnska jama",
+     "Grotta di Nettuno"
+    ],
+    "explanation": "Ihre Haupthalle ist so groß, dass der Petersdom darin Platz hätte."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0026",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Karst",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the limestone plateau above Trieste that gave its name to a whole type of landscape?",
+    "answer": "The Karst",
+    "wrong": [
+     "The Dolomites",
+     "The Langhe",
+     "Friuli"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt das Plateau aus Kalkstein oberhalb von Triest, das einem ganzen Landschaftstyp seinen Namen gab?",
+    "answer": "Der Karst",
+    "wrong": [
+     "Die Dolomiten",
+     "Die Langhe",
+     "Das Friaul"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0027",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Wein",
+    "Karst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which famous sparkling wine is named after a village near Trieste?",
+    "answer": "Prosecco",
+    "wrong": [
+     "Franciacorta",
+     "Asti",
+     "Lambrusco"
+    ]
+   },
+   "de": {
+    "question": "Welcher berühmte Schaumwein ist nach einem Dorf bei Triest benannt?",
+    "answer": "Prosecco",
+    "wrong": [
+     "Franciacorta",
+     "Asti",
+     "Lambrusco"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0028",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Wein",
+    "Karst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which robust red wine grows on the red soil of the Karst near Trieste?",
+    "answer": "Terrano",
+    "wrong": [
+     "Barolo",
+     "Chianti",
+     "Amarone"
+    ]
+   },
+   "de": {
+    "question": "Welcher kräftige Rotwein wächst auf der roten Erde des Karsts bei Triest?",
+    "answer": "Terrano",
+    "wrong": [
+     "Barolo",
+     "Chianti",
+     "Amarone"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0029",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Karst",
+    "Essen",
+    "Bräuche"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is an “osmiza” in the Karst near Trieste?",
+    "answer": "A farm tavern selling its own wine and food",
+    "wrong": [
+     "A wayside chapel",
+     "A Karst cave",
+     "A fishing boat"
+    ],
+    "explanation": "A leafy branch (frasca) at crossroads points the way to farms that are currently open. The right dates back to Habsburg times."
+   },
+   "de": {
+    "question": "Was ist eine „Osmiza“ im Karst bei Triest?",
+    "answer": "Eine Buschenschank auf einem Bauernhof",
+    "wrong": [
+     "Eine Kapelle am Wegrand",
+     "Eine Karsthöhle",
+     "Ein Fischerboot"
+    ],
+    "explanation": "Ein Laubzweig (Frasca) an Kreuzungen zeigt den Weg zu den Höfen, die gerade geöffnet haben. Das Recht dazu stammt aus habsburgischer Zeit."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0030",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is “jota”, a typical dish from Trieste?",
+    "answer": "A stew of sauerkraut, beans and potatoes",
+    "wrong": [
+     "A fish stew with tomatoes",
+     "A sweet yeast cake",
+     "A type of pasta with mussels"
+    ]
+   },
+   "de": {
+    "question": "Was ist „Jota“, ein typisches Gericht aus Triest?",
+    "answer": "Ein Eintopf aus Sauerkraut, Bohnen und Kartoffeln",
+    "wrong": [
+     "Ein Fischeintopf mit Tomaten",
+     "Ein süßer Hefekuchen",
+     "Eine Nudelsorte mit Muscheln"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0031",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Essen",
+    "Habsburger"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do you typically eat in a Trieste “buffet”?",
+    "answer": "Boiled pork with mustard and horseradish",
+    "wrong": [
+     "Sushi and rice",
+     "Wood-fired pizza",
+     "Cakes and gateaux"
+    ],
+    "explanation": "Buffets are simple eateries with Austrian roots – “kren” is the Austrian word for horseradish."
+   },
+   "de": {
+    "question": "Was isst man typischerweise in einem Triestiner „Buffet“?",
+    "answer": "Gekochtes Schweinefleisch mit Senf und Kren",
+    "wrong": [
+     "Sushi und Reis",
+     "Pizza aus dem Holzofen",
+     "Kuchen und Torten"
+    ],
+    "explanation": "Die Buffets sind einfache Wirtshäuser mit österreichischen Wurzeln – Kren ist das österreichische Wort für Meerrettich."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0032",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Essen",
+    "Süßes"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the Trieste pastry, a spiral of puff pastry filled with nuts and raisins?",
+    "answer": "Presnitz",
+    "wrong": [
+     "Strudel",
+     "Krapfen",
+     "Cannoli"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt das Triestiner Gebäck, eine Schnecke aus Blätterteig mit Nüssen und Rosinen?",
+    "answer": "Presnitz",
+    "wrong": [
+     "Strudel",
+     "Krapfen",
+     "Cannoli"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0033",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "easy",
+   "tags": [
+    "Muggia",
+    "Umgebung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which small town lies opposite Trieste on the other side of the bay?",
+    "answer": "Muggia",
+    "wrong": [
+     "Grado",
+     "Piran",
+     "Chioggia"
+    ],
+    "explanation": "Muggia is the only Italian municipality on the Istrian peninsula."
+   },
+   "de": {
+    "question": "Welches kleine Städtchen liegt gegenüber von Triest auf der anderen Seite der Bucht?",
+    "answer": "Muggia",
+    "wrong": [
+     "Grado",
+     "Piran",
+     "Chioggia"
+    ],
+    "explanation": "Muggia ist die einzige italienische Gemeinde auf der Halbinsel Istrien."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0034",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Römer",
+    "Sehenswürdigkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which ancient structure lies right in the city centre of Trieste?",
+    "answer": "A Roman theatre",
+    "wrong": [
+     "A Greek temple",
+     "An Egyptian pyramid",
+     "A Roman colosseum"
+    ]
+   },
+   "de": {
+    "question": "Welches antike Bauwerk liegt mitten in der Innenstadt von Triest?",
+    "answer": "Ein römisches Theater",
+    "wrong": [
+     "Ein griechischer Tempel",
+     "Eine ägyptische Pyramide",
+     "Ein römisches Kolosseum"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0035",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Kirchen",
+    "Sehenswürdigkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the cathedral on Trieste’s castle hill?",
+    "answer": "San Giusto",
+    "wrong": [
+     "San Marco",
+     "San Nicolò",
+     "Santa Maria Maggiore"
+    ],
+    "explanation": "Saint Justus is the patron saint of Trieste."
+   },
+   "de": {
+    "question": "Wie heißt die Kathedrale auf dem Burghügel von Triest?",
+    "answer": "San Giusto",
+    "wrong": [
+     "San Marco",
+     "San Nicolò",
+     "Santa Maria Maggiore"
+    ],
+    "explanation": "Der heilige Justus ist der Stadtpatron von Triest."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0036",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Kirchen",
+    "Religionen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which church with blue domes stands by Trieste’s Canal Grande?",
+    "answer": "The Serbian Orthodox Church of San Spiridione",
+    "wrong": [
+     "St Mark’s Basilica",
+     "The synagogue",
+     "San Giusto Cathedral"
+    ],
+    "explanation": "As the Habsburgs’ port city, Trieste was home to many religions."
+   },
+   "de": {
+    "question": "Welche Kirche mit blauen Kuppeln steht am Canal Grande von Triest?",
+    "answer": "Die serbisch-orthodoxe Kirche San Spiridione",
+    "wrong": [
+     "Der Markusdom",
+     "Die Synagoge",
+     "Die Kathedrale San Giusto"
+    ],
+    "explanation": "Triest war als Hafenstadt der Habsburger eine Stadt vieler Religionen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0037",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Wahrzeichen",
+    "Erster Weltkrieg"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the “Faro della Vittoria” lighthouse in Trieste commemorate?",
+    "answer": "The sailors who died at sea in World War I",
+    "wrong": [
+     "The building of the port",
+     "Empress Elisabeth",
+     "The Barcolana regatta"
+    ],
+    "explanation": "The lighthouse was inaugurated in 1927."
+   },
+   "de": {
+    "question": "Wofür erinnert der Leuchtturm „Faro della Vittoria“ in Triest?",
+    "answer": "An die im Ersten Weltkrieg auf See gefallenen Seeleute",
+    "wrong": [
+     "An den Bau des Hafens",
+     "An Kaiserin Elisabeth",
+     "An die Barcolana"
+    ],
+    "explanation": "Der Leuchtturm wurde 1927 eingeweiht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0038",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Hafen",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "After which ship is the “Molo Audace” pier in Trieste named?",
+    "answer": "The destroyer that was the first Italian ship to dock there in 1918",
+    "wrong": [
+     "Emperor Maximilian’s yacht",
+     "A fishing boat from Muggia",
+     "The first steamer of the Lloyd"
+    ],
+    "explanation": "It was previously called Molo San Carlo."
+   },
+   "de": {
+    "question": "Nach welchem Schiff ist die Mole „Molo Audace“ in Triest benannt?",
+    "answer": "Nach dem Zerstörer, der 1918 als erstes italienisches Schiff dort anlegte",
+    "wrong": [
+     "Nach Kaiser Maximilians Jacht",
+     "Nach einem Fischkutter aus Muggia",
+     "Nach dem ersten Dampfer des Lloyd"
+    ],
+    "explanation": "Vorher hieß sie Molo San Carlo."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0039",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Firmen",
+    "Wirtschaft"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which big insurance company was founded in Trieste in 1831?",
+    "answer": "Generali",
+    "wrong": [
+     "Allianz",
+     "Unipol",
+     "Zurich"
+    ],
+    "explanation": "Its headquarters are still in Trieste."
+   },
+   "de": {
+    "question": "Welche große Versicherungsgesellschaft wurde 1831 in Triest gegründet?",
+    "answer": "Generali",
+    "wrong": [
+     "Allianz",
+     "Unipol",
+     "Zurich"
+    ],
+    "explanation": "Ihr Hauptsitz ist bis heute in Triest."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0040",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "hard",
+   "tags": [
+    "Hafen",
+    "Habsburger",
+    "Schiffe"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which shipping company was founded in Trieste in 1833 and became Austria’s most important shipping line?",
+    "answer": "The Austrian Lloyd",
+    "wrong": [
+     "The Hamburg America Line",
+     "The Cunard Line",
+     "The Danube Steamship Company"
+    ]
+   },
+   "de": {
+    "question": "Welche Reederei wurde 1833 in Triest gegründet und war die wichtigste Schifffahrtsgesellschaft Österreichs?",
+    "answer": "Der Österreichische Lloyd",
+    "wrong": [
+     "Die Hamburg-Amerika-Linie",
+     "Die Cunard Line",
+     "Die Donau-Dampfschiffahrts-Gesellschaft"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0041",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Eisenbahn",
+    "Habsburger"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which railway line connected Vienna with Trieste from 1857?",
+    "answer": "The Southern Railway (Südbahn)",
+    "wrong": [
+     "The Western Railway",
+     "The Arlberg Railway",
+     "The Tauern Railway"
+    ],
+    "explanation": "By way of the Semmering pass, Trieste became Vienna’s port."
+   },
+   "de": {
+    "question": "Welche Bahnstrecke verband ab 1857 Wien mit Triest?",
+    "answer": "Die Südbahn",
+    "wrong": [
+     "Die Westbahn",
+     "Die Arlbergbahn",
+     "Die Tauernbahn"
+    ],
+    "explanation": "Über den Semmering wurde Triest zum Hafen Wiens."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0042",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Wissenschaft",
+    "Meer",
+    "Rekorde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which deep-sea submersible, named after the city, reached the deepest point of the oceans in 1960?",
+    "answer": "The “Trieste”",
+    "wrong": [
+     "The “Nautilus”",
+     "The “Alvin”",
+     "The “Calypso”"
+    ],
+    "explanation": "The bathyscaphe was partly built in Trieste and dived to the bottom of the Mariana Trench."
+   },
+   "de": {
+    "question": "Welches nach der Stadt benannte Tauchboot erreichte 1960 den tiefsten Punkt der Weltmeere?",
+    "answer": "Die „Trieste“",
+    "wrong": [
+     "Die „Nautilus“",
+     "Die „Alvin“",
+     "Die „Calypso“"
+    ],
+    "explanation": "Das Bathyskaph wurde zum Teil in Triest gebaut und tauchte bis auf den Grund des Marianengrabens."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0043",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Wissenschaft"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which international research centre did Nobel laureate Abdus Salam found in Trieste in 1964?",
+    "answer": "The International Centre for Theoretical Physics (ICTP)",
+    "wrong": [
+     "CERN",
+     "The European Space Agency",
+     "The Max Planck Institute for Physics"
+    ]
+   },
+   "de": {
+    "question": "Welches internationale Forschungszentrum gründete der Nobelpreisträger Abdus Salam 1964 in Triest?",
+    "answer": "Das Internationale Zentrum für Theoretische Physik (ICTP)",
+    "wrong": [
+     "Das CERN",
+     "Die Europäische Weltraumorganisation",
+     "Das Max-Planck-Institut für Physik"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0044",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Barcola",
+    "Baden"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do the people of Trieste call the semicircular bathing platforms along the Barcola promenade?",
+    "answer": "Topolini (little mice)",
+    "wrong": [
+     "Lampioni (lanterns)",
+     "Gondole (gondolas)",
+     "Pinguini (penguins)"
+    ],
+    "explanation": "From above they look like Mickey Mouse ears – Topolino is the Italian name for Mickey Mouse."
+   },
+   "de": {
+    "question": "Wie nennen die Triestiner die halbrunden Badeplattformen an der Uferpromenade von Barcola?",
+    "answer": "Topolini (Mäuschen)",
+    "wrong": [
+     "Lampioni (Laternen)",
+     "Gondole (Gondeln)",
+     "Pinguini (Pinguine)"
+    ],
+    "explanation": "Von oben sehen sie aus wie Mickymaus-Ohren – Topolino ist der italienische Name von Micky Maus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0045",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Natur",
+    "Umgebung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the nature reserve with a gorge and waterfall on the edge of Trieste that is popular with climbers?",
+    "answer": "Val Rosandra",
+    "wrong": [
+     "Val Gardena",
+     "Val di Funes",
+     "Aosta Valley"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt das Naturschutzgebiet mit Schlucht und Wasserfall am Stadtrand von Triest, das bei Kletterern beliebt ist?",
+    "answer": "Val Rosandra",
+    "wrong": [
+     "Val Gardena",
+     "Val di Funes",
+     "Val d’Aosta"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0046",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Wandern",
+    "Karst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the scenic walking path above Trieste between Opicina and Prosecco?",
+    "answer": "Strada Napoleonica (Strada Vicentina)",
+    "wrong": [
+     "Via Appia",
+     "Wine Road",
+     "Rilke Walk"
+    ],
+    "explanation": "The Rilke Trail, by contrast, runs between Duino and Sistiana."
+   },
+   "de": {
+    "question": "Wie heißt der aussichtsreiche Spazierweg oberhalb von Triest zwischen Opicina und Prosecco?",
+    "answer": "Strada Napoleonica (Strada Vicentina)",
+    "wrong": [
+     "Via Appia",
+     "Strada del Vino",
+     "Passeggiata Rilke"
+    ],
+    "explanation": "Der Rilke-Weg liegt dagegen zwischen Duino und Sistiana."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0047",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "easy",
+   "tags": [
+    "Verkehr",
+    "Opicina"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How do you traditionally travel from Trieste up to Opicina?",
+    "answer": "By a tram that runs partly as a funicular",
+    "wrong": [
+     "By cable car",
+     "By a rack railway on stilts",
+     "By boat"
+    ],
+    "explanation": "On the steepest section the tram is pushed or braked by a cable car. After an accident in 2016 the line was out of service for years."
+   },
+   "de": {
+    "question": "Mit welchem Verkehrsmittel fährt man traditionell von Triest hinauf nach Opicina?",
+    "answer": "Mit einer Straßenbahn, die teilweise als Standseilbahn fährt",
+    "wrong": [
+     "Mit einer Gondelbahn",
+     "Mit einer Zahnradbahn auf Stelzen",
+     "Mit einem Schiff"
+    ],
+    "explanation": "Auf dem steilsten Abschnitt wird die Straßenbahn von einem Seilwagen geschoben bzw. gebremst. Nach einem Unfall 2016 stand die Bahn jahrelang still."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0048",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "easy",
+   "tags": [
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are the inhabitants of Trieste called in Italian?",
+    "answer": "Triestini",
+    "wrong": [
+     "Triestani",
+     "Triestesi",
+     "Tergestini"
+    ]
+   },
+   "de": {
+    "question": "Wie heißen die Einwohner von Triest auf Italienisch?",
+    "answer": "Triestini",
+    "wrong": [
+     "Triestani",
+     "Triestesi",
+     "Tergestini"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0049",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Römer",
+    "Namen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was Trieste called in Roman times?",
+    "answer": "Tergeste",
+    "wrong": [
+     "Aquileia",
+     "Tarvisium",
+     "Tergestum Novum"
+    ],
+    "explanation": "Aquileia was the large Roman city nearby at the time."
+   },
+   "de": {
+    "question": "Wie hieß Triest zur Römerzeit?",
+    "answer": "Tergeste",
+    "wrong": [
+     "Aquileia",
+     "Tarvisium",
+     "Tergestum Novum"
+    ],
+    "explanation": "Aquileia war damals die große Römerstadt in der Nähe."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "ts-0050",
+   "status": "approved",
+   "category": "triest",
+   "difficulty": "medium",
+   "tags": [
+    "Geografie",
+    "Zahlen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many inhabitants does Trieste, the largest city in Friuli-Venezia Giulia, have?",
+    "answer": "About 200,000",
+    "wrong": [
+     "About 50,000",
+     "About 500,000",
+     "About one million"
+    ]
+   },
+   "de": {
+    "question": "Mit rund wie vielen Einwohnern ist Triest die größte Stadt von Friaul-Julisch Venetien?",
+    "answer": "Rund 200.000",
+    "wrong": [
+     "Rund 50.000",
+     "Rund 500.000",
+     "Rund eine Million"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}
