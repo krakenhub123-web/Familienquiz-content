@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": 1,
+ "version": 3,
  "generated": "2026-12-12",
- "minAppVersion": "0.2.0",
- "contentHash": "a51d82087c01337a5c06d64485bbc299a0b3a490d117c148e25586ee0f6a4f7c",
+ "minAppVersion": "0.4.0",
+ "contentHash": "2a1cd6354e052c0cc939f6d80b7c453ad3f84a3c563b3930473095744a1351e0",
  "categories": {
   "file": "categories.json",
   "sha256": "3657cdcc5093716b91a5a0949380f5365b9714a2b8137488553ca966c3a5071c"
@@ -22,6 +22,13 @@
    "title": "Eigene Fragen",
    "count": 13,
    "sha256": "e5f053f09342c479241bfc3d64f13f62ef835054fb42e7b160c95a11fa61ecf3"
+  },
+  {
+   "id": "kinder-01",
+   "file": "packs/kinder-01.json",
+   "title": "Kinderfragen 1",
+   "count": 60,
+   "sha256": "b8b586b6c0758e816a3d3113883dbc72e449a393e091e44502aadbcd4c12a61c"
   }
  ]
 }

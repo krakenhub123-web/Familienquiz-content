@@ -1,0 +1,2786 @@
+{
+ "id": "kinder-01",
+ "title": "Kinderfragen 1",
+ "questions": [
+  {
+   "id": "kids-0001",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "How many legs does a spider have?",
+    "answer": "8",
+    "wrong": [
+     "6",
+     "4",
+     "10"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Beine hat eine Spinne?",
+    "answer": "8",
+    "wrong": [
+     "6",
+     "4",
+     "10"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0002",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "How many legs does a beetle have?",
+    "answer": "6",
+    "explanation": "Beetles are insects – and all insects have 6 legs.",
+    "wrong": [
+     "8",
+     "4",
+     "2"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Beine hat ein Käfer?",
+    "answer": "6",
+    "explanation": "Käfer sind Insekten – und alle Insekten haben 6 Beine.",
+    "wrong": [
+     "8",
+     "4",
+     "2"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0003",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What is a baby horse called?",
+    "answer": "A foal",
+    "wrong": [
+     "A calf",
+     "A lamb",
+     "A piglet"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt das Junge vom Pferd?",
+    "answer": "Fohlen",
+    "wrong": [
+     "Kalb",
+     "Lamm",
+     "Ferkel"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0004",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What sound does a sheep make?",
+    "answer": "Baa",
+    "wrong": [
+     "Moo",
+     "Woof",
+     "Cock-a-doodle-doo"
+    ]
+   },
+   "de": {
+    "question": "Was sagt ein Schaf?",
+    "answer": "Mäh",
+    "wrong": [
+     "Muh",
+     "Wau",
+     "Kikeriki"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0005",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What does a caterpillar turn into?",
+    "answer": "A butterfly",
+    "wrong": [
+     "A bee",
+     "A beetle",
+     "A bird"
+    ]
+   },
+   "de": {
+    "question": "Was wird aus einer Raupe?",
+    "answer": "Ein Schmetterling",
+    "wrong": [
+     "Eine Biene",
+     "Ein Käfer",
+     "Ein Vogel"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0006",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which animal lays eggs?",
+    "answer": "The hen",
+    "wrong": [
+     "The cow",
+     "The cat",
+     "The dog"
+    ]
+   },
+   "de": {
+    "question": "Welches Tier legt Eier?",
+    "answer": "Das Huhn",
+    "wrong": [
+     "Die Kuh",
+     "Die Katze",
+     "Der Hund"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0007",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which animal hibernates in winter?",
+    "answer": "The hedgehog",
+    "wrong": [
+     "The cow",
+     "The hen",
+     "The horse"
+    ]
+   },
+   "de": {
+    "question": "Welches Tier hält im Winter einen Winterschlaf?",
+    "answer": "Der Igel",
+    "wrong": [
+     "Die Kuh",
+     "Das Huhn",
+     "Das Pferd"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0008",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What does a plant need to grow?",
+    "answer": "Water and light",
+    "wrong": [
+     "Lemonade and darkness",
+     "Only stones",
+     "Snow and ice"
+    ]
+   },
+   "de": {
+    "question": "Was braucht eine Pflanze zum Wachsen?",
+    "answer": "Wasser und Licht",
+    "wrong": [
+     "Limo und Dunkelheit",
+     "Nur Steine",
+     "Schnee und Eis"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0009",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lebensräume und Artenvielfalt"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Lebensräume und Artenvielfalt",
+    "only": true
+   },
+   "en": {
+    "question": "Where does a fish live?",
+    "answer": "In the water",
+    "wrong": [
+     "In a tree",
+     "In the ground",
+     "In a bird’s nest"
+    ]
+   },
+   "de": {
+    "question": "Wo lebt ein Fisch?",
+    "answer": "Im Wasser",
+    "wrong": [
+     "Auf einem Baum",
+     "In der Erde",
+     "In einem Vogelnest"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0010",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Jahr und Zeit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Jahr und Zeit",
+    "only": true
+   },
+   "en": {
+    "question": "What colours do many leaves turn in autumn?",
+    "answer": "Yellow and red",
+    "wrong": [
+     "Blue and purple",
+     "White",
+     "Black"
+    ]
+   },
+   "de": {
+    "question": "Welche Farben bekommen viele Blätter im Herbst?",
+    "answer": "Gelb und Rot",
+    "wrong": [
+     "Blau und Lila",
+     "Weiß",
+     "Schwarz"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0011",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Jahr und Zeit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "historisch",
+    "thema": "Jahr und Zeit",
+    "only": true
+   },
+   "en": {
+    "question": "How many days are there in a week?",
+    "answer": "7",
+    "wrong": [
+     "5",
+     "10",
+     "6"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Tage hat eine Woche?",
+    "answer": "7",
+    "wrong": [
+     "5",
+     "10",
+     "6"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0012",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Jahr und Zeit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "historisch",
+    "thema": "Jahr und Zeit",
+    "only": true
+   },
+   "en": {
+    "question": "Which season comes after winter?",
+    "answer": "Spring",
+    "wrong": [
+     "Summer",
+     "Autumn",
+     "Winter"
+    ]
+   },
+   "de": {
+    "question": "Welche Jahreszeit kommt nach dem Winter?",
+    "answer": "Der Frühling",
+    "wrong": [
+     "Der Sommer",
+     "Der Herbst",
+     "Der Winter"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0013",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Jahr und Zeit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "historisch",
+    "thema": "Jahr und Zeit",
+    "only": true
+   },
+   "en": {
+    "question": "How many months are there in a year?",
+    "answer": "12",
+    "wrong": [
+     "10",
+     "7",
+     "24"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Monate hat ein Jahr?",
+    "answer": "12",
+    "wrong": [
+     "10",
+     "7",
+     "24"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0014",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Kalender und Uhr"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "historisch",
+    "thema": "Kalender und Uhr",
+    "only": true
+   },
+   "en": {
+    "question": "Which month comes after January?",
+    "answer": "February",
+    "wrong": [
+     "March",
+     "December",
+     "April"
+    ]
+   },
+   "de": {
+    "question": "Welcher Monat kommt nach dem Jänner?",
+    "answer": "Februar",
+    "wrong": [
+     "März",
+     "Dezember",
+     "April"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0015",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Kalender und Uhr"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "historisch",
+    "thema": "Kalender und Uhr",
+    "only": true
+   },
+   "en": {
+    "question": "How many minutes are there in an hour?",
+    "answer": "60",
+    "wrong": [
+     "100",
+     "30",
+     "24"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Minuten hat eine Stunde?",
+    "answer": "60",
+    "wrong": [
+     "100",
+     "30",
+     "24"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0016",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Notfallorganisationen und Erste Hilfe"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Notfallorganisationen und Erste Hilfe",
+    "only": true
+   },
+   "en": {
+    "question": "Which number do you call in Austria for an ambulance?",
+    "answer": "144",
+    "explanation": "Fire brigade 122, police 133, ambulance 144 – and 112 is the European emergency number.",
+    "wrong": [
+     "133",
+     "122",
+     "100"
+    ]
+   },
+   "de": {
+    "question": "Welche Nummer rufst du in Österreich für die Rettung an?",
+    "answer": "144",
+    "explanation": "Feuerwehr 122, Polizei 133, Rettung 144 – und 112 ist der Euro-Notruf.",
+    "wrong": [
+     "133",
+     "122",
+     "100"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0017",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Notfallorganisationen und Erste Hilfe"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Notfallorganisationen und Erste Hilfe",
+    "only": true
+   },
+   "en": {
+    "question": "Which number do you call in Austria for the fire brigade?",
+    "answer": "122",
+    "wrong": [
+     "133",
+     "144",
+     "100"
+    ]
+   },
+   "de": {
+    "question": "Welche Nummer rufst du in Österreich für die Feuerwehr an?",
+    "answer": "122",
+    "wrong": [
+     "133",
+     "144",
+     "100"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0018",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Notfallorganisationen und Erste Hilfe"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Notfallorganisationen und Erste Hilfe",
+    "only": true
+   },
+   "en": {
+    "question": "Which number do you call in Austria for the police?",
+    "answer": "133",
+    "wrong": [
+     "122",
+     "144",
+     "100"
+    ]
+   },
+   "de": {
+    "question": "Welche Nummer rufst du in Österreich für die Polizei an?",
+    "answer": "133",
+    "wrong": [
+     "122",
+     "144",
+     "100"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0019",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Mobilität und Sicherheit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "geografisch",
+    "thema": "Mobilität und Sicherheit",
+    "only": true
+   },
+   "en": {
+    "question": "At which traffic light colour may you cross the road?",
+    "answer": "Green",
+    "wrong": [
+     "Red",
+     "Yellow",
+     "Blue"
+    ]
+   },
+   "de": {
+    "question": "Bei welcher Ampelfarbe darfst du über die Straße gehen?",
+    "answer": "Grün",
+    "wrong": [
+     "Rot",
+     "Gelb",
+     "Blau"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0020",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "What do you smell with?",
+    "answer": "Your nose",
+    "wrong": [
+     "Your ears",
+     "Your eyes",
+     "Your tongue"
+    ]
+   },
+   "de": {
+    "question": "Womit riechst du?",
+    "answer": "Mit der Nase",
+    "wrong": [
+     "Mit den Ohren",
+     "Mit den Augen",
+     "Mit der Zunge"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0021",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "What do you taste with?",
+    "answer": "Your tongue",
+    "wrong": [
+     "Your ears",
+     "Your eyes",
+     "Your elbow"
+    ]
+   },
+   "de": {
+    "question": "Womit schmeckst du?",
+    "answer": "Mit der Zunge",
+    "wrong": [
+     "Mit den Ohren",
+     "Mit den Augen",
+     "Mit dem Ellbogen"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0022",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "Which organ pumps blood through your body?",
+    "answer": "The heart",
+    "wrong": [
+     "The stomach",
+     "The lungs",
+     "The brain"
+    ]
+   },
+   "de": {
+    "question": "Welches Organ pumpt das Blut durch deinen Körper?",
+    "answer": "Das Herz",
+    "wrong": [
+     "Der Magen",
+     "Die Lunge",
+     "Das Gehirn"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0023",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Mengen und Zahlen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Mathematik",
+    "thema": "Mengen und Zahlen",
+    "only": true
+   },
+   "en": {
+    "question": "How many fingers do you have on both hands together?",
+    "answer": "10",
+    "wrong": [
+     "8",
+     "12",
+     "5"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Finger hast du an beiden Händen zusammen?",
+    "answer": "10",
+    "wrong": [
+     "8",
+     "12",
+     "5"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0024",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Ebene und Raum"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Mathematik",
+    "thema": "Ebene und Raum",
+    "only": true
+   },
+   "en": {
+    "question": "How many corners does a triangle have?",
+    "answer": "3",
+    "wrong": [
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Ecken hat ein Dreieck?",
+    "answer": "3",
+    "wrong": [
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0025",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Arbeit und Berufe"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "wirtschaftlich",
+    "thema": "Arbeit und Berufe",
+    "only": true
+   },
+   "en": {
+    "question": "Who puts out fires?",
+    "answer": "The fire brigade",
+    "wrong": [
+     "The police",
+     "The post office",
+     "The bakery"
+    ]
+   },
+   "de": {
+    "question": "Wer löscht Brände?",
+    "answer": "Die Feuerwehr",
+    "wrong": [
+     "Die Polizei",
+     "Die Post",
+     "Die Bäckerei"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0026",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Arbeit und Berufe"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "wirtschaftlich",
+    "thema": "Arbeit und Berufe",
+    "only": true
+   },
+   "en": {
+    "question": "Who bakes bread and rolls?",
+    "answer": "The baker",
+    "wrong": [
+     "The carpenter",
+     "The hairdresser",
+     "The postman"
+    ]
+   },
+   "de": {
+    "question": "Wer bäckt Brot und Semmeln?",
+    "answer": "Die Bäckerin oder der Bäcker",
+    "wrong": [
+     "Die Tischlerin oder der Tischler",
+     "Die Friseurin oder der Friseur",
+     "Die Briefträgerin oder der Briefträger"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0027",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Mensch und Gesundheit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Mensch und Gesundheit",
+    "only": true
+   },
+   "en": {
+    "question": "Which animal gives us the milk most cheese is made from?",
+    "answer": "The cow",
+    "explanation": "In Vorarlberg, it is used for example to make mountain cheese.",
+    "wrong": [
+     "The hen",
+     "The pig",
+     "The dog"
+    ]
+   },
+   "de": {
+    "question": "Welches Tier gibt uns die Milch, aus der der meiste Käse gemacht wird?",
+    "answer": "Die Kuh",
+    "explanation": "In Vorarlberg wird daraus zum Beispiel der Bergkäse gemacht.",
+    "wrong": [
+     "Das Huhn",
+     "Das Schwein",
+     "Der Hund"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0028",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Hören und Erfassen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Musik",
+    "thema": "Hören und Erfassen",
+    "only": true
+   },
+   "en": {
+    "question": "Which instrument has black and white keys?",
+    "answer": "The piano",
+    "wrong": [
+     "The violin",
+     "The trumpet",
+     "The drum"
+    ]
+   },
+   "de": {
+    "question": "Welches Instrument hat schwarze und weiße Tasten?",
+    "answer": "Das Klavier",
+    "wrong": [
+     "Die Geige",
+     "Die Trompete",
+     "Die Trommel"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0029",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Phänomene und Kräfte"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "technisch",
+    "thema": "Phänomene und Kräfte",
+    "only": true
+   },
+   "en": {
+    "question": "What happens to a snowman when the sun shines for a long time?",
+    "answer": "It melts",
+    "wrong": [
+     "It gets bigger",
+     "It turns to stone",
+     "It turns blue"
+    ]
+   },
+   "de": {
+    "question": "Was passiert mit einem Schneemann, wenn die Sonne lange scheint?",
+    "answer": "Er schmilzt",
+    "wrong": [
+     "Er wird größer",
+     "Er wird zu Stein",
+     "Er färbt sich blau"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0030",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Medien und Kommunikation"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "technisch",
+    "thema": "Medien und Kommunikation",
+    "only": true
+   },
+   "en": {
+    "question": "What can you use to call someone who is far away?",
+    "answer": "A telephone",
+    "wrong": [
+     "A fridge",
+     "A washing machine",
+     "A toaster"
+    ]
+   },
+   "de": {
+    "question": "Womit kann man jemanden anrufen, der weit weg ist?",
+    "answer": "Mit dem Telefon",
+    "wrong": [
+     "Mit dem Kühlschrank",
+     "Mit der Waschmaschine",
+     "Mit dem Toaster"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0031",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "What is the capital of Austria?",
+    "answer": "Vienna",
+    "wrong": [
+     "Graz",
+     "Salzburg",
+     "Linz"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt von Österreich?",
+    "answer": "Wien",
+    "wrong": [
+     "Graz",
+     "Salzburg",
+     "Linz"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0032",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "How many federal states does Austria have?",
+    "answer": "9",
+    "wrong": [
+     "7",
+     "10",
+     "12"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Bundesländer hat Österreich?",
+    "answer": "9",
+    "wrong": [
+     "7",
+     "10",
+     "12"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0033",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "Which river flows through Vienna?",
+    "answer": "The Danube",
+    "wrong": [
+     "The Rhine",
+     "The Inn",
+     "The Mur"
+    ]
+   },
+   "de": {
+    "question": "Welcher Fluss fließt durch Wien?",
+    "answer": "Die Donau",
+    "wrong": [
+     "Der Rhein",
+     "Der Inn",
+     "Die Mur"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0034",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "Which river forms the border between Vorarlberg and Switzerland?",
+    "answer": "The Rhine",
+    "explanation": "The Rhine then flows into Lake Constance.",
+    "wrong": [
+     "The Danube",
+     "The Ill",
+     "The Inn"
+    ]
+   },
+   "de": {
+    "question": "Welcher Fluss bildet die Grenze zwischen Vorarlberg und der Schweiz?",
+    "answer": "Der Rhein",
+    "explanation": "Der Rhein fließt danach in den Bodensee.",
+    "wrong": [
+     "Die Donau",
+     "Die Ill",
+     "Der Inn"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0035",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "What is the highest mountain in Austria?",
+    "answer": "The Grossglockner",
+    "explanation": "The Grossglockner is 3,798 metres high. Piz Buin is the highest mountain in Vorarlberg.",
+    "wrong": [
+     "Piz Buin",
+     "The Zugspitze",
+     "The Schneeberg"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der höchste Berg Österreichs?",
+    "answer": "Der Großglockner",
+    "explanation": "Der Großglockner ist 3798 Meter hoch. Der Piz Buin ist der höchste Berg Vorarlbergs.",
+    "wrong": [
+     "Der Piz Buin",
+     "Die Zugspitze",
+     "Der Schneeberg"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0036",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "On which continent is Austria?",
+    "answer": "Europe",
+    "wrong": [
+     "Africa",
+     "Asia",
+     "America"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt Österreich?",
+    "answer": "Europa",
+    "wrong": [
+     "Afrika",
+     "Asien",
+     "Amerika"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0037",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "In which direction does the sun set?",
+    "answer": "In the west",
+    "wrong": [
+     "In the east",
+     "In the north",
+     "In the south"
+    ]
+   },
+   "de": {
+    "question": "In welcher Himmelsrichtung geht die Sonne unter?",
+    "answer": "Im Westen",
+    "wrong": [
+     "Im Osten",
+     "Im Norden",
+     "Im Süden"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0038",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "What does a compass show?",
+    "answer": "The directions (north, south …)",
+    "wrong": [
+     "The time",
+     "The temperature",
+     "The speed"
+    ]
+   },
+   "de": {
+    "question": "Was zeigt ein Kompass an?",
+    "answer": "Die Himmelsrichtungen",
+    "wrong": [
+     "Die Uhrzeit",
+     "Die Temperatur",
+     "Die Geschwindigkeit"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0039",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Stoffe und Veränderungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Stoffe und Veränderungen",
+    "only": true
+   },
+   "en": {
+    "question": "What happens to water at 0 degrees Celsius?",
+    "answer": "It freezes into ice",
+    "wrong": [
+     "It boils",
+     "It turns into sand",
+     "It turns green"
+    ]
+   },
+   "de": {
+    "question": "Was passiert mit Wasser bei 0 Grad Celsius?",
+    "answer": "Es gefriert zu Eis",
+    "wrong": [
+     "Es kocht",
+     "Es wird zu Sand",
+     "Es wird grün"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0040",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Stoffe und Veränderungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Stoffe und Veränderungen",
+    "only": true
+   },
+   "en": {
+    "question": "At how many degrees Celsius does water boil?",
+    "answer": "At 100 degrees",
+    "explanation": "That is at sea level – high up in the mountains, water boils a little earlier.",
+    "wrong": [
+     "At 50 degrees",
+     "At 200 degrees",
+     "At 30 degrees"
+    ]
+   },
+   "de": {
+    "question": "Bei wie viel Grad Celsius kocht Wasser?",
+    "answer": "Bei 100 Grad",
+    "explanation": "Das gilt auf Meereshöhe – auf hohen Bergen kocht Wasser schon etwas früher.",
+    "wrong": [
+     "Bei 50 Grad",
+     "Bei 200 Grad",
+     "Bei 30 Grad"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0041",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Stoffe und Veränderungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Stoffe und Veränderungen",
+    "only": true
+   },
+   "en": {
+    "question": "What is it called when water turns into steam?",
+    "answer": "Evaporation",
+    "wrong": [
+     "Freezing",
+     "Melting",
+     "Rusting"
+    ]
+   },
+   "de": {
+    "question": "Wie nennt man es, wenn Wasser zu Dampf wird?",
+    "answer": "Verdampfen",
+    "wrong": [
+     "Gefrieren",
+     "Schmelzen",
+     "Rosten"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0042",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Klima und Wetter"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Klima und Wetter",
+    "only": true
+   },
+   "en": {
+    "question": "What do you measure temperature with?",
+    "answer": "A thermometer",
+    "wrong": [
+     "A ruler",
+     "A pair of scales",
+     "A compass"
+    ]
+   },
+   "de": {
+    "question": "Womit misst man die Temperatur?",
+    "answer": "Mit einem Thermometer",
+    "wrong": [
+     "Mit einem Lineal",
+     "Mit einer Waage",
+     "Mit einem Kompass"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0043",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Entwicklungsstadien und Lebenszyklen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Entwicklungsstadien und Lebenszyklen",
+    "only": true
+   },
+   "en": {
+    "question": "What hatches from frogspawn?",
+    "answer": "Tadpoles",
+    "wrong": [
+     "Little fish",
+     "Chicks",
+     "Snails"
+    ]
+   },
+   "de": {
+    "question": "Was schlüpft aus dem Froschlaich?",
+    "answer": "Kaulquappen",
+    "wrong": [
+     "Kleine Fische",
+     "Küken",
+     "Schnecken"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0044",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Mensch und Gesundheit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Mensch und Gesundheit",
+    "only": true
+   },
+   "en": {
+    "question": "Which gas do we humans need to breathe?",
+    "answer": "Oxygen",
+    "wrong": [
+     "Helium",
+     "Natural gas",
+     "Water vapour"
+    ]
+   },
+   "de": {
+    "question": "Welches Gas brauchen wir Menschen zum Atmen?",
+    "answer": "Sauerstoff",
+    "wrong": [
+     "Helium",
+     "Erdgas",
+     "Wasserdampf"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0045",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Kräfte und Wirkungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Kräfte und Wirkungen",
+    "only": true
+   },
+   "en": {
+    "question": "What is attracted by a magnet?",
+    "answer": "An iron nail",
+    "wrong": [
+     "A piece of wood",
+     "A glass",
+     "A plastic spoon"
+    ]
+   },
+   "de": {
+    "question": "Was wird von einem Magneten angezogen?",
+    "answer": "Ein Eisennagel",
+    "wrong": [
+     "Ein Holzstück",
+     "Ein Glas",
+     "Ein Plastiklöffel"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0046",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Erfindungen und Entdeckungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Erfindungen und Entdeckungen",
+    "only": true
+   },
+   "en": {
+    "question": "What did Johannes Gutenberg invent?",
+    "answer": "Printing with movable letters",
+    "explanation": "Around 1450 – it made books much faster to produce.",
+    "wrong": [
+     "The telephone",
+     "The car",
+     "The bicycle"
+    ]
+   },
+   "de": {
+    "question": "Was hat Johannes Gutenberg erfunden?",
+    "answer": "Den Buchdruck mit beweglichen Buchstaben",
+    "explanation": "Um 1450 – dadurch konnten Bücher viel schneller hergestellt werden.",
+    "wrong": [
+     "Das Telefon",
+     "Das Auto",
+     "Das Fahrrad"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0047",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Bionik und Robotik"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Bionik und Robotik",
+    "only": true
+   },
+   "en": {
+    "question": "Which plant inspired the hook-and-loop fastener (Velcro)?",
+    "answer": "The burdock",
+    "explanation": "A Swiss inventor noticed burdock burrs stuck in his dog’s fur after a walk.",
+    "wrong": [
+     "The rose",
+     "The stinging nettle",
+     "The dandelion"
+    ]
+   },
+   "de": {
+    "question": "Welche Pflanze war das Vorbild für den Klettverschluss?",
+    "answer": "Die Klette",
+    "explanation": "Ein Schweizer Erfinder sah nach einem Spaziergang die Kletten im Fell seines Hundes hängen.",
+    "wrong": [
+     "Die Rose",
+     "Die Brennnessel",
+     "Der Löwenzahn"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0048",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Produktion und Handel"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "wirtschaftlich",
+    "thema": "Produktion und Handel",
+    "only": true
+   },
+   "en": {
+    "question": "What is paper mainly made from?",
+    "answer": "Wood",
+    "wrong": [
+     "Stone",
+     "Glass",
+     "Wool"
+    ]
+   },
+   "de": {
+    "question": "Woraus wird Papier hauptsächlich hergestellt?",
+    "answer": "Aus Holz",
+    "wrong": [
+     "Aus Stein",
+     "Aus Glas",
+     "Aus Wolle"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0049",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Versorgung und Entsorgung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "wirtschaftlich",
+    "thema": "Versorgung und Entsorgung",
+    "only": true
+   },
+   "en": {
+    "question": "Where does an empty glass bottle go?",
+    "answer": "Into the glass recycling",
+    "wrong": [
+     "Into the organic waste",
+     "Into the general waste",
+     "Into the paper recycling"
+    ]
+   },
+   "de": {
+    "question": "Wohin gehört eine leere Glasflasche?",
+    "answer": "Zum Altglas",
+    "wrong": [
+     "In den Biomüll",
+     "In den Restmüll",
+     "Zum Altpapier"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0050",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Versorgung und Entsorgung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "wirtschaftlich",
+    "thema": "Versorgung und Entsorgung",
+    "only": true
+   },
+   "en": {
+    "question": "What belongs in the organic waste?",
+    "answer": "Apple peel",
+    "wrong": [
+     "Batteries",
+     "Plastic bottles",
+     "Drink cans"
+    ]
+   },
+   "de": {
+    "question": "Was gehört in den Biomüll?",
+    "answer": "Apfelschalen",
+    "wrong": [
+     "Batterien",
+     "Plastikflaschen",
+     "Getränkedosen"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0051",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Energie und Materie"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Energie und Materie",
+    "only": true
+   },
+   "en": {
+    "question": "What drives a wind turbine?",
+    "answer": "The wind",
+    "wrong": [
+     "The sun",
+     "Coal",
+     "Petrol"
+    ]
+   },
+   "de": {
+    "question": "Was treibt ein Windrad an?",
+    "answer": "Der Wind",
+    "wrong": [
+     "Die Sonne",
+     "Kohle",
+     "Benzin"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0052",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Energie und Materie"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Energie und Materie",
+    "only": true
+   },
+   "en": {
+    "question": "What does a hydroelectric power station make electricity from?",
+    "answer": "Flowing water",
+    "explanation": "In Austria, more than half of the electricity comes from hydropower.",
+    "wrong": [
+     "Coal",
+     "Wind",
+     "Sand"
+    ]
+   },
+   "de": {
+    "question": "Woraus gewinnt ein Wasserkraftwerk Strom?",
+    "answer": "Aus fließendem Wasser",
+    "explanation": "In Österreich kommt über die Hälfte des Stroms aus Wasserkraft.",
+    "wrong": [
+     "Aus Kohle",
+     "Aus Wind",
+     "Aus Sand"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0053",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which body in space does the Earth travel around?",
+    "answer": "The Sun",
+    "wrong": [
+     "The Moon",
+     "Mars",
+     "Jupiter"
+    ]
+   },
+   "de": {
+    "question": "Um welchen Himmelskörper kreist die Erde?",
+    "answer": "Um die Sonne",
+    "wrong": [
+     "Um den Mond",
+     "Um den Mars",
+     "Um den Jupiter"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0054",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Vergangenheit – Gegenwart – Zukunft"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Vergangenheit – Gegenwart – Zukunft",
+    "only": true
+   },
+   "en": {
+    "question": "How long does the Earth take to go once around the Sun?",
+    "answer": "One year",
+    "wrong": [
+     "One day",
+     "One month",
+     "One week"
+    ]
+   },
+   "de": {
+    "question": "Wie lange braucht die Erde für eine Runde um die Sonne?",
+    "answer": "Ein Jahr",
+    "wrong": [
+     "Einen Tag",
+     "Einen Monat",
+     "Eine Woche"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0055",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which planet is called “the red planet”?",
+    "answer": "Mars",
+    "wrong": [
+     "Venus",
+     "Jupiter",
+     "Saturn"
+    ]
+   },
+   "de": {
+    "question": "Welcher Planet wird „der rote Planet“ genannt?",
+    "answer": "Der Mars",
+    "wrong": [
+     "Die Venus",
+     "Der Jupiter",
+     "Der Saturn"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0056",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "Who lived in castles in the Middle Ages?",
+    "answer": "Knights and their families",
+    "wrong": [
+     "Astronauts",
+     "Cowboys",
+     "Robots"
+    ]
+   },
+   "de": {
+    "question": "Wer lebte im Mittelalter auf Burgen?",
+    "answer": "Ritter und ihre Familien",
+    "wrong": [
+     "Astronauten",
+     "Cowboys",
+     "Roboter"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0057",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "How do we know what dinosaurs looked like?",
+    "answer": "From fossilised bones (fossils)",
+    "explanation": "Dinosaurs died out long before there were humans.",
+    "wrong": [
+     "From photos",
+     "From diaries",
+     "From old videos"
+    ]
+   },
+   "de": {
+    "question": "Woher wissen wir, wie Dinosaurier aussahen?",
+    "answer": "Von versteinerten Knochen (Fossilien)",
+    "explanation": "Dinosaurier sind ausgestorben, lange bevor es Menschen gab.",
+    "wrong": [
+     "Von Fotos",
+     "Aus Tagebüchern",
+     "Aus alten Videos"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0058",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Öffentliche Einrichtungen und Institutionen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Öffentliche Einrichtungen und Institutionen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the person who leads a town or village called?",
+    "answer": "The mayor",
+    "wrong": [
+     "The captain",
+     "The head teacher",
+     "The referee"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Person, die eine Gemeinde leitet?",
+    "answer": "Bürgermeisterin oder Bürgermeister",
+    "wrong": [
+     "Kapitänin oder Kapitän",
+     "Direktorin oder Direktor",
+     "Schiedsrichterin oder Schiedsrichter"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0059",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Kinderrechte und Diversität"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Kinderrechte und Diversität",
+    "only": true
+   },
+   "en": {
+    "question": "Which United Nations organisation works for children worldwide?",
+    "answer": "UNICEF",
+    "wrong": [
+     "FIFA",
+     "NASA",
+     "ORF"
+    ]
+   },
+   "de": {
+    "question": "Welche Organisation der Vereinten Nationen setzt sich weltweit für Kinder ein?",
+    "answer": "UNICEF",
+    "wrong": [
+     "FIFA",
+     "NASA",
+     "ORF"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0060",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which federal state lies furthest west in Austria?",
+    "answer": "Vorarlberg",
+    "wrong": [
+     "Vienna",
+     "Burgenland",
+     "Carinthia"
+    ]
+   },
+   "de": {
+    "question": "Welches Bundesland liegt ganz im Westen Österreichs?",
+    "answer": "Vorarlberg",
+    "wrong": [
+     "Wien",
+     "Burgenland",
+     "Kärnten"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}
