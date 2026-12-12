@@ -1,0 +1,7017 @@
+{
+ "id": "buch-004",
+ "title": "Buchfragen batch-004",
+ "questions": [
+  {
+   "id": "ppq-q15-r3-3",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Zweiter Weltkrieg"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In World War II, what was the code name given to the Allied invasion of Normandy in 1944?",
+    "answer": "Overlord",
+    "wrong": [
+     "Market Garden",
+     "Barbarossa",
+     "Torch"
+    ]
+   },
+   "de": {
+    "question": "Wie lautete der Deckname der alliierten Invasion in der Normandie 1944?",
+    "answer": "Operation Overlord",
+    "wrong": [
+     "Market Garden",
+     "Barbarossa",
+     "Torch"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 15,
+     "round": 3,
+     "topic": "History",
+     "number": 3
+    },
+    "bookAnswer": "Overlord.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q15-r3-4",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Antike",
+    "Rom"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the emperor Nero said to have done while Rome burned in AD 64?",
+    "answer": "He played the fiddle (or rather the lyre)",
+    "wrong": [
+     "He took a bath",
+     "He held a banquet",
+     "He slept"
+    ]
+   },
+   "de": {
+    "question": "Was soll Kaiser Nero getan haben, während Rom im Jahr 64 brannte?",
+    "answer": "Er spielte Leier (Fiedel)",
+    "wrong": [
+     "Er nahm ein Bad",
+     "Er gab ein Festmahl",
+     "Er schlief"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 15,
+     "round": 3,
+     "topic": "History",
+     "number": 4
+    },
+    "bookAnswer": "He played his fiddle (more accurately, his lyre).",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q15-r3-6",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Zweiter Weltkrieg"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which World War II general was known for the pair of ivory-handled pistols he carried?",
+    "answer": "General Patton",
+    "wrong": [
+     "General MacArthur",
+     "Field Marshal Montgomery",
+     "General Rommel"
+    ]
+   },
+   "de": {
+    "question": "Welcher General des Zweiten Weltkriegs war für seine beiden Pistolen mit Elfenbeingriff bekannt?",
+    "answer": "General George S. Patton",
+    "wrong": [
+     "General Douglas MacArthur",
+     "Feldmarschall Montgomery",
+     "General Rommel"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 15,
+     "round": 3,
+     "topic": "History",
+     "number": 6
+    },
+    "bookAnswer": "General Patton.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q15-r4-3",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Thriller",
+    "80er"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What kind of animal did Glenn Close pop in a cooking pot in Fatal Attraction?",
+    "answer": "A rabbit",
+    "wrong": [
+     "A chicken",
+     "A goldfish",
+     "A cat"
+    ]
+   },
+   "de": {
+    "question": "Welches Tier steckt Glenn Close in „Eine verhängnisvolle Affäre“ in einen Kochtopf?",
+    "answer": "Ein Kaninchen",
+    "wrong": [
+     "Ein Huhn",
+     "Einen Goldfisch",
+     "Eine Katze"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 15,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 3
+    },
+    "bookAnswer": "A rabbit.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r1-1",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie",
+    "Hunde"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In Greek mythology, what was the name of the three-headed dog that guarded the entrance to Hades?",
+    "answer": "Cerberus",
+    "wrong": [
+     "Orthrus",
+     "Argos",
+     "Typhon"
+    ]
+   },
+   "de": {
+    "question": "Wie hieß in der griechischen Mythologie der dreiköpfige Hund, der den Eingang zur Unterwelt bewachte?",
+    "answer": "Zerberus",
+    "wrong": [
+     "Orthos",
+     "Argos",
+     "Typhon"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 1
+    },
+    "bookAnswer": "Cerberus.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r1-2",
+   "status": "approved",
+   "category": "sport",
+   "difficulty": "easy",
+   "tags": [
+    "Baseball"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "How many people are there in a baseball team?",
+    "answer": "Nine",
+    "wrong": [
+     "Seven",
+     "Ten",
+     "Eleven"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Spieler hat eine Baseballmannschaft auf dem Feld?",
+    "answer": "Neun",
+    "wrong": [
+     "Sieben",
+     "Zehn",
+     "Elf"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 2
+    },
+    "bookAnswer": "Nine.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r1-9",
+   "status": "approved",
+   "category": "sport",
+   "difficulty": "medium",
+   "tags": [
+    "Fechten"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In fencing, which is the heaviest – a foil, an épée or a sabre?",
+    "answer": "The épée",
+    "wrong": [
+     "The foil",
+     "The sabre",
+     "They all weigh the same"
+    ]
+   },
+   "de": {
+    "question": "Welche Fechtwaffe ist die schwerste – Florett, Degen oder Säbel?",
+    "answer": "Der Degen",
+    "wrong": [
+     "Das Florett",
+     "Der Säbel",
+     "Alle wiegen gleich viel"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 9
+    },
+    "bookAnswer": "An épée.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r2-1",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Erster Weltkrieg",
+    "Seeschlachten"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which sea did the Battle of Jutland take place?",
+    "answer": "The North Sea",
+    "wrong": [
+     "The Baltic Sea",
+     "The Norwegian Sea",
+     "The English Channel"
+    ]
+   },
+   "de": {
+    "question": "In welchem Meer fand die Skagerrakschlacht (Battle of Jutland) statt?",
+    "answer": "In der Nordsee",
+    "wrong": [
+     "In der Ostsee",
+     "Im Europäischen Nordmeer",
+     "Im Ärmelkanal"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 2,
+     "topic": "Deep Waters",
+     "number": 1
+    },
+    "bookAnswer": "The North Sea.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r2-3",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Inseln",
+    "Karibik"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which sea is Martinique situated?",
+    "answer": "The Caribbean",
+    "wrong": [
+     "The Mediterranean",
+     "The Coral Sea",
+     "The Sargasso Sea"
+    ]
+   },
+   "de": {
+    "question": "In welchem Meer liegt Martinique?",
+    "answer": "In der Karibik",
+    "wrong": [
+     "Im Mittelmeer",
+     "In der Korallensee",
+     "In der Sargassosee"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 2,
+     "topic": "Deep Waters",
+     "number": 3
+    },
+    "bookAnswer": "The Caribbean.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r2-4",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Meere",
+    "Atlantik"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which seaweed-strewn sea lies south of Bermuda?",
+    "answer": "The Sargasso Sea",
+    "wrong": [
+     "The Caribbean Sea",
+     "The Labrador Sea",
+     "The Bering Sea"
+    ]
+   },
+   "de": {
+    "question": "Welches seetangreiche Meer liegt bei den Bermudas?",
+    "answer": "Die Sargassosee",
+    "wrong": [
+     "Das Karibische Meer",
+     "Die Labradorsee",
+     "Das Beringmeer"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 2,
+     "topic": "Deep Waters",
+     "number": 4
+    },
+    "bookAnswer": "The Sargasso Sea.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r2-5",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Seen",
+    "Nordamerika"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Alongside Huron, Ontario, Michigan and Erie, which is the other Great Lake?",
+    "answer": "Lake Superior",
+    "wrong": [
+     "Lake Winnipeg",
+     "Great Salt Lake",
+     "Lake Champlain"
+    ]
+   },
+   "de": {
+    "question": "Huron, Ontario, Michigan, Erie – wie heißt der fünfte der Großen Seen?",
+    "answer": "Der Obere See (Lake Superior)",
+    "wrong": [
+     "Der Winnipegsee",
+     "Der Große Salzsee",
+     "Der Lake Champlain"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 2,
+     "topic": "Deep Waters",
+     "number": 5
+    },
+    "bookAnswer": "Superior.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r2-6",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Tauchen",
+    "Abkürzungen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What do the initials SCUBA stand for?",
+    "answer": "Self-Contained Underwater Breathing Apparatus",
+    "wrong": [
+     "Sub-Coastal Underwater Breathing Aid",
+     "Surface-Connected Underwater Breathing Apparatus",
+     "Safe Compressed Underwater Breathing Air"
+    ]
+   },
+   "de": {
+    "question": "Wofür stehen die Buchstaben SCUBA?",
+    "answer": "Self-Contained Underwater Breathing Apparatus (unabhängiges Unterwasser-Atemgerät)",
+    "wrong": [
+     "Sub-Coastal Underwater Breathing Aid",
+     "Surface-Connected Underwater Breathing Apparatus",
+     "Safe Compressed Underwater Breathing Air"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 2,
+     "topic": "Deep Waters",
+     "number": 6
+    },
+    "bookAnswer": "Self-Contained Underwater Breathing Apparatus.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r2-8",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Seen",
+    "Afrika"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which continent would you find Lake Volta?",
+    "answer": "Africa",
+    "wrong": [
+     "Asia",
+     "South America",
+     "Europe"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt der Volta-Stausee?",
+    "answer": "In Afrika",
+    "wrong": [
+     "In Asien",
+     "In Südamerika",
+     "In Europa"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 2,
+     "topic": "Deep Waters",
+     "number": 8
+    },
+    "bookAnswer": "Africa.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r3-1",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Schauspielerfamilien"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which film actor’s daughter is actress Angelina Jolie?",
+    "answer": "Jon Voight",
+    "wrong": [
+     "Jack Nicholson",
+     "Robert Redford",
+     "Donald Sutherland"
+    ]
+   },
+   "de": {
+    "question": "Welcher Filmschauspieler ist der Vater von Angelina Jolie?",
+    "answer": "Jon Voight",
+    "wrong": [
+     "Jack Nicholson",
+     "Robert Redford",
+     "Donald Sutherland"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 3,
+     "topic": "Famous Families",
+     "number": 1
+    },
+    "bookAnswer": "Jon Voight.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r3-2",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Star Wars",
+    "Schauspielerfamilien"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which Star Wars actress is the daughter of Debbie Reynolds?",
+    "answer": "Carrie Fisher",
+    "wrong": [
+     "Sigourney Weaver",
+     "Natalie Portman",
+     "Jamie Lee Curtis"
+    ]
+   },
+   "de": {
+    "question": "Welche Star-Wars-Schauspielerin ist die Tochter von Debbie Reynolds?",
+    "answer": "Carrie Fisher",
+    "wrong": [
+     "Sigourney Weaver",
+     "Natalie Portman",
+     "Jamie Lee Curtis"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 3,
+     "topic": "Famous Families",
+     "number": 2
+    },
+    "bookAnswer": "Carrie Fisher.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r3-4",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Schauspielerfamilien"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "How are Tippi Hedren and Melanie Griffith related?",
+    "answer": "They are mother and daughter",
+    "wrong": [
+     "They are sisters",
+     "They are aunt and niece",
+     "They are not related"
+    ]
+   },
+   "de": {
+    "question": "Wie sind Tippi Hedren und Melanie Griffith miteinander verwandt?",
+    "answer": "Sie sind Mutter und Tochter",
+    "wrong": [
+     "Sie sind Schwestern",
+     "Tante und Nichte",
+     "Gar nicht"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 3,
+     "topic": "Famous Families",
+     "number": 4
+    },
+    "bookAnswer": "They are mother and daughter.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r3-6",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Musikerfamilien"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who is singer Norah Jones’s famous father?",
+    "answer": "Ravi Shankar",
+    "wrong": [
+     "Johnny Cash",
+     "Quincy Jones",
+     "Ray Charles"
+    ]
+   },
+   "de": {
+    "question": "Wer ist der berühmte Vater der Sängerin Norah Jones?",
+    "answer": "Ravi Shankar",
+    "wrong": [
+     "Johnny Cash",
+     "Quincy Jones",
+     "Ray Charles"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 3,
+     "topic": "Famous Families",
+     "number": 6
+    },
+    "bookAnswer": "Ravi Shankar.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r3-9",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "hard",
+   "tags": [
+    "Schauspielerfamilien"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which actress is the daughter of actress Maureen O’Sullivan?",
+    "answer": "Mia Farrow",
+    "wrong": [
+     "Liza Minnelli",
+     "Jane Fonda",
+     "Isabella Rossellini"
+    ]
+   },
+   "de": {
+    "question": "Welche Schauspielerin ist die Tochter der Schauspielerin Maureen O’Sullivan?",
+    "answer": "Mia Farrow",
+    "wrong": [
+     "Liza Minnelli",
+     "Jane Fonda",
+     "Isabella Rossellini"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 3,
+     "topic": "Famous Families",
+     "number": 9
+    },
+    "bookAnswer": "Mia Farrow.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r4-1",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich",
+    "Titel"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What title was bestowed upon the eldest son of a French king?",
+    "answer": "Dauphin",
+    "wrong": [
+     "Prince Royal",
+     "Duke of Orléans",
+     "Infante"
+    ]
+   },
+   "de": {
+    "question": "Welchen Titel trug der älteste Sohn eines französischen Königs?",
+    "answer": "Dauphin",
+    "wrong": [
+     "Prinzregent",
+     "Herzog von Orléans",
+     "Infant"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 1
+    },
+    "bookAnswer": "Dauphin.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r4-2",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Swing",
+    "Instrumente"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which instrument did Glenn Miller play?",
+    "answer": "The trombone",
+    "wrong": [
+     "The clarinet",
+     "The trumpet",
+     "The saxophone"
+    ]
+   },
+   "de": {
+    "question": "Welches Instrument spielte Glenn Miller?",
+    "answer": "Posaune",
+    "wrong": [
+     "Klarinette",
+     "Trompete",
+     "Saxofon"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 2
+    },
+    "bookAnswer": "The trombone.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r4-3",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Zweiter Weltkrieg"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Operation Dynamo involved the evacuation of Allied troops from where?",
+    "answer": "Dunkirk",
+    "wrong": [
+     "Calais",
+     "Dieppe",
+     "Narvik"
+    ]
+   },
+   "de": {
+    "question": "Bei der Operation Dynamo wurden alliierte Truppen von wo evakuiert?",
+    "answer": "Aus Dünkirchen",
+    "wrong": [
+     "Aus Calais",
+     "Aus Dieppe",
+     "Aus Narvik"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 3
+    },
+    "bookAnswer": "Dunkirk.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r4-4",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "hard",
+   "tags": [
+    "Schifffahrt"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What would you keep in a binnacle?",
+    "answer": "A compass",
+    "wrong": [
+     "The ship’s log book",
+     "Signal flags",
+     "The anchor chain"
+    ]
+   },
+   "de": {
+    "question": "Was bewahrt man in einem Kompasshaus (binnacle) auf einem Schiff auf?",
+    "answer": "Den Kompass",
+    "wrong": [
+     "Das Logbuch",
+     "Die Signalflaggen",
+     "Die Ankerkette"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 4
+    },
+    "bookAnswer": "A compass.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r4-5",
+   "status": "approved",
+   "category": "sport",
+   "difficulty": "medium",
+   "tags": [
+    "Golf",
+    "Regeln"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the maximum number of clubs a golfer is allowed?",
+    "answer": "14",
+    "wrong": [
+     "10",
+     "12",
+     "18"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Schläger darf ein Golfer höchstens dabeihaben?",
+    "answer": "14",
+    "wrong": [
+     "10",
+     "12",
+     "18"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 5
+    },
+    "bookAnswer": "14.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r4-6",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "hard",
+   "tags": [
+    "Songwriter",
+    "60er"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who wrote ‘I’m a believer’?",
+    "answer": "Neil Diamond",
+    "wrong": [
+     "Carole King",
+     "Paul Simon",
+     "Burt Bacharach"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb „I’m a Believer“, den Hit der Monkees?",
+    "answer": "Neil Diamond",
+    "wrong": [
+     "Carole King",
+     "Paul Simon",
+     "Burt Bacharach"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 6
+    },
+    "bookAnswer": "Neil Diamond.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r4-7",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Zweiter Weltkrieg",
+    "Radio"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What name was given by US troops to the woman who made Japanese propaganda broadcasts in English during World War II?",
+    "answer": "Tokyo Rose",
+    "wrong": [
+     "Axis Sally",
+     "Tokyo Lily",
+     "Madame Butterfly"
+    ]
+   },
+   "de": {
+    "question": "Wie nannten US-Soldaten die Frau, die im Zweiten Weltkrieg japanische Propaganda auf Englisch sendete?",
+    "answer": "Tokyo Rose",
+    "wrong": [
+     "Axis Sally",
+     "Tokyo Lily",
+     "Madame Butterfly"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 7
+    },
+    "bookAnswer": "Tokyo Rose.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q16-r4-10",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Tänze"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is a black bottom, a cakewalk or a hay?",
+    "answer": "They are all dances",
+    "wrong": [
+     "They are all cocktails",
+     "They are all card games",
+     "They are all cakes"
+    ]
+   },
+   "de": {
+    "question": "Was sind Black Bottom, Cakewalk und Hay?",
+    "answer": "Tänze",
+    "wrong": [
+     "Cocktails",
+     "Kartenspiele",
+     "Kuchen"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 16,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 10
+    },
+    "bookAnswer": "They are all dances.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r1-1",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Hauptstädte",
+    "Afrika"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Of which African country is Nairobi the capital city?",
+    "answer": "Kenya",
+    "wrong": [
+     "Tanzania",
+     "Uganda",
+     "Ethiopia"
+    ]
+   },
+   "de": {
+    "question": "Von welchem afrikanischen Land ist Nairobi die Hauptstadt?",
+    "answer": "Kenia",
+    "wrong": [
+     "Tansania",
+     "Uganda",
+     "Äthiopien"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 1
+    },
+    "bookAnswer": "Kenya.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r1-2",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "Disney",
+    "Schurken"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the name of the fashion-obsessed villainess in 101 Dalmations?",
+    "answer": "Cruella De Vil",
+    "wrong": [
+     "Maleficent",
+     "Ursula",
+     "Lady Tremaine"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die modebesessene Schurkin in „101 Dalmatiner“?",
+    "answer": "Cruella de Vil",
+    "wrong": [
+     "Malefiz",
+     "Ursula",
+     "Lady Tremaine"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 2
+    },
+    "bookAnswer": "Cruella De Vil.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r1-3",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Jazz",
+    "Spitznamen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which great jazz saxophonist who died in 1955 had the nickname ‘Bird’?",
+    "answer": "Charlie Parker",
+    "wrong": [
+     "John Coltrane",
+     "Lester Young",
+     "Sonny Rollins"
+    ]
+   },
+   "de": {
+    "question": "Welcher große Jazz-Saxofonist, gestorben 1955, hatte den Spitznamen „Bird“?",
+    "answer": "Charlie Parker",
+    "wrong": [
+     "John Coltrane",
+     "Lester Young",
+     "Sonny Rollins"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 3
+    },
+    "bookAnswer": "Charlie Parker.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r1-4",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Dichter",
+    "Romantik"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which English poet had the second name Bysshe?",
+    "answer": "Percy Bysshe Shelley",
+    "wrong": [
+     "Lord Byron",
+     "John Keats",
+     "William Wordsworth"
+    ]
+   },
+   "de": {
+    "question": "Welcher englische Dichter hatte den zweiten Vornamen Bysshe?",
+    "answer": "Percy Bysshe Shelley",
+    "wrong": [
+     "Lord Byron",
+     "John Keats",
+     "William Wordsworth"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 4
+    },
+    "bookAnswer": "Percy Bysshe Shelley.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r1-5",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Science-Fiction",
+    "60er"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which role did Jane Fonda star as a blonde space voyager in 1967?",
+    "answer": "Barbarella",
+    "wrong": [
+     "Barbara Eden",
+     "Flash Gordon",
+     "Modesty Blaise"
+    ]
+   },
+   "de": {
+    "question": "In welcher Rolle spielte Jane Fonda 1967 eine blonde Weltraumreisende?",
+    "answer": "Barbarella",
+    "wrong": [
+     "Barbara Eden",
+     "Flash Gordon",
+     "Modesty Blaise"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 5
+    },
+    "bookAnswer": "Barbarella.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r1-6",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "hard",
+   "tags": [
+    "Musicals",
+    "Broadway"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which Rodgers and Hammerstein musical was dismissed in 1943 with the words ‘No legs, no jokes, no chance’?",
+    "answer": "Oklahoma!",
+    "wrong": [
+     "South Pacific",
+     "Carousel",
+     "The King and I"
+    ]
+   },
+   "de": {
+    "question": "Welches Musical von Rodgers und Hammerstein wurde 1943 mit den Worten „Keine Beine, keine Witze, keine Chance“ abgetan?",
+    "answer": "Oklahoma!",
+    "wrong": [
+     "South Pacific",
+     "Carousel",
+     "Der König und ich"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 6
+    },
+    "bookAnswer": "Oklahoma!",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r1-9",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Atomkraft",
+    "USA"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "On which island near Harrisburg, Pennsylvania, did a serious nuclear accident take place on 28 March 1979?",
+    "answer": "Three Mile Island",
+    "wrong": [
+     "Long Island",
+     "Rhode Island",
+     "Staten Island"
+    ]
+   },
+   "de": {
+    "question": "Auf welcher Insel bei Harrisburg, Pennsylvania, ereignete sich am 28. März 1979 ein schwerer Atomunfall?",
+    "answer": "Three Mile Island",
+    "wrong": [
+     "Long Island",
+     "Rhode Island",
+     "Staten Island"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 9
+    },
+    "bookAnswer": "Three Mile Island.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r1-10",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Spiele",
+    "Spitznamen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the popular name for a fruit machine operated by the pulling of an arm or lever?",
+    "answer": "A one-armed bandit",
+    "wrong": [
+     "A slot rocket",
+     "A pocket robber",
+     "A lucky lever"
+    ]
+   },
+   "de": {
+    "question": "Wie nennt man einen Spielautomaten, den man mit einem Hebel bedient, im Volksmund?",
+    "answer": "Einarmiger Bandit",
+    "wrong": [
+     "Kassenrakete",
+     "Taschenräuber",
+     "Glückshebel"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 10
+    },
+    "bookAnswer": "A one-armed bandit.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r2-1",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Antike",
+    "Pferde"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What was the name of Alexander the Great’s horse?",
+    "answer": "Bucephalus",
+    "wrong": [
+     "Incitatus",
+     "Pegasus",
+     "Marengo"
+    ]
+   },
+   "de": {
+    "question": "Wie hieß das Pferd Alexanders des Großen?",
+    "answer": "Bukephalos",
+    "wrong": [
+     "Incitatus",
+     "Pegasus",
+     "Marengo"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 2,
+     "topic": "Horses",
+     "number": 1
+    },
+    "bookAnswer": "Bucephalus.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r2-7",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Klassiker",
+    "Pferde"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What was the name of the horse ridden by Don Quixote?",
+    "answer": "Rosinante",
+    "wrong": [
+     "Babieca",
+     "Bucephalus",
+     "Dapple"
+    ]
+   },
+   "de": {
+    "question": "Wie hieß das Pferd von Don Quijote?",
+    "answer": "Rosinante",
+    "wrong": [
+     "Babieca",
+     "Bukephalos",
+     "Grauchen"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 2,
+     "topic": "Horses",
+     "number": 7
+    },
+    "bookAnswer": "Rosinante.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r2-8",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Western",
+    "Pferde"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What was the name of the Lone Ranger’s horse?",
+    "answer": "Silver",
+    "wrong": [
+     "Trigger",
+     "Scout",
+     "Champion"
+    ]
+   },
+   "de": {
+    "question": "Wie hieß das Pferd des Lone Ranger?",
+    "answer": "Silver",
+    "wrong": [
+     "Trigger",
+     "Scout",
+     "Champion"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 2,
+     "topic": "Horses",
+     "number": 8
+    },
+    "bookAnswer": "Silver.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r2-9",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Rock",
+    "70er"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who had a ‘horse with no name’ in 1972?",
+    "answer": "America",
+    "wrong": [
+     "The Eagles",
+     "Crosby, Stills & Nash",
+     "Creedence Clearwater Revival"
+    ]
+   },
+   "de": {
+    "question": "Wer hatte 1972 ein „Horse with No Name“?",
+    "answer": "America",
+    "wrong": [
+     "The Eagles",
+     "Crosby, Stills & Nash",
+     "Creedence Clearwater Revival"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 2,
+     "topic": "Horses",
+     "number": 9
+    },
+    "bookAnswer": "America.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r3-1",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "Stummfilm"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who starred in the films Easy Street and The Kid?",
+    "answer": "Charlie Chaplin",
+    "wrong": [
+     "Buster Keaton",
+     "Harold Lloyd",
+     "Stan Laurel"
+    ]
+   },
+   "de": {
+    "question": "Wer spielte in den Filmen „Easy Street“ und „The Kid“ die Hauptrolle?",
+    "answer": "Charlie Chaplin",
+    "wrong": [
+     "Buster Keaton",
+     "Harold Lloyd",
+     "Stan Laurel"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 3,
+     "topic": "Movies",
+     "number": 1
+    },
+    "bookAnswer": "Charlie Chaplin.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r3-2",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Regisseure",
+    "Klassiker"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who directed Lawrence of Arabia?",
+    "answer": "David Lean",
+    "wrong": [
+     "John Ford",
+     "Stanley Kubrick",
+     "William Wyler"
+    ]
+   },
+   "de": {
+    "question": "Wer führte bei „Lawrence von Arabien“ Regie?",
+    "answer": "David Lean",
+    "wrong": [
+     "John Ford",
+     "Stanley Kubrick",
+     "William Wyler"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 3,
+     "topic": "Movies",
+     "number": 2
+    },
+    "bookAnswer": "David Lean.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r3-6",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Western"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who made his final appearance in The Shootist?",
+    "answer": "John Wayne",
+    "wrong": [
+     "Gary Cooper",
+     "James Stewart",
+     "Henry Fonda"
+    ]
+   },
+   "de": {
+    "question": "Wer hatte im Western „Der letzte Scharfschütze“ (The Shootist) seinen letzten Filmauftritt?",
+    "answer": "John Wayne",
+    "wrong": [
+     "Gary Cooper",
+     "James Stewart",
+     "Henry Fonda"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 3,
+     "topic": "Movies",
+     "number": 6
+    },
+    "bookAnswer": "John Wayne.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r3-7",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Hollywood",
+    "Anekdoten"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Whose Hollywood screen test contained the memorable remarks ‘can’t act, slightly bald … can dance a little’?",
+    "answer": "Fred Astaire",
+    "wrong": [
+     "Gene Kelly",
+     "Bing Crosby",
+     "Frank Sinatra"
+    ]
+   },
+   "de": {
+    "question": "Wessen Hollywood-Probeaufnahme soll den Vermerk „Kann nicht spielen, leicht kahl … kann ein bisschen tanzen“ getragen haben?",
+    "answer": "Fred Astaire",
+    "wrong": [
+     "Gene Kelly",
+     "Bing Crosby",
+     "Frank Sinatra"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 3,
+     "topic": "Movies",
+     "number": 7
+    },
+    "bookAnswer": "Fred Astaire.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r3-8",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Seefahrt",
+    "Filme"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which film did Russell Crowe play Royal Navy captain Jack Aubrey?",
+    "answer": "Master and Commander",
+    "wrong": [
+     "Gladiator",
+     "Mutiny on the Bounty",
+     "Pirates of the Caribbean"
+    ]
+   },
+   "de": {
+    "question": "In welchem Film spielte Russell Crowe den Marinekapitän Jack Aubrey?",
+    "answer": "Master & Commander",
+    "wrong": [
+     "Gladiator",
+     "Meuterei auf der Bounty",
+     "Fluch der Karibik"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 3,
+     "topic": "Movies",
+     "number": 8
+    },
+    "bookAnswer": "Master and Commander.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r3-9",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "hard",
+   "tags": [
+    "Oscars"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who is the only person to have won a posthumous Best Actor Oscar?",
+    "answer": "Peter Finch",
+    "wrong": [
+     "James Dean",
+     "Heath Ledger",
+     "Spencer Tracy"
+    ],
+    "explanation": "Heath Ledger also won posthumously, but as best supporting actor."
+   },
+   "de": {
+    "question": "Wer ist bisher der einzige, der posthum den Oscar als bester Hauptdarsteller gewann?",
+    "answer": "Peter Finch (für „Network“, 1977)",
+    "wrong": [
+     "James Dean",
+     "Heath Ledger",
+     "Spencer Tracy"
+    ],
+    "explanation": "Heath Ledger gewann ebenfalls nach seinem Tod, aber als bester Nebendarsteller."
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 3,
+     "topic": "Movies",
+     "number": 9
+    },
+    "bookAnswer": "Peter Finch.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r4-2",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kunst",
+    "Museen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which museum can you see the Mona Lisa?",
+    "answer": "The Louvre, in Paris",
+    "wrong": [
+     "The Uffizi, in Florence",
+     "The Prado, in Madrid",
+     "The Musée d’Orsay, in Paris"
+    ]
+   },
+   "de": {
+    "question": "In welchem Museum ist die Mona Lisa zu sehen?",
+    "answer": "Im Louvre in Paris",
+    "wrong": [
+     "In den Uffizien in Florenz",
+     "Im Prado in Madrid",
+     "Im Musée d’Orsay in Paris"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 2
+    },
+    "bookAnswer": "The Louvre, in Paris.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r4-4",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Superhelden",
+    "Comics"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the secret identity of Billy Batson?",
+    "answer": "Captain Marvel (Shazam)",
+    "wrong": [
+     "Superman",
+     "Spider-Man",
+     "The Flash"
+    ]
+   },
+   "de": {
+    "question": "Welche geheime Identität hat Billy Batson?",
+    "answer": "Captain Marvel (Shazam)",
+    "wrong": [
+     "Superman",
+     "Spider-Man",
+     "Flash"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 4
+    },
+    "bookAnswer": "Captain Marvel.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q17-r4-7",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Afrika",
+    "Inseln"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which of the following is an island – Liberia, Madagascar or Sierra Leone?",
+    "answer": "Madagascar",
+    "wrong": [
+     "Liberia",
+     "Sierra Leone",
+     "Gabon"
+    ]
+   },
+   "de": {
+    "question": "Was davon ist eine Insel – Liberia, Madagaskar oder Sierra Leone?",
+    "answer": "Madagaskar",
+    "wrong": [
+     "Liberia",
+     "Sierra Leone",
+     "Gabun"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 17,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 7
+    },
+    "bookAnswer": "Madagascar.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r1-1",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Sagen",
+    "Löwen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which mythological hero was spared by a lion after he had taken a thorn out of its paw?",
+    "answer": "Androcles",
+    "wrong": [
+     "Daniel",
+     "Hercules",
+     "Aesop"
+    ]
+   },
+   "de": {
+    "question": "Wen verschonte ein Löwe, nachdem er ihm einen Dorn aus der Pfote gezogen hatte?",
+    "answer": "Androklus",
+    "wrong": [
+     "Daniel",
+     "Herkules",
+     "Äsop"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 1
+    },
+    "bookAnswer": "Androcles.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r1-3",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "USA",
+    "Bürgerrechte"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What did Harriet Tubman campaign against?",
+    "answer": "Slavery",
+    "wrong": [
+     "Alcohol",
+     "Child labour",
+     "The death penalty"
+    ]
+   },
+   "de": {
+    "question": "Wogegen kämpfte Harriet Tubman?",
+    "answer": "Gegen die Sklaverei",
+    "wrong": [
+     "Gegen Alkohol",
+     "Gegen Kinderarbeit",
+     "Gegen die Todesstrafe"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 3
+    },
+    "bookAnswer": "Slavery.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r1-6",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Rock",
+    "Irland"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Phil Lynott was lead singer with which band?",
+    "answer": "Thin Lizzy",
+    "wrong": [
+     "U2",
+     "The Pogues",
+     "Boomtown Rats"
+    ]
+   },
+   "de": {
+    "question": "Bei welcher Band war Phil Lynott Leadsänger?",
+    "answer": "Thin Lizzy",
+    "wrong": [
+     "U2",
+     "The Pogues",
+     "The Boomtown Rats"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 6
+    },
+    "bookAnswer": "Thin Lizzy.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r1-7",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Russland",
+    "Präsidenten"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who, in 1991, became the first President of the Russian Federation?",
+    "answer": "Boris Yeltsin",
+    "wrong": [
+     "Mikhail Gorbachev",
+     "Vladimir Putin",
+     "Dmitry Medvedev"
+    ]
+   },
+   "de": {
+    "question": "Wer wurde 1991 der erste Präsident der Russischen Föderation?",
+    "answer": "Boris Jelzin",
+    "wrong": [
+     "Michail Gorbatschow",
+     "Wladimir Putin",
+     "Dmitri Medwedew"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 7
+    },
+    "bookAnswer": "Boris Yeltsin.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r1-8",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Wein",
+    "Maße"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "How many bottles are there in a magnum?",
+    "answer": "Two",
+    "wrong": [
+     "One and a half",
+     "Three",
+     "Four"
+    ]
+   },
+   "de": {
+    "question": "Wie vielen normalen Flaschen entspricht eine Magnumflasche?",
+    "answer": "Zwei",
+    "wrong": [
+     "Eineinhalb",
+     "Drei",
+     "Vier"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 8
+    },
+    "bookAnswer": "Two.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r1-10",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Südamerika",
+    "Kaps"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the southernmost tip of South America called?",
+    "answer": "Cape Horn",
+    "wrong": [
+     "Cape of Good Hope",
+     "Tierra del Fuego Point",
+     "Cape Froward"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Südspitze Südamerikas?",
+    "answer": "Kap Hoorn",
+    "wrong": [
+     "Kap der Guten Hoffnung",
+     "Feuerlandspitze",
+     "Kap Froward"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 10
+    },
+    "bookAnswer": "Cape Horn.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r2-1",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Religionen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which religion is the Tibetan Book of the Dead a revered text?",
+    "answer": "Buddhism",
+    "wrong": [
+     "Hinduism",
+     "Taoism",
+     "Shinto"
+    ]
+   },
+   "de": {
+    "question": "In welcher Religion wird das Tibetische Totenbuch verehrt?",
+    "answer": "Im Buddhismus",
+    "wrong": [
+     "Im Hinduismus",
+     "Im Taoismus",
+     "Im Shintoismus"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 2,
+     "topic": "Worship Around the World",
+     "number": 1
+    },
+    "bookAnswer": "Buddhism.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r2-2",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Religionen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the name of the holy book of Islam?",
+    "answer": "The Koran",
+    "wrong": [
+     "The Torah",
+     "The Talmud",
+     "The Vedas"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt das heilige Buch des Islam?",
+    "answer": "Der Koran",
+    "wrong": [
+     "Die Tora",
+     "Der Talmud",
+     "Die Veden"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 2,
+     "topic": "Worship Around the World",
+     "number": 2
+    },
+    "bookAnswer": "The Koran.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r2-3",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Religionen",
+    "Götter"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Shiva is the destroyer and creator of life in which religion?",
+    "answer": "Hinduism",
+    "wrong": [
+     "Buddhism",
+     "Sikhism",
+     "Jainism"
+    ]
+   },
+   "de": {
+    "question": "In welcher Religion ist Shiva Zerstörer und Schöpfer des Lebens?",
+    "answer": "Im Hinduismus",
+    "wrong": [
+     "Im Buddhismus",
+     "Im Sikhismus",
+     "Im Jainismus"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 2,
+     "topic": "Worship Around the World",
+     "number": 3
+    },
+    "bookAnswer": "Hinduism.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r2-4",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Papst",
+    "Vatikan"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What signals the election of a new pope?",
+    "answer": "White smoke from the Vatican chimney",
+    "wrong": [
+     "The bells of St Peter’s ringing three times",
+     "A white flag on St Peter’s Basilica",
+     "Black smoke from the chimney"
+    ]
+   },
+   "de": {
+    "question": "Woran erkennt man, dass ein neuer Papst gewählt wurde?",
+    "answer": "Weißer Rauch aus dem Schornstein der Sixtinischen Kapelle",
+    "wrong": [
+     "Die Glocken des Petersdoms läuten dreimal",
+     "Eine weiße Fahne am Petersdom",
+     "Schwarzer Rauch aus dem Schornstein"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 2,
+     "topic": "Worship Around the World",
+     "number": 4
+    },
+    "bookAnswer": "White smoke from the Vatican chimney.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r2-9",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Religionen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which religion is the Torah a sacred text?",
+    "answer": "Judaism",
+    "wrong": [
+     "Islam",
+     "Hinduism",
+     "Zoroastrianism"
+    ]
+   },
+   "de": {
+    "question": "In welcher Religion ist die Tora eine heilige Schrift?",
+    "answer": "Im Judentum",
+    "wrong": [
+     "Im Islam",
+     "Im Hinduismus",
+     "Im Zoroastrismus"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 2,
+     "topic": "Worship Around the World",
+     "number": 9
+    },
+    "bookAnswer": "Judaism.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r3-1",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Tiere",
+    "Gerüche"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which small black-and-white mammal defends itself by emitting an unbearable smell?",
+    "answer": "The skunk",
+    "wrong": [
+     "The badger",
+     "The polecat",
+     "The raccoon"
+    ]
+   },
+   "de": {
+    "question": "Welches kleine schwarz-weiße Säugetier verteidigt sich mit einem unerträglichen Gestank?",
+    "answer": "Das Stinktier (Skunk)",
+    "wrong": [
+     "Der Dachs",
+     "Der Iltis",
+     "Der Waschbär"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 3,
+     "topic": "Whiffy Wonders",
+     "number": 1
+    },
+    "bookAnswer": "The skunk.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r3-4",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Parfum",
+    "Mode"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which perfume house makes perfumes called Opium, Paris and Rive Gauche?",
+    "answer": "Yves Saint Laurent",
+    "wrong": [
+     "Chanel",
+     "Dior",
+     "Guerlain"
+    ]
+   },
+   "de": {
+    "question": "Welches Modehaus stellt die Düfte Opium, Paris und Rive Gauche her?",
+    "answer": "Yves Saint Laurent",
+    "wrong": [
+     "Chanel",
+     "Dior",
+     "Guerlain"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 3,
+     "topic": "Whiffy Wonders",
+     "number": 4
+    },
+    "bookAnswer": "Yves St Laurent.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r3-5",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Pilze"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What kind of plant is a stinkhorn?",
+    "answer": "A fungus",
+    "wrong": [
+     "A cactus",
+     "A water lily",
+     "A moss"
+    ]
+   },
+   "de": {
+    "question": "Was für eine Pflanze ist die Stinkmorchel?",
+    "answer": "Ein Pilz",
+    "wrong": [
+     "Ein Kaktus",
+     "Eine Seerose",
+     "Ein Moos"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 3,
+     "topic": "Whiffy Wonders",
+     "number": 5
+    },
+    "bookAnswer": "A fungus.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r3-7",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Chemie",
+    "Gerüche"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What does hydrogen sulphide smell like?",
+    "answer": "Rotten eggs",
+    "wrong": [
+     "Bitter almonds",
+     "Vinegar",
+     "Fresh grass"
+    ]
+   },
+   "de": {
+    "question": "Wonach riecht Schwefelwasserstoff?",
+    "answer": "Nach faulen Eiern",
+    "wrong": [
+     "Nach Bittermandeln",
+     "Nach Essig",
+     "Nach frischem Gras"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 3,
+     "topic": "Whiffy Wonders",
+     "number": 7
+    },
+    "bookAnswer": "Rotten eggs.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r3-8",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Shakespeare",
+    "Zitate"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What, according to Shakespeare’s Juliet, would smell as sweet by any other name?",
+    "answer": "A rose",
+    "wrong": [
+     "A lily",
+     "A violet",
+     "Honey"
+    ]
+   },
+   "de": {
+    "question": "Was würde laut Shakespeares Julia unter jedem anderen Namen ebenso süß duften?",
+    "answer": "Eine Rose",
+    "wrong": [
+     "Eine Lilie",
+     "Ein Veilchen",
+     "Honig"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 3,
+     "topic": "Whiffy Wonders",
+     "number": 8
+    },
+    "bookAnswer": "A rose.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r3-9",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Pflanzen",
+    "Rekorde"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "The titan arum is said to be the world’s smelliest plant – what does it smell of?",
+    "answer": "Decaying flesh",
+    "wrong": [
+     "Rotten eggs",
+     "Vanilla",
+     "Wet dog"
+    ]
+   },
+   "de": {
+    "question": "Die Titanenwurz gilt als die stinkendste Pflanze der Welt. Wonach riecht sie?",
+    "answer": "Nach verwesendem Fleisch",
+    "wrong": [
+     "Nach faulen Eiern",
+     "Nach Vanille",
+     "Nach nassem Hund"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 3,
+     "topic": "Whiffy Wonders",
+     "number": 9
+    },
+    "bookAnswer": "Decaying flesh (or corpses).",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r4-3",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Vulkane",
+    "Italien"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which active volcano overlooks the city of Naples in Italy?",
+    "answer": "Vesuvius",
+    "wrong": [
+     "Etna",
+     "Stromboli",
+     "Vulcano"
+    ]
+   },
+   "de": {
+    "question": "Welcher aktive Vulkan überragt die italienische Stadt Neapel?",
+    "answer": "Der Vesuv",
+    "wrong": [
+     "Der Ätna",
+     "Der Stromboli",
+     "Vulcano"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 3
+    },
+    "bookAnswer": "Vesuvius.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r4-4",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "USA",
+    "Bürgerkrieg"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What name was given to the boundary between the former slave states of the southern USA and the northern states?",
+    "answer": "The Mason–Dixon Line",
+    "wrong": [
+     "The Missouri Line",
+     "The Lewis and Clark Line",
+     "The Cotton Line"
+    ]
+   },
+   "de": {
+    "question": "Wie hieß die Grenze zwischen den früheren Sklavenstaaten des Südens und den Nordstaaten der USA?",
+    "answer": "Die Mason-Dixon-Linie",
+    "wrong": [
+     "Die Missouri-Linie",
+     "Die Lewis-und-Clark-Linie",
+     "Die Baumwolllinie"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 4
+    },
+    "bookAnswer": "The Mason–Dixon Line.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r4-6",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinderbuch"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What kind of animal was Beatrix Potter’s Mrs Tiggywinkle?",
+    "answer": "A hedgehog",
+    "wrong": [
+     "A mouse",
+     "A squirrel",
+     "A duck"
+    ]
+   },
+   "de": {
+    "question": "Was für ein Tier ist Beatrix Potters Frau Tiggy-Winkle?",
+    "answer": "Ein Igel",
+    "wrong": [
+     "Eine Maus",
+     "Ein Eichhörnchen",
+     "Eine Ente"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 6
+    },
+    "bookAnswer": "A hedgehog.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r4-7",
+   "status": "approved",
+   "category": "sport",
+   "difficulty": "easy",
+   "tags": [
+    "Fußball",
+    "Stadien"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which football team plays at the Bernabeu Stadium?",
+    "answer": "Real Madrid",
+    "wrong": [
+     "Atlético Madrid",
+     "FC Barcelona",
+     "Valencia CF"
+    ]
+   },
+   "de": {
+    "question": "Welcher Fußballklub spielt im Estadio Santiago Bernabéu?",
+    "answer": "Real Madrid",
+    "wrong": [
+     "Atlético Madrid",
+     "FC Barcelona",
+     "FC Valencia"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 7
+    },
+    "bookAnswer": "Real Madrid.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r4-8",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Oscars"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who won an Oscar in 1997 for her performance in Fargo?",
+    "answer": "Frances McDormand",
+    "wrong": [
+     "Holly Hunter",
+     "Helen Hunt",
+     "Susan Sarandon"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann 1997 einen Oscar für ihre Rolle in „Fargo“?",
+    "answer": "Frances McDormand",
+    "wrong": [
+     "Holly Hunter",
+     "Helen Hunt",
+     "Susan Sarandon"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 8
+    },
+    "bookAnswer": "Frances McDormand.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q18-r4-10",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "hard",
+   "tags": [
+    "Shakespeare"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which is the shortest of Shakespeare’s plays?",
+    "answer": "The Comedy of Errors",
+    "wrong": [
+     "Macbeth",
+     "The Tempest",
+     "Two Gentlemen of Verona"
+    ]
+   },
+   "de": {
+    "question": "Welches ist das kürzeste Stück Shakespeares?",
+    "answer": "Die Komödie der Irrungen",
+    "wrong": [
+     "Macbeth",
+     "Der Sturm",
+     "Die beiden Veroneser"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 18,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 10
+    },
+    "bookAnswer": "The Comedy of Errors.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r1-1",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Beatles"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which of the four Beatles was the youngest?",
+    "answer": "George Harrison",
+    "wrong": [
+     "Paul McCartney",
+     "John Lennon",
+     "Ringo Starr"
+    ]
+   },
+   "de": {
+    "question": "Wer war der jüngste der vier Beatles?",
+    "answer": "George Harrison",
+    "wrong": [
+     "Paul McCartney",
+     "John Lennon",
+     "Ringo Starr"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 1
+    },
+    "bookAnswer": "George Harrison.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r1-4",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Planeten"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Where might you find the Great Red Spot?",
+    "answer": "On Jupiter",
+    "wrong": [
+     "On Mars",
+     "On Saturn",
+     "On the Sun"
+    ]
+   },
+   "de": {
+    "question": "Wo findet man den Großen Roten Fleck?",
+    "answer": "Auf dem Jupiter",
+    "wrong": [
+     "Auf dem Mars",
+     "Auf dem Saturn",
+     "Auf der Sonne"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 4
+    },
+    "bookAnswer": "On Jupiter.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r1-5",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Maße",
+    "Seefahrt"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "How many feet are there in a fathom?",
+    "answer": "Six",
+    "wrong": [
+     "Three",
+     "Ten",
+     "Twelve"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Fuß hat ein Faden (fathom)?",
+    "answer": "Sechs",
+    "wrong": [
+     "Drei",
+     "Zehn",
+     "Zwölf"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 5
+    },
+    "bookAnswer": "Six.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r1-7",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kanäle"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which oceans are linked by the Panama Canal?",
+    "answer": "The Atlantic and Pacific oceans",
+    "wrong": [
+     "The Atlantic and Indian oceans",
+     "The Caribbean and the Gulf of Mexico",
+     "The Pacific and Arctic oceans"
+    ]
+   },
+   "de": {
+    "question": "Welche Ozeane verbindet der Panamakanal?",
+    "answer": "Atlantik und Pazifik",
+    "wrong": [
+     "Atlantik und Indischen Ozean",
+     "Karibik und Golf von Mexiko",
+     "Pazifik und Nordpolarmeer"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 7
+    },
+    "bookAnswer": "The Atlantic and Pacific oceans.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r1-9",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Israel"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which former leader of the Irgun military organisation later became prime minister of Israel?",
+    "answer": "Menachem Begin",
+    "wrong": [
+     "David Ben-Gurion",
+     "Yitzhak Shamir",
+     "Golda Meir"
+    ]
+   },
+   "de": {
+    "question": "Welcher frühere Anführer der Untergrundorganisation Irgun wurde später Ministerpräsident Israels?",
+    "answer": "Menachem Begin",
+    "wrong": [
+     "David Ben-Gurion",
+     "Jitzchak Schamir",
+     "Golda Meir"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 9
+    },
+    "bookAnswer": "Menachem Begin.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r1-10",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "US-Präsidenten",
+    "Football"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which US president chose politics over a career in American football playing for the Detroit Lions and the Green Bay Packers?",
+    "answer": "Gerald Ford",
+    "wrong": [
+     "Ronald Reagan",
+     "Richard Nixon",
+     "Dwight D. Eisenhower"
+    ]
+   },
+   "de": {
+    "question": "Welcher US-Präsident lehnte Angebote der Footballteams Detroit Lions und Green Bay Packers ab?",
+    "answer": "Gerald Ford",
+    "wrong": [
+     "Ronald Reagan",
+     "Richard Nixon",
+     "Dwight D. Eisenhower"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 10
+    },
+    "bookAnswer": "Gerald Ford.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r2-2",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Raumfahrt"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What was the name of the world’s first artificial satellite?",
+    "answer": "Sputnik 1",
+    "wrong": [
+     "Explorer 1",
+     "Vostok 1",
+     "Telstar"
+    ]
+   },
+   "de": {
+    "question": "Wie hieß der erste künstliche Satellit der Welt?",
+    "answer": "Sputnik 1",
+    "wrong": [
+     "Explorer 1",
+     "Wostok 1",
+     "Telstar"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 2,
+     "topic": "Space",
+     "number": 2
+    },
+    "bookAnswer": "Sputnik 1.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r2-5",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Bücher",
+    "Physik"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which book about the origins of the universe proved an unexpected bestseller in 1988?",
+    "answer": "Stephen Hawking’s A Brief History of Time",
+    "wrong": [
+     "Carl Sagan’s Cosmos",
+     "Richard Dawkins’ The Selfish Gene",
+     "Bill Bryson’s A Short History of Nearly Everything"
+    ]
+   },
+   "de": {
+    "question": "Welches Buch über den Ursprung des Universums wurde 1988 zum überraschenden Bestseller?",
+    "answer": "„Eine kurze Geschichte der Zeit“ von Stephen Hawking",
+    "wrong": [
+     "„Unser Kosmos“ von Carl Sagan",
+     "„Das egoistische Gen“ von Richard Dawkins",
+     "„Eine kurze Geschichte von fast allem“ von Bill Bryson"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 2,
+     "topic": "Space",
+     "number": 5
+    },
+    "bookAnswer": "Stephen Hawking’s A Brief History of Time.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r2-7",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Raumfahrt",
+    "Mond"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which spacecraft suffered a major malfunction on its way to the moon in 1970?",
+    "answer": "Apollo 13",
+    "wrong": [
+     "Apollo 11",
+     "Apollo 1",
+     "Gemini 8"
+    ]
+   },
+   "de": {
+    "question": "Welches Raumschiff hatte 1970 auf dem Weg zum Mond eine schwere Panne?",
+    "answer": "Apollo 13",
+    "wrong": [
+     "Apollo 11",
+     "Apollo 1",
+     "Gemini 8"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 2,
+     "topic": "Space",
+     "number": 7
+    },
+    "bookAnswer": "Apollo 13.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r2-9",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Raumfahrt",
+    "Unglücke"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which US space shuttle exploded on 28 January 1986?",
+    "answer": "Challenger",
+    "wrong": [
+     "Columbia",
+     "Discovery",
+     "Atlantis"
+    ]
+   },
+   "de": {
+    "question": "Welche US-Raumfähre explodierte am 28. Januar 1986?",
+    "answer": "Die Challenger",
+    "wrong": [
+     "Die Columbia",
+     "Die Discovery",
+     "Die Atlantis"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 2,
+     "topic": "Space",
+     "number": 9
+    },
+    "bookAnswer": "Challenger.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r2-10",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Planeten",
+    "Monde"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Around which planet do Deimos and Phobos revolve?",
+    "answer": "Mars",
+    "wrong": [
+     "Jupiter",
+     "Saturn",
+     "Neptune"
+    ]
+   },
+   "de": {
+    "question": "Um welchen Planeten kreisen Deimos und Phobos?",
+    "answer": "Um den Mars",
+    "wrong": [
+     "Um den Jupiter",
+     "Um den Saturn",
+     "Um den Neptun"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 2,
+     "topic": "Space",
+     "number": 10
+    },
+    "bookAnswer": "Mars.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r3-5",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Rock",
+    "80er"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who wanted you to stand a little further away in 1980?",
+    "answer": "The Police",
+    "wrong": [
+     "Dire Straits",
+     "The Cure",
+     "Simple Minds"
+    ]
+   },
+   "de": {
+    "question": "Wer wollte 1980, dass du nicht so nah stehst („Don’t Stand So Close to Me“)?",
+    "answer": "The Police",
+    "wrong": [
+     "Dire Straits",
+     "The Cure",
+     "Simple Minds"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 3,
+     "topic": "Pop Music",
+     "number": 5
+    },
+    "bookAnswer": "The Police.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r3-9",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Rock",
+    "70er"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who released an album called Blondes Have More Fun?",
+    "answer": "Rod Stewart",
+    "wrong": [
+     "David Bowie",
+     "Elton John",
+     "Billy Idol"
+    ]
+   },
+   "de": {
+    "question": "Wer veröffentlichte ein Album namens „Blondes Have More Fun“?",
+    "answer": "Rod Stewart",
+    "wrong": [
+     "David Bowie",
+     "Elton John",
+     "Billy Idol"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 3,
+     "topic": "Pop Music",
+     "number": 9
+    },
+    "bookAnswer": "Rod Stewart.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r4-1",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Südamerika",
+    "Binnenländer"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Apart from Bolivia, which is the only country in South America with no coastline?",
+    "answer": "Paraguay",
+    "wrong": [
+     "Uruguay",
+     "Ecuador",
+     "Guyana"
+    ]
+   },
+   "de": {
+    "question": "Welches Land Südamerikas hat außer Bolivien keine Küste?",
+    "answer": "Paraguay",
+    "wrong": [
+     "Uruguay",
+     "Ecuador",
+     "Guyana"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 1
+    },
+    "bookAnswer": "Paraguay.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r4-5",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Chemie"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the chemical name for rust?",
+    "answer": "Iron oxide",
+    "wrong": [
+     "Iron sulphate",
+     "Copper oxide",
+     "Iron carbonate"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt Rost chemisch?",
+    "answer": "Eisenoxid",
+    "wrong": [
+     "Eisensulfat",
+     "Kupferoxid",
+     "Eisencarbonat"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 5
+    },
+    "bookAnswer": "Iron oxide.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r4-6",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "USA",
+    "Schlachten"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What connects Saratoga, Brandywine and Yorktown?",
+    "answer": "They were all battles in the American War of Independence",
+    "wrong": [
+     "They were all aircraft carriers in World War II",
+     "They were all battles in the US Civil War",
+     "They are all Californian wine regions"
+    ],
+    "explanation": "Saratoga and Yorktown were later also names of aircraft carriers – but Brandywine was not."
+   },
+   "de": {
+    "question": "Was verbindet Saratoga, Brandywine und Yorktown?",
+    "answer": "Alles Schlachten im Amerikanischen Unabhängigkeitskrieg",
+    "wrong": [
+     "Alles Flugzeugträger im Zweiten Weltkrieg",
+     "Alles Schlachten im Amerikanischen Bürgerkrieg",
+     "Alles Weinregionen in Kalifornien"
+    ],
+    "explanation": "Saratoga und Yorktown hießen später auch Flugzeugträger – Brandywine aber nicht."
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 6
+    },
+    "bookAnswer": "They were all battles in the American War of Independence.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q19-r4-7",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Bibel"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which apostle was a collector of taxes?",
+    "answer": "Matthew",
+    "wrong": [
+     "Luke",
+     "Peter",
+     "Thomas"
+    ]
+   },
+   "de": {
+    "question": "Welcher Apostel war Steuereintreiber (Zöllner)?",
+    "answer": "Matthäus",
+    "wrong": [
+     "Lukas",
+     "Petrus",
+     "Thomas"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 19,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 7
+    },
+    "bookAnswer": "Matthew.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r1-2",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "USA",
+    "Hauptstädte"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the state capital of Arizona?",
+    "answer": "Phoenix",
+    "wrong": [
+     "Tucson",
+     "Flagstaff",
+     "Santa Fe"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt des US-Bundesstaates Arizona?",
+    "answer": "Phoenix",
+    "wrong": [
+     "Tucson",
+     "Flagstaff",
+     "Santa Fe"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 2
+    },
+    "bookAnswer": "Phoenix.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r1-3",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Bibel"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who among the disciples was the brother of Peter?",
+    "answer": "Andrew",
+    "wrong": [
+     "John",
+     "James",
+     "Philip"
+    ]
+   },
+   "de": {
+    "question": "Welcher der Jünger war der Bruder von Petrus?",
+    "answer": "Andreas",
+    "wrong": [
+     "Johannes",
+     "Jakobus",
+     "Philippus"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 3
+    },
+    "bookAnswer": "Andrew.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r1-4",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Südafrika"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What word meaning ‘separateness’ characterised the internal policies of the South African government from 1948 to 1991?",
+    "answer": "Apartheid",
+    "wrong": [
+     "Segregation",
+     "Bantustan",
+     "Ubuntu"
+    ]
+   },
+   "de": {
+    "question": "Welches Wort für „Getrenntheit“ prägte von 1948 bis 1991 die Innenpolitik Südafrikas?",
+    "answer": "Apartheid",
+    "wrong": [
+     "Segregation",
+     "Bantustan",
+     "Ubuntu"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 4
+    },
+    "bookAnswer": "Apartheid.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r1-5",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Käse",
+    "Frankreich"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What kind of milk is used in Roquefort cheese?",
+    "answer": "Sheep’s milk",
+    "wrong": [
+     "Cow’s milk",
+     "Goat’s milk",
+     "Buffalo milk"
+    ]
+   },
+   "de": {
+    "question": "Aus welcher Milch wird Roquefort hergestellt?",
+    "answer": "Aus Schafmilch",
+    "wrong": [
+     "Aus Kuhmilch",
+     "Aus Ziegenmilch",
+     "Aus Büffelmilch"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 5
+    },
+    "bookAnswer": "Sheep’s milk.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r1-6",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Politik",
+    "Neuseeland"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Robert Muldoon, Geoffrey Palmer and Jim Bolger have all served as prime minister of which Commonwealth country?",
+    "answer": "New Zealand",
+    "wrong": [
+     "Australia",
+     "Canada",
+     "South Africa"
+    ]
+   },
+   "de": {
+    "question": "Robert Muldoon, Geoffrey Palmer und Jim Bolger waren Premierminister welches Landes?",
+    "answer": "Neuseeland",
+    "wrong": [
+     "Australien",
+     "Kanada",
+     "Südafrika"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 6
+    },
+    "bookAnswer": "New Zealand.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r1-8",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Dickens"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which Dickens novel do Abel Magwitch and Joe Gargery appear?",
+    "answer": "Great Expectations",
+    "wrong": [
+     "Oliver Twist",
+     "David Copperfield",
+     "Bleak House"
+    ]
+   },
+   "de": {
+    "question": "In welchem Roman von Charles Dickens kommen Abel Magwitch und Joe Gargery vor?",
+    "answer": "Große Erwartungen",
+    "wrong": [
+     "Oliver Twist",
+     "David Copperfield",
+     "Bleak House"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 8
+    },
+    "bookAnswer": "Great Expectations.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r2-1",
+   "status": "approved",
+   "category": "sport",
+   "difficulty": "easy",
+   "tags": [
+    "Boxen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which boxer was bitten on the ear by Mike Tyson during a fight?",
+    "answer": "Evander Holyfield",
+    "wrong": [
+     "Lennox Lewis",
+     "Frank Bruno",
+     "George Foreman"
+    ]
+   },
+   "de": {
+    "question": "Welchem Boxer biss Mike Tyson bei einem Kampf ins Ohr?",
+    "answer": "Evander Holyfield",
+    "wrong": [
+     "Lennox Lewis",
+     "Frank Bruno",
+     "George Foreman"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 2,
+     "topic": "Bad Behaviour",
+     "number": 1
+    },
+    "bookAnswer": "Evander Holyfield.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r2-2",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who stole fire from Mount Olympus?",
+    "answer": "Prometheus",
+    "wrong": [
+     "Hermes",
+     "Icarus",
+     "Hephaestus"
+    ]
+   },
+   "de": {
+    "question": "Wer stahl das Feuer vom Olymp?",
+    "answer": "Prometheus",
+    "wrong": [
+     "Hermes",
+     "Ikarus",
+     "Hephaistos"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 2,
+     "topic": "Bad Behaviour",
+     "number": 2
+    },
+    "bookAnswer": "Prometheus.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r2-4",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Shakespeare"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who was stabbed in the arras by Hamlet?",
+    "answer": "Polonius",
+    "wrong": [
+     "Laertes",
+     "Claudius",
+     "Horatio"
+    ]
+   },
+   "de": {
+    "question": "Wen ersticht Hamlet durch den Wandteppich (arras) hindurch?",
+    "answer": "Polonius",
+    "wrong": [
+     "Laertes",
+     "Claudius",
+     "Horatio"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 2,
+     "topic": "Bad Behaviour",
+     "number": 4
+    },
+    "bookAnswer": "Polonius (an arras is a curtain).",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r2-6",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "Star Wars"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In the Stars Wars saga, which character was transformed into the evil Darth Vader?",
+    "answer": "Anakin Skywalker",
+    "wrong": [
+     "Luke Skywalker",
+     "Obi-Wan Kenobi",
+     "Count Dooku"
+    ]
+   },
+   "de": {
+    "question": "Welche Figur aus Star Wars wurde zum bösen Darth Vader?",
+    "answer": "Anakin Skywalker",
+    "wrong": [
+     "Luke Skywalker",
+     "Obi-Wan Kenobi",
+     "Graf Dooku"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 2,
+     "topic": "Bad Behaviour",
+     "number": 6
+    },
+    "bookAnswer": "Anakin Skywalker.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r2-8",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Industrialisierung"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What name was given to disgruntled workers who set about destroying industrial machinery in the early nineteenth century?",
+    "answer": "The Luddites",
+    "wrong": [
+     "The Chartists",
+     "The Levellers",
+     "The Diggers"
+    ]
+   },
+   "de": {
+    "question": "Wie nannte man die Arbeiter, die Anfang des 19. Jahrhunderts aus Zorn Industriemaschinen zerstörten?",
+    "answer": "Maschinenstürmer (Ludditen)",
+    "wrong": [
+     "Chartisten",
+     "Levellers",
+     "Digger"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 2,
+     "topic": "Bad Behaviour",
+     "number": 8
+    },
+    "bookAnswer": "Luddites.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r2-9",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "US-Präsidenten",
+    "Attentate"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who did John Hinckley Junior take a pot shot at?",
+    "answer": "Ronald Reagan",
+    "wrong": [
+     "Jimmy Carter",
+     "Gerald Ford",
+     "George H. W. Bush"
+    ]
+   },
+   "de": {
+    "question": "Auf wen schoss John Hinckley Junior?",
+    "answer": "Auf Ronald Reagan",
+    "wrong": [
+     "Auf Jimmy Carter",
+     "Auf Gerald Ford",
+     "Auf George H. W. Bush"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 2,
+     "topic": "Bad Behaviour",
+     "number": 9
+    },
+    "bookAnswer": "Ronald Reagan.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r3-1",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Mathematik"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which mathematical symbol describes the ratio of a circle’s circumference to its diameter?",
+    "answer": "Pi",
+    "wrong": [
+     "Phi",
+     "Sigma",
+     "Delta"
+    ]
+   },
+   "de": {
+    "question": "Welches mathematische Symbol steht für das Verhältnis von Kreisumfang zu Durchmesser?",
+    "answer": "Pi",
+    "wrong": [
+     "Phi",
+     "Sigma",
+     "Delta"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 3,
+     "topic": "Signs and Symbols",
+     "number": 1
+    },
+    "bookAnswer": "Pi.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r3-2",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "New York",
+    "Denkmäler"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which hand does the Statue of Liberty hold her flaming torch?",
+    "answer": "Her right hand",
+    "wrong": [
+     "Her left hand",
+     "Both hands",
+     "On her head"
+    ]
+   },
+   "de": {
+    "question": "In welcher Hand hält die Freiheitsstatue ihre Fackel?",
+    "answer": "In der rechten Hand",
+    "wrong": [
+     "In der linken Hand",
+     "In beiden Händen",
+     "Auf dem Kopf"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 3,
+     "topic": "Signs and Symbols",
+     "number": 2
+    },
+    "bookAnswer": "Her right hand.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r3-7",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "USA",
+    "Politik",
+    "Symbole"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the symbol of the Democratic Party in the USA?",
+    "answer": "A donkey",
+    "wrong": [
+     "An elephant",
+     "An eagle",
+     "A bear"
+    ],
+    "explanation": "The elephant is the symbol of the Republicans."
+   },
+   "de": {
+    "question": "Welches Tier ist das Symbol der Demokratischen Partei in den USA?",
+    "answer": "Ein Esel",
+    "wrong": [
+     "Ein Elefant",
+     "Ein Adler",
+     "Ein Bär"
+    ],
+    "explanation": "Der Elefant ist das Symbol der Republikaner."
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 3,
+     "topic": "Signs and Symbols",
+     "number": 7
+    },
+    "bookAnswer": "A donkey.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r3-9",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Sternzeichen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which sign of the zodiac is represented by a pair of scales?",
+    "answer": "Libra",
+    "wrong": [
+     "Virgo",
+     "Gemini",
+     "Aquarius"
+    ]
+   },
+   "de": {
+    "question": "Welches Sternzeichen wird durch eine Waage dargestellt?",
+    "answer": "Die Waage",
+    "wrong": [
+     "Die Jungfrau",
+     "Die Zwillinge",
+     "Der Wassermann"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 3,
+     "topic": "Signs and Symbols",
+     "number": 9
+    },
+    "bookAnswer": "Libra.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r3-10",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Morsecode"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In Morse code, which letter is represented by a single dot?",
+    "answer": "E",
+    "wrong": [
+     "T",
+     "I",
+     "A"
+    ],
+    "explanation": "T is a single dash, I two dots."
+   },
+   "de": {
+    "question": "Welcher Buchstabe wird im Morsealphabet durch einen einzelnen Punkt dargestellt?",
+    "answer": "E",
+    "wrong": [
+     "T",
+     "I",
+     "A"
+    ],
+    "explanation": "T ist ein einzelner Strich, I zwei Punkte."
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 3,
+     "topic": "Signs and Symbols",
+     "number": 10
+    },
+    "bookAnswer": "E.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r4-2",
+   "status": "approved",
+   "category": "sport",
+   "difficulty": "easy",
+   "tags": [
+    "Wintersport"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which sport might competitors perform a ‘lutz’ or a ‘salchow’?",
+    "answer": "Ice skating",
+    "wrong": [
+     "Gymnastics",
+     "Diving",
+     "Ballet"
+    ]
+   },
+   "de": {
+    "question": "In welcher Sportart springt man einen Lutz oder einen Salchow?",
+    "answer": "Im Eiskunstlauf",
+    "wrong": [
+     "Im Turnen",
+     "Im Wasserspringen",
+     "Im Ballett"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 2
+    },
+    "bookAnswer": "Ice-skating.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r4-4",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Chemie"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is dry ice made of?",
+    "answer": "Frozen carbon dioxide",
+    "wrong": [
+     "Frozen nitrogen",
+     "Frozen helium",
+     "Frozen methane"
+    ]
+   },
+   "de": {
+    "question": "Woraus besteht Trockeneis?",
+    "answer": "Aus gefrorenem Kohlendioxid",
+    "wrong": [
+     "Aus gefrorenem Stickstoff",
+     "Aus gefrorenem Helium",
+     "Aus gefrorenem Methan"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 4
+    },
+    "bookAnswer": "Frozen carbon dioxide.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r4-6",
+   "status": "approved",
+   "category": "sport",
+   "difficulty": "medium",
+   "tags": [
+    "Fußball",
+    "WM"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In which year did Brazil win the Jules Rimet Trophy outright after winning the World Cup competition for the third time?",
+    "answer": "1970",
+    "wrong": [
+     "1962",
+     "1974",
+     "1958"
+    ]
+   },
+   "de": {
+    "question": "In welchem Jahr durfte Brasilien den Jules-Rimet-Pokal nach dem dritten WM-Titel endgültig behalten?",
+    "answer": "1970",
+    "wrong": [
+     "1958",
+     "1962",
+     "1974"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 6
+    },
+    "bookAnswer": "1970.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r4-8",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Tolkien",
+    "Filme"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who played Boromir in the film version of The Lord of the Rings?",
+    "answer": "Sean Bean",
+    "wrong": [
+     "Viggo Mortensen",
+     "Orlando Bloom",
+     "Karl Urban"
+    ]
+   },
+   "de": {
+    "question": "Wer spielte Boromir in der Verfilmung von „Der Herr der Ringe“?",
+    "answer": "Sean Bean",
+    "wrong": [
+     "Viggo Mortensen",
+     "Orlando Bloom",
+     "Karl Urban"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 8
+    },
+    "bookAnswer": "Sean Bean.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r4-9",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Michael Jackson",
+    "80er"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "From which album did the Michael Jackson chart-topping single ‘Billie Jean’ come?",
+    "answer": "Thriller",
+    "wrong": [
+     "Bad",
+     "Off the Wall",
+     "Dangerous"
+    ]
+   },
+   "de": {
+    "question": "Von welchem Album stammt Michael Jacksons Nummer-eins-Hit „Billie Jean“?",
+    "answer": "Thriller",
+    "wrong": [
+     "Bad",
+     "Off the Wall",
+     "Dangerous"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 9
+    },
+    "bookAnswer": "Thriller.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q20-r4-10",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Krimi",
+    "Klassiker"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In the mystery novel by Wilkie Collins, what is the Moonstone?",
+    "answer": "A diamond",
+    "wrong": [
+     "A meteorite",
+     "A pearl",
+     "A ruby ring"
+    ]
+   },
+   "de": {
+    "question": "Was ist der „Mondstein“ im gleichnamigen Krimi von Wilkie Collins?",
+    "answer": "Ein Diamant",
+    "wrong": [
+     "Ein Meteorit",
+     "Eine Perle",
+     "Ein Rubinring"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 20,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 10
+    },
+    "bookAnswer": "A diamond.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r1-1",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Disney",
+    "Zeichentrick"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which celebrated character made his first appearance in the 1934 Disney cartoon The Wise Little Hen?",
+    "answer": "Donald Duck",
+    "wrong": [
+     "Mickey Mouse",
+     "Goofy",
+     "Pluto"
+    ]
+   },
+   "de": {
+    "question": "Welche berühmte Figur hatte 1934 im Disney-Kurzfilm „Die kluge kleine Henne“ ihren ersten Auftritt?",
+    "answer": "Donald Duck",
+    "wrong": [
+     "Micky Maus",
+     "Goofy",
+     "Pluto"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 1
+    },
+    "bookAnswer": "Donald Duck.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r1-3",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Australien",
+    "Wappen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which two animals appear on the Australian coat of arms?",
+    "answer": "A kangaroo and an emu",
+    "wrong": [
+     "A kangaroo and a koala",
+     "A koala and an emu",
+     "A kangaroo and a kookaburra"
+    ]
+   },
+   "de": {
+    "question": "Welche zwei Tiere sind auf dem Wappen Australiens?",
+    "answer": "Känguru und Emu",
+    "wrong": [
+     "Känguru und Koala",
+     "Koala und Emu",
+     "Känguru und Kookaburra"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 3
+    },
+    "bookAnswer": "A kangaroo and an emu.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r1-7",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Filmmusik"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who wrote the soundtrack for the 1981 film Chariots of Fire?",
+    "answer": "Vangelis",
+    "wrong": [
+     "Jean-Michel Jarre",
+     "Mike Oldfield",
+     "Hans Zimmer"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb die Musik zum Film „Die Stunde des Siegers“ (Chariots of Fire) von 1981?",
+    "answer": "Vangelis",
+    "wrong": [
+     "Jean-Michel Jarre",
+     "Mike Oldfield",
+     "Hans Zimmer"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 7
+    },
+    "bookAnswer": "Vangelis.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r1-8",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "50er",
+    "Hollywood"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who starred in the 1955 film Rebel Without a Cause?",
+    "answer": "James Dean",
+    "wrong": [
+     "Marlon Brando",
+     "Paul Newman",
+     "Montgomery Clift"
+    ]
+   },
+   "de": {
+    "question": "Wer spielte 1955 die Hauptrolle in „… denn sie wissen nicht, was sie tun“ (Rebel Without a Cause)?",
+    "answer": "James Dean",
+    "wrong": [
+     "Marlon Brando",
+     "Paul Newman",
+     "Montgomery Clift"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 8
+    },
+    "bookAnswer": "James Dean.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r1-9",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Harry Potter"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the name of the house at Hogwarts in which Harry Potter is enrolled in the novels of J. K. Rowling?",
+    "answer": "Gryffindor",
+    "wrong": [
+     "Hufflepuff",
+     "Ravenclaw",
+     "Slytherin"
+    ]
+   },
+   "de": {
+    "question": "In welchem Hogwarts-Haus ist Harry Potter?",
+    "answer": "Gryffindor",
+    "wrong": [
+     "Hufflepuff",
+     "Ravenclaw",
+     "Slytherin"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 9
+    },
+    "bookAnswer": "Gryffindor.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r1-10",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie",
+    "Troja"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which Trojan prophetess was granted the ability to foretell the future but was also fated never to be believed?",
+    "answer": "Cassandra",
+    "wrong": [
+     "Pythia",
+     "Andromache",
+     "Helen"
+    ]
+   },
+   "de": {
+    "question": "Welche trojanische Seherin konnte die Zukunft vorhersagen, doch niemand glaubte ihr?",
+    "answer": "Kassandra",
+    "wrong": [
+     "Pythia",
+     "Andromache",
+     "Helena"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 10
+    },
+    "bookAnswer": "Cassandra.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r2-3",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Hemingway"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What kind of fish does the fisherman in Ernest Hemingway’s The Old Man and the Sea manage to catch?",
+    "answer": "A marlin",
+    "wrong": [
+     "A shark",
+     "A tuna",
+     "A swordfish"
+    ]
+   },
+   "de": {
+    "question": "Welchen Fisch fängt der Fischer in Hemingways „Der alte Mann und das Meer“?",
+    "answer": "Einen Marlin",
+    "wrong": [
+     "Einen Hai",
+     "Einen Thunfisch",
+     "Einen Schwertfisch"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 2,
+     "topic": "Animals",
+     "number": 3
+    },
+    "bookAnswer": "A marlin.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r2-7",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Gedichte"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What does the Ancient Mariner kill in Samuel Taylor Coleridge’s poem ‘The Rime of the Ancient Mariner’?",
+    "answer": "An albatross",
+    "wrong": [
+     "A seagull",
+     "A dolphin",
+     "A whale"
+    ]
+   },
+   "de": {
+    "question": "Was tötet der alte Seemann in Coleridges Gedicht „Die Ballade vom alten Seemann“?",
+    "answer": "Einen Albatros",
+    "wrong": [
+     "Eine Möwe",
+     "Einen Delfin",
+     "Einen Wal"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 2,
+     "topic": "Animals",
+     "number": 7
+    },
+    "bookAnswer": "An albatross.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r2-9",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere",
+    "Afrika"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Is the bongo a species of snake, lizard or antelope?",
+    "answer": "An antelope",
+    "wrong": [
+     "A snake",
+     "A lizard",
+     "A monkey"
+    ]
+   },
+   "de": {
+    "question": "Ist der Bongo eine Schlange, eine Echse oder eine Antilope?",
+    "answer": "Eine Antilope",
+    "wrong": [
+     "Eine Schlange",
+     "Eine Echse",
+     "Ein Affe"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 2,
+     "topic": "Animals",
+     "number": 9
+    },
+    "bookAnswer": "Antelope.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r2-10",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere",
+    "Kreuzungen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the offspring of a male ass and a mare called?",
+    "answer": "A mule",
+    "wrong": [
+     "A hinny",
+     "A zebroid",
+     "A pony"
+    ],
+    "explanation": "The opposite cross – a horse stallion and a female donkey – produces a hinny."
+   },
+   "de": {
+    "question": "Wie heißt der Nachwuchs von Eselhengst und Pferdestute?",
+    "answer": "Maultier",
+    "wrong": [
+     "Maulesel",
+     "Zebroid",
+     "Pony"
+    ],
+    "explanation": "Umgekehrt – Pferdehengst und Eselstute – entsteht ein Maulesel."
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 2,
+     "topic": "Animals",
+     "number": 10
+    },
+    "bookAnswer": "A mule.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r3-1",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Wörter",
+    "Phobien"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is xenophobia?",
+    "answer": "Fear of strangers or foreigners",
+    "wrong": [
+     "Fear of heights",
+     "Fear of spiders",
+     "Fear of small spaces"
+    ]
+   },
+   "de": {
+    "question": "Was ist Xenophobie?",
+    "answer": "Angst vor Fremden",
+    "wrong": [
+     "Höhenangst",
+     "Angst vor Spinnen",
+     "Platzangst"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 3,
+     "topic": "Weird Words",
+     "number": 1
+    },
+    "bookAnswer": "Fear of strangers.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r3-2",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Mode",
+    "Herkunft"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which Italian city gave its name to jeans?",
+    "answer": "Genoa",
+    "wrong": [
+     "Nîmes",
+     "Venice",
+     "Milan"
+    ],
+    "explanation": "Denim, on the other hand, comes from the French town of Nîmes (“de Nîmes”)."
+   },
+   "de": {
+    "question": "Welche italienische Stadt gab den Jeans ihren Namen?",
+    "answer": "Genua",
+    "wrong": [
+     "Nîmes",
+     "Venedig",
+     "Mailand"
+    ],
+    "explanation": "Der Stoff Denim kommt dagegen aus dem französischen Nîmes („de Nîmes“)."
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 3,
+     "topic": "Weird Words",
+     "number": 2
+    },
+    "bookAnswer": "Genoa (where they were first made).",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r3-4",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Wörter",
+    "Phobien"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "If a person is ‘hippophobic’ what is he or she afraid of?",
+    "answer": "Horses",
+    "wrong": [
+     "Hippos",
+     "Heights",
+     "Water"
+    ]
+   },
+   "de": {
+    "question": "Wovor hat ein „Hippophobiker“ Angst?",
+    "answer": "Vor Pferden",
+    "wrong": [
+     "Vor Nilpferden",
+     "Vor Höhen",
+     "Vor Wasser"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 3,
+     "topic": "Weird Words",
+     "number": 4
+    },
+    "bookAnswer": "Horses.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r3-5",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "hard",
+   "tags": [
+    "Wörter",
+    "Hobbys"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is a campanologist interested in?",
+    "answer": "Bell-ringing",
+    "wrong": [
+     "Camping",
+     "Campaigns",
+     "Bell peppers"
+    ]
+   },
+   "de": {
+    "question": "Wofür interessiert sich ein Campanologe?",
+    "answer": "Für Glocken und das Glockenläuten",
+    "wrong": [
+     "Für Camping",
+     "Für Wahlkampagnen",
+     "Für Paprika"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 3,
+     "topic": "Weird Words",
+     "number": 5
+    },
+    "bookAnswer": "Bell-ringing.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r4-4",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "hard",
+   "tags": [
+    "Rock",
+    "Bandnamen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which 1970s rock band was named after the eighteenth-century inventor of the seed drill?",
+    "answer": "Jethro Tull",
+    "wrong": [
+     "Lynyrd Skynyrd",
+     "Steely Dan",
+     "Pink Floyd"
+    ]
+   },
+   "de": {
+    "question": "Welche Rockband der 1970er benannte sich nach dem Erfinder der Sämaschine aus dem 18. Jahrhundert?",
+    "answer": "Jethro Tull",
+    "wrong": [
+     "Lynyrd Skynyrd",
+     "Steely Dan",
+     "Pink Floyd"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 4
+    },
+    "bookAnswer": "Jethro Tull.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r4-8",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Meeresfrüchte"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the chief ingredient of scampi?",
+    "answer": "Prawns (langoustines)",
+    "wrong": [
+     "Squid",
+     "Crab",
+     "Lobster"
+    ]
+   },
+   "de": {
+    "question": "Was ist die Hauptzutat von Scampi?",
+    "answer": "Kaisergranat (Langustinen)",
+    "wrong": [
+     "Tintenfisch",
+     "Krabbe",
+     "Hummer"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 8
+    },
+    "bookAnswer": "Prawns.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q21-r4-9",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Asien",
+    "Nachbarländer"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which country lies to the south of Afghanistan?",
+    "answer": "Pakistan",
+    "wrong": [
+     "India",
+     "Iran",
+     "Turkmenistan"
+    ]
+   },
+   "de": {
+    "question": "Welches Land liegt südlich von Afghanistan?",
+    "answer": "Pakistan",
+    "wrong": [
+     "Indien",
+     "Iran",
+     "Turkmenistan"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 21,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 9
+    },
+    "bookAnswer": "Pakistan.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q22-r1-1",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Urlaub"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Benidorm is a resort in which country?",
+    "answer": "Spain",
+    "wrong": [
+     "Portugal",
+     "Greece",
+     "Italy"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Badeort Benidorm?",
+    "answer": "In Spanien",
+    "wrong": [
+     "In Portugal",
+     "In Griechenland",
+     "In Italien"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 22,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 1
+    },
+    "bookAnswer": "Spain.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q22-r1-2",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Shakespeare"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which Shakespeare play includes characters called Peaseblossom and Mustardseed?",
+    "answer": "A Midsummer Night’s Dream",
+    "wrong": [
+     "The Tempest",
+     "As You Like It",
+     "Twelfth Night"
+    ]
+   },
+   "de": {
+    "question": "In welchem Shakespeare-Stück kommen die Elfen Bohnenblüte und Senfsamen vor?",
+    "answer": "Ein Sommernachtstraum",
+    "wrong": [
+     "Der Sturm",
+     "Wie es euch gefällt",
+     "Was ihr wollt"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 22,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 2
+    },
+    "bookAnswer": "A Midsummer Night’s Dream.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q22-r1-5",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Schifffahrt"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is a kitchen on a ship known as?",
+    "answer": "The galley",
+    "wrong": [
+     "The cabin",
+     "The bridge",
+     "The hold"
+    ]
+   },
+   "de": {
+    "question": "Wie nennt man die Küche auf einem Schiff?",
+    "answer": "Kombüse",
+    "wrong": [
+     "Kajüte",
+     "Brücke",
+     "Laderaum"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 22,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 5
+    },
+    "bookAnswer": "The galley.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q22-r2-3",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "hard",
+   "tags": [
+    "Gedichte",
+    "Filme"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who wrote the line ‘Stop all the clocks, cut off the telephone’, as featured in the film Four Weddings and a Funeral?",
+    "answer": "W. H. Auden",
+    "wrong": [
+     "T. S. Eliot",
+     "Dylan Thomas",
+     "Philip Larkin"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb die Zeile „Stoppt alle Uhren, stellt das Telefon ab“, bekannt aus „Vier Hochzeiten und ein Todesfall“?",
+    "answer": "W. H. Auden",
+    "wrong": [
+     "T. S. Eliot",
+     "Dylan Thomas",
+     "Philip Larkin"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 22,
+     "round": 2,
+     "topic": "Love and Marriage",
+     "number": 3
+    },
+    "bookAnswer": "W. H. Auden.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q22-r2-4",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "hard",
+   "tags": [
+    "Hochzeitstage"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which anniversary does a married couple celebrate when they have been married for 45 years?",
+    "answer": "Their sapphire anniversary",
+    "wrong": [
+     "Their ruby anniversary",
+     "Their pearl anniversary",
+     "Their emerald anniversary"
+    ]
+   },
+   "de": {
+    "question": "Welchen Hochzeitstag feiert ein Paar nach 45 Ehejahren?",
+    "answer": "Die Saphirhochzeit",
+    "wrong": [
+     "Die Rubinhochzeit",
+     "Die Perlenhochzeit",
+     "Die Smaragdhochzeit"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 22,
+     "round": 2,
+     "topic": "Love and Marriage",
+     "number": 4
+    },
+    "bookAnswer": "Their sapphire anniversary.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  },
+  {
+   "id": "ppq-q22-r2-5",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "medium",
+   "tags": [
+    "Regisseure"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which director’s last film starred husband-and-wife team Tom Cruise and Nicole Kidman?",
+    "answer": "Stanley Kubrick",
+    "wrong": [
+     "Steven Spielberg",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   },
+   "de": {
+    "question": "Wessen letzter Film war „Eyes Wide Shut“ mit dem damaligen Ehepaar Tom Cruise und Nicole Kidman?",
+    "answer": "Stanley Kubrick",
+    "wrong": [
+     "Steven Spielberg",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 22,
+     "round": 2,
+     "topic": "Love and Marriage",
+     "number": 5
+    },
+    "bookAnswer": "Stanley Kubrick (in Eyes Wide Shut).",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-004"
+  }
+ ]
+}
