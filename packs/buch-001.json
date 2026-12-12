@@ -1,0 +1,1587 @@
+{
+ "id": "buch-001",
+ "title": "Buchfragen batch-001",
+ "questions": [
+  {
+   "id": "ppq-q1-r1-2",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kanada",
+    "Symbole"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the national emblem of Canada?",
+    "answer": "The maple leaf",
+    "wrong": [
+     "The oak leaf",
+     "The pine cone",
+     "The snowflake"
+    ]
+   },
+   "de": {
+    "question": "Was ist das Nationalsymbol Kanadas?",
+    "answer": "Das Ahornblatt",
+    "wrong": [
+     "Das Eichenblatt",
+     "Der Tannenzapfen",
+     "Die Schneeflocke"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 1,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 2
+    },
+    "bookAnswer": "The maple leaf.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q1-r2-4",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Klassiker"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who were Athos, Porthos and Aramis?",
+    "answer": "The Three Musketeers",
+    "wrong": [
+     "The Three Wise Men",
+     "The Three Investigators",
+     "The Knights of the Round Table"
+    ]
+   },
+   "de": {
+    "question": "Wer waren Athos, Porthos und Aramis?",
+    "answer": "Die drei Musketiere",
+    "wrong": [
+     "Die Heiligen Drei Könige",
+     "Die drei Fragezeichen",
+     "Die Ritter der Tafelrunde"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 1,
+     "round": 2,
+     "topic": "Books",
+     "number": 4
+    },
+    "bookAnswer": "The Three Musketeers.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q1-r2-9",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Klassiker"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What was the name of the skipper of the whaling ship Pequod in Herman Melville’s novel Moby-Dick?",
+    "answer": "Captain Ahab",
+    "wrong": [
+     "Captain Nemo",
+     "Captain Flint",
+     "Captain Hook"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Kapitän des Walfangschiffs Pequod in Herman Melvilles Roman „Moby-Dick“?",
+    "answer": "Kapitän Ahab",
+    "wrong": [
+     "Kapitän Nemo",
+     "Kapitän Flint",
+     "Kapitän Hook"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 1,
+     "round": 2,
+     "topic": "Books",
+     "number": 9
+    },
+    "bookAnswer": "Captain Ahab.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q1-r4-3",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "20. Jahrhundert",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "With what weapon was Russian revolutionary Leon Trotsky assassinated in Mexico City in 1940?",
+    "answer": "An ice pick",
+    "wrong": [
+     "A poisoned umbrella",
+     "A rifle",
+     "A dagger"
+    ]
+   },
+   "de": {
+    "question": "Mit welcher Waffe wurde der russische Revolutionär Leo Trotzki 1940 in Mexiko-Stadt ermordet?",
+    "answer": "Mit einem Eispickel",
+    "wrong": [
+     "Mit einem vergifteten Regenschirm",
+     "Mit einem Gewehr",
+     "Mit einem Dolch"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 1,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 3
+    },
+    "bookAnswer": "An ice-pick.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q2-r1-1",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Tiere",
+    "Rekorde"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which is the world’s largest living mammal?",
+    "answer": "The blue whale",
+    "wrong": [
+     "The African elephant",
+     "The sperm whale",
+     "The fin whale"
+    ]
+   },
+   "de": {
+    "question": "Welches ist das größte heute lebende Säugetier?",
+    "answer": "Der Blauwal",
+    "wrong": [
+     "Der Afrikanische Elefant",
+     "Der Pottwal",
+     "Der Finnwal"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 2,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 1
+    },
+    "bookAnswer": "The blue whale.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q2-r1-6",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Seefahrt"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "On which island did the mutineers from the Bounty eventually settle?",
+    "answer": "Pitcairn Island",
+    "wrong": [
+     "Tahiti",
+     "Fiji",
+     "Easter Island"
+    ]
+   },
+   "de": {
+    "question": "Auf welcher Insel ließen sich die Meuterer der Bounty schließlich nieder?",
+    "answer": "Auf Pitcairn",
+    "wrong": [
+     "Auf Tahiti",
+     "Auf Fidschi",
+     "Auf der Osterinsel"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 2,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 6
+    },
+    "bookAnswer": "Pitcairn Island.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q2-r1-9",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Who composed the New World Symphony?",
+    "answer": "Antonín Dvořák",
+    "wrong": [
+     "Bedřich Smetana",
+     "Gustav Mahler",
+     "Johannes Brahms"
+    ]
+   },
+   "de": {
+    "question": "Wer komponierte die Sinfonie „Aus der Neuen Welt“?",
+    "answer": "Antonín Dvořák",
+    "wrong": [
+     "Bedřich Smetana",
+     "Gustav Mahler",
+     "Johannes Brahms"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 2,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 9
+    },
+    "bookAnswer": "Antonín Dvořák.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q2-r2-1",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "hard",
+   "tags": [
+    "Insekten"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which food colouring is made from dried, crushed insects?",
+    "answer": "Cochineal (carmine)",
+    "wrong": [
+     "Saffron",
+     "Turmeric",
+     "Annatto"
+    ]
+   },
+   "de": {
+    "question": "Welcher Lebensmittelfarbstoff wird aus getrockneten, zerriebenen Insekten gewonnen?",
+    "answer": "Karmin (Cochenille)",
+    "acceptedAnswers": [
+     "Cochenille",
+     "Karmin"
+    ],
+    "wrong": [
+     "Safran",
+     "Kurkuma",
+     "Annatto"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 2,
+     "round": 2,
+     "topic": "Creepy-crawlies",
+     "number": 1
+    },
+    "bookAnswer": "Cochineal.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q3-r1-9",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Rekorde"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which is the largest lake in the world?",
+    "answer": "The Caspian Sea",
+    "wrong": [
+     "Lake Superior",
+     "Lake Victoria",
+     "Lake Baikal"
+    ],
+    "explanation": "Despite its name it counts as a lake – at about 371,000 km² the largest on Earth by area."
+   },
+   "de": {
+    "question": "Welches ist der größte See der Welt?",
+    "answer": "Das Kaspische Meer",
+    "wrong": [
+     "Der Obere See",
+     "Der Viktoriasee",
+     "Der Baikalsee"
+    ],
+    "explanation": "Trotz seines Namens gilt es als See – mit rund 371.000 km² der flächenmäßig größte der Erde."
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 3,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 9
+    },
+    "bookAnswer": "The Caspian Sea.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q3-r2-8",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Japan"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What is the literal meaning of the Japanese word karaoke?",
+    "answer": "Empty orchestra",
+    "wrong": [
+     "Singing voice",
+     "Happy song",
+     "Small stage"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet das japanische Wort „Karaoke“ wörtlich?",
+    "answer": "Leeres Orchester",
+    "wrong": [
+     "Singende Stimme",
+     "Fröhliches Lied",
+     "Kleine Bühne"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 3,
+     "round": 2,
+     "topic": "Music",
+     "number": 8
+    },
+    "bookAnswer": "Empty orchestra.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q7-r2-3",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Raumfahrt"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "What was the name of the lunar module from which Neil Armstrong made the first steps on the Moon?",
+    "answer": "Eagle",
+    "wrong": [
+     "Columbia",
+     "Apollo",
+     "Falcon"
+    ]
+   },
+   "de": {
+    "question": "Wie hieß die Mondlandefähre, aus der Neil Armstrong zu den ersten Schritten auf dem Mond ausstieg?",
+    "answer": "Eagle",
+    "wrong": [
+     "Columbia",
+     "Apollo",
+     "Falcon"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 7,
+     "round": 2,
+     "topic": "Science and Technology",
+     "number": 3
+    },
+    "bookAnswer": "Eagle.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q12-r1-1",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Spiele"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "How many squares are there on one side of a Rubik’s cube?",
+    "answer": "Nine",
+    "wrong": [
+     "Six",
+     "Eight",
+     "Twelve"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Felder hat eine Seite eines Zauberwürfels?",
+    "answer": "Neun",
+    "wrong": [
+     "Sechs",
+     "Acht",
+     "Zwölf"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 12,
+     "round": 1,
+     "topic": "Pot Luck",
+     "number": 1
+    },
+    "bookAnswer": "Nine.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q12-r4-6",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "hard",
+   "tags": [
+    "Stummfilm"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which 1925 film included a classic sequence filmed on the Odessa Steps?",
+    "answer": "Battleship Potemkin",
+    "wrong": [
+     "Metropolis",
+     "Nosferatu",
+     "The Gold Rush"
+    ]
+   },
+   "de": {
+    "question": "In welchem Film von 1925 spielt die berühmte Szene auf der Treppe von Odessa?",
+    "answer": "„Panzerkreuzer Potemkin“",
+    "wrong": [
+     "„Metropolis“",
+     "„Nosferatu“",
+     "„Goldrausch“"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 12,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 6
+    },
+    "bookAnswer": "The Battleship Potemkin.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "ppq-q12-r4-9",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which part of the body is the patella?",
+    "answer": "The kneecap",
+    "wrong": [
+     "The collarbone",
+     "The tailbone",
+     "The heel bone"
+    ]
+   },
+   "de": {
+    "question": "Welcher Körperteil ist die Patella?",
+    "answer": "Die Kniescheibe",
+    "wrong": [
+     "Das Schlüsselbein",
+     "Das Steißbein",
+     "Das Fersenbein"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Perfect Pub Quiz",
+    "file": "Perfect Pub Quiz.epub",
+    "location": {
+     "quiz": 12,
+     "round": 4,
+     "topic": "Pot Luck",
+     "number": 9
+    },
+    "bookAnswer": "The kneecap.",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "iq3-q4-3",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kultur und Traditionen",
+    "Deutschland"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Crown Prince Ludwig married Princess Therese in October 1810. The royalty invited the citizens to celebrations which were held on a field (named Theresienwiese) in front of the city gates. How are these celebrations known today?",
+    "answer": "Oktoberfest",
+    "wrong": [
+     "Carnival",
+     "Cannstatter Volksfest",
+     "Kiel Week"
+    ],
+    "explanation": "The world's largest fair, held every year in Munich. Locals simply call it “die Wiesn”."
+   },
+   "de": {
+    "question": "Kronprinz Ludwig heiratete im Oktober 1810 Prinzessin Therese. Das Königshaus lud die Bevölkerung zu einem Fest auf einer Wiese vor den Toren der Stadt ein – der heutigen Theresienwiese. Wie heißt dieses Fest heute?",
+    "answer": "Das Oktoberfest",
+    "wrong": [
+     "Der Fasching",
+     "Das Cannstatter Volksfest",
+     "Die Kieler Woche"
+    ],
+    "explanation": "Das größte Volksfest der Welt findet jedes Jahr in München statt – Einheimische sagen einfach „die Wiesn“."
+   },
+   "source": {
+    "type": "book",
+    "title": "Trivia Quiz & Pub Quiz Book: InQUIZitive (Vol III)",
+    "file": "Trivia Quiz Pub Quiz Book InQUIZitive (Vol III).mobi",
+    "location": {
+     "quiz": 4,
+     "number": 3
+    },
+    "bookAnswer": "Oktoberfest, the world's largest fair held annually in Munich, Germany",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "buch",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "iq3-q6-2",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Erfindungen",
+    "Schweiz"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Invented by Swiss electrical engineer George de Mestral, the name of this everyday object comes from two French words: velours (for velvet) and crochet (for hook). What object?",
+    "answer": "Velcro (hook-and-loop fastener)",
+    "wrong": [
+     "The zip",
+     "The press stud",
+     "The Swiss Army knife"
+    ]
+   },
+   "de": {
+    "question": "Erfunden hat ihn der Schweizer Ingenieur George de Mestral; sein Name setzt sich aus den französischen Wörtern „velours“ (Samt) und „crochet“ (Haken) zusammen. Welcher Alltagsgegenstand ist gemeint?",
+    "answer": "Der Klettverschluss (Velcro)",
+    "wrong": [
+     "Der Reißverschluss",
+     "Der Druckknopf",
+     "Das Schweizer Taschenmesser"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Trivia Quiz & Pub Quiz Book: InQUIZitive (Vol III)",
+    "file": "Trivia Quiz Pub Quiz Book InQUIZitive (Vol III).mobi",
+    "location": {
+     "quiz": 6,
+     "number": 2
+    },
+    "bookAnswer": "Velcro",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "iq1-q12-4",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Österreich",
+    "Wien",
+    "Kultur und Traditionen"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "One legend is that this culinary item was invented in Vienna, to celebrate the defeat of the Ottoman attack of the city. It is believed the shape of this item refers to the crescents on the Ottoman flags. What food item are we talking about?",
+    "answer": "The croissant",
+    "wrong": [
+     "The pretzel",
+     "The doughnut",
+     "The apple strudel"
+    ],
+    "explanation": "It is a legend, not documented history – but one of Vienna's best-known."
+   },
+   "de": {
+    "question": "Einer Legende nach wurde dieses Gebäck in Wien erfunden, um den Sieg über die belagernden Osmanen zu feiern. Seine Form soll an den Halbmond auf den osmanischen Fahnen erinnern. Um welches Gebäck geht es?",
+    "answer": "Das Croissant",
+    "acceptedAnswers": [
+     "Kipferl"
+    ],
+    "wrong": [
+     "Die Brezel",
+     "Der Krapfen",
+     "Der Apfelstrudel"
+    ],
+    "explanation": "Historisch belegt ist das nicht – es gehört aber zu den bekanntesten Wiener Legenden."
+   },
+   "source": {
+    "type": "book",
+    "title": "Trivia Quiz & Pub Quiz Book: InQUIZitive (Vol I)",
+    "file": "Trivia Quiz Pub Quiz Book InQUIZitive (Vol I).mobi",
+    "location": {
+     "quiz": 12,
+     "number": 4
+    },
+    "bookAnswer": "Croissant",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "iq3-q3-1",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Berge"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "The Tibeteans call it Chomolungma. The Chinese call it Zhumulangma. The Nepalese call it Sagarmatha. Andrew Waugh, the British Surveyor General of India, who was responsible for surveying the area, named it after his predecessor. What are we talking about?",
+    "answer": "Mount Everest",
+    "wrong": [
+     "K2",
+     "Kangchenjunga",
+     "Annapurna"
+    ],
+    "explanation": "Named after Sir George Everest, Andrew Waugh's predecessor."
+   },
+   "de": {
+    "question": "Die Tibeter nennen ihn Chomolungma, die Chinesen Zhumulangma, die Nepalesen Sagarmatha. Andrew Waugh, britischer Generalvermesser von Indien, benannte ihn nach seinem Vorgänger. Wovon ist die Rede?",
+    "answer": "Vom Mount Everest",
+    "wrong": [
+     "Vom K2",
+     "Vom Kangchendzönga",
+     "Von der Annapurna"
+    ],
+    "explanation": "Benannt nach Sir George Everest, Waughs Vorgänger als Generalvermesser."
+   },
+   "source": {
+    "type": "book",
+    "title": "Trivia Quiz & Pub Quiz Book: InQUIZitive (Vol III)",
+    "file": "Trivia Quiz Pub Quiz Book InQUIZitive (Vol III).mobi",
+    "location": {
+     "quiz": 3,
+     "number": 1
+    },
+    "bookAnswer": "Mount Everest; named after Andrew’s predecessor Sir George Everest",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "buch",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "iq2-q18-1",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Schrift"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In the first century, Roman scribes wrote in cursive. So when they wrote the Latin word et (meaning “and”) they linked the e and t to form a single element. Which modern day symbol derives from this practice?",
+    "answer": "The ampersand (&)",
+    "wrong": [
+     "The at sign (@)",
+     "The section sign (§)",
+     "The percent sign (%)"
+    ]
+   },
+   "de": {
+    "question": "Römische Schreiber schrieben im ersten Jahrhundert in Schreibschrift. Beim lateinischen Wort „et“ (und) verbanden sie e und t zu einem einzigen Zeichen. Welches heutige Zeichen ist daraus entstanden?",
+    "answer": "Das Et-Zeichen (&)",
+    "acceptedAnswers": [
+     "Ampersand",
+     "Und-Zeichen"
+    ],
+    "wrong": [
+     "Das At-Zeichen (@)",
+     "Das Paragrafenzeichen (§)",
+     "Das Prozentzeichen (%)"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "Trivia Quiz & Pub Quiz Book: InQUIZitive (Vol II)",
+    "file": "Trivia Quiz Pub Quiz Book InQUIZitive (Vol II).mobi",
+    "location": {
+     "quiz": 18,
+     "number": 1
+    },
+    "bookAnswer": "Ampersand or the & symbol",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "iq2-q19-1",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere",
+    "Sprache"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In Turkish, the bird is called \"Hindi\". In India, it's called \"Peru.\" In Arabic, the bird is called \"Greek chicken\"; in Greek it's called \"French chicken\"; and in French it's called \"Indian chicken.\" The bird is indigenous to none of these places. Which bird?",
+    "answer": "The turkey",
+    "wrong": [
+     "The guinea fowl",
+     "The pheasant",
+     "The peacock"
+    ],
+    "explanation": "Wild turkeys are native to North America."
+   },
+   "de": {
+    "question": "Auf Türkisch heißt dieser Vogel „Hindi“, in Indien „Peru“, auf Arabisch „griechisches Huhn“, auf Griechisch „französisches Huhn“ und auf Französisch „indisches Huhn“. Heimisch ist er an keinem dieser Orte. Welcher Vogel ist gemeint?",
+    "answer": "Der Truthahn (die Pute)",
+    "acceptedAnswers": [
+     "Truthahn",
+     "Pute"
+    ],
+    "wrong": [
+     "Das Perlhuhn",
+     "Der Fasan",
+     "Der Pfau"
+    ],
+    "explanation": "Wildtruthühner stammen ursprünglich aus Nordamerika."
+   },
+   "source": {
+    "type": "book",
+    "title": "Trivia Quiz & Pub Quiz Book: InQUIZitive (Vol II)",
+    "file": "Trivia Quiz Pub Quiz Book InQUIZitive (Vol II).mobi",
+    "location": {
+     "quiz": 19,
+     "number": 1
+    },
+    "bookAnswer": "Turkey",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "iq2-q1-2",
+   "status": "approved",
+   "category": "sport",
+   "difficulty": "hard",
+   "tags": [
+    "Olympia",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "In the 1976 Olympics, this gymnast performed on the uneven bars. On completion of the routine, the scoreboard displayed 1.00. Yet, the crowd gave the gymnast a rousing ovation. Who was the gymnast and why did the crowd give a rousing ovation?",
+    "answer": "Nadia Comăneci",
+    "wrong": [
+     "Olga Korbut",
+     "Věra Čáslavská",
+     "Larisa Latynina"
+    ],
+    "explanation": "She had just been awarded the first perfect 10.00 in Olympic history – but the scoreboard had been built for three digits only, so it showed 1.00."
+   },
+   "de": {
+    "question": "Bei den Olympischen Spielen 1976 turnte sie am Stufenbarren. Nach ihrer Übung zeigte die Anzeigetafel 1.00 – trotzdem jubelte das Publikum begeistert. Wer war die Turnerin, und warum der Jubel?",
+    "answer": "Nadia Comăneci",
+    "wrong": [
+     "Olga Korbut",
+     "Věra Čáslavská",
+     "Larissa Latynina"
+    ],
+    "explanation": "Sie hatte als Erste in der Olympia-Geschichte die perfekte 10,00 erhalten – die Anzeigetafel konnte aber nur drei Ziffern darstellen und zeigte deshalb 1.00."
+   },
+   "source": {
+    "type": "book",
+    "title": "Trivia Quiz & Pub Quiz Book: InQUIZitive (Vol II)",
+    "file": "Trivia Quiz Pub Quiz Book InQUIZitive (Vol II).mobi",
+    "location": {
+     "quiz": 1,
+     "number": 2
+    },
+    "bookAnswer": "The gymnast was Nadia Comaneci",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "buch",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "iq3-q13-5",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Marken",
+    "Sprache"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "This multinational manufacturing company was setup as a subsidiary of the ball bearing company AB SKF. Given their origins as a ball bearing company, they choose the Latin word for I roll as the name of this new company. What company are we talking about?",
+    "answer": "Volvo",
+    "wrong": [
+     "Saab",
+     "Scania",
+     "Audi"
+    ],
+    "explanation": "Latin “volvo” means “I roll” (from “volvere”, to roll)."
+   },
+   "de": {
+    "question": "Dieses Industrieunternehmen wurde als Tochterfirma des Kugellagerherstellers SKF gegründet. Passend dazu wählte man als Namen das lateinische Wort für „ich rolle“. Um welches Unternehmen geht es?",
+    "answer": "Volvo",
+    "wrong": [
+     "Saab",
+     "Scania",
+     "Audi"
+    ],
+    "explanation": "Lateinisch „volvo“ heißt „ich rolle“ (von „volvere“, rollen)."
+   },
+   "source": {
+    "type": "book",
+    "title": "Trivia Quiz & Pub Quiz Book: InQUIZitive (Vol III)",
+    "file": "Trivia Quiz Pub Quiz Book InQUIZitive (Vol III).mobi",
+    "location": {
+     "quiz": 13,
+     "number": 5
+    },
+    "bookAnswer": "Volvo, from Latin word volvere which means I roll",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false,
+    "notes": "Buch-Erklärung ungenau („volvere means I roll“) – Erklärung redaktionell korrigiert."
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "gb1-q7-2",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Klassik",
+    "Ballett"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "This is a ballet composed by Tchaikovsky and is now one of the most popular and most performed ballets across the world. The plot follows Odette, a princess turned into a swan by a curse. What’s the name of this ballet?",
+    "answer": "Swan Lake",
+    "wrong": [
+     "The Nutcracker",
+     "Sleeping Beauty",
+     "Giselle"
+    ]
+   },
+   "de": {
+    "question": "Dieses Ballett von Tschaikowsky gehört zu den meistgespielten der Welt. Es erzählt von Odette, einer Prinzessin, die durch einen Fluch in einen Schwan verwandelt wurde. Wie heißt es?",
+    "answer": "„Schwanensee“",
+    "wrong": [
+     "„Der Nussknacker“",
+     "„Dornröschen“",
+     "„Giselle“"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "The Great Book of Pub Trivia: Hilarious Pub Quiz & Bar Trivia Questions (Trivia Quiz Books 1)",
+    "file": "The Great Book of Pub Trivia Hilarious Pub Quiz Bar Trivia Questions (Trivia Quiz Books 1).epub",
+    "location": {
+     "quiz": 7,
+     "number": 2
+    },
+    "bookAnswer": "Swan Lake",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "gb1-q17-3",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "A Griffin is a mythical creature that is a cross between a lion and a what? It was thought of as king of all creatures and a guardian of treasure and priceless possessions. What bird makes up the other part of a griffin?",
+    "answer": "The eagle",
+    "wrong": [
+     "The falcon",
+     "The raven",
+     "The owl"
+    ]
+   },
+   "de": {
+    "question": "Der Greif ist ein Fabelwesen – halb Löwe, halb …? Er galt als König aller Geschöpfe und als Hüter von Schätzen. Welcher Vogel bildet die andere Hälfte?",
+    "answer": "Der Adler",
+    "wrong": [
+     "Der Falke",
+     "Der Rabe",
+     "Die Eule"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "The Great Book of Pub Trivia: Hilarious Pub Quiz & Bar Trivia Questions (Trivia Quiz Books 1)",
+    "file": "The Great Book of Pub Trivia Hilarious Pub Quiz Bar Trivia Questions (Trivia Quiz Books 1).epub",
+    "location": {
+     "quiz": 17,
+     "number": 3
+    },
+    "bookAnswer": "Eagle",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "gb1-q60-1",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "England",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "This man was a member of a group of provincial English Catholics who planned the failed Gunpowder Plot of 1605. What was his name?",
+    "answer": "Guy Fawkes",
+    "wrong": [
+     "Thomas More",
+     "Oliver Cromwell",
+     "Walter Raleigh"
+    ]
+   },
+   "de": {
+    "question": "Er gehörte zu einer Gruppe englischer Katholiken aus der Provinz, die 1605 mit der sogenannten Schießpulververschwörung scheiterten. Wie hieß er?",
+    "answer": "Guy Fawkes",
+    "wrong": [
+     "Thomas More",
+     "Oliver Cromwell",
+     "Walter Raleigh"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "The Great Book of Pub Trivia: Hilarious Pub Quiz & Bar Trivia Questions (Trivia Quiz Books 1)",
+    "file": "The Great Book of Pub Trivia Hilarious Pub Quiz Bar Trivia Questions (Trivia Quiz Books 1).epub",
+    "location": {
+     "quiz": 60,
+     "number": 1
+    },
+    "bookAnswer": "Guy Fawkes",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "gb1-q28-1",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Sprache"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which organ in the human body has a name that translates as \"all flesh?” Part of it is sandwiched between the stomach and the spine. The other part is nestled in the curve of the duodenum (first part of the small intestine).",
+    "answer": "The pancreas",
+    "wrong": [
+     "The spleen",
+     "The liver",
+     "The gallbladder"
+    ]
+   },
+   "de": {
+    "question": "Der Name welches Organs bedeutet übersetzt „ganz Fleisch“? Ein Teil liegt zwischen Magen und Wirbelsäule, ein anderer schmiegt sich in die Krümmung des Zwölffingerdarms.",
+    "answer": "Die Bauchspeicheldrüse (Pankreas)",
+    "acceptedAnswers": [
+     "Pankreas"
+    ],
+    "wrong": [
+     "Die Milz",
+     "Die Leber",
+     "Die Gallenblase"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "The Great Book of Pub Trivia: Hilarious Pub Quiz & Bar Trivia Questions (Trivia Quiz Books 1)",
+    "file": "The Great Book of Pub Trivia Hilarious Pub Quiz Bar Trivia Questions (Trivia Quiz Books 1).epub",
+    "location": {
+     "quiz": 28,
+     "number": 1
+    },
+    "bookAnswer": "Pancreas",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "gb1-q31-3",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Italien",
+    "Bauwerke"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "The Spanish steps are a monumental stairway of 135 steps built with French diplomat Étienne Gueffier’s bequeathed funds of 20,000 scudi, in 1723–1725, linking the Bourbon Spanish Embassy and the Trinità dei Monti church. In which city are they found?",
+    "answer": "Rome",
+    "wrong": [
+     "Madrid",
+     "Florence",
+     "Naples"
+    ]
+   },
+   "de": {
+    "question": "Die Spanische Treppe – eine Prachttreppe mit 135 Stufen, 1723 bis 1725 mit dem Erbe des französischen Diplomaten Étienne Gueffier erbaut – verbindet die spanische Botschaft mit der Kirche Trinità dei Monti. In welcher Stadt steht sie?",
+    "answer": "In Rom",
+    "wrong": [
+     "In Madrid",
+     "In Florenz",
+     "In Neapel"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "The Great Book of Pub Trivia: Hilarious Pub Quiz & Bar Trivia Questions (Trivia Quiz Books 1)",
+    "file": "The Great Book of Pub Trivia Hilarious Pub Quiz Bar Trivia Questions (Trivia Quiz Books 1).epub",
+    "location": {
+     "quiz": 31,
+     "number": 3
+    },
+    "bookAnswer": "Rome",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "gb1-q55-2",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Küche"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "This is a culinary knife cut in which the food item is cut into long thin strips, similar to matchsticks. Common items are carrots, celery for céléris remoulade, or potatoes for fries. Name this cut.",
+    "answer": "Julienne",
+    "wrong": [
+     "Brunoise",
+     "Chiffonade",
+     "Macédoine"
+    ]
+   },
+   "de": {
+    "question": "So nennt man in der Küche das Schneiden in lange, dünne Streifen, ähnlich wie Streichhölzer – etwa bei Karotten, Sellerie oder Pommes frites. Wie heißt dieser Schnitt?",
+    "answer": "Julienne",
+    "wrong": [
+     "Brunoise",
+     "Chiffonade",
+     "Macédoine"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "The Great Book of Pub Trivia: Hilarious Pub Quiz & Bar Trivia Questions (Trivia Quiz Books 1)",
+    "file": "The Great Book of Pub Trivia Hilarious Pub Quiz Bar Trivia Questions (Trivia Quiz Books 1).epub",
+    "location": {
+     "quiz": 55,
+     "number": 2
+    },
+    "bookAnswer": "Julienne",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "gb1-q2-2",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Flaggen",
+    "Asien"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "Which country doesn’t have a rectangular flag? It is bordered by China and India. It is home to the Sherpas, who serve as porters for mountain climbers. It is also part of the Himalayas mountain range, and its capital city is Kathmandu. Name this country.",
+    "answer": "Nepal",
+    "wrong": [
+     "Bhutan",
+     "Bangladesh",
+     "Myanmar"
+    ]
+   },
+   "de": {
+    "question": "Welches Land hat keine rechteckige Flagge? Es grenzt an China und Indien, ist die Heimat der Sherpas, liegt im Himalaya, und seine Hauptstadt ist Kathmandu.",
+    "answer": "Nepal",
+    "wrong": [
+     "Bhutan",
+     "Bangladesch",
+     "Myanmar"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "The Great Book of Pub Trivia: Hilarious Pub Quiz & Bar Trivia Questions (Trivia Quiz Books 1)",
+    "file": "The Great Book of Pub Trivia Hilarious Pub Quiz Bar Trivia Questions (Trivia Quiz Books 1).epub",
+    "location": {
+     "quiz": 2,
+     "number": 2
+    },
+    "bookAnswer": "Nepal",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  },
+  {
+   "id": "gb1-q16-4",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "USA"
+   ],
+   "originalLanguage": "en",
+   "en": {
+    "question": "This bay is based in California, and it is the home of the famous Golden Gate Bridge. The bay drains 40% of the water that comes out of California. It also housed the almost escape-proof prison that was also known as The Rock. What is the name of this bay?",
+    "answer": "San Francisco Bay",
+    "wrong": [
+     "Monterey Bay",
+     "San Diego Bay",
+     "Half Moon Bay"
+    ]
+   },
+   "de": {
+    "question": "Diese Bucht in Kalifornien ist die Heimat der Golden Gate Bridge. Über sie fließen rund 40 Prozent des Wassers Kaliforniens ab, und in ihr lag das fast ausbruchsichere Gefängnis, das man „The Rock“ nannte. Wie heißt die Bucht?",
+    "answer": "Die Bucht von San Francisco",
+    "acceptedAnswers": [
+     "San Francisco Bay"
+    ],
+    "wrong": [
+     "Die Monterey Bay",
+     "Die Bucht von San Diego",
+     "Die Half Moon Bay"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "The Great Book of Pub Trivia: Hilarious Pub Quiz & Bar Trivia Questions (Trivia Quiz Books 1)",
+    "file": "The Great Book of Pub Trivia Hilarious Pub Quiz Bar Trivia Questions (Trivia Quiz Books 1).epub",
+    "location": {
+     "quiz": 16,
+     "number": 4
+    },
+    "bookAnswer": "San Francisco Bay",
+    "extraction": {
+     "method": "epub-text + nummerierte Paarung",
+     "warnings": []
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "claude",
+    "factCheck": "claude",
+    "humanReviewed": false
+   },
+   "batch": "batch-001"
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "id": "eigene-01",
+ "title": "Eigene Fragen",
+ "questions": [
+  {
+   "id": "own-0001",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Astronomie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which planet is closest to the Sun?",
+    "answer": "Mercury",
+    "explanation": "Mercury orbits the Sun at an average distance of about 58 million km.",
+    "wrong": [
+     "Venus",
+     "Mars",
+     "Earth"
+    ]
+   },
+   "de": {
+    "question": "Welcher Planet ist der Sonne am nächsten?",
+    "answer": "Merkur",
+    "explanation": "Merkur kreist in durchschnittlich rund 58 Millionen Kilometern Abstand um die Sonne.",
+    "wrong": [
+     "Venus",
+     "Mars",
+     "Erde"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0002",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Vorarlberg",
+    "Geografie",
+    "Lokales Wissen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the capital of the Austrian state of Vorarlberg?",
+    "answer": "Bregenz",
+    "explanation": "Dornbirn is the largest town, but the state capital is Bregenz.",
+    "wrong": [
+     "Dornbirn",
+     "Feldkirch",
+     "Bludenz"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Landeshauptstadt von Vorarlberg?",
+    "answer": "Bregenz",
+    "explanation": "Dornbirn ist zwar die größte Stadt des Landes – Landeshauptstadt ist aber Bregenz.",
+    "wrong": [
+     "Dornbirn",
+     "Feldkirch",
+     "Bludenz"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0003",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Vorarlberg",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which lake do Austria, Germany and Switzerland all border?",
+    "answer": "Lake Constance",
+    "explanation": "Austria’s short stretch of Lake Constance shore lies entirely in Vorarlberg.",
+    "wrong": [
+     "Lake Geneva",
+     "Lake Zurich",
+     "Lake Garda"
+    ]
+   },
+   "de": {
+    "question": "An welchem See treffen Österreich, Deutschland und die Schweiz aufeinander?",
+    "answer": "Am Bodensee",
+    "explanation": "Das österreichische Bodenseeufer liegt zur Gänze in Vorarlberg.",
+    "wrong": [
+     "Am Genfersee",
+     "Am Zürichsee",
+     "Am Gardasee"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0004",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Österreich",
+    "Geschichte Österreichs"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did Austria join the European Union?",
+    "answer": "1995",
+    "explanation": "Austria joined on 1 January 1995, together with Finland and Sweden.",
+    "wrong": [
+     "1992",
+     "1999",
+     "2004"
+    ]
+   },
+   "de": {
+    "question": "In welchem Jahr ist Österreich der Europäischen Union beigetreten?",
+    "answer": "1995",
+    "explanation": "Der Beitritt erfolgte am 1. Jänner 1995 – gemeinsam mit Finnland und Schweden.",
+    "wrong": [
+     "1992",
+     "1999",
+     "2004"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0005",
+   "status": "approved",
+   "category": "sport",
+   "difficulty": "medium",
+   "tags": [
+    "Österreich",
+    "Olympia"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Austrian city hosted the Winter Olympics in both 1964 and 1976?",
+    "answer": "Innsbruck",
+    "explanation": "Innsbruck also hosted the first Winter Youth Olympic Games in 2012.",
+    "wrong": [
+     "Salzburg",
+     "Kitzbühel",
+     "Schladming"
+    ]
+   },
+   "de": {
+    "question": "Welche österreichische Stadt war 1964 und 1976 Gastgeberin der Olympischen Winterspiele?",
+    "answer": "Innsbruck",
+    "explanation": "2012 fanden in Innsbruck außerdem die ersten Olympischen Jugend-Winterspiele statt.",
+    "wrong": [
+     "Salzburg",
+     "Kitzbühel",
+     "Schladming"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0006",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte Österreichs",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Habsburg ruler took over the Austrian hereditary lands in 1740?",
+    "answer": "Maria Theresa",
+    "explanation": "She ruled for 40 years and had 16 children – Marie Antoinette among them.",
+    "wrong": [
+     "Empress Elisabeth (Sisi)",
+     "Marie Antoinette",
+     "Margaret of Austria"
+    ]
+   },
+   "de": {
+    "question": "Welche Habsburgerin übernahm 1740 die Herrschaft über die österreichischen Erblande?",
+    "answer": "Maria Theresia",
+    "explanation": "Sie regierte 40 Jahre lang und hatte 16 Kinder – darunter Marie Antoinette.",
+    "wrong": [
+     "Kaiserin Elisabeth (Sisi)",
+     "Marie Antoinette",
+     "Margarete von Österreich"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0007",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Österreich",
+    "Klassik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Austrian composer wrote the opera “The Magic Flute”?",
+    "answer": "Wolfgang Amadeus Mozart",
+    "explanation": "The opera premiered in Vienna in 1791, just weeks before Mozart’s death.",
+    "wrong": [
+     "Joseph Haydn",
+     "Franz Schubert",
+     "Johann Strauss II"
+    ]
+   },
+   "de": {
+    "question": "Welcher österreichische Komponist schrieb die Oper „Die Zauberflöte“?",
+    "answer": "Wolfgang Amadeus Mozart",
+    "explanation": "Die Uraufführung war 1791 in Wien – nur wenige Wochen vor Mozarts Tod.",
+    "wrong": [
+     "Joseph Haydn",
+     "Franz Schubert",
+     "Johann Strauss (Sohn)"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0008",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "hard",
+   "tags": [
+    "Oscars"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which film won the very first Academy Award for Best Picture, in 1929?",
+    "answer": "Wings",
+    "explanation": "The silent war film about two fighter pilots won the top award at the first ceremony.",
+    "wrong": [
+     "The Jazz Singer",
+     "Sunrise",
+     "Metropolis"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann 1929 den allerersten Oscar als „Bester Film“?",
+    "answer": "„Wings“ (dt. „Flügel aus Stahl“)",
+    "explanation": "Der Stummfilm über zwei Kampfpiloten gewann bei der allerersten Verleihung.",
+    "wrong": [
+     "„Der Jazzsänger“",
+     "„Sonnenaufgang“",
+     "„Metropolis“"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0009",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere",
+    "Meer"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many hearts does an octopus have?",
+    "answer": "Three",
+    "explanation": "Two hearts pump blood through the gills, a third through the rest of the body.",
+    "wrong": [
+     "One",
+     "Two",
+     "Four"
+    ]
+   },
+   "de": {
+    "question": "Wie viele Herzen hat ein Oktopus?",
+    "answer": "Drei",
+    "explanation": "Zwei Kiemenherzen pumpen das Blut durch die Kiemen, ein drittes durch den übrigen Körper.",
+    "wrong": [
+     "Eines",
+     "Zwei",
+     "Vier"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0010",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Hauptstädte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the capital of Australia?",
+    "answer": "Canberra",
+    "explanation": "Canberra was purpose-built as a compromise between rivals Sydney and Melbourne.",
+    "wrong": [
+     "Sydney",
+     "Melbourne",
+     "Perth"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt Australiens?",
+    "answer": "Canberra",
+    "explanation": "Canberra wurde als Kompromiss zwischen den Rivalinnen Sydney und Melbourne eigens neu gebaut.",
+    "wrong": [
+     "Sydney",
+     "Melbourne",
+     "Perth"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0011",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Vorarlberg",
+    "Kultur und Traditionen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Vorarlberg’s signature dish of small dough dumplings, mountain cheese and fried onions called?",
+    "answer": "Käsknöpfle",
+    "explanation": "Similar to cheese spätzle; in Vorarlberg the dough is pressed through a special grater.",
+    "wrong": [
+     "Kasnocken",
+     "Kaiserschmarrn",
+     "Schlutzkrapfen"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt das Vorarlberger Leibgericht aus kleinen Teignocken, Bergkäse und Röstzwiebeln?",
+    "answer": "Käsknöpfle",
+    "explanation": "Verwandt mit den Kässpätzle – in Vorarlberg wird der Teig durch ein „Knöpflesieb“ gedrückt.",
+    "wrong": [
+     "Kasnocken",
+     "Kaiserschmarrn",
+     "Schlutzkrapfen"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0012",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Chemie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the chemical symbol for gold?",
+    "answer": "Au",
+    "explanation": "From the Latin “aurum”. Ag is silver, Gd is gadolinium.",
+    "wrong": [
+     "Ag",
+     "Go",
+     "Gd"
+    ]
+   },
+   "de": {
+    "question": "Welches chemische Symbol hat Gold?",
+    "answer": "Au",
+    "explanation": "Vom lateinischen „aurum“. Ag steht für Silber, Gd für Gadolinium.",
+    "wrong": [
+     "Ag",
+     "Go",
+     "Gd"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "own-0013",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "hard",
+   "tags": [
+    "Österreich",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Austrian author wrote the unfinished novel “The Man Without Qualities”?",
+    "answer": "Robert Musil",
+    "explanation": "Musil worked on it from the 1920s until his death in 1942.",
+    "wrong": [
+     "Stefan Zweig",
+     "Joseph Roth",
+     "Arthur Schnitzler"
+    ]
+   },
+   "de": {
+    "question": "Welcher österreichische Autor schrieb den unvollendeten Roman „Der Mann ohne Eigenschaften“?",
+    "answer": "Robert Musil",
+    "explanation": "Musil arbeitete ab den 1920er-Jahren bis zu seinem Tod 1942 daran.",
+    "wrong": [
+     "Stefan Zweig",
+     "Joseph Roth",
+     "Arthur Schnitzler"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}
