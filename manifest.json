@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": 11,
+ "version": 17,
  "generated": "2026-12-12",
  "minAppVersion": "0.4.0",
- "contentHash": "7095ffd46136970334f94d4de89687000406f40418dd309eef24718731782cf6",
+ "contentHash": "38f21f0909cd3c225df5e6d22b051f315cefda7395d6d3a08d0835fac94ce92e",
  "categories": {
   "file": "categories.json",
   "sha256": "6fcb1b1eb48a1e96678fd2af25d789e0447fd36d003ae244e34336df89a44f2c"
@@ -43,6 +43,27 @@
    "title": "Buchfragen batch-005",
    "count": 127,
    "sha256": "f56717d5b5950ec842fd1e9244f5bc126f7f8401c244e0b7e207825515df99a2"
+  },
+  {
+   "id": "buch-006",
+   "file": "packs/buch-006.json",
+   "title": "Buchfragen batch-006",
+   "count": 109,
+   "sha256": "09cd5a9e8e0e44db660af23618a97276c3fb7f263c2a2ffca379d749befe514a"
+  },
+  {
+   "id": "buch-007",
+   "file": "packs/buch-007.json",
+   "title": "Buchfragen batch-007",
+   "count": 139,
+   "sha256": "1b4b62f09d3b294b2994e422ca19825cc28478c123224b48afd1b2ecea04f2c4"
+  },
+  {
+   "id": "buch-008",
+   "file": "packs/buch-008.json",
+   "title": "Buchfragen batch-008",
+   "count": 144,
+   "sha256": "df5283708916c4c4bd9248f9da7600c4605417b84b7c2028bde29385f7e19b24"
   },
   {
    "id": "eigene-01",
