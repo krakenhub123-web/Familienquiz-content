@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": 17,
- "generated": "2026-12-12",
+ "version": 18,
+ "generated": "2026-12-13",
  "minAppVersion": "0.4.0",
- "contentHash": "38f21f0909cd3c225df5e6d22b051f315cefda7395d6d3a08d0835fac94ce92e",
+ "contentHash": "fe2b11ff5f4624196873448df77a235916f8a3b433f3cf2f15b5701ffd2198c4",
  "categories": {
   "file": "categories.json",
   "sha256": "6fcb1b1eb48a1e96678fd2af25d789e0447fd36d003ae244e34336df89a44f2c"
@@ -64,6 +64,13 @@
    "title": "Buchfragen batch-008",
    "count": 144,
    "sha256": "df5283708916c4c4bd9248f9da7600c4605417b84b7c2028bde29385f7e19b24"
+  },
+  {
+   "id": "buch-009",
+   "file": "packs/buch-009.json",
+   "title": "Buchfragen batch-009",
+   "count": 142,
+   "sha256": "22ab3b63d8fad5c851291c6e70c51205aeb64a8062c5a2091d5423283327a7bd"
   },
   {
    "id": "eigene-01",
