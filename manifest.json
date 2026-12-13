@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": 18,
+ "version": 19,
  "generated": "2026-12-13",
  "minAppVersion": "0.4.0",
- "contentHash": "fe2b11ff5f4624196873448df77a235916f8a3b433f3cf2f15b5701ffd2198c4",
+ "contentHash": "71119a3fb9a6d1ccb44d648eb11ee6903a64f96b1c31bc9287292e26c2e616e1",
  "categories": {
   "file": "categories.json",
   "sha256": "6fcb1b1eb48a1e96678fd2af25d789e0447fd36d003ae244e34336df89a44f2c"
@@ -85,6 +85,13 @@
    "title": "Kinderfragen 1",
    "count": 60,
    "sha256": "b8b586b6c0758e816a3d3113883dbc72e449a393e091e44502aadbcd4c12a61c"
+  },
+  {
+   "id": "kinder-02",
+   "file": "packs/kinder-02.json",
+   "title": "Kinderfragen 2",
+   "count": 316,
+   "sha256": "a3bd524a481395ed3f118b63e71ef8e3a84d8942d498c8faee528d9be53a71da"
   },
   {
    "id": "niederlande-01",
