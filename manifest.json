@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": 20,
+ "version": 22,
  "generated": "2026-12-13",
  "minAppVersion": "0.4.0",
- "contentHash": "b6f80cef6bf2b12b51132e4d1a3542d6e62b71f2dbb0916e36a563a3d9b4d06d",
+ "contentHash": "c173f0f04c2c460c74d17b28d40c98140f0e97b2b559efd6675d514bed5ede4f",
  "categories": {
   "file": "categories.json",
   "sha256": "6fcb1b1eb48a1e96678fd2af25d789e0447fd36d003ae244e34336df89a44f2c"
@@ -78,6 +78,13 @@
    "title": "Eigene Fragen",
    "count": 13,
    "sha256": "e5f053f09342c479241bfc3d64f13f62ef835054fb42e7b160c95a11fa61ecf3"
+  },
+  {
+   "id": "geografie-01",
+   "file": "packs/geografie-01.json",
+   "title": "Macht der Geografie",
+   "count": 266,
+   "sha256": "f0b88b37542ce0831418652dffeba231c73a8621467949f80cf8520df2bc65fb"
   },
   {
    "id": "kinder-01",
