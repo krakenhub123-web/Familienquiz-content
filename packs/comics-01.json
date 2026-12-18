@@ -1,0 +1,5718 @@
+{
+ "id": "comics-01",
+ "title": "Comics",
+ "questions": [
+  {
+   "id": "co-0001",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who created Asterix?",
+    "answer": "René Goscinny and Albert Uderzo",
+    "wrong": [
+     "Hergé and Edgar P. Jacobs",
+     "Morris and Peyo",
+     "Walt Disney and Ub Iwerks"
+    ],
+    "explanation": "Goscinny wrote the stories and Uderzo drew them."
+   },
+   "de": {
+    "question": "Wer erfand Asterix?",
+    "answer": "René Goscinny und Albert Uderzo",
+    "wrong": [
+     "Hergé und Edgar P. Jacobs",
+     "Morris und Peyo",
+     "Walt Disney und Ub Iwerks"
+    ],
+    "explanation": "Goscinny schrieb die Texte, Uderzo zeichnete."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0002",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did Asterix first appear?",
+    "answer": "1959",
+    "wrong": [
+     "1939",
+     "1949",
+     "1969"
+    ],
+    "explanation": "It was in the French magazine \"Pilote\"."
+   },
+   "de": {
+    "question": "In welchem Jahr erschien Asterix zum ersten Mal?",
+    "answer": "1959",
+    "wrong": [
+     "1939",
+     "1949",
+     "1969"
+    ],
+    "explanation": "Und zwar im französischen Magazin „Pilote“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0003",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year are the Asterix stories set, according to the introduction?",
+    "answer": "50 BC",
+    "wrong": [
+     "500 BC",
+     "AD 50",
+     "AD 1"
+    ]
+   },
+   "de": {
+    "question": "In welchem Jahr spielen die Asterix-Geschichten laut Einleitung?",
+    "answer": "50 v. Chr.",
+    "wrong": [
+     "500 v. Chr.",
+     "50 n. Chr.",
+     "1 n. Chr."
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0004",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Obelix's dog?",
+    "answer": "Dogmatix",
+    "wrong": [
+     "Getafix",
+     "Snowy",
+     "Rantanplan"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Hund von Obelix?",
+    "answer": "Idefix",
+    "wrong": [
+     "Miraculix",
+     "Struppi",
+     "Rantanplan"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0005",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why is Obelix not given any more magic potion?",
+    "answer": "He fell into the cauldron as a child",
+    "wrong": [
+     "He dislikes the taste",
+     "He is too old for it",
+     "He is allergic to it"
+    ],
+    "explanation": "That is why he is permanently strong."
+   },
+   "de": {
+    "question": "Warum bekommt Obelix keinen Zaubertrank mehr?",
+    "answer": "Er ist als Kind in den Kessel gefallen",
+    "wrong": [
+     "Er mag den Geschmack nicht",
+     "Er ist zu alt dafür",
+     "Er ist dagegen allergisch"
+    ],
+    "explanation": "Darum ist er für immer stark."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0006",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the druid in Asterix's village?",
+    "answer": "Getafix",
+    "wrong": [
+     "Vitalstatistix",
+     "Cacofonix",
+     "Fulliautomatix"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Druide im Dorf von Asterix?",
+    "answer": "Miraculix",
+    "wrong": [
+     "Majestix",
+     "Troubadix",
+     "Automatix"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0007",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the chief of Asterix's village?",
+    "answer": "Vitalstatistix",
+    "wrong": [
+     "Geriatrix",
+     "Getafix",
+     "Unhygienix"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Häuptling im Dorf von Asterix?",
+    "answer": "Majestix",
+    "wrong": [
+     "Methusalix",
+     "Miraculix",
+     "Verleihnix"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0008",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Chief Vitalstatistix's wife?",
+    "answer": "Impedimenta",
+    "wrong": [
+     "Panacea",
+     "Bacteria",
+     "Bravura"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Frau von Häuptling Majestix?",
+    "answer": "Gutemine",
+    "wrong": [
+     "Falbala",
+     "Jellosubmarine",
+     "Maestria"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0009",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Obelix's favourite food?",
+    "answer": "Wild boar",
+    "wrong": [
+     "Fish",
+     "Cheese",
+     "Chickens"
+    ]
+   },
+   "de": {
+    "question": "Was isst Obelix am liebsten?",
+    "answer": "Wildschweine",
+    "wrong": [
+     "Fische",
+     "Käse",
+     "Hühner"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0010",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does Obelix deliver for a living?",
+    "answer": "Menhirs",
+    "wrong": [
+     "Wine barrels",
+     "Shields",
+     "Wild boar"
+    ],
+    "explanation": "He carves them himself too."
+   },
+   "de": {
+    "question": "Was liefert Obelix beruflich aus?",
+    "answer": "Hinkelsteine",
+    "wrong": [
+     "Weinfässer",
+     "Schilde",
+     "Wildschweine"
+    ],
+    "explanation": "Er haut sie auch selbst."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0011",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the bard whose singing nobody in the village wants to hear?",
+    "answer": "Cacofonix",
+    "wrong": [
+     "Fulliautomatix",
+     "Geriatrix",
+     "Tragicomix"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Barde, dessen Gesang im Dorf niemand hören will?",
+    "answer": "Troubadix",
+    "wrong": [
+     "Automatix",
+     "Methusalix",
+     "Tragicomix"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0012",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does the bard Cacofonix usually spend the banquet at the end?",
+    "answer": "Tied up and gagged in a tree",
+    "wrong": [
+     "On stage",
+     "In the Roman camp",
+     "On the pirate ship"
+    ]
+   },
+   "de": {
+    "question": "Wo ist der Barde Troubadix beim Festmahl am Ende meistens?",
+    "answer": "Gefesselt und geknebelt am Baum",
+    "wrong": [
+     "Auf der Bühne",
+     "Im Römerlager",
+     "Auf dem Piratenschiff"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0013",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the blacksmith in Asterix's village?",
+    "answer": "Fulliautomatix",
+    "wrong": [
+     "Unhygienix",
+     "Vitalstatistix",
+     "Cacofonix"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Schmied im Dorf von Asterix?",
+    "answer": "Automatix",
+    "wrong": [
+     "Verleihnix",
+     "Majestix",
+     "Troubadix"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0014",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the fishmonger in Asterix's village?",
+    "answer": "Unhygienix",
+    "wrong": [
+     "Fulliautomatix",
+     "Geriatrix",
+     "Getafix"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Fischhändler im Dorf von Asterix?",
+    "answer": "Verleihnix",
+    "wrong": [
+     "Automatix",
+     "Methusalix",
+     "Miraculix"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0015",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What often starts a brawl in the Gaulish village?",
+    "answer": "Whether Unhygienix's fish is fresh",
+    "wrong": [
+     "Who owns the magic potion",
+     "Who may visit Caesar",
+     "What to call the village"
+    ]
+   },
+   "de": {
+    "question": "Worüber wird im gallischen Dorf besonders gern gerauft?",
+    "answer": "Ob der Fisch von Verleihnix frisch ist",
+    "wrong": [
+     "Wem der Zaubertrank gehört",
+     "Wer Cäsar besuchen darf",
+     "Wie das Dorf heißen soll"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0016",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the oldest villager in Asterix?",
+    "answer": "Geriatrix",
+    "wrong": [
+     "Getafix",
+     "Vitalstatistix",
+     "Fulliautomatix"
+    ],
+    "explanation": "According to the comics he is 93 years old."
+   },
+   "de": {
+    "question": "Wie heißt der älteste Dorfbewohner bei Asterix?",
+    "answer": "Methusalix",
+    "wrong": [
+     "Miraculix",
+     "Majestix",
+     "Automatix"
+    ],
+    "explanation": "Laut den Comics ist er 93 Jahre alt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0017",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which people are crazy, according to Obelix?",
+    "answer": "The Romans",
+    "wrong": [
+     "The Britons",
+     "The Goths",
+     "The Egyptians"
+    ],
+    "explanation": "\"These Romans are crazy!\" He likes to say it about other peoples too."
+   },
+   "de": {
+    "question": "Welches Volk spinnt laut Obelix?",
+    "answer": "Die Römer",
+    "wrong": [
+     "Die Briten",
+     "Die Goten",
+     "Die Ägypter"
+    ],
+    "explanation": "„Die spinnen, die Römer!“ Das sagt er aber auch gern über andere Völker."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0018",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the only thing Chief Vitalstatistix is afraid of?",
+    "answer": "That the sky may fall on his head",
+    "wrong": [
+     "Wild boar",
+     "Caesar",
+     "The sea"
+    ]
+   },
+   "de": {
+    "question": "Wovor hat Häuptling Majestix als Einziges Angst?",
+    "answer": "Dass ihm der Himmel auf den Kopf fällt",
+    "wrong": [
+     "Vor Wildschweinen",
+     "Vor Cäsar",
+     "Vor dem Meer"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0019",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the druid Getafix cut mistletoe with?",
+    "answer": "A golden sickle",
+    "wrong": [
+     "A silver knife",
+     "A sword",
+     "A stone axe"
+    ],
+    "explanation": "\"Asterix and the Golden Sickle\" is also the title of an album."
+   },
+   "de": {
+    "question": "Womit schneidet der Druide Miraculix die Misteln?",
+    "answer": "Mit einer goldenen Sichel",
+    "wrong": [
+     "Mit einem silbernen Messer",
+     "Mit einem Schwert",
+     "Mit einer Steinaxt"
+    ],
+    "explanation": "„Die goldene Sichel“ ist auch der Titel eines Bandes."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0020",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Roman general desperately wants to conquer the Gaulish village?",
+    "answer": "Julius Caesar",
+    "wrong": [
+     "Nero",
+     "Augustus",
+     "Hannibal"
+    ]
+   },
+   "de": {
+    "question": "Welcher römische Feldherr will das gallische Dorf unbedingt erobern?",
+    "answer": "Julius Cäsar",
+    "wrong": [
+     "Nero",
+     "Augustus",
+     "Hannibal"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0021",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does Asterix have on his helmet?",
+    "answer": "Wings",
+    "wrong": [
+     "Horns",
+     "Feathers",
+     "A star"
+    ]
+   },
+   "de": {
+    "question": "Was hat Asterix an seinem Helm?",
+    "answer": "Flügel",
+    "wrong": [
+     "Hörner",
+     "Federn",
+     "Einen Stern"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0022",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who is Obelix secretly in love with?",
+    "answer": "Panacea",
+    "wrong": [
+     "Impedimenta",
+     "Cleopatra",
+     "Bacteria"
+    ]
+   },
+   "de": {
+    "question": "In wen ist Obelix heimlich verliebt?",
+    "answer": "Falbala",
+    "wrong": [
+     "Gutemine",
+     "Kleopatra",
+     "Jellosubmarine"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0023",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who does the beautiful Panacea marry?",
+    "answer": "Tragicomix",
+    "wrong": [
+     "Obelix",
+     "Cacofonix",
+     "Justforkix"
+    ]
+   },
+   "de": {
+    "question": "Wen heiratet die schöne Falbala?",
+    "answer": "Tragicomix",
+    "wrong": [
+     "Obelix",
+     "Troubadix",
+     "Grautvornix"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0024",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Paris called in the Asterix albums?",
+    "answer": "Lutetia",
+    "wrong": [
+     "Massilia",
+     "Lugdunum",
+     "Condatum"
+    ],
+    "explanation": "That was the Roman name of the city."
+   },
+   "de": {
+    "question": "Wie heißt Paris in den Asterix-Bänden?",
+    "answer": "Lutetia",
+    "wrong": [
+     "Massilia",
+     "Lugdunum",
+     "Condate"
+    ],
+    "explanation": "Das war der römische Name der Stadt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0025",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which magazine did Asterix first appear?",
+    "answer": "Pilote",
+    "wrong": [
+     "Spirou",
+     "Tintin",
+     "Lupo modern"
+    ]
+   },
+   "de": {
+    "question": "In welchem Magazin erschien Asterix zuerst?",
+    "answer": "Pilote",
+    "wrong": [
+     "Spirou",
+     "Tintin",
+     "Lupo modern"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0026",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country do the Asterix comics come from?",
+    "answer": "France",
+    "wrong": [
+     "Italy",
+     "Belgium",
+     "Germany"
+    ]
+   },
+   "de": {
+    "question": "Aus welchem Land kommen die Asterix-Comics?",
+    "answer": "Frankreich",
+    "wrong": [
+     "Italien",
+     "Belgien",
+     "Deutschland"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0027",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What makes Dogmatix cry?",
+    "answer": "When a tree is uprooted",
+    "wrong": [
+     "When it rains",
+     "When Cacofonix sings",
+     "When there is fish for dinner"
+    ]
+   },
+   "de": {
+    "question": "Was bringt Idefix zum Weinen?",
+    "answer": "Wenn ein Baum ausgerissen wird",
+    "wrong": [
+     "Wenn es regnet",
+     "Wenn Troubadix singt",
+     "Wenn es Fisch gibt"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0028",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do the Britons drink in Asterix before there is tea?",
+    "answer": "Hot water with a drop of milk",
+    "wrong": [
+     "Warm wine",
+     "Cold fish soup",
+     "Magic potion"
+    ],
+    "explanation": "In the end Asterix brings them the tea leaves."
+   },
+   "de": {
+    "question": "Was trinken die Briten bei Asterix, bevor es Tee gibt?",
+    "answer": "Heißes Wasser mit etwas Milch",
+    "wrong": [
+     "Warmen Wein",
+     "Kalte Fischsuppe",
+     "Zaubertrank"
+    ],
+    "explanation": "Asterix bringt ihnen am Ende die Teeblätter."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0029",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Asterix album came out in 2023?",
+    "answer": "Asterix and the White Iris",
+    "wrong": [
+     "Asterix and the Griffin",
+     "Asterix and the Chariot Race",
+     "Asterix and the Chieftain's Daughter"
+    ],
+    "explanation": "It was album number 40."
+   },
+   "de": {
+    "question": "Wie heißt der Asterix-Band, der 2023 erschien?",
+    "answer": "Die weiße Iris",
+    "wrong": [
+     "Asterix und der Greif",
+     "Asterix in Italien",
+     "Die Tochter des Vercingetorix"
+    ],
+    "explanation": "Es war Band 40."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0030",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who has drawn Asterix since album 35?",
+    "answer": "Didier Conrad",
+    "wrong": [
+     "Jean-Yves Ferri",
+     "Fabcaro",
+     "Marcel Uderzo"
+    ],
+    "explanation": "Conrad's first album was \"Asterix and the Picts\" in 2013."
+   },
+   "de": {
+    "question": "Wer zeichnet Asterix seit Band 35?",
+    "answer": "Didier Conrad",
+    "wrong": [
+     "Jean-Yves Ferri",
+     "Fabcaro",
+     "Marcel Uderzo"
+    ],
+    "explanation": "Der erste Band von Conrad war 2013 „Asterix bei den Pikten“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0031",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote Asterix albums 35 to 39?",
+    "answer": "Jean-Yves Ferri",
+    "wrong": [
+     "Didier Conrad",
+     "Albert Uderzo",
+     "René Goscinny"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb die Asterix-Bände 35 bis 39?",
+    "answer": "Jean-Yves Ferri",
+    "wrong": [
+     "Didier Conrad",
+     "Albert Uderzo",
+     "René Goscinny"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0032",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who has written the Asterix stories since \"The White Iris\"?",
+    "answer": "Fabcaro",
+    "wrong": [
+     "Jean-Yves Ferri",
+     "Didier Conrad",
+     "Anthea Bell"
+    ]
+   },
+   "de": {
+    "question": "Wer schreibt seit „Die weiße Iris“ die Geschichten von Asterix?",
+    "answer": "Fabcaro",
+    "wrong": [
+     "Jean-Yves Ferri",
+     "Didier Conrad",
+     "Gudrun Penndorf"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0033",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which people does \"Asterix and the Goths\" poke fun at?",
+    "answer": "The Germans",
+    "wrong": [
+     "The Swedes",
+     "The Poles",
+     "The Austrians"
+    ]
+   },
+   "de": {
+    "question": "Welches Volk nimmt „Asterix und die Goten“ auf die Schippe?",
+    "answer": "Die Deutschen",
+    "wrong": [
+     "Die Schweden",
+     "Die Polen",
+     "Die Österreicher"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0034",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What ending do most Goth names have in Asterix?",
+    "answer": "-ic",
+    "wrong": [
+     "-ix",
+     "-us",
+     "-is"
+    ],
+    "explanation": "Like the real Goths Theodoric and Alaric."
+   },
+   "de": {
+    "question": "Auf welche Endung hören die meisten Goten bei Asterix?",
+    "answer": "-ik",
+    "wrong": [
+     "-ix",
+     "-us",
+     "-is"
+    ],
+    "explanation": "Wie bei den echten Goten Theoderich und Alarich."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0035",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What ending do the names of Gaulish men have in Asterix?",
+    "answer": "-ix",
+    "wrong": [
+     "-us",
+     "-is",
+     "-os"
+    ],
+    "explanation": "The Romans end in -us."
+   },
+   "de": {
+    "question": "Auf welche Endung hören die Namen der gallischen Männer bei Asterix?",
+    "answer": "-ix",
+    "wrong": [
+     "-us",
+     "-is",
+     "-os"
+    ],
+    "explanation": "Die Römer enden auf -us."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0036",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "How does almost every Asterix album end?",
+    "answer": "With a big banquet",
+    "wrong": [
+     "With a wedding",
+     "With a storm",
+     "With a chariot race"
+    ]
+   },
+   "de": {
+    "question": "Wie endet fast jeder Asterix-Band?",
+    "answer": "Mit einem großen Festmahl",
+    "wrong": [
+     "Mit einer Hochzeit",
+     "Mit einem Sturm",
+     "Mit einem Wagenrennen"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0037",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What happens to the pirates' ship almost every time they meet Asterix?",
+    "answer": "It gets sunk",
+    "wrong": [
+     "It gets sold",
+     "It flies away",
+     "It gets painted in bright colours"
+    ]
+   },
+   "de": {
+    "question": "Was passiert dem Piratenschiff fast jedes Mal, wenn es Asterix begegnet?",
+    "answer": "Es wird versenkt",
+    "wrong": [
+     "Es wird verkauft",
+     "Es fliegt davon",
+     "Es wird bunt bemalt"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0038",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which symbol gave Asterix his name?",
+    "answer": "The little star (asterisk)",
+    "wrong": [
+     "The question mark",
+     "The exclamation mark",
+     "The comma"
+    ],
+    "explanation": "And Obelix sounds like \"obelisk\"."
+   },
+   "de": {
+    "question": "Von welchem Zeichen hat Asterix seinen Namen?",
+    "answer": "Vom Sternchen (Asterisk)",
+    "wrong": [
+     "Vom Fragezeichen",
+     "Vom Rufzeichen",
+     "Vom Komma"
+    ],
+    "explanation": "Und Obelix klingt nach „Obelisk“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0039",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did Asterix author René Goscinny die?",
+    "answer": "1977",
+    "wrong": [
+     "1967",
+     "1987",
+     "1997"
+    ],
+    "explanation": "After that Uderzo carried on writing the stories alone."
+   },
+   "de": {
+    "question": "In welchem Jahr starb Asterix-Autor René Goscinny?",
+    "answer": "1977",
+    "wrong": [
+     "1967",
+     "1987",
+     "1997"
+    ],
+    "explanation": "Danach schrieb Uderzo die Geschichten allein weiter."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0040",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did Asterix artist Albert Uderzo die?",
+    "answer": "2020",
+    "wrong": [
+     "2009",
+     "2013",
+     "2023"
+    ],
+    "explanation": "He was 92 years old."
+   },
+   "de": {
+    "question": "In welchem Jahr starb Asterix-Zeichner Albert Uderzo?",
+    "answer": "2020",
+    "wrong": [
+     "2009",
+     "2013",
+     "2023"
+    ],
+    "explanation": "Er wurde 92 Jahre alt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0041",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are Asterix's parents called?",
+    "answer": "Astronomix and Sarsaparilla",
+    "wrong": [
+     "Obeliscoidix and Vanilla",
+     "Vitalstatistix and Impedimenta",
+     "Geriatrix and Panacea"
+    ]
+   },
+   "de": {
+    "question": "Wie heißen die Eltern von Asterix?",
+    "answer": "Astronomix und Praline",
+    "wrong": [
+     "Obeliscoidix und Popeline",
+     "Majestix und Gutemine",
+     "Methusalix und Falbala"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0042",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do Asterix and Obelix have in common?",
+    "answer": "They were born on the same day",
+    "wrong": [
+     "They have the same mother",
+     "They cannot swim",
+     "They used to be Romans"
+    ]
+   },
+   "de": {
+    "question": "Was haben Asterix und Obelix gemeinsam?",
+    "answer": "Sie sind am selben Tag geboren",
+    "wrong": [
+     "Sie haben dieselbe Mutter",
+     "Sie können nicht schwimmen",
+     "Sie waren einmal Römer"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0043",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the very first Asterix album called?",
+    "answer": "Asterix the Gaul",
+    "wrong": [
+     "Asterix and Cleopatra",
+     "Asterix the Legionary",
+     "Asterix and the Golden Sickle"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der allererste Asterix-Band?",
+    "answer": "Asterix der Gallier",
+    "wrong": [
+     "Asterix und Kleopatra",
+     "Asterix als Legionär",
+     "Die goldene Sichel"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0044",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the fishmonger Unhygienix's wife?",
+    "answer": "Bacteria",
+    "wrong": [
+     "Impedimenta",
+     "Vanilla",
+     "Panacea"
+    ],
+    "explanation": "Her German name, Jellosubmarine, is a nod to the Beatles' \"Yellow Submarine\"."
+   },
+   "de": {
+    "question": "Wie heißt die Frau des Fischhändlers Verleihnix?",
+    "answer": "Jellosubmarine",
+    "wrong": [
+     "Gutemine",
+     "Popeline",
+     "Falbala"
+    ],
+    "explanation": "Der deutsche Name spielt auf „Yellow Submarine“ von den Beatles an."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0045",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Roman spies on the village in the first Asterix album?",
+    "answer": "Caligula Minus",
+    "wrong": [
+     "Crismus Bonus",
+     "Tortuous Convolvulus",
+     "Preposterus"
+    ]
+   },
+   "de": {
+    "question": "Welcher Römer spioniert im ersten Asterix-Band das Dorf aus?",
+    "answer": "Caligula Minus",
+    "wrong": [
+     "Gaius Bonus",
+     "Tullius Destructivus",
+     "Technokratus"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0046",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the Egyptian architect Asterix helps?",
+    "answer": "Edifis",
+    "wrong": [
+     "Artifis",
+     "Watziznehm",
+     "Spartakis"
+    ],
+    "explanation": "He has to build a palace for Caesar in three months."
+   },
+   "de": {
+    "question": "Wie heißt der ägyptische Baumeister, dem Asterix hilft?",
+    "answer": "Numerobis",
+    "wrong": [
+     "Pyradonis",
+     "Erindjah",
+     "Spartakis"
+    ],
+    "explanation": "Er muss in drei Monaten einen Palast für Cäsar bauen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0047",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the architect Edifis's jealous rival?",
+    "answer": "Artifis",
+    "wrong": [
+     "Convolvulus",
+     "Prolix",
+     "Watziznehm"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der neidische Rivale des Baumeisters Numerobis?",
+    "answer": "Pyradonis",
+    "wrong": [
+     "Destructivus",
+     "Lügfix",
+     "Erindjah"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0048",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which pirate with a wooden leg keeps quoting Latin in Asterix?",
+    "answer": "Pegleg",
+    "wrong": [
+     "Baba",
+     "Redbeard",
+     "Justforkix"
+    ]
+   },
+   "de": {
+    "question": "Welcher Pirat mit Holzbein zitiert bei Asterix ständig lateinische Sprüche?",
+    "answer": "Dreifuß",
+    "wrong": [
+     "Baba",
+     "Rotbart",
+     "Grautvornix"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0049",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does everyone admire about Cleopatra in \"Asterix and Cleopatra\"?",
+    "answer": "Her nose",
+    "wrong": [
+     "Her hair",
+     "Her ears",
+     "Her feet"
+    ]
+   },
+   "de": {
+    "question": "Was bewundern alle an Kleopatra in „Asterix und Kleopatra“?",
+    "answer": "Ihre Nase",
+    "wrong": [
+     "Ihre Haare",
+     "Ihre Ohren",
+     "Ihre Füße"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0050",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Asterix's cousin from Britain?",
+    "answer": "Anticlimax",
+    "wrong": [
+     "Mykingdomforanos",
+     "Justforkix",
+     "Unhygienix"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der britische Vetter von Asterix?",
+    "answer": "Teefax",
+    "wrong": [
+     "Sebigbos",
+     "Grautvornix",
+     "Verleihnix"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0051",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does Caesar have built around the village in \"The Mansions of the Gods\"?",
+    "answer": "Roman apartment blocks",
+    "wrong": [
+     "A giant wall",
+     "A chariot track",
+     "A harbour"
+    ],
+    "explanation": "The idea is to turn the Gauls into Romans."
+   },
+   "de": {
+    "question": "Was lässt Cäsar in „Die Trabantenstadt“ rund ums Dorf bauen?",
+    "answer": "Römische Wohnhäuser",
+    "wrong": [
+     "Eine riesige Mauer",
+     "Eine Pferderennbahn",
+     "Einen Hafen"
+    ],
+    "explanation": "Die Gallier sollen so zu Römern werden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0052",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the fraudulent soothsayer in Asterix?",
+    "answer": "Prolix",
+    "wrong": [
+     "Anticlimax",
+     "Watziznehm",
+     "Preposterus"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der betrügerische Hellseher bei Asterix?",
+    "answer": "Lügfix",
+    "wrong": [
+     "Teefax",
+     "Erindjah",
+     "Technokratus"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0053",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where do Asterix and Obelix end up in \"Asterix and the Great Crossing\"?",
+    "answer": "America",
+    "wrong": [
+     "Australia",
+     "India",
+     "Iceland"
+    ]
+   },
+   "de": {
+    "question": "Wohin verschlägt es Asterix und Obelix in „Die große Überfahrt“?",
+    "answer": "Nach Amerika",
+    "wrong": [
+     "Nach Australien",
+     "Nach Indien",
+     "Nach Island"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0054",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which animal do Asterix and Obelix eat in America instead of wild boar?",
+    "answer": "Turkey",
+    "wrong": [
+     "Bison",
+     "Alligator",
+     "Lobster"
+    ]
+   },
+   "de": {
+    "question": "Welches Tier essen Asterix und Obelix in Amerika statt Wildschwein?",
+    "answer": "Truthahn",
+    "wrong": [
+     "Bison",
+     "Alligator",
+     "Hummer"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0055",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who is Justforkix?",
+    "answer": "Vitalstatistix's nephew",
+    "wrong": [
+     "A Viking prince",
+     "A pirate",
+     "Asterix's brother"
+    ],
+    "explanation": "The young man from Lutetia is sent to the village to toughen up."
+   },
+   "de": {
+    "question": "Wer ist Grautvornix?",
+    "answer": "Der Neffe von Majestix",
+    "wrong": [
+     "Ein Wikingerprinz",
+     "Ein Pirat",
+     "Der Bruder von Asterix"
+    ],
+    "explanation": "Der junge Mann aus Lutetia soll im Dorf ein richtiger Mann werden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0056",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do the Normans desperately want to learn in Asterix?",
+    "answer": "How to be afraid",
+    "wrong": [
+     "How to cook",
+     "How to swim",
+     "How to sing"
+    ],
+    "explanation": "They have heard that fear gives you wings and want to fly."
+   },
+   "de": {
+    "question": "Was wollen die Normannen bei Asterix unbedingt lernen?",
+    "answer": "Angst zu haben",
+    "wrong": [
+     "Zu kochen",
+     "Zu schwimmen",
+     "Zu singen"
+    ],
+    "explanation": "Sie haben gehört, dass Angst Flügel verleiht, und wollen fliegen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0057",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How does Asterix finally teach the Normans fear?",
+    "answer": "With Cacofonix's singing",
+    "wrong": [
+     "With a haunted house",
+     "With Obelix's fists",
+     "With a thunderstorm"
+    ]
+   },
+   "de": {
+    "question": "Womit bringt Asterix den Normannen endlich das Fürchten bei?",
+    "answer": "Mit dem Gesang von Troubadix",
+    "wrong": [
+     "Mit einem Geisterhaus",
+     "Mit den Fäusten von Obelix",
+     "Mit einem Gewitter"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0058",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which instrument does the bard Cacofonix usually play?",
+    "answer": "The lyre",
+    "wrong": [
+     "The drum",
+     "The flute",
+     "The trumpet"
+    ]
+   },
+   "de": {
+    "question": "Welches Instrument spielt der Barde Troubadix meistens?",
+    "answer": "Die Leier",
+    "wrong": [
+     "Die Trommel",
+     "Die Flöte",
+     "Die Trompete"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0059",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the proud Corsican chief in Asterix?",
+    "answer": "Boneywasawarriorwayayix",
+    "wrong": [
+     "Preposterus",
+     "Huevos y Bacon",
+     "Vitalstatistix"
+    ],
+    "explanation": "He is a nod to Napoleon."
+   },
+   "de": {
+    "question": "Wie heißt der stolze korsische Häuptling bei Asterix?",
+    "answer": "Osolemirnix",
+    "wrong": [
+     "Technokratus",
+     "Costa y Bravo",
+     "Majestix"
+    ],
+    "explanation": "Er ist eine Anspielung auf Napoleon."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0060",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What makes a pirate ship blow up in \"Asterix in Corsica\"?",
+    "answer": "A very smelly cheese",
+    "wrong": [
+     "A barrel of magic potion",
+     "A bolt of lightning",
+     "A menhir"
+    ]
+   },
+   "de": {
+    "question": "Was lässt in „Asterix auf Korsika“ ein Piratenschiff explodieren?",
+    "answer": "Ein stark riechender Käse",
+    "wrong": [
+     "Ein Fass Zaubertrank",
+     "Ein Blitz",
+     "Ein Hinkelstein"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0061",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the Spanish chief's son whom Asterix takes home?",
+    "answer": "Pepe",
+    "wrong": [
+     "Paco",
+     "Pedro",
+     "Pablo"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der spanische Häuptlingssohn, den Asterix nach Hause bringt?",
+    "answer": "Pepe",
+    "wrong": [
+     "Paco",
+     "Pedro",
+     "Pablo"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0062",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How does the little Spanish boy Pepe get his way in Asterix?",
+    "answer": "He holds his breath",
+    "wrong": [
+     "He cries loudly",
+     "He hides",
+     "He bites"
+    ],
+    "explanation": "Until he turns blue."
+   },
+   "de": {
+    "question": "Wie setzt der kleine Spanier Pepe bei Asterix seinen Willen durch?",
+    "answer": "Er hält die Luft an",
+    "wrong": [
+     "Er weint laut",
+     "Er versteckt sich",
+     "Er beißt"
+    ],
+    "explanation": "So lange, bis er blau anläuft."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0063",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why is magic potion banned at the Olympic Games in Asterix?",
+    "answer": "It counts as doping",
+    "wrong": [
+     "It tastes too bad",
+     "Caesar wants it for himself",
+     "It is too expensive"
+    ]
+   },
+   "de": {
+    "question": "Warum ist Zaubertrank bei den Olympischen Spielen in Asterix verboten?",
+    "answer": "Er gilt als Doping",
+    "wrong": [
+     "Er schmeckt zu schlecht",
+     "Cäsar will ihn selbst trinken",
+     "Er ist zu teuer"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0064",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does Asterix fly on the magic carpet?",
+    "answer": "India",
+    "wrong": [
+     "Egypt",
+     "Greece",
+     "China"
+    ],
+    "explanation": "The album is called \"Asterix and the Magic Carpet\"."
+   },
+   "de": {
+    "question": "Wohin fliegt Asterix mit dem fliegenden Teppich?",
+    "answer": "Nach Indien",
+    "wrong": [
+     "Nach Ägypten",
+     "Nach Griechenland",
+     "Nach China"
+    ],
+    "explanation": "Der Band heißt „Asterix im Morgenland“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0065",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the fakir with the flying carpet in Asterix?",
+    "answer": "Watziznehm",
+    "wrong": [
+     "Edifis",
+     "Prolix",
+     "Boneywasawarriorwayayix"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Fakir mit dem fliegenden Teppich bei Asterix?",
+    "answer": "Erindjah",
+    "wrong": [
+     "Numerobis",
+     "Lügfix",
+     "Osolemirnix"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0066",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many Roman camps surround Asterix's village?",
+    "answer": "4",
+    "wrong": [
+     "3",
+     "5",
+     "7"
+    ],
+    "explanation": "Totorum, Aquarium, Laudanum and Compendium."
+   },
+   "de": {
+    "question": "Wie viele Römerlager stehen rund um das Dorf von Asterix?",
+    "answer": "4",
+    "wrong": [
+     "3",
+     "5",
+     "7"
+    ],
+    "explanation": "Babaorum, Aquarium, Laudanum und Kleinbonum."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0067",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which of these is a Roman camp in Asterix?",
+    "answer": "Totorum",
+    "wrong": [
+     "Colosseum",
+     "Condatum",
+     "Lutetia"
+    ],
+    "explanation": "In French it is Babaorum, after the cake \"baba au rhum\"."
+   },
+   "de": {
+    "question": "Welches davon ist ein Römerlager bei Asterix?",
+    "answer": "Babaorum",
+    "wrong": [
+     "Colosseum",
+     "Condate",
+     "Lutetia"
+    ],
+    "explanation": "Der Name erinnert an „Baba au rhum“, einen Rumkuchen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0068",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Roman turns Obelix into a rich menhir businessman?",
+    "answer": "Preposterus",
+    "wrong": [
+     "Convolvulus",
+     "Crismus Bonus",
+     "Caligula Minus"
+    ],
+    "explanation": "You can read it in \"Obelix and Co.\""
+   },
+   "de": {
+    "question": "Welcher Römer macht Obelix mit Hinkelsteinen zum reichen Geschäftsmann?",
+    "answer": "Technokratus",
+    "wrong": [
+     "Destructivus",
+     "Gaius Bonus",
+     "Caligula Minus"
+    ],
+    "explanation": "Nachzulesen in „Obelix GmbH & Co. KG“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0069",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What must Asterix refill before he may return to the village?",
+    "answer": "An emptied cauldron with money",
+    "wrong": [
+     "The village well with water",
+     "A ship with fish",
+     "A barrel with magic potion"
+    ],
+    "explanation": "The album is \"Asterix and the Cauldron\"."
+   },
+   "de": {
+    "question": "Was muss Asterix wieder auffüllen, um ins Dorf zurück zu dürfen?",
+    "answer": "Einen geleerten Kupferkessel mit Geld",
+    "wrong": [
+     "Den Dorfbrunnen mit Wasser",
+     "Ein Schiff mit Fischen",
+     "Ein Fass mit Zaubertrank"
+    ],
+    "explanation": "Der Band heißt „Asterix und der Kupferkessel“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0070",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do Asterix and Obelix collect on their tour in \"Asterix and the Banquet\"?",
+    "answer": "Local specialities from all over Gaul",
+    "wrong": [
+     "Roman helmets",
+     "Gold coins",
+     "Autographs"
+    ],
+    "explanation": "That wins them a bet against a Roman who fences in the village."
+   },
+   "de": {
+    "question": "Was sammeln Asterix und Obelix bei ihrer „Tour de France“?",
+    "answer": "Spezialitäten aus ganz Gallien",
+    "wrong": [
+     "Römische Helme",
+     "Goldmünzen",
+     "Autogramme"
+    ],
+    "explanation": "So gewinnen sie eine Wette gegen einen Römer, der das Dorf einzäunt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0071",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Roman sows discord in the village in \"Asterix and the Roman Agent\"?",
+    "answer": "Tortuous Convolvulus",
+    "wrong": [
+     "Preposterus",
+     "Crismus Bonus",
+     "Caligula Minus"
+    ],
+    "explanation": "Wherever he goes, everyone starts arguing."
+   },
+   "de": {
+    "question": "Welcher Römer sät im „Streit um Asterix“ Zwietracht im Dorf?",
+    "answer": "Tullius Destructivus",
+    "wrong": [
+     "Technokratus",
+     "Gaius Bonus",
+     "Caligula Minus"
+    ],
+    "explanation": "Wo er auftaucht, streiten sofort alle."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0072",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who stirs up the village women against the men?",
+    "answer": "The female bard Bravura",
+    "wrong": [
+     "Queen Cleopatra",
+     "The beautiful Panacea",
+     "The Goth Kriemhild"
+    ]
+   },
+   "de": {
+    "question": "Wer bringt die Frauen im Dorf gegen die Männer auf?",
+    "answer": "Die Bardin Maestria",
+    "wrong": [
+     "Die Königin Kleopatra",
+     "Die schöne Falbala",
+     "Die Gotin Kriemhild"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0073",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What were Asterix and Obelix called in their first German version in 1965?",
+    "answer": "Siggi and Babarras",
+    "wrong": [
+     "Fix and Foxi",
+     "Max and Moritz",
+     "Nick and Nico"
+    ],
+    "explanation": "Publisher Rolf Kauka turned the Gauls into Germanic tribesmen, and the French cancelled his contract."
+   },
+   "de": {
+    "question": "Wie hießen Asterix und Obelix 1965 in ihrer ersten deutschen Fassung?",
+    "answer": "Siggi und Babarras",
+    "wrong": [
+     "Fix und Foxi",
+     "Max und Moritz",
+     "Nick und Nico"
+    ],
+    "explanation": "Verleger Rolf Kauka machte aus den Galliern Germanen. Die Franzosen kündigten ihm den Vertrag."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0074",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Asterix"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who translated the classic Asterix albums into German?",
+    "answer": "Gudrun Penndorf",
+    "wrong": [
+     "Erika Fuchs",
+     "Harry Rowohlt",
+     "Cornelia Funke"
+    ],
+    "explanation": "She translated the first 29 albums and invented German names such as Miraculix."
+   },
+   "de": {
+    "question": "Wer übersetzte die klassischen Asterix-Bände ins Deutsche?",
+    "answer": "Gudrun Penndorf",
+    "wrong": [
+     "Erika Fuchs",
+     "Harry Rowohlt",
+     "Cornelia Funke"
+    ],
+    "explanation": "Sie übersetzte die ersten 29 Bände und erfand Namen wie Miraculix."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0075",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city does Donald Duck live in?",
+    "answer": "Duckburg",
+    "wrong": [
+     "Gotham City",
+     "Metropolis",
+     "Smurf Village"
+    ]
+   },
+   "de": {
+    "question": "In welcher Stadt wohnt Donald Duck?",
+    "answer": "Entenhausen",
+    "wrong": [
+     "Gotham City",
+     "Metropolis",
+     "Schlumpfhausen"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0076",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are Donald Duck's three nephews called?",
+    "answer": "Huey, Dewey and Louie",
+    "wrong": [
+     "April, May and June",
+     "Morty, Ferdie and Mick",
+     "Alvin, Simon and Theodore"
+    ]
+   },
+   "de": {
+    "question": "Wie heißen die drei Neffen von Donald Duck?",
+    "answer": "Tick, Trick und Track",
+    "wrong": [
+     "Dicky, Dacky und Ducky",
+     "Mack, Muck und Mick",
+     "Fix, Foxi und Lupo"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0077",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Donald Duck's fabulously rich uncle?",
+    "answer": "Scrooge McDuck",
+    "wrong": [
+     "Gladstone Gander",
+     "John D. Rockerduck",
+     "Gyro Gearloose"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der steinreiche Onkel von Donald Duck?",
+    "answer": "Dagobert Duck",
+    "wrong": [
+     "Gustav Gans",
+     "Klaas Klever",
+     "Daniel Düsentrieb"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0078",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Donald Duck's girlfriend?",
+    "answer": "Daisy",
+    "wrong": [
+     "Minnie",
+     "Brigitta",
+     "Magica"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Freundin von Donald Duck?",
+    "answer": "Daisy",
+    "wrong": [
+     "Minnie",
+     "Gitta",
+     "Gundel"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0079",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which of Donald's cousins is always outrageously lucky?",
+    "answer": "Gladstone Gander",
+    "wrong": [
+     "Gus Goose",
+     "John D. Rockerduck",
+     "Ludwig Von Drake"
+    ]
+   },
+   "de": {
+    "question": "Welcher Vetter von Donald hat immer unverschämtes Glück?",
+    "answer": "Gustav Gans",
+    "wrong": [
+     "Franz Gans",
+     "Klaas Klever",
+     "Primus von Quack"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0080",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which lazy, greedy cousin of Donald lives on the farm?",
+    "answer": "Gus Goose",
+    "wrong": [
+     "Gladstone Gander",
+     "Gyro Gearloose",
+     "Grandpa Beagle"
+    ],
+    "explanation": "He is Grandma Duck's farmhand."
+   },
+   "de": {
+    "question": "Welcher faule, verfressene Vetter von Donald lebt auf dem Bauernhof?",
+    "answer": "Franz Gans",
+    "wrong": [
+     "Gustav Gans",
+     "Daniel Düsentrieb",
+     "Opa Knack"
+    ],
+    "explanation": "Er ist Knecht bei Oma Duck."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0081",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who lives on a farm near Duckburg?",
+    "answer": "Grandma Duck",
+    "wrong": [
+     "Daisy Duck",
+     "Brigitta MacBridge",
+     "Magica De Spell"
+    ]
+   },
+   "de": {
+    "question": "Wer wohnt in Entenhausen auf einem Bauernhof?",
+    "answer": "Oma Duck",
+    "wrong": [
+     "Daisy Duck",
+     "Gitta Gans",
+     "Gundel Gaukeley"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0082",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the inventor in Duckburg?",
+    "answer": "Gyro Gearloose",
+    "wrong": [
+     "Ludwig Von Drake",
+     "Gladstone Gander",
+     "Pete"
+    ],
+    "explanation": "In German his motto is \"Nothing is too hard for an engineer\", said with a rhyme."
+   },
+   "de": {
+    "question": "Wie heißt der Erfinder in Entenhausen?",
+    "answer": "Daniel Düsentrieb",
+    "wrong": [
+     "Primus von Quack",
+     "Gustav Gans",
+     "Kater Karlo"
+    ],
+    "explanation": "Sein Motto lautet: „Dem Ingeniör ist nichts zu schwör.“"
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0083",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Gyro Gearloose's small assistant with a light bulb for a head?",
+    "answer": "Little Helper",
+    "wrong": [
+     "Duck Avenger",
+     "Ratface",
+     "Battista"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der kleine Gehilfe von Daniel Düsentrieb mit der Glühbirne als Kopf?",
+    "answer": "Helferlein",
+    "wrong": [
+     "Phantomias",
+     "Nimmermehr",
+     "Baptist"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0084",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What number is on the licence plate of Donald's car?",
+    "answer": "313",
+    "wrong": [
+     "007",
+     "176",
+     "711"
+    ]
+   },
+   "de": {
+    "question": "Welche Nummer steht auf dem Kennzeichen von Donalds Auto?",
+    "answer": "313",
+    "wrong": [
+     "007",
+     "176",
+     "711"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0085",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Donald Duck called when he is a masked superhero?",
+    "answer": "Duck Avenger (Paperinik)",
+    "wrong": [
+     "Double Duck",
+     "Super Goof",
+     "Darkwing Duck"
+    ],
+    "explanation": "In German he is called Phantomias."
+   },
+   "de": {
+    "question": "Wie heißt Donald Duck, wenn er als maskierter Superheld unterwegs ist?",
+    "answer": "Phantomias",
+    "wrong": [
+     "DoppelDuck",
+     "Supergoof",
+     "Darkwing Duck"
+    ],
+    "explanation": "Auf Italienisch heißt er Paperinik."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0086",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who builds the gadgets for Donald's superhero self?",
+    "answer": "Gyro Gearloose",
+    "wrong": [
+     "Scrooge McDuck",
+     "Ludwig Von Drake",
+     "Goofy"
+    ]
+   },
+   "de": {
+    "question": "Wer baut die Geräte für Donalds Superhelden-Ich Phantomias?",
+    "answer": "Daniel Düsentrieb",
+    "wrong": [
+     "Dagobert Duck",
+     "Primus von Quack",
+     "Goofy"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0087",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which of Scrooge McDuck's rivals eats his hat in anger?",
+    "answer": "John D. Rockerduck",
+    "wrong": [
+     "Gladstone Gander",
+     "Flintheart Glomgold",
+     "Pete"
+    ]
+   },
+   "de": {
+    "question": "Welcher Rivale von Dagobert beißt vor Wut in seinen Hut?",
+    "answer": "Klaas Klever",
+    "wrong": [
+     "Gustav Gans",
+     "Mac Moneysac",
+     "Kater Karlo"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0088",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the first coin Scrooge McDuck ever earned called?",
+    "answer": "Number One Dime",
+    "wrong": [
+     "Golden Penny",
+     "Lucky Dollar",
+     "Silver Nickel"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die erste Münze, die Dagobert Duck je verdient hat?",
+    "answer": "Glückszehner",
+    "wrong": [
+     "Goldtaler",
+     "Pechpfennig",
+     "Silberling"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0089",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which witch wants to steal Scrooge McDuck's lucky coin?",
+    "answer": "Magica De Spell",
+    "wrong": [
+     "Brigitta MacBridge",
+     "Madam Mim",
+     "Daisy Duck"
+    ],
+    "explanation": "She wants to melt it into an amulet."
+   },
+   "de": {
+    "question": "Welche Hexe will Dagobert Duck seine Glücksmünze stehlen?",
+    "answer": "Gundel Gaukeley",
+    "wrong": [
+     "Gitta Gans",
+     "Madam Mim",
+     "Daisy Duck"
+    ],
+    "explanation": "Sie will daraus ein Amulett schmelzen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0090",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "On which volcano does the witch Magica De Spell live?",
+    "answer": "Mount Vesuvius",
+    "wrong": [
+     "Mount Etna",
+     "Stromboli",
+     "Mount Fuji"
+    ]
+   },
+   "de": {
+    "question": "An welchem Vulkan wohnt die Hexe Gundel Gaukeley?",
+    "answer": "Am Vesuv",
+    "wrong": [
+     "Am Ätna",
+     "Am Stromboli",
+     "Am Fudschi"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0091",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who keeps raiding Scrooge McDuck's money bin?",
+    "answer": "The Beagle Boys",
+    "wrong": [
+     "The Junior Woodchucks",
+     "The Daltons",
+     "The pirates"
+    ]
+   },
+   "de": {
+    "question": "Wer überfällt ständig den Geldspeicher von Dagobert Duck?",
+    "answer": "Die Panzerknacker",
+    "wrong": [
+     "Die Fieselschweiflinge",
+     "Die Daltons",
+     "Die Piraten"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0092",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which digits make up the Beagle Boys' numbers?",
+    "answer": "1, 6 and 7",
+    "wrong": [
+     "1, 2 and 3",
+     "0 and 7",
+     "4, 8 and 9"
+    ],
+    "explanation": "For example 176-167 or 176-761."
+   },
+   "de": {
+    "question": "Aus welchen Ziffern bestehen die Nummern der Panzerknacker?",
+    "answer": "1, 6 und 7",
+    "wrong": [
+     "1, 2 und 3",
+     "0 und 7",
+     "4, 8 und 9"
+    ],
+    "explanation": "Zum Beispiel 176-167 oder 176-761."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0093",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Beagle Boys' grandfather called?",
+    "answer": "Grandpa Beagle",
+    "wrong": [
+     "Grandpa Duck",
+     "Grandpa Pete",
+     "Grandpa Goof"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Großvater der Panzerknacker?",
+    "answer": "Opa Knack",
+    "wrong": [
+     "Opa Duck",
+     "Opa Karlo",
+     "Opa Klever"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0094",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which lady is hopelessly in love with Scrooge McDuck?",
+    "answer": "Brigitta MacBridge",
+    "wrong": [
+     "Magica De Spell",
+     "Clarabelle Cow",
+     "Grandma Duck"
+    ],
+    "explanation": "She comes from the Italian comics."
+   },
+   "de": {
+    "question": "Welche Dame ist unsterblich in Dagobert Duck verliebt?",
+    "answer": "Gitta Gans",
+    "wrong": [
+     "Gundel Gaukeley",
+     "Klarabella Kuh",
+     "Oma Duck"
+    ],
+    "explanation": "Sie stammt aus den italienischen Comics."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0095",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Scrooge McDuck's butler called in the German comics?",
+    "answer": "Baptist",
+    "wrong": [
+     "Alfred",
+     "James",
+     "Johann"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Butler von Dagobert Duck in den deutschen Comics?",
+    "answer": "Baptist",
+    "wrong": [
+     "Alfred",
+     "James",
+     "Johann"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0096",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which scout group do Huey, Dewey and Louie belong to?",
+    "answer": "The Junior Woodchucks",
+    "wrong": [
+     "The Beagle Boys",
+     "The Mouseketeers",
+     "The Billionaires Club"
+    ]
+   },
+   "de": {
+    "question": "Zu welchem Pfadfinder-Verein gehören Tick, Trick und Track?",
+    "answer": "Fähnlein Fieselschweif",
+    "wrong": [
+     "Die Panzerknacker",
+     "Die wilden Kerle",
+     "Club der Milliardäre"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0097",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which book do Huey, Dewey and Louie find the answer to everything?",
+    "answer": "The Junior Woodchucks' Guidebook",
+    "wrong": [
+     "The Duckburg Times",
+     "The Book of Spells",
+     "The Golden Book"
+    ]
+   },
+   "de": {
+    "question": "In welchem Buch finden Tick, Trick und Track die Antwort auf jede Frage?",
+    "answer": "Im Schlauen Buch",
+    "wrong": [
+     "Im Lustigen Taschenbuch",
+     "Im Zauberbuch",
+     "Im Goldenen Buch"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0098",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Under which code name does Donald Duck work as a secret agent?",
+    "answer": "Double Duck",
+    "wrong": [
+     "Duck Avenger",
+     "Agent 313",
+     "Double-O Duck"
+    ]
+   },
+   "de": {
+    "question": "Unter welchem Decknamen arbeitet Donald Duck als Geheimagent?",
+    "answer": "DoppelDuck",
+    "wrong": [
+     "Phantomias",
+     "Agent 313",
+     "Null Null Duck"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0099",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen",
+    "LTB"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year was the first \"Lustiges Taschenbuch\" (German Disney pocket book) published?",
+    "answer": "1967",
+    "wrong": [
+     "1951",
+     "1975",
+     "1983"
+    ]
+   },
+   "de": {
+    "question": "In welchem Jahr erschien das erste Lustige Taschenbuch?",
+    "answer": "1967",
+    "wrong": [
+     "1951",
+     "1975",
+     "1983"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0100",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Entenhausen",
+    "LTB"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the title of the very first \"Lustiges Taschenbuch\"?",
+    "answer": "Der Kolumbusfalter (The Columbus Butterfly)",
+    "wrong": [
+     "Onkel Dagobert bleibt Sieger",
+     "Donald mal ganz anders",
+     "Micky-Maus-Parade"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt das allererste Lustige Taschenbuch?",
+    "answer": "Der Kolumbusfalter",
+    "wrong": [
+     "Onkel Dagobert bleibt Sieger",
+     "Donald mal ganz anders",
+     "Micky-Maus-Parade"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0101",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen",
+    "LTB"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do you see when you line up several \"Lustige Taschenbücher\" on a shelf?",
+    "answer": "The spines form a picture",
+    "wrong": [
+     "They glow in the dark",
+     "They form a poem",
+     "They form a map of Duckburg"
+    ],
+    "explanation": "This has been the case since volume 119 from 1987."
+   },
+   "de": {
+    "question": "Was sieht man, wenn man mehrere Lustige Taschenbücher ins Regal stellt?",
+    "answer": "Die Buchrücken ergeben ein Bild",
+    "wrong": [
+     "Sie leuchten im Dunkeln",
+     "Sie bilden ein Gedicht",
+     "Sie ergeben eine Landkarte von Entenhausen"
+    ],
+    "explanation": "Das gibt es seit Band 119 aus dem Jahr 1987."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0102",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen",
+    "LTB"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country do most stories in the \"Lustiges Taschenbuch\" come from?",
+    "answer": "Italy",
+    "wrong": [
+     "The USA",
+     "Germany",
+     "France"
+    ]
+   },
+   "de": {
+    "question": "Aus welchem Land kommen die meisten Geschichten im Lustigen Taschenbuch?",
+    "answer": "Aus Italien",
+    "wrong": [
+     "Aus den USA",
+     "Aus Deutschland",
+     "Aus Frankreich"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0103",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Entenhausen",
+    "LTB"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was special about the \"Lustige Taschenbücher\" until 1987?",
+    "answer": "Only every second double page was in colour",
+    "wrong": [
+     "They were in Italian",
+     "They had no speech bubbles",
+     "You read them from back to front"
+    ]
+   },
+   "de": {
+    "question": "Was war an den Lustigen Taschenbüchern bis 1987 besonders?",
+    "answer": "Nur jede zweite Doppelseite war farbig",
+    "wrong": [
+     "Sie waren auf Italienisch",
+     "Sie hatten keine Sprechblasen",
+     "Man las sie von hinten nach vorne"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0104",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Entenhausen"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What kind of suit does Donald Duck wear?",
+    "answer": "A sailor suit",
+    "wrong": [
+     "A tailcoat",
+     "A tracksuit",
+     "A diving suit"
+    ],
+    "explanation": "He usually wears no trousers."
+   },
+   "de": {
+    "question": "Was für einen Anzug trägt Donald Duck?",
+    "answer": "Einen Matrosenanzug",
+    "wrong": [
+     "Einen Frack",
+     "Einen Trainingsanzug",
+     "Einen Taucheranzug"
+    ],
+    "explanation": "Eine Hose trägt er meistens nicht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0105",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Donald's quarrelsome neighbour called?",
+    "answer": "Neighbour Jones",
+    "wrong": [
+     "Gearloose",
+     "Rockerduck",
+     "Casey"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt Donalds streitsüchtiger Nachbar?",
+    "answer": "Zorngiebel",
+    "wrong": [
+     "Düsentrieb",
+     "Klever",
+     "Issel"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0106",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are Daisy Duck's three nieces called?",
+    "answer": "April, May and June",
+    "wrong": [
+     "Huey, Dewey and Louie",
+     "Summer, Autumn and Winter",
+     "Faith, Hope and Charity"
+    ]
+   },
+   "de": {
+    "question": "Wie heißen die drei Nichten von Daisy Duck?",
+    "answer": "Dicky, Dacky und Ducky",
+    "wrong": [
+     "Tick, Trick und Track",
+     "Gitta, Gundel und Gerda",
+     "Minnie, Micky und Mack"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0107",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which gold rush did Scrooge McDuck make his fortune?",
+    "answer": "The Klondike",
+    "wrong": [
+     "California",
+     "Australia",
+     "South Africa"
+    ]
+   },
+   "de": {
+    "question": "Bei welchem Goldrausch wurde Dagobert Duck reich?",
+    "answer": "Am Klondike",
+    "wrong": [
+     "In Kalifornien",
+     "In Australien",
+     "In Südafrika"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0108",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does Scrooge's rival Flintheart Glomgold come from in the Carl Barks comics?",
+    "answer": "South Africa",
+    "wrong": [
+     "Scotland",
+     "Ireland",
+     "Canada"
+    ],
+    "explanation": "The TV series \"DuckTales\" later made him Scottish."
+   },
+   "de": {
+    "question": "Aus welchem Land stammt Dagoberts Rivale Mac Moneysac bei Carl Barks?",
+    "answer": "Aus Südafrika",
+    "wrong": [
+     "Aus Schottland",
+     "Aus Irland",
+     "Aus Kanada"
+    ],
+    "explanation": "Der schottisch klingende deutsche Name führt in die Irre."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0109",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country does Scrooge McDuck originally come from?",
+    "answer": "Scotland",
+    "wrong": [
+     "The USA",
+     "England",
+     "Switzerland"
+    ]
+   },
+   "de": {
+    "question": "Aus welchem Land stammt Dagobert Duck ursprünglich?",
+    "answer": "Aus Schottland",
+    "wrong": [
+     "Aus den USA",
+     "Aus England",
+     "Aus der Schweiz"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0110",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was created by Carl Barks?",
+    "answer": "Scrooge McDuck",
+    "wrong": [
+     "Donald Duck",
+     "Mickey Mouse",
+     "Goofy"
+    ],
+    "explanation": "Scrooge first appeared in 1947."
+   },
+   "de": {
+    "question": "Wer wurde von Carl Barks erfunden?",
+    "answer": "Dagobert Duck",
+    "wrong": [
+     "Donald Duck",
+     "Micky Maus",
+     "Goofy"
+    ],
+    "explanation": "Dagobert hatte 1947 seinen ersten Auftritt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0111",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which house does Donald discover the diary of the original masked thief Fantomius?",
+    "answer": "Villa Rosa",
+    "wrong": [
+     "Villa Villekulla",
+     "Duck Manor",
+     "Castle McDuck"
+    ]
+   },
+   "de": {
+    "question": "In welchem Haus entdeckt Donald das Tagebuch des ersten Phantomias?",
+    "answer": "Villa Rosa",
+    "wrong": [
+     "Villa Kunterbunt",
+     "Haus Entenruh",
+     "Schloss Duckenburgh"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0112",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country was Donald's superhero identity invented in 1969?",
+    "answer": "Italy",
+    "wrong": [
+     "The USA",
+     "Germany",
+     "Denmark"
+    ],
+    "explanation": "The idea came from Elisa Penna, it was written by Guido Martina and drawn by Giovan Battista Carpi."
+   },
+   "de": {
+    "question": "In welchem Land wurde Donalds Superhelden-Ich Phantomias 1969 erfunden?",
+    "answer": "Italien",
+    "wrong": [
+     "USA",
+     "Deutschland",
+     "Dänemark"
+    ],
+    "explanation": "Die Idee kam von Elisa Penna, geschrieben hat Guido Martina, gezeichnet Giovan Battista Carpi."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0113",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which animal accompanies the witch Magica De Spell?",
+    "answer": "A raven",
+    "wrong": [
+     "A cat",
+     "A toad",
+     "A bat"
+    ],
+    "explanation": "In German he is usually called Nimmermehr (\"Nevermore\"), after a poem by Edgar Allan Poe."
+   },
+   "de": {
+    "question": "Welches Tier begleitet die Hexe Gundel Gaukeley?",
+    "answer": "Ein Rabe",
+    "wrong": [
+     "Eine Katze",
+     "Eine Kröte",
+     "Eine Fledermaus"
+    ],
+    "explanation": "Er heißt meistens Nimmermehr, nach einem Gedicht von Edgar Allan Poe."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0114",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Entenhausen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who translated the Duckburg stories and shaped their German language?",
+    "answer": "Erika Fuchs",
+    "wrong": [
+     "Gudrun Penndorf",
+     "Astrid Lindgren",
+     "Christine Nöstlinger"
+    ],
+    "explanation": "German comic words like \"grübel\" and \"seufz\" are jokingly called \"Erikativ\" after her."
+   },
+   "de": {
+    "question": "Wer übersetzte die Geschichten aus Entenhausen und prägte ihre deutsche Sprache?",
+    "answer": "Erika Fuchs",
+    "wrong": [
+     "Gudrun Penndorf",
+     "Astrid Lindgren",
+     "Christine Nöstlinger"
+    ],
+    "explanation": "Wörter wie „grübel“ und „seufz“ nennt man nach ihr „Erikativ“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0115",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was Mickey Mouse originally going to be called?",
+    "answer": "Mortimer",
+    "wrong": [
+     "Oswald",
+     "Walter",
+     "Melvin"
+    ],
+    "explanation": "Walt Disney's wife Lillian is said to have objected."
+   },
+   "de": {
+    "question": "Wie sollte Micky Maus ursprünglich heißen?",
+    "answer": "Mortimer",
+    "wrong": [
+     "Oswald",
+     "Walter",
+     "Melvin"
+    ],
+    "explanation": "Angeblich war Walt Disneys Frau Lillian dagegen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0116",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did \"Steamboat Willie\" with Mickey Mouse hit the cinema?",
+    "answer": "1928",
+    "wrong": [
+     "1918",
+     "1937",
+     "1945"
+    ],
+    "explanation": "18 November 1928 is regarded as Mickey's birthday."
+   },
+   "de": {
+    "question": "In welchem Jahr kam „Steamboat Willie“ mit Micky Maus ins Kino?",
+    "answer": "1928",
+    "wrong": [
+     "1918",
+     "1937",
+     "1945"
+    ],
+    "explanation": "Der 18. November 1928 gilt als Mickys Geburtstag."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0117",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Micky Maus"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Mickey Mouse's girlfriend?",
+    "answer": "Minnie",
+    "wrong": [
+     "Daisy",
+     "Clarabelle",
+     "Brigitta"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Freundin von Micky Maus?",
+    "answer": "Minnie",
+    "wrong": [
+     "Daisy",
+     "Klarabella",
+     "Gitta"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0118",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Micky Maus"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Mickey Mouse's dog?",
+    "answer": "Pluto",
+    "wrong": [
+     "Goofy",
+     "Dogmatix",
+     "Bolivar"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Hund von Micky Maus?",
+    "answer": "Pluto",
+    "wrong": [
+     "Goofy",
+     "Idefix",
+     "Bolivar"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0119",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Micky Maus"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What colour are Mickey Mouse's shorts?",
+    "answer": "Red",
+    "wrong": [
+     "Blue",
+     "Green",
+     "Yellow"
+    ]
+   },
+   "de": {
+    "question": "Welche Farbe hat die Hose von Micky Maus?",
+    "answer": "Rot",
+    "wrong": [
+     "Blau",
+     "Grün",
+     "Gelb"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0120",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What colour are Mickey Mouse's shoes?",
+    "answer": "Yellow",
+    "wrong": [
+     "Red",
+     "Black",
+     "White"
+    ]
+   },
+   "de": {
+    "question": "Welche Farbe haben die Schuhe von Micky Maus?",
+    "answer": "Gelb",
+    "wrong": [
+     "Rot",
+     "Schwarz",
+     "Weiß"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0121",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many fingers does Mickey Mouse have on each hand, including the thumb?",
+    "answer": "4",
+    "wrong": [
+     "3",
+     "5",
+     "6"
+    ],
+    "explanation": "It was quicker to draw and looked better."
+   },
+   "de": {
+    "question": "Wie viele Finger hat Micky Maus an jeder Hand, mit Daumen?",
+    "answer": "4",
+    "wrong": [
+     "3",
+     "5",
+     "6"
+    ],
+    "explanation": "Das war schneller zu zeichnen und sah besser aus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0122",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Micky Maus"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Mickey Mouse's biggest enemy?",
+    "answer": "Pete",
+    "wrong": [
+     "Goofy",
+     "John D. Rockerduck",
+     "Gladstone Gander"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der größte Widersacher von Micky Maus?",
+    "answer": "Kater Karlo",
+    "wrong": [
+     "Goofy",
+     "Klaas Klever",
+     "Gustav Gans"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0123",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Pete's girlfriend in the Mickey Mouse comics?",
+    "answer": "Trudy",
+    "wrong": [
+     "Minnie",
+     "Clarabelle",
+     "Brigitta"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Verlobte von Kater Karlo?",
+    "answer": "Trudi",
+    "wrong": [
+     "Minnie",
+     "Klarabella",
+     "Gitta"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0124",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Micky Maus"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Mickey Mouse's clumsy best friend?",
+    "answer": "Goofy",
+    "wrong": [
+     "Pluto",
+     "Donald",
+     "Pete"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der tollpatschige beste Freund von Micky Maus?",
+    "answer": "Goofy",
+    "wrong": [
+     "Pluto",
+     "Donald",
+     "Kater Karlo"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0125",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are Mickey Mouse's nephews called?",
+    "answer": "Morty and Ferdie",
+    "wrong": [
+     "Huey and Dewey",
+     "Chip and Dale",
+     "Tom and Jerry"
+    ]
+   },
+   "de": {
+    "question": "Wie heißen die Neffen von Micky Maus?",
+    "answer": "Mack und Muck",
+    "wrong": [
+     "Tick und Trick",
+     "Fix und Foxi",
+     "Dick und Doof"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0126",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the police chief Mickey Mouse often helps?",
+    "answer": "Chief O'Hara",
+    "wrong": [
+     "Detective Casey",
+     "Inspector Gadget",
+     "Lieutenant Columbo"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Polizeichef, dem Micky Maus oft hilft?",
+    "answer": "Kommissar Hunter",
+    "wrong": [
+     "Inspektor Issel",
+     "Kommissar Rex",
+     "Inspektor Columbo"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0127",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which detective is jealous of Mickey and messes up almost every case?",
+    "answer": "Detective Casey",
+    "wrong": [
+     "Chief O'Hara",
+     "Umperio Bogarto",
+     "Pete"
+    ]
+   },
+   "de": {
+    "question": "Welcher Kriminalbeamte ist eifersüchtig auf Micky und vermasselt fast jeden Fall?",
+    "answer": "Inspektor Issel",
+    "wrong": [
+     "Kommissar Hunter",
+     "Hubert Bogart",
+     "Kater Karlo"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0128",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which friend of Mickey Mouse comes from the future?",
+    "answer": "Eega Beeva",
+    "wrong": [
+     "Goofy",
+     "Horace Horsecollar",
+     "Ludwig Von Drake"
+    ],
+    "explanation": "In Italian he is called Eta Beta, in German Gamma."
+   },
+   "de": {
+    "question": "Welcher Freund von Micky Maus kommt aus der Zukunft?",
+    "answer": "Gamma",
+    "wrong": [
+     "Goofy",
+     "Rudi Ross",
+     "Primus von Quack"
+    ],
+    "explanation": "Auf Italienisch heißt er Eta Beta."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0129",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the villain in the black cloak who threatens Mickey Mouse?",
+    "answer": "The Phantom Blot",
+    "wrong": [
+     "Duck Avenger",
+     "Darth Vader",
+     "The Penguin"
+    ],
+    "explanation": "He first appeared in 1939."
+   },
+   "de": {
+    "question": "Wie heißt der Schurke im schwarzen Umhang, der Micky Maus bedroht?",
+    "answer": "Das Schwarze Phantom",
+    "wrong": [
+     "Phantomias",
+     "Darth Vader",
+     "Der Pinguin"
+    ],
+    "explanation": "Hinter der Verkleidung steckt in den deutschen Comics der Gauner Plattnase."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0130",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What animal is Clarabelle, Minnie Mouse's friend?",
+    "answer": "A cow",
+    "wrong": [
+     "A mouse",
+     "A hen",
+     "A horse"
+    ]
+   },
+   "de": {
+    "question": "Welches Tier ist Klarabella, die Freundin von Minnie Maus?",
+    "answer": "Eine Kuh",
+    "wrong": [
+     "Eine Maus",
+     "Ein Huhn",
+     "Ein Pferd"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0131",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What animal is Horace Horsecollar, an old friend of Mickey Mouse?",
+    "answer": "A horse",
+    "wrong": [
+     "A rooster",
+     "A dog",
+     "A donkey"
+    ]
+   },
+   "de": {
+    "question": "Welches Tier ist Rudi Ross, ein alter Freund von Micky Maus?",
+    "answer": "Ein Pferd",
+    "wrong": [
+     "Ein Hahn",
+     "Ein Hund",
+     "Ein Esel"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0132",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did the first Mickey Mouse newspaper strip appear?",
+    "answer": "1930",
+    "wrong": [
+     "1920",
+     "1945",
+     "1951"
+    ]
+   },
+   "de": {
+    "question": "In welchem Jahr erschien der erste Micky-Maus-Comic in einer Zeitung?",
+    "answer": "1930",
+    "wrong": [
+     "1920",
+     "1945",
+     "1951"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0133",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does Mickey Mouse play in the film \"Fantasia\"?",
+    "answer": "A sorcerer's apprentice",
+    "wrong": [
+     "A knight",
+     "A pirate",
+     "A cowboy"
+    ],
+    "explanation": "The brooms he enchants will not stop fetching water."
+   },
+   "de": {
+    "question": "Was spielt Micky Maus im Film „Fantasia“?",
+    "answer": "Einen Zauberlehrling",
+    "wrong": [
+     "Einen Ritter",
+     "Einen Piraten",
+     "Einen Cowboy"
+    ],
+    "explanation": "Die Besen, die er verzaubert, hören nicht mehr auf, Wasser zu schleppen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0134",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did the first \"Micky Maus\" comic magazine appear in Germany?",
+    "answer": "1951",
+    "wrong": [
+     "1933",
+     "1945",
+     "1967"
+    ]
+   },
+   "de": {
+    "question": "In welchem Jahr erschien das erste Micky-Maus-Heft in Deutschland?",
+    "answer": "1951",
+    "wrong": [
+     "1933",
+     "1945",
+     "1967"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0135",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which artist created Mickey Mouse together with Walt Disney?",
+    "answer": "Ub Iwerks",
+    "wrong": [
+     "Carl Barks",
+     "Floyd Gottfredson",
+     "Romano Scarpa"
+    ]
+   },
+   "de": {
+    "question": "Welcher Zeichner erfand Micky Maus gemeinsam mit Walt Disney?",
+    "answer": "Ub Iwerks",
+    "wrong": [
+     "Carl Barks",
+     "Floyd Gottfredson",
+     "Romano Scarpa"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0136",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which film featuring Mickey Mouse was made before \"Steamboat Willie\"?",
+    "answer": "Plane Crazy",
+    "wrong": [
+     "Fantasia",
+     "Dumbo",
+     "Bambi"
+    ],
+    "explanation": "In it Mickey tries to build an aeroplane."
+   },
+   "de": {
+    "question": "Wie heißt der Film, in dem Micky Maus noch vor „Steamboat Willie“ mitspielte?",
+    "answer": "Plane Crazy",
+    "wrong": [
+     "Fantasia",
+     "Dumbo",
+     "Bambi"
+    ],
+    "explanation": "Darin versucht Micky, ein Flugzeug zu bauen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0137",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who drew the Mickey Mouse newspaper strips for decades?",
+    "answer": "Floyd Gottfredson",
+    "wrong": [
+     "Carl Barks",
+     "Don Rosa",
+     "Charles M. Schulz"
+    ]
+   },
+   "de": {
+    "question": "Wer zeichnete jahrzehntelang die Micky-Maus-Strips für die Zeitungen?",
+    "answer": "Floyd Gottfredson",
+    "wrong": [
+     "Carl Barks",
+     "Don Rosa",
+     "Charles M. Schulz"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0138",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Mickey Mouse called in Italian?",
+    "answer": "Topolino",
+    "wrong": [
+     "Paperino",
+     "Pippo",
+     "Pinocchio"
+    ],
+    "explanation": "It means \"little mouse\". Paperino is Donald Duck and Pippo is Goofy."
+   },
+   "de": {
+    "question": "Wie heißt Micky Maus auf Italienisch?",
+    "answer": "Topolino",
+    "wrong": [
+     "Paperino",
+     "Pippo",
+     "Pinocchio"
+    ],
+    "explanation": "Das heißt „Mäuschen“. Paperino ist Donald Duck und Pippo ist Goofy."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "co-0139",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "hard",
+   "tags": [
+    "Micky Maus"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did Walt Disney receive an honorary Oscar for in 1932?",
+    "answer": "Creating Mickey Mouse",
+    "wrong": [
+     "\"Snow White\"",
+     "Creating Donald Duck",
+     "The first Disneyland"
+    ]
+   },
+   "de": {
+    "question": "Wofür bekam Walt Disney 1932 einen Ehren-Oscar?",
+    "answer": "Für die Erfindung von Micky Maus",
+    "wrong": [
+     "Für „Schneewittchen“",
+     "Für die Erfindung von Donald Duck",
+     "Für das erste Disneyland"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}

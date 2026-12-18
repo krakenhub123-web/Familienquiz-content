@@ -1,12 +1,12 @@
 {
  "format": 1,
- "version": 22,
- "generated": "2026-12-13",
- "minAppVersion": "0.4.0",
- "contentHash": "c173f0f04c2c460c74d17b28d40c98140f0e97b2b559efd6675d514bed5ede4f",
+ "version": 25,
+ "generated": "2026-12-18",
+ "minAppVersion": "0.5.0",
+ "contentHash": "5f406d395b760b29ab04133561c710791c36ccda76033d598873e9b1321d6007",
  "categories": {
   "file": "categories.json",
-  "sha256": "6fcb1b1eb48a1e96678fd2af25d789e0447fd36d003ae244e34336df89a44f2c"
+  "sha256": "7e11a35cf96d21e781ebd3fe139783d627c589fceb55e7f8cba6686455a2150f"
  },
  "packs": [
   {
@@ -73,6 +73,13 @@
    "sha256": "22ab3b63d8fad5c851291c6e70c51205aeb64a8062c5a2091d5423283327a7bd"
   },
   {
+   "id": "comics-01",
+   "file": "packs/comics-01.json",
+   "title": "Comics",
+   "count": 139,
+   "sha256": "4c64a6c6ca24adcc605a6b202b2cf652e09e887bd28a2ca531dc9df39d855330"
+  },
+  {
    "id": "eigene-01",
    "file": "packs/eigene-01.json",
    "title": "Eigene Fragen",
@@ -106,6 +113,13 @@
    "title": "Kinderfragen 3",
    "count": 271,
    "sha256": "b0d9a7648de63da1fd44bf846a69e29fc73806dd3d7e1bda226cba61489410f3"
+  },
+  {
+   "id": "mundart-01",
+   "file": "packs/mundart-01.json",
+   "title": "Dornbirner Mundart",
+   "count": 280,
+   "sha256": "c2a3215217d5dd5fcecfb047faa263b3acc62087025fa69173c72c5792c663cf"
   },
   {
    "id": "niederlande-01",
