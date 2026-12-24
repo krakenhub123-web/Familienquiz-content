@@ -63,6 +63,12 @@
       "icon": "💬"
     },
     {
+      "id": "sprachen",
+      "de": "Sprachen",
+      "en": "Languages",
+      "icon": "🌐"
+    },
+    {
       "id": "sport",
       "de": "Sport",
       "en": "Sport",

@@ -1,0 +1,7223 @@
+{
+ "id": "sprachen-01",
+ "title": "Sprachen",
+ "questions": [
+  {
+   "id": "sp-0001",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"thank you\" in French?",
+    "answer": "Merci",
+    "wrong": [
+     "Bonjour",
+     "Pardon",
+     "Salut"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Danke“ auf Französisch?",
+    "answer": "Merci",
+    "wrong": [
+     "Bonjour",
+     "Pardon",
+     "Salut"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0002",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"good day\" in French?",
+    "answer": "Bonjour",
+    "wrong": [
+     "Bonsoir",
+     "Merci",
+     "Au revoir"
+    ],
+    "explanation": "In the evening you say \"bonsoir\"."
+   },
+   "de": {
+    "question": "Was heißt „Guten Tag“ auf Französisch?",
+    "answer": "Bonjour",
+    "wrong": [
+     "Bonsoir",
+     "Merci",
+     "Au revoir"
+    ],
+    "explanation": "Am Abend sagt man „bonsoir“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0003",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"goodbye\" in French?",
+    "answer": "Au revoir",
+    "wrong": [
+     "Bonjour",
+     "S'il vous plaît",
+     "Bon appétit"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Auf Wiedersehen“ auf Französisch?",
+    "answer": "Au revoir",
+    "wrong": [
+     "Bonjour",
+     "S'il vous plaît",
+     "Bon appétit"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0004",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "How do you say \"please\" in French?",
+    "answer": "S'il vous plaît",
+    "wrong": [
+     "Merci",
+     "Voilà",
+     "Excusez-moi"
+    ],
+    "explanation": "Literally \"if it pleases you\"; among friends it is \"s'il te plaît\"."
+   },
+   "de": {
+    "question": "Was heißt „bitte“ (beim Bitten) auf Französisch?",
+    "answer": "S'il vous plaît",
+    "wrong": [
+     "Merci",
+     "Voilà",
+     "Excusez-moi"
+    ],
+    "explanation": "Wörtlich: „wenn es Ihnen gefällt“. Unter Freunden sagt man „s'il te plaît“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0005",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"un chat\" in French?",
+    "answer": "A cat",
+    "wrong": [
+     "A dog",
+     "A hat",
+     "A castle"
+    ],
+    "explanation": "A dog is \"un chien\", a castle \"un château\"."
+   },
+   "de": {
+    "question": "Was ist „un chat“?",
+    "answer": "Eine Katze",
+    "wrong": [
+     "Ein Hund",
+     "Ein Hut",
+     "Ein Schloss"
+    ],
+    "explanation": "Ein Hund ist „un chien“, ein Schloss „un château“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0006",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"le pain\" in French?",
+    "answer": "Bread",
+    "wrong": [
+     "Pain",
+     "Ham",
+     "A pear"
+    ],
+    "explanation": "A baker is \"le boulanger\"."
+   },
+   "de": {
+    "question": "Was ist „le pain“?",
+    "answer": "Das Brot",
+    "wrong": [
+     "Der Schmerz",
+     "Der Schinken",
+     "Die Birne"
+    ],
+    "explanation": "Ein Bäcker ist „le boulanger“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0007",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la pomme\" in French?",
+    "answer": "An apple",
+    "wrong": [
+     "A potato",
+     "A pear",
+     "A pump"
+    ],
+    "explanation": "The potato is \"pomme de terre\", literally \"earth apple\" – just like Austrian \"Erdapfel\"."
+   },
+   "de": {
+    "question": "Was ist „la pomme“?",
+    "answer": "Der Apfel",
+    "wrong": [
+     "Die Kartoffel",
+     "Die Birne",
+     "Die Pumpe"
+    ],
+    "explanation": "Die Kartoffel heißt „pomme de terre“, wörtlich „Erdapfel“ – wie in Österreich."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0008",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"pomme de terre\" (potato) literally mean?",
+    "answer": "Earth apple",
+    "wrong": [
+     "Stone fruit",
+     "Garden pear",
+     "Ground fruit"
+    ],
+    "explanation": "Just like the Austrian German word \"Erdapfel\"."
+   },
+   "de": {
+    "question": "Was heißt „la pomme de terre“ wörtlich?",
+    "answer": "Erdapfel",
+    "wrong": [
+     "Steinobst",
+     "Gartenbirne",
+     "Bodenfrucht"
+    ],
+    "explanation": "Genau wie der österreichische „Erdapfel“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0009",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which number is \"quatre\" in French?",
+    "answer": "4",
+    "wrong": [
+     "14",
+     "40",
+     "8"
+    ]
+   },
+   "de": {
+    "question": "Welche Zahl ist „quatre“?",
+    "answer": "4",
+    "wrong": [
+     "14",
+     "40",
+     "8"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0010",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Französisch",
+    "Zahlen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How do you say 80 in French?",
+    "answer": "Quatre-vingts (four twenties)",
+    "wrong": [
+     "Huitante",
+     "Octante",
+     "Huit-dix"
+    ],
+    "explanation": "In Switzerland \"huitante\" is used; in France they count in twenties."
+   },
+   "de": {
+    "question": "Wie sagt man auf Französisch 80?",
+    "answer": "Quatre-vingts (vier mal zwanzig)",
+    "wrong": [
+     "Huitante",
+     "Octante",
+     "Huit-dix"
+    ],
+    "explanation": "In Teilen der Schweiz sagt man „huitante“. In Frankreich und Belgien zählt man hier in Zwanzigern."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0011",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Französisch",
+    "Zahlen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How do you say 70 in France?",
+    "answer": "Soixante-dix (sixty and ten)",
+    "wrong": [
+     "Septante",
+     "Sept-dix",
+     "Septième"
+    ],
+    "explanation": "In Belgium and Switzerland they say \"septante\"."
+   },
+   "de": {
+    "question": "Wie heißt die Zahl 70 in Frankreich?",
+    "answer": "Soixante-dix (sechzig und zehn)",
+    "wrong": [
+     "Septante",
+     "Sept-dix",
+     "Septième"
+    ],
+    "explanation": "In Belgien und der Schweiz sagt man „septante“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0012",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which day of the week is \"lundi\"?",
+    "answer": "Monday",
+    "wrong": [
+     "Wednesday",
+     "Sunday",
+     "Friday"
+    ],
+    "explanation": "Like Monday, it is named after the Moon (la lune)."
+   },
+   "de": {
+    "question": "Welcher Wochentag ist „lundi“?",
+    "answer": "Montag",
+    "wrong": [
+     "Mittwoch",
+     "Sonntag",
+     "Freitag"
+    ],
+    "explanation": "Er ist nach dem Mond (la lune) benannt, wie der Montag."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0013",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which day of the week is \"mercredi\"?",
+    "answer": "Wednesday",
+    "wrong": [
+     "Tuesday",
+     "Thursday",
+     "Saturday"
+    ],
+    "explanation": "It is named after the god Mercury."
+   },
+   "de": {
+    "question": "Welcher Wochentag ist „mercredi“?",
+    "answer": "Mittwoch",
+    "wrong": [
+     "Dienstag",
+     "Donnerstag",
+     "Samstag"
+    ],
+    "explanation": "Er ist nach dem Gott Merkur benannt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0014",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which colour is \"rouge\"?",
+    "answer": "Red",
+    "wrong": [
+     "Green",
+     "Pink",
+     "Brown"
+    ]
+   },
+   "de": {
+    "question": "Welche Farbe ist „rouge“?",
+    "answer": "Rot",
+    "wrong": [
+     "Grün",
+     "Rosa",
+     "Braun"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0015",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which colour is \"vert\"?",
+    "answer": "Green",
+    "wrong": [
+     "Blue",
+     "White",
+     "Yellow"
+    ]
+   },
+   "de": {
+    "question": "Welche Farbe ist „vert“?",
+    "answer": "Grün",
+    "wrong": [
+     "Blau",
+     "Weiß",
+     "Gelb"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0016",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"le papillon\" in French?",
+    "answer": "A butterfly",
+    "wrong": [
+     "A fly",
+     "Paper",
+     "A poplar"
+    ],
+    "explanation": "A bow tie is also called a \"papillon\" because of its shape."
+   },
+   "de": {
+    "question": "Was ist „le papillon“?",
+    "answer": "Der Schmetterling",
+    "wrong": [
+     "Die Fliege",
+     "Das Papier",
+     "Die Pappel"
+    ],
+    "explanation": "Auch die Fliege zum Anzug heißt so, wegen der Form."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0017",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the French phrase \"avoir le cafard\" mean?",
+    "answer": "To feel down",
+    "wrong": [
+     "To drink coffee",
+     "To have a hangover",
+     "To be in love"
+    ],
+    "explanation": "Literally \"to have the cockroach\"."
+   },
+   "de": {
+    "question": "Was bedeutet „avoir le cafard“?",
+    "answer": "Niedergeschlagen sein",
+    "wrong": [
+     "Kaffee trinken",
+     "Einen Kater haben",
+     "Verliebt sein"
+    ],
+    "explanation": "Wörtlich: „die Kakerlake haben“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0018",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the French phrase \"avoir la gueule de bois\" mean?",
+    "answer": "To have a hangover",
+    "wrong": [
+     "To be hungry",
+     "To lie",
+     "To be tired"
+    ],
+    "explanation": "Literally \"to have a wooden mouth\"."
+   },
+   "de": {
+    "question": "Was bedeutet „avoir la gueule de bois“?",
+    "answer": "Einen Kater haben",
+    "wrong": [
+     "Hunger haben",
+     "Lügen",
+     "Müde sein"
+    ],
+    "explanation": "Wörtlich: „ein Maul aus Holz haben“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0019",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"poser un lapin à quelqu'un\" mean?",
+    "answer": "To stand someone up",
+    "wrong": [
+     "To give someone a present",
+     "To laugh at someone",
+     "To invite someone to dinner"
+    ],
+    "explanation": "Literally \"to put down a rabbit for someone\"."
+   },
+   "de": {
+    "question": "Was bedeutet „poser un lapin à quelqu'un“?",
+    "answer": "Jemanden versetzen",
+    "wrong": [
+     "Jemanden beschenken",
+     "Jemanden auslachen",
+     "Jemanden zum Essen einladen"
+    ],
+    "explanation": "Wörtlich: „jemandem einen Hasen hinstellen“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0020",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"Ça va?\" mean?",
+    "answer": "How are you?",
+    "wrong": [
+     "What time is it?",
+     "Where are you going?",
+     "How much is it?"
+    ],
+    "explanation": "The answer can be the same: \"Ça va.\""
+   },
+   "de": {
+    "question": "Was bedeutet „Ça va?“",
+    "answer": "Wie geht's?",
+    "wrong": [
+     "Wie spät ist es?",
+     "Wohin gehst du?",
+     "Was kostet das?"
+    ],
+    "explanation": "Die Antwort kann gleich lauten: „Ça va.“"
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0021",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"Je ne sais pas\" mean?",
+    "answer": "I don't know",
+    "wrong": [
+     "I have no time",
+     "I'm tired",
+     "I don't understand"
+    ],
+    "explanation": "\"I don't understand\" would be \"je ne comprends pas\"."
+   },
+   "de": {
+    "question": "Was bedeutet „Je ne sais pas“?",
+    "answer": "Ich weiß es nicht",
+    "wrong": [
+     "Ich habe keine Zeit",
+     "Ich bin müde",
+     "Ich verstehe nicht"
+    ],
+    "explanation": "„Ich verstehe nicht“ wäre „je ne comprends pas“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0022",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la mer\" in French?",
+    "answer": "The sea",
+    "wrong": [
+     "The mother",
+     "The mayor",
+     "The wall"
+    ],
+    "explanation": "The mother is \"la mère\" and the mayor \"le maire\" – all three sound the same."
+   },
+   "de": {
+    "question": "Was ist „la mer“?",
+    "answer": "Das Meer",
+    "wrong": [
+     "Die Mutter",
+     "Der Bürgermeister",
+     "Die Mauer"
+    ],
+    "explanation": "Die Mutter ist „la mère“, der Bürgermeister „le maire“. Alle drei klingen gleich."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0023",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la voiture\" in French?",
+    "answer": "The car",
+    "wrong": [
+     "The voice",
+     "The bicycle",
+     "The cloud"
+    ],
+    "explanation": "The voice would be \"la voix\"."
+   },
+   "de": {
+    "question": "Was ist „la voiture“?",
+    "answer": "Das Auto",
+    "wrong": [
+     "Die Stimme",
+     "Das Fahrrad",
+     "Die Wolke"
+    ],
+    "explanation": "Die Stimme wäre „la voix“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0024",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"le chou\" in French?",
+    "answer": "Cabbage",
+    "wrong": [
+     "Shoe",
+     "School",
+     "Neck"
+    ],
+    "explanation": "\"Mon chou\" is a term of endearment, like \"sweetheart\"."
+   },
+   "de": {
+    "question": "Was ist „le chou“?",
+    "answer": "Der Kohl",
+    "wrong": [
+     "Der Schuh",
+     "Die Schule",
+     "Der Hals"
+    ],
+    "explanation": "„Mon chou“ ist ein Kosewort, etwa „mein Schatz“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0025",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"le chien\" in French?",
+    "answer": "The dog",
+    "wrong": [
+     "The cat",
+     "The pig",
+     "The chicken"
+    ]
+   },
+   "de": {
+    "question": "Was ist „le chien“?",
+    "answer": "Der Hund",
+    "wrong": [
+     "Die Katze",
+     "Das Schwein",
+     "Das Huhn"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0026",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"déjà vu\" literally mean?",
+    "answer": "Already seen",
+    "wrong": [
+     "Already heard",
+     "Never seen",
+     "Again right away"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet das französische „déjà-vu“ wörtlich?",
+    "answer": "Schon gesehen",
+    "wrong": [
+     "Schon gehört",
+     "Nie gesehen",
+     "Gleich wieder"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0027",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"rendezvous\" literally mean?",
+    "answer": "Present yourselves",
+    "wrong": [
+     "Welcome",
+     "See you soon",
+     "As a pair"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Rendezvous“ wörtlich?",
+    "answer": "Begebt euch hin",
+    "wrong": [
+     "Herzlich willkommen",
+     "Bis bald",
+     "Zu zweit"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0028",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"le parapluie\" in French?",
+    "answer": "An umbrella",
+    "wrong": [
+     "A parachute",
+     "A sunshade",
+     "A raincoat"
+    ],
+    "explanation": "Literally \"against the rain\"; the parachute, \"le parachute\", protects \"against the fall\"."
+   },
+   "de": {
+    "question": "Welches Wort heißt auf Französisch „le parapluie“?",
+    "answer": "Regenschirm",
+    "wrong": [
+     "Fallschirm",
+     "Sonnenschirm",
+     "Regenmantel"
+    ],
+    "explanation": "Wörtlich „gegen den Regen“. Der Fallschirm, „le parachute“, schützt „gegen den Fall“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0029",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Französisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"l'esprit de l'escalier\" mean?",
+    "answer": "The perfect reply that comes to mind too late",
+    "wrong": [
+     "A historical irony",
+     "A ghost in the house",
+     "The courage of despair"
+    ],
+    "explanation": "Literally \"staircase wit\": you think of it only on the stairs on the way out."
+   },
+   "de": {
+    "question": "Was bedeutet „l'esprit de l'escalier“?",
+    "answer": "Die gute Antwort, die einem zu spät einfällt",
+    "wrong": [
+     "Der Treppenwitz der Geschichte",
+     "Ein Gespenst im Haus",
+     "Der Mut der Verzweiflung"
+    ],
+    "explanation": "Wörtlich „Treppengeist“: Sie fällt einem erst auf der Treppe beim Hinausgehen ein."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0030",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"Bon appétit\" mean?",
+    "answer": "Enjoy your meal",
+    "wrong": [
+     "Good night",
+     "Have a good trip",
+     "Good luck"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Bon appétit“?",
+    "answer": "Guten Appetit",
+    "wrong": [
+     "Gute Nacht",
+     "Gute Reise",
+     "Viel Glück"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0031",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"le fromage\" in French?",
+    "answer": "Cheese",
+    "wrong": [
+     "A question",
+     "Wheat",
+     "A strawberry"
+    ],
+    "explanation": "A strawberry is \"la fraise\"."
+   },
+   "de": {
+    "question": "Was ist „le fromage“?",
+    "answer": "Der Käse",
+    "wrong": [
+     "Die Frage",
+     "Der Weizen",
+     "Die Erdbeere"
+    ],
+    "explanation": "Die Erdbeere ist „la fraise“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0032",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which French word do the Swiss use for the pavement?",
+    "answer": "Trottoir",
+    "wrong": [
+     "Boulevard",
+     "Allée",
+     "Chaussée"
+    ]
+   },
+   "de": {
+    "question": "Welches französische Wort sagt man in der Schweiz für den Gehsteig?",
+    "answer": "Trottoir",
+    "wrong": [
+     "Boulevard",
+     "Allee",
+     "Chaussee"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0033",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German loanword \"Portemonnaie\" (purse) literally mean in French?",
+    "answer": "Carry the money",
+    "wrong": [
+     "Little bag",
+     "Money door",
+     "Coin holder"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet das französische Lehnwort „Portemonnaie“ wörtlich?",
+    "answer": "Trag das Geld",
+    "wrong": [
+     "Kleine Tasche",
+     "Geldtür",
+     "Münzhalter"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0034",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"Je t'aime\" mean?",
+    "answer": "I love you",
+    "wrong": [
+     "I miss you",
+     "I know you",
+     "I hear you"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Je t'aime“?",
+    "answer": "Ich liebe dich",
+    "wrong": [
+     "Ich vermisse dich",
+     "Ich kenne dich",
+     "Ich höre dich"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0035",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"une boulangerie\"?",
+    "answer": "A bakery",
+    "wrong": [
+     "A bowling alley",
+     "A butcher's",
+     "A playground"
+    ],
+    "explanation": "A butcher's is \"une boucherie\"."
+   },
+   "de": {
+    "question": "Was ist „une boulangerie“?",
+    "answer": "Eine Bäckerei",
+    "wrong": [
+     "Eine Kegelbahn",
+     "Eine Metzgerei",
+     "Ein Spielplatz"
+    ],
+    "explanation": "Die Metzgerei heißt „une boucherie“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0036",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"oh là là\" usually express?",
+    "answer": "Oh dear / goodness me",
+    "wrong": [
+     "Hooray",
+     "Quiet please",
+     "Hello everyone"
+    ],
+    "explanation": "It usually expresses surprise, annoyance or sympathy rather than flirting."
+   },
+   "de": {
+    "question": "Was bedeutet „Oh là là“ meistens?",
+    "answer": "Ach du meine Güte",
+    "wrong": [
+     "Hurra",
+     "Ruhe bitte",
+     "Hallo zusammen"
+    ],
+    "explanation": "Es klingt oft nach Staunen, Ärger oder Mitleid, kaum je nach Flirt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0037",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"thank you\" in Spanish?",
+    "answer": "Gracias",
+    "wrong": [
+     "Hola",
+     "Por favor",
+     "Adiós"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Danke“ auf Spanisch?",
+    "answer": "Gracias",
+    "wrong": [
+     "Hola",
+     "Por favor",
+     "Adiós"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0038",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"hello\" in Spanish?",
+    "answer": "Hola",
+    "wrong": [
+     "Adiós",
+     "Gracias",
+     "Señor"
+    ],
+    "explanation": "The \"h\" is silent."
+   },
+   "de": {
+    "question": "Was heißt „Hallo“ auf Spanisch?",
+    "answer": "Hola",
+    "wrong": [
+     "Adiós",
+     "Gracias",
+     "Señor"
+    ],
+    "explanation": "Das „h“ spricht man nicht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0039",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "How do you say \"please\" in Spanish?",
+    "answer": "Por favor",
+    "wrong": [
+     "De nada",
+     "Gracias",
+     "Buenos días"
+    ],
+    "explanation": "\"De nada\" means \"you're welcome\"."
+   },
+   "de": {
+    "question": "Was heißt „bitte“ auf Spanisch?",
+    "answer": "Por favor",
+    "wrong": [
+     "De nada",
+     "Gracias",
+     "Buenos días"
+    ],
+    "explanation": "„De nada“ heißt „gern geschehen“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0040",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"good morning\" in Spanish?",
+    "answer": "Buenos días",
+    "wrong": [
+     "Buenas noches",
+     "Hasta luego",
+     "Buen provecho"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Guten Morgen“ auf Spanisch?",
+    "answer": "Buenos días",
+    "wrong": [
+     "Buenas noches",
+     "Hasta luego",
+     "Buen provecho"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0041",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"good night\" in Spanish?",
+    "answer": "Buenas noches",
+    "wrong": [
+     "Buenos días",
+     "Hasta mañana",
+     "Hola"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Gute Nacht“ auf Spanisch?",
+    "answer": "Buenas noches",
+    "wrong": [
+     "Buenos días",
+     "Hasta mañana",
+     "Hola"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0042",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"Hasta mañana\" mean?",
+    "answer": "See you tomorrow",
+    "wrong": [
+     "See you soon",
+     "Have a good trip",
+     "This evening"
+    ],
+    "explanation": "\"See you soon\" would be \"hasta pronto\"."
+   },
+   "de": {
+    "question": "Was bedeutet „Hasta mañana“?",
+    "answer": "Bis morgen",
+    "wrong": [
+     "Bis bald",
+     "Gute Reise",
+     "Heute Abend"
+    ],
+    "explanation": "„Bis bald“ wäre „hasta pronto“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0043",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which number is \"cinco\" in Spanish?",
+    "answer": "5",
+    "wrong": [
+     "4",
+     "6",
+     "15"
+    ]
+   },
+   "de": {
+    "question": "Welche Zahl ist „cinco“?",
+    "answer": "5",
+    "wrong": [
+     "4",
+     "6",
+     "15"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0044",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which number is \"diez\" in Spanish?",
+    "answer": "10",
+    "wrong": [
+     "2",
+     "12",
+     "100"
+    ],
+    "explanation": "Two is \"dos\", a hundred \"cien\"."
+   },
+   "de": {
+    "question": "Welche Zahl ist „diez“?",
+    "answer": "10",
+    "wrong": [
+     "2",
+     "12",
+     "100"
+    ],
+    "explanation": "Zwei heißt „dos“, hundert „cien“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0045",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"el perro\" in Spanish?",
+    "answer": "The dog",
+    "wrong": [
+     "The cat",
+     "The horse",
+     "The bird"
+    ],
+    "explanation": "The cat is \"el gato\", the horse \"el caballo\"."
+   },
+   "de": {
+    "question": "Was ist „el perro“?",
+    "answer": "Der Hund",
+    "wrong": [
+     "Die Katze",
+     "Das Pferd",
+     "Der Vogel"
+    ],
+    "explanation": "Die Katze ist „el gato“, das Pferd „el caballo“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0046",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"el gato\" in Spanish?",
+    "answer": "The cat",
+    "wrong": [
+     "The dog",
+     "The cake",
+     "The fork"
+    ],
+    "explanation": "It sounds almost like the French \"gâteau\", cake."
+   },
+   "de": {
+    "question": "Was ist „el gato“?",
+    "answer": "Die Katze",
+    "wrong": [
+     "Der Hund",
+     "Der Kuchen",
+     "Die Gabel"
+    ],
+    "explanation": "Klingt fast wie „Gâteau“, der französische Kuchen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0047",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which colour is \"azul\" in Spanish?",
+    "answer": "Blue",
+    "wrong": [
+     "Yellow",
+     "Grey",
+     "White"
+    ],
+    "explanation": "The mineral azurite gets its name from the same root."
+   },
+   "de": {
+    "question": "Welche Farbe ist „azul“?",
+    "answer": "Blau",
+    "wrong": [
+     "Gelb",
+     "Grau",
+     "Weiß"
+    ],
+    "explanation": "Daher kommt auch der Edelstein Azurit."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0048",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which colour is \"amarillo\" in Spanish?",
+    "answer": "Yellow",
+    "wrong": [
+     "Red",
+     "Green",
+     "Purple"
+    ],
+    "explanation": "Red is \"rojo\", green \"verde\"."
+   },
+   "de": {
+    "question": "Welche Farbe ist „amarillo“?",
+    "answer": "Gelb",
+    "wrong": [
+     "Rot",
+     "Grün",
+     "Lila"
+    ],
+    "explanation": "Rot heißt „rojo“, Grün „verde“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0049",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la playa\" in Spanish?",
+    "answer": "The beach",
+    "wrong": [
+     "The square",
+     "The game",
+     "The plant"
+    ],
+    "explanation": "The square is \"la plaza\"."
+   },
+   "de": {
+    "question": "Was ist „la playa“?",
+    "answer": "Der Strand",
+    "wrong": [
+     "Der Platz",
+     "Das Spiel",
+     "Die Pflanze"
+    ],
+    "explanation": "Der Platz heißt „la plaza“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0050",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la mariposa\" in Spanish?",
+    "answer": "The butterfly",
+    "wrong": [
+     "The ladybird",
+     "The mermaid",
+     "The shell"
+    ]
+   },
+   "de": {
+    "question": "Was ist „la mariposa“?",
+    "answer": "Der Schmetterling",
+    "wrong": [
+     "Der Marienkäfer",
+     "Die Meerjungfrau",
+     "Die Muschel"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0051",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"el sol\" in Spanish?",
+    "answer": "The sun",
+    "wrong": [
+     "The floor",
+     "Salt",
+     "The soldier"
+    ],
+    "explanation": "Salt is \"la sal\"."
+   },
+   "de": {
+    "question": "Was ist „el sol“?",
+    "answer": "Die Sonne",
+    "wrong": [
+     "Der Boden",
+     "Das Salz",
+     "Der Soldat"
+    ],
+    "explanation": "Salz heißt „la sal“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0052",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la luna\" in Spanish?",
+    "answer": "The moon",
+    "wrong": [
+     "The mood",
+     "The lung",
+     "The star"
+    ],
+    "explanation": "The star is \"la estrella\"."
+   },
+   "de": {
+    "question": "Was ist „la luna“?",
+    "answer": "Der Mond",
+    "wrong": [
+     "Die Laune",
+     "Die Lunge",
+     "Der Stern"
+    ],
+    "explanation": "Der Stern heißt „la estrella“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0053",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did \"siesta\" originally mean?",
+    "answer": "The sixth hour of the day",
+    "wrong": [
+     "The rest after lunch",
+     "The hot time",
+     "Sunday"
+    ],
+    "explanation": "From the Latin \"sexta hora\": hours were counted from sunrise, so the sixth fell at midday."
+   },
+   "de": {
+    "question": "Was bedeutet „la siesta“ ursprünglich?",
+    "answer": "Die sechste Stunde des Tages",
+    "wrong": [
+     "Die Ruhe nach dem Essen",
+     "Die heiße Zeit",
+     "Der Sonntag"
+    ],
+    "explanation": "Vom lateinischen „sexta hora“: Die Stunden zählte man ab Sonnenaufgang, die sechste ist der Mittag."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0054",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"¿Cuánto cuesta?\" mean?",
+    "answer": "How much does it cost?",
+    "wrong": [
+     "What time is it?",
+     "Where is it?",
+     "What is your name?"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „¿Cuánto cuesta?“",
+    "answer": "Was kostet das?",
+    "wrong": [
+     "Wie spät ist es?",
+     "Wo ist das?",
+     "Wie heißt du?"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0055",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"¿Cómo te llamas?\" mean?",
+    "answer": "What is your name?",
+    "wrong": [
+     "How are you?",
+     "Where are you from?",
+     "How old are you?"
+    ],
+    "explanation": "Literally \"How do you call yourself?\""
+   },
+   "de": {
+    "question": "Was bedeutet „¿Cómo te llamas?“",
+    "answer": "Wie heißt du?",
+    "wrong": [
+     "Wie geht es dir?",
+     "Woher kommst du?",
+     "Wie alt bist du?"
+    ],
+    "explanation": "Wörtlich: „Wie rufst du dich?“"
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0056",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why does Spanish put question and exclamation marks at the start of sentences too?",
+    "answer": "So you know right away how to say the sentence",
+    "wrong": [
+     "To save space",
+     "Because it looks nicer",
+     "Because Spanish is read right to left"
+    ],
+    "explanation": "At the start they are upside down: ¿ and ¡."
+   },
+   "de": {
+    "question": "Warum stehen im Spanischen Frage- und Ausrufezeichen auch am Satzanfang?",
+    "answer": "Damit man gleich weiß, wie man den Satz betonen muss",
+    "wrong": [
+     "Aus Platzgründen",
+     "Weil es schöner aussieht",
+     "Weil man von rechts nach links liest"
+    ],
+    "explanation": "Am Anfang stehen sie auf dem Kopf: ¿ und ¡."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0057",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"el niño\" mean?",
+    "answer": "The child (the boy)",
+    "wrong": [
+     "The grandfather",
+     "New Year",
+     "The neighbour"
+    ],
+    "explanation": "A Pacific weather pattern bears the name too, as it often starts around Christmas – after the Christ child."
+   },
+   "de": {
+    "question": "Was bedeutet „el niño“?",
+    "answer": "Das Kind (der Junge)",
+    "wrong": [
+     "Der Großvater",
+     "Das Neujahr",
+     "Der Nachbar"
+    ],
+    "explanation": "Auch ein Wetterphänomen im Pazifik heißt so, weil es oft um Weihnachten beginnt: „das Christkind“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0058",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"Mi casa es su casa\" mean?",
+    "answer": "Make yourself at home",
+    "wrong": [
+     "My house is for sale",
+     "Come and visit me",
+     "My house is small"
+    ],
+    "explanation": "Literally \"My house is your house.\""
+   },
+   "de": {
+    "question": "Was bedeutet „Mi casa es su casa“?",
+    "answer": "Fühl dich wie zu Hause",
+    "wrong": [
+     "Mein Haus ist zu verkaufen",
+     "Komm mich besuchen",
+     "Mein Haus ist klein"
+    ],
+    "explanation": "Wörtlich: „Mein Haus ist Ihr Haus.“"
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0059",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Spanish \"tomar el pelo\" mean?",
+    "answer": "To pull someone's leg",
+    "wrong": [
+     "To cut hair",
+     "To take a bath",
+     "To take the bus"
+    ],
+    "explanation": "Literally \"to take someone's hair\"."
+   },
+   "de": {
+    "question": "Was bedeutet „Tomar el pelo“?",
+    "answer": "Jemanden auf den Arm nehmen",
+    "wrong": [
+     "Haare schneiden",
+     "Ein Bad nehmen",
+     "Den Bus nehmen"
+    ],
+    "explanation": "Wörtlich: „jemandem das Haar nehmen“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0060",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"el queso\" in Spanish?",
+    "answer": "Cheese",
+    "wrong": [
+     "A kiss",
+     "The kitchen",
+     "A kettle"
+    ],
+    "explanation": "A kiss is \"el beso\"."
+   },
+   "de": {
+    "question": "Was ist „el queso“?",
+    "answer": "Der Käse",
+    "wrong": [
+     "Der Kuss",
+     "Die Küche",
+     "Der Kessel"
+    ],
+    "explanation": "Der Kuss heißt „el beso“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0061",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la cerveza\" in Spanish?",
+    "answer": "Beer",
+    "wrong": [
+     "Wine",
+     "The brain",
+     "The cherry"
+    ],
+    "explanation": "Wine is \"el vino\", the cherry \"la cereza\"."
+   },
+   "de": {
+    "question": "Was ist „la cerveza“?",
+    "answer": "Das Bier",
+    "wrong": [
+     "Der Wein",
+     "Das Gehirn",
+     "Die Kirsche"
+    ],
+    "explanation": "Der Wein ist „el vino“, die Kirsche „la cereza“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0062",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Spanish \"embarazada\" mean?",
+    "answer": "Pregnant",
+    "wrong": [
+     "Embarrassed",
+     "Drunk",
+     "In love"
+    ],
+    "explanation": "A classic false friend for English speakers."
+   },
+   "de": {
+    "question": "Was bedeutet „embarazada“ auf Spanisch?",
+    "answer": "Schwanger",
+    "wrong": [
+     "Verlegen",
+     "Betrunken",
+     "Verliebt"
+    ],
+    "explanation": "Ein klassischer falscher Freund für alle, die Englisch können."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0063",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"la tienda\" mean?",
+    "answer": "The shop (also the tent)",
+    "wrong": [
+     "Ink",
+     "The aunt",
+     "The table"
+    ],
+    "explanation": "The aunt is \"la tía\"."
+   },
+   "de": {
+    "question": "Was bedeutet „la tienda“?",
+    "answer": "Das Geschäft (auch das Zelt)",
+    "wrong": [
+     "Die Tinte",
+     "Die Tante",
+     "Der Tisch"
+    ],
+    "explanation": "Die Tante heißt „la tía“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0064",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Spanisch",
+    "Arabisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where do many Spanish words starting with \"al-\", like \"almohada\" (pillow), come from?",
+    "answer": "Arabic",
+    "wrong": [
+     "Latin",
+     "Greek",
+     "Basque"
+    ],
+    "explanation": "The Moors ruled much of Spain for almost 800 years; \"al\" is the Arabic article."
+   },
+   "de": {
+    "question": "Woher kommen viele spanische Wörter mit „al-“, wie „almohada“ (Kissen) oder „azúcar“ (Zucker)?",
+    "answer": "Aus dem Arabischen",
+    "wrong": [
+     "Aus dem Lateinischen",
+     "Aus dem Griechischen",
+     "Aus dem Baskischen"
+    ],
+    "explanation": "Die Mauren herrschten fast 800 Jahre über große Teile Spaniens. „Al“ ist der arabische Artikel."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0065",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How do you say \"I love you\" in Spanish?",
+    "answer": "Te quiero",
+    "wrong": [
+     "Te veo",
+     "Te llamo",
+     "Te espero"
+    ],
+    "explanation": "\"Te amo\" is stronger and more solemn."
+   },
+   "de": {
+    "question": "Was heißt „Ich liebe dich“ auf Spanisch?",
+    "answer": "Te quiero",
+    "wrong": [
+     "Te veo",
+     "Te llamo",
+     "Te espero"
+    ],
+    "explanation": "Stärker und feierlicher ist „te amo“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0066",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"friend\" in Spanish?",
+    "answer": "Amigo",
+    "wrong": [
+     "Hermano",
+     "Señor",
+     "Vecino"
+    ],
+    "explanation": "\"Hermano\" is brother, \"vecino\" neighbour."
+   },
+   "de": {
+    "question": "Was heißt „Freund“ auf Spanisch?",
+    "answer": "Amigo",
+    "wrong": [
+     "Hermano",
+     "Señor",
+     "Vecino"
+    ],
+    "explanation": "„Hermano“ ist der Bruder, „vecino“ der Nachbar."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0067",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In how many countries is Spanish an official language?",
+    "answer": "About 20",
+    "wrong": [
+     "About 5",
+     "About 10",
+     "About 40"
+    ],
+    "explanation": "Mexico, not Spain, has the most speakers."
+   },
+   "de": {
+    "question": "In wie vielen Ländern ist Spanisch Amtssprache?",
+    "answer": "Rund 20",
+    "wrong": [
+     "Rund 5",
+     "Rund 10",
+     "Rund 40"
+    ],
+    "explanation": "Die meisten Sprecher hat Mexiko, nicht Spanien."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0068",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"el agua\" in Spanish?",
+    "answer": "Water",
+    "wrong": [
+     "The eye",
+     "The eagle",
+     "The year"
+    ],
+    "explanation": "The eye is \"el ojo\", the year \"el año\"."
+   },
+   "de": {
+    "question": "Was ist „el agua“?",
+    "answer": "Das Wasser",
+    "wrong": [
+     "Das Auge",
+     "Der Adler",
+     "Das Jahr"
+    ],
+    "explanation": "Das Auge heißt „el ojo“, das Jahr „el año“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0069",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la sobremesa\" in Spanish?",
+    "answer": "The relaxed chat at the table after a meal",
+    "wrong": [
+     "Dessert",
+     "The tablecloth",
+     "The tip"
+    ],
+    "explanation": "Literally \"over the table\" – English has no single word for it."
+   },
+   "de": {
+    "question": "Was bedeutet „la sobremesa“?",
+    "answer": "Das gemütliche Plaudern am Tisch nach dem Essen",
+    "wrong": [
+     "Der Nachtisch",
+     "Die Tischdecke",
+     "Das Trinkgeld"
+    ],
+    "explanation": "Wörtlich: „über dem Tisch“. Ein deutsches Wort dafür gibt es nicht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0070",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Arabisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"thank you\" in Arabic?",
+    "answer": "Shukran",
+    "wrong": [
+     "Marhaba",
+     "Yalla",
+     "Habibi"
+    ],
+    "explanation": "In Arabic script: شكرا"
+   },
+   "de": {
+    "question": "Was heißt „Danke“ auf Arabisch?",
+    "answer": "Schukran",
+    "wrong": [
+     "Marhaba",
+     "Yalla",
+     "Habibi"
+    ],
+    "explanation": "In arabischer Schrift: شكرا"
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0071",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Arabisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"hello\" in Arabic?",
+    "answer": "Marhaba",
+    "wrong": [
+     "Shukran",
+     "Inshallah",
+     "Ma'a salama"
+    ],
+    "explanation": "In Arabic script: مرحبا"
+   },
+   "de": {
+    "question": "Was heißt „Hallo“ auf Arabisch?",
+    "answer": "Marhaba",
+    "wrong": [
+     "Schukran",
+     "Inschallah",
+     "Maa salama"
+    ],
+    "explanation": "In arabischer Schrift: مرحبا"
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0072",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Arabic greeting \"salam aleikum\" mean?",
+    "answer": "Peace be upon you",
+    "wrong": [
+     "Enjoy your meal",
+     "God is great",
+     "Have a nice day"
+    ],
+    "explanation": "The reply is \"wa aleikum as-salam\" – \"and peace be upon you\". Hebrew \"shalom\" is related."
+   },
+   "de": {
+    "question": "Was bedeutet der arabische Gruß „Salam aleikum“?",
+    "answer": "Friede sei mit euch",
+    "wrong": [
+     "Guten Appetit",
+     "Gott ist groß",
+     "Schönen Tag"
+    ],
+    "explanation": "Man antwortet „wa aleikum as-salam“, „und mit euch sei Friede“. Das hebräische „Schalom“ ist verwandt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0073",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"inshallah\" mean?",
+    "answer": "God willing",
+    "wrong": [
+     "Thank God",
+     "I don't know",
+     "Good luck"
+    ],
+    "explanation": "\"Thank God\" is \"al-hamdu lillah\"."
+   },
+   "de": {
+    "question": "Was bedeutet „Inschallah“?",
+    "answer": "So Gott will",
+    "wrong": [
+     "Gott sei Dank",
+     "Ich weiß nicht",
+     "Viel Glück"
+    ],
+    "explanation": "„Gott sei Dank“ heißt „al-hamdu lillah“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0074",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"yalla\" mean?",
+    "answer": "Come on, let's go!",
+    "wrong": [
+     "Watch out!",
+     "Stop!",
+     "Good night!"
+    ],
+    "explanation": "You hear it on German schoolyards too."
+   },
+   "de": {
+    "question": "Was bedeutet „Yalla“?",
+    "answer": "Los, komm schon!",
+    "wrong": [
+     "Pass auf!",
+     "Halt!",
+     "Gute Nacht!"
+    ],
+    "explanation": "Das Wort hört man längst auch auf deutschen Schulhöfen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0075",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"habibi\" mean?",
+    "answer": "My darling",
+    "wrong": [
+     "My brother",
+     "My teacher",
+     "My neighbour"
+    ],
+    "explanation": "To a woman you say \"habibti\"."
+   },
+   "de": {
+    "question": "Was bedeutet „Habibi“?",
+    "answer": "Mein Liebling",
+    "wrong": [
+     "Mein Bruder",
+     "Mein Lehrer",
+     "Mein Nachbar"
+    ],
+    "explanation": "Zu einer Frau sagt man „habibti“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0076",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"yes\" in Arabic?",
+    "answer": "Na'am",
+    "wrong": [
+     "La",
+     "Shukran",
+     "Marhaba"
+    ],
+    "explanation": "\"La\" means no; in everyday Egyptian Arabic \"aiwa\" is common for yes."
+   },
+   "de": {
+    "question": "Was heißt „ja“ auf Arabisch?",
+    "answer": "Na'am",
+    "wrong": [
+     "La",
+     "Schukran",
+     "Bab"
+    ],
+    "explanation": "„La“ heißt nein. Im Alltag in Ägypten hört man für „ja“ oft „aiwa“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0077",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Arabisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"no\" in Arabic?",
+    "answer": "La",
+    "wrong": [
+     "Na'am",
+     "Yalla",
+     "Bab"
+    ],
+    "explanation": "In Arabic script: لا"
+   },
+   "de": {
+    "question": "Was heißt „nein“ auf Arabisch?",
+    "answer": "La",
+    "wrong": [
+     "Na'am",
+     "Yalla",
+     "Bab"
+    ],
+    "explanation": "In arabischer Schrift: لا"
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0078",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Arabisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which direction is Arabic written in?",
+    "answer": "From right to left",
+    "wrong": [
+     "From left to right",
+     "From top to bottom",
+     "In a circle"
+    ],
+    "explanation": "Numbers, however, are written left to right."
+   },
+   "de": {
+    "question": "In welche Richtung schreibt man Arabisch?",
+    "answer": "Von rechts nach links",
+    "wrong": [
+     "Von links nach rechts",
+     "Von oben nach unten",
+     "Im Kreis"
+    ],
+    "explanation": "Zahlen schreibt man aber von links nach rechts."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0079",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many letters does the Arabic alphabet have?",
+    "answer": "28",
+    "wrong": [
+     "22",
+     "26",
+     "33"
+    ],
+    "explanation": "Short vowels are usually not written at all."
+   },
+   "de": {
+    "question": "Wie viele Buchstaben hat das arabische Alphabet?",
+    "answer": "28",
+    "wrong": [
+     "22",
+     "26",
+     "33"
+    ],
+    "explanation": "Kurze Vokale werden meist gar nicht geschrieben."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0080",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which language does the word \"sugar\" come from?",
+    "answer": "Arabic",
+    "wrong": [
+     "Latin",
+     "French",
+     "Turkish"
+    ],
+    "explanation": "From Arabic \"sukkar\", itself from Sanskrit."
+   },
+   "de": {
+    "question": "Aus welcher Sprache kommt unser Wort „Zucker“?",
+    "answer": "Aus dem Arabischen",
+    "wrong": [
+     "Aus dem Lateinischen",
+     "Aus dem Französischen",
+     "Aus dem Türkischen"
+    ],
+    "explanation": "Arabisch „sukkar“, das selbst aus dem Sanskrit stammt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0081",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which language does the word \"coffee\" come from?",
+    "answer": "Arabic",
+    "wrong": [
+     "Ethiopian",
+     "Italian",
+     "Persian"
+    ],
+    "explanation": "From Arabic \"qahwa\", via Turkish \"kahve\" and Italian \"caffè\"."
+   },
+   "de": {
+    "question": "Aus welcher Sprache kommt das Wort „Kaffee“?",
+    "answer": "Aus dem Arabischen",
+    "wrong": [
+     "Aus dem Äthiopischen",
+     "Aus dem Italienischen",
+     "Aus dem Persischen"
+    ],
+    "explanation": "Arabisch „qahwa“, über das Türkische „kahve“ und das Italienische „caffè“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0082",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter",
+    "Mathematik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which language does the word \"algebra\" come from?",
+    "answer": "Arabic",
+    "wrong": [
+     "Greek",
+     "Latin",
+     "Hindi"
+    ],
+    "explanation": "\"Al-jabr\" means \"putting together\", from the title of a book by a Baghdad mathematician around 820."
+   },
+   "de": {
+    "question": "Aus welcher Sprache kommt das Wort „Algebra“?",
+    "answer": "Aus dem Arabischen",
+    "wrong": [
+     "Aus dem Griechischen",
+     "Aus dem Lateinischen",
+     "Aus dem Indischen"
+    ],
+    "explanation": "„Al-dschabr“ heißt „das Zusammenfügen“, aus dem Buchtitel eines Mathematikers in Bagdad um 820."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0083",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter",
+    "Mathematik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which word comes from the name of the mathematician al-Khwarizmi?",
+    "answer": "Algorithm",
+    "wrong": [
+     "Algebra",
+     "Alchemy",
+     "Almanac"
+    ],
+    "explanation": "He lived in Baghdad around 800."
+   },
+   "de": {
+    "question": "Welches Wort kommt vom Namen des Mathematikers al-Chwarizmi?",
+    "answer": "Algorithmus",
+    "wrong": [
+     "Algebra",
+     "Alchemie",
+     "Almanach"
+    ],
+    "explanation": "Er lebte um 800 in Bagdad."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0084",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which language does the word \"mattress\" come from?",
+    "answer": "Arabic",
+    "wrong": [
+     "Italian",
+     "French",
+     "Dutch"
+    ],
+    "explanation": "Arabic \"matrah\" means roughly \"a place where something is laid down\", a floor cushion."
+   },
+   "de": {
+    "question": "Aus welcher Sprache kommt das Wort „Matratze“?",
+    "answer": "Aus dem Arabischen",
+    "wrong": [
+     "Aus dem Italienischen",
+     "Aus dem Französischen",
+     "Aus dem Niederländischen"
+    ],
+    "explanation": "Arabisch „matrah“ heißt etwa „Ort, wo man etwas hinlegt“, ein Polster am Boden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0085",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which language does the word \"magazine\" come from?",
+    "answer": "Arabic",
+    "wrong": [
+     "English",
+     "Greek",
+     "French"
+    ],
+    "explanation": "\"Makhzan\" means storehouse – hence also the magazine of a gun."
+   },
+   "de": {
+    "question": "Aus welcher Sprache kommt das Wort „Magazin“?",
+    "answer": "Aus dem Arabischen",
+    "wrong": [
+     "Aus dem Englischen",
+     "Aus dem Griechischen",
+     "Aus dem Französischen"
+    ],
+    "explanation": "„Makhzan“ heißt Lagerhaus. Daher heißt auch eine Patronenkammer so."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0086",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter",
+    "Mathematik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which language does the word \"cipher\" (digit) come from?",
+    "answer": "Arabic",
+    "wrong": [
+     "Latin",
+     "Hebrew",
+     "Greek"
+    ],
+    "explanation": "Arabic \"sifr\" means \"empty, zero\"."
+   },
+   "de": {
+    "question": "Aus welcher Sprache kommt das Wort „Ziffer“?",
+    "answer": "Aus dem Arabischen",
+    "wrong": [
+     "Aus dem Lateinischen",
+     "Aus dem Hebräischen",
+     "Aus dem Griechischen"
+    ],
+    "explanation": "Arabisch „sifr“ heißt „leer, null“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0087",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Mathematik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where do the numerals 0 to 9, called \"Arabic numerals\", originally come from?",
+    "answer": "India",
+    "wrong": [
+     "Arabia",
+     "Egypt",
+     "China"
+    ],
+    "explanation": "Arabs brought them to Europe, hence the name; in the Arab world they are often called \"Indian numerals\"."
+   },
+   "de": {
+    "question": "Woher kommen die Ziffern 0 bis 9, die wir „arabische Ziffern“ nennen, ursprünglich?",
+    "answer": "Aus Indien",
+    "wrong": [
+     "Aus Arabien",
+     "Aus Ägypten",
+     "Aus China"
+    ],
+    "explanation": "Araber brachten sie nach Europa, daher der Name. Im arabischen Raum heißen sie oft „indische Ziffern“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0088",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter",
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which language does the word \"giraffe\" come from?",
+    "answer": "Arabic",
+    "wrong": [
+     "Swahili",
+     "Latin",
+     "Greek"
+    ],
+    "explanation": "From Arabic \"zarafa\"."
+   },
+   "de": {
+    "question": "Aus welcher Sprache kommt das Wort „Giraffe“?",
+    "answer": "Aus dem Arabischen",
+    "wrong": [
+     "Aus dem Swahili",
+     "Aus dem Lateinischen",
+     "Aus dem Griechischen"
+    ],
+    "explanation": "Arabisch „zarafa“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0089",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which language does the word \"sofa\" come from?",
+    "answer": "Arabic",
+    "wrong": [
+     "French",
+     "Italian",
+     "Russian"
+    ],
+    "explanation": "Arabic \"suffa\" was a cushioned bench."
+   },
+   "de": {
+    "question": "Aus welcher Sprache kommt das Wort „Sofa“?",
+    "answer": "Aus dem Arabischen",
+    "wrong": [
+     "Aus dem Französischen",
+     "Aus dem Italienischen",
+     "Aus dem Russischen"
+    ],
+    "explanation": "Arabisch „suffa“ war eine gepolsterte Bank."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0090",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which word comes from Arabic \"amir al-bahr\", commander of the sea?",
+    "answer": "Admiral",
+    "wrong": [
+     "Sailor",
+     "Captain",
+     "Pirate"
+    ]
+   },
+   "de": {
+    "question": "Welches deutsche Wort kommt vom arabischen „amir al-bahr“, Befehlshaber des Meeres?",
+    "answer": "Admiral",
+    "wrong": [
+     "Matrose",
+     "Kapitän",
+     "Pirat"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0091",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which word comes from Arabic \"al-kuhl\", originally a fine powder for the eyes?",
+    "answer": "Alcohol",
+    "wrong": [
+     "Coal",
+     "Chalk",
+     "Cologne"
+    ],
+    "explanation": "Later it meant anything finely distilled."
+   },
+   "de": {
+    "question": "Welches Wort kommt vom arabischen „al-kuhl“, ursprünglich ein feines Puder für die Augen?",
+    "answer": "Alkohol",
+    "wrong": [
+     "Kohle",
+     "Kalk",
+     "Kölnisch Wasser"
+    ],
+    "explanation": "Später bezeichnete man damit alles fein Destillierte."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0092",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which instrument takes its name from Arabic \"al-ud\"?",
+    "answer": "The lute",
+    "wrong": [
+     "The flute",
+     "The harp",
+     "The drum"
+    ],
+    "explanation": "The Arabic oud is still played today."
+   },
+   "de": {
+    "question": "Welches Instrument hat seinen Namen vom arabischen „al-ud“?",
+    "answer": "Die Laute",
+    "wrong": [
+     "Die Geige",
+     "Die Harfe",
+     "Die Trommel"
+    ],
+    "explanation": "Die arabische Oud gibt es bis heute."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0093",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Arabisch",
+    "Zahlen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which number is \"wahid\" in Arabic?",
+    "answer": "1",
+    "wrong": [
+     "2",
+     "3",
+     "10"
+    ],
+    "explanation": "Two is \"ithnan\", three \"thalatha\"."
+   },
+   "de": {
+    "question": "Welche Zahl ist auf Arabisch „wahid“?",
+    "answer": "1",
+    "wrong": [
+     "2",
+     "3",
+     "10"
+    ],
+    "explanation": "Zwei ist „ithnan“, drei „thalatha“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0094",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"bait\" in Arabic?",
+    "answer": "House",
+    "wrong": [
+     "Door",
+     "Bread",
+     "Garden"
+    ],
+    "explanation": "Door is \"bab\"; Bethlehem contains \"bait\" – \"house of bread\"."
+   },
+   "de": {
+    "question": "Was ist auf Arabisch „bait“?",
+    "answer": "Das Haus",
+    "wrong": [
+     "Die Tür",
+     "Das Brot",
+     "Der Garten"
+    ],
+    "explanation": "Die Tür heißt „bab“. Bethlehem hat „bait“ im Namen: „Haus des Brotes“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0095",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"shams\" in Arabic?",
+    "answer": "The sun",
+    "wrong": [
+     "The moon",
+     "The star",
+     "The sand"
+    ],
+    "explanation": "The moon is \"qamar\"."
+   },
+   "de": {
+    "question": "Was ist auf Arabisch „schams“?",
+    "answer": "Die Sonne",
+    "wrong": [
+     "Der Mond",
+     "Der Stern",
+     "Der Sand"
+    ],
+    "explanation": "Der Mond heißt „qamar“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0096",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"bahr\" in Arabic?",
+    "answer": "The sea",
+    "wrong": [
+     "The bear",
+     "The bar",
+     "The boat"
+    ],
+    "explanation": "It is in the country name Bahrain – \"two seas\"."
+   },
+   "de": {
+    "question": "Was ist auf Arabisch „bahr“?",
+    "answer": "Das Meer",
+    "wrong": [
+     "Der Bär",
+     "Die Bar",
+     "Das Boot"
+    ],
+    "explanation": "Es steckt im Ländernamen Bahrain: „zwei Meere“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0097",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Arabic word \"Sahara\" mean?",
+    "answer": "Desert",
+    "wrong": [
+     "Sand",
+     "Sun",
+     "Heat"
+    ],
+    "explanation": "So \"the Sahara Desert\" really means \"the Desert Desert\"."
+   },
+   "de": {
+    "question": "Was bedeutet das arabische Wort „Sahara“?",
+    "answer": "Wüste",
+    "wrong": [
+     "Sand",
+     "Sonne",
+     "Hitze"
+    ],
+    "explanation": "„Wüste Sahara“ heißt also eigentlich „Wüste Wüste“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0098",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"kitab\" in Arabic?",
+    "answer": "Book",
+    "wrong": [
+     "Kitchen",
+     "Child",
+     "Letter"
+    ],
+    "explanation": "Related words are \"maktab\", office, and \"maktaba\", library."
+   },
+   "de": {
+    "question": "Was bedeutet „kitab“ auf Arabisch?",
+    "answer": "Buch",
+    "wrong": [
+     "Küche",
+     "Kind",
+     "Brief"
+    ],
+    "explanation": "Davon kommt auch „maktab“, Büro, und „maktaba“, Bibliothek."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0099",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"ma'a salama\" mean?",
+    "answer": "Goodbye",
+    "wrong": [
+     "Good morning",
+     "How are you?",
+     "Thank you"
+    ],
+    "explanation": "Literally \"with peace\"."
+   },
+   "de": {
+    "question": "Was bedeutet „Maa salama“?",
+    "answer": "Auf Wiedersehen",
+    "wrong": [
+     "Guten Morgen",
+     "Wie geht's?",
+     "Danke"
+    ],
+    "explanation": "Wörtlich: „mit Frieden“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0100",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"good morning\" in Arabic?",
+    "answer": "Sabah al-khair",
+    "wrong": [
+     "Masa al-khair",
+     "Tisbah ala khair",
+     "Ahlan wa sahlan"
+    ],
+    "explanation": "\"Masa al-khair\" is good evening, \"ahlan wa sahlan\" welcome."
+   },
+   "de": {
+    "question": "Was heißt „Guten Morgen“ auf Arabisch?",
+    "answer": "Sabah al-khair",
+    "wrong": [
+     "Masa al-khair",
+     "Tisbah ala khair",
+     "Ahlan wa sahlan"
+    ],
+    "explanation": "„Masa al-khair“ ist „Guten Abend“, „ahlan wa sahlan“ heißt „willkommen“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0101",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"ahlan wa sahlan\" mean?",
+    "answer": "Welcome",
+    "wrong": [
+     "Have a good trip",
+     "Bless you",
+     "Enjoy your meal"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Ahlan wa sahlan“?",
+    "answer": "Herzlich willkommen",
+    "wrong": [
+     "Gute Reise",
+     "Gesundheit",
+     "Guten Appetit"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0102",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did \"safari\" originally mean?",
+    "answer": "Journey",
+    "wrong": [
+     "Lion",
+     "Adventure",
+     "Steppe"
+    ],
+    "explanation": "Via Swahili from Arabic \"safar\", journey."
+   },
+   "de": {
+    "question": "Was bedeutet der Name „Safari“ ursprünglich?",
+    "answer": "Reise",
+    "wrong": [
+     "Löwe",
+     "Abenteuer",
+     "Steppe"
+    ],
+    "explanation": "Über Swahili aus dem arabischen „safar“, Reise."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0103",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which word comes from Arabic \"dar as-sina'a\", house of manufacture?",
+    "answer": "Arsenal",
+    "wrong": [
+     "Bazaar",
+     "Barracks",
+     "Studio"
+    ],
+    "explanation": "It reached Europe via Venice, whose famous Arsenale built the fleet."
+   },
+   "de": {
+    "question": "Welches Wort kommt vom arabischen „dar as-sina'a“, Haus des Handwerks?",
+    "answer": "Arsenal",
+    "wrong": [
+     "Bazar",
+     "Kaserne",
+     "Atelier"
+    ],
+    "explanation": "Es kam über Venedig nach Europa, wo das berühmte Arsenale die Flotte baute."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0104",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"bekommen\" mean?",
+    "answer": "To get, to receive",
+    "wrong": [
+     "To become",
+     "To behave",
+     "To be comfortable"
+    ],
+    "explanation": "A classic trap: \"Ich bekomme ein Steak\" means \"I'm getting a steak\", not \"I become a steak\"."
+   },
+   "de": {
+    "question": "Was heißt das englische „to become“?",
+    "answer": "Werden",
+    "wrong": [
+     "Bekommen",
+     "Benehmen",
+     "Bequem sein"
+    ],
+    "explanation": "Ein Klassiker: „I become a steak“ hieße „Ich werde ein Steak“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0105",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"sensibel\" mean?",
+    "answer": "Sensitive",
+    "wrong": [
+     "Sensible",
+     "Reasonable",
+     "Clever"
+    ],
+    "explanation": "In English, sensible means \"vernünftig\"."
+   },
+   "de": {
+    "question": "Was bedeutet das englische „sensible“?",
+    "answer": "Vernünftig",
+    "wrong": [
+     "Empfindlich",
+     "Sensibel",
+     "Gefühlvoll"
+    ],
+    "explanation": "Empfindlich wäre auf Englisch „sensitive“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0106",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"eventuell\" mean?",
+    "answer": "Possibly, perhaps",
+    "wrong": [
+     "Eventually",
+     "Finally",
+     "Suddenly"
+    ],
+    "explanation": "English \"eventually\" is \"schließlich\" in German."
+   },
+   "de": {
+    "question": "Was bedeutet das englische „eventually“?",
+    "answer": "Schließlich, am Ende",
+    "wrong": [
+     "Eventuell",
+     "Vielleicht",
+     "Plötzlich"
+    ],
+    "explanation": "„Eventuell“ heißt auf Englisch „possibly“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0107",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"aktuell\" mean?",
+    "answer": "Current, up to date",
+    "wrong": [
+     "Actual",
+     "Real",
+     "Exact"
+    ],
+    "explanation": "English \"actual\" is \"tatsächlich\" in German."
+   },
+   "de": {
+    "question": "Was bedeutet das englische „actual“?",
+    "answer": "Tatsächlich, wirklich",
+    "wrong": [
+     "Aktuell",
+     "Modern",
+     "Neu"
+    ],
+    "explanation": "Aktuell heißt auf Englisch „current“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0108",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is a \"Handy\" in German?",
+    "answer": "A mobile phone",
+    "wrong": [
+     "A handy tool",
+     "A glove",
+     "Hand cream"
+    ],
+    "explanation": "In English \"handy\" means practical."
+   },
+   "de": {
+    "question": "Was ist ein „Handy“ auf Englisch?",
+    "answer": "Mobile phone",
+    "wrong": [
+     "Handy",
+     "Hand cream",
+     "Glove"
+    ],
+    "explanation": "Auf Englisch heißt „handy“ praktisch."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0109",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"brav\" mean?",
+    "answer": "Well-behaved",
+    "wrong": [
+     "Brave",
+     "Lazy",
+     "Clever"
+    ],
+    "explanation": "\"Brave\" in English means \"mutig\"."
+   },
+   "de": {
+    "question": "Was bedeutet das englische „brave“?",
+    "answer": "Mutig",
+    "wrong": [
+     "Brav",
+     "Artig",
+     "Faul"
+    ],
+    "explanation": "Mutig heißt dagegen „brave“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0110",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"Chef\" mean?",
+    "answer": "Boss",
+    "wrong": [
+     "Cook",
+     "Waiter",
+     "Owner"
+    ],
+    "explanation": "In English, a chef is a cook."
+   },
+   "de": {
+    "question": "Was bedeutet das englische „chef“?",
+    "answer": "Koch",
+    "wrong": [
+     "Chef",
+     "Kellner",
+     "Besitzer"
+    ],
+    "explanation": "Der Chef ist auf Englisch „boss“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0111",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is a \"Rock\" in German?",
+    "answer": "A skirt",
+    "wrong": [
+     "A rock",
+     "A coat",
+     "A shirt"
+    ],
+    "explanation": "In English, a \"Rock\" is a skirt."
+   },
+   "de": {
+    "question": "Was ist ein „rock“ auf Englisch?",
+    "answer": "Ein Felsen",
+    "wrong": [
+     "Ein Rock",
+     "Ein Mantel",
+     "Ein Hemd"
+    ],
+    "explanation": "Der Rock heißt auf Englisch „skirt“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0112",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"spenden\" mean?",
+    "answer": "To donate",
+    "wrong": [
+     "To spend",
+     "To save",
+     "To lend"
+    ],
+    "explanation": "\"To spend\" in German is \"ausgeben\"."
+   },
+   "de": {
+    "question": "Was bedeutet das englische „to spend“?",
+    "answer": "Ausgeben",
+    "wrong": [
+     "Spenden",
+     "Sparen",
+     "Verschenken"
+    ],
+    "explanation": "Spenden heißt auf Englisch „to donate“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0113",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"Unternehmer\" mean?",
+    "answer": "Entrepreneur",
+    "wrong": [
+     "Undertaker",
+     "Diver",
+     "Lodger"
+    ],
+    "explanation": "In English an undertaker is a funeral director."
+   },
+   "de": {
+    "question": "Was bedeutet das englische „undertaker“?",
+    "answer": "Bestatter",
+    "wrong": [
+     "Unternehmer",
+     "Taucher",
+     "Untermieter"
+    ],
+    "explanation": "Ein englischer „undertaker“ ist ein Bestatter."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0114",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"blamieren\" mean?",
+    "answer": "To embarrass",
+    "wrong": [
+     "To blame",
+     "To praise",
+     "To accuse"
+    ],
+    "explanation": "\"Sich blamieren\" means to embarrass oneself."
+   },
+   "de": {
+    "question": "Was bedeutet das englische „to blame“?",
+    "answer": "Die Schuld geben",
+    "wrong": [
+     "Blamieren",
+     "Loben",
+     "Bloßstellen"
+    ],
+    "explanation": "„Sich blamieren“ heißt „to embarrass oneself“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0115",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"Art\" mean?",
+    "answer": "Kind, type",
+    "wrong": [
+     "Art",
+     "Arts and crafts",
+     "Painting"
+    ],
+    "explanation": "Art in German is \"Kunst\"; the German \"Art\" means kind or type."
+   },
+   "de": {
+    "question": "Was ist ein englisches „art“?",
+    "answer": "Kunst",
+    "wrong": [
+     "Art und Weise",
+     "Sorte",
+     "Rasse"
+    ],
+    "explanation": "Die Kunst heißt auf Deutsch „Kunst“, die Art auf Englisch „kind“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0116",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"it's raining cats and dogs\" mean in German?",
+    "answer": "Es schüttet wie aus Kübeln (it's pouring)",
+    "wrong": [
+     "Es regnet Tiere",
+     "Es ist sehr laut",
+     "Das Wetter ist schön"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „It's raining cats and dogs“?",
+    "answer": "Es schüttet wie aus Kübeln",
+    "wrong": [
+     "Es regnet Tiere",
+     "Es ist sehr laut",
+     "Das Wetter ist schön"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0117",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"a piece of cake\" mean?",
+    "answer": "Very easy",
+    "wrong": [
+     "A slice of cake with coffee",
+     "A small wage",
+     "A little birthday gift"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „a piece of cake“?",
+    "answer": "Kinderleicht",
+    "wrong": [
+     "Ein Stück Kuchen zum Kaffee",
+     "Ein kleiner Lohn",
+     "Eine Kleinigkeit zum Geburtstag"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0118",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"Break a leg!\" wish someone?",
+    "answer": "Good luck (before a performance)",
+    "wrong": [
+     "Get well soon",
+     "Mind the step",
+     "Run fast"
+    ],
+    "explanation": "It is like the German \"Hals- und Beinbruch!\" (neck and leg break)."
+   },
+   "de": {
+    "question": "Was wünscht man auf Englisch mit „Break a leg!“?",
+    "answer": "Viel Glück (vor einem Auftritt)",
+    "wrong": [
+     "Gute Besserung",
+     "Vorsicht, Stufe",
+     "Lauf schnell"
+    ],
+    "explanation": "Ähnlich wie das deutsche „Hals- und Beinbruch!“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0119",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"once in a blue moon\" mean?",
+    "answer": "Very rarely",
+    "wrong": [
+     "Every night",
+     "At full moon",
+     "Never"
+    ],
+    "explanation": "A blue moon is a second full moon in the same month."
+   },
+   "de": {
+    "question": "Was bedeutet „once in a blue moon“?",
+    "answer": "Alle Jubeljahre, sehr selten",
+    "wrong": [
+     "Jede Nacht",
+     "Bei Vollmond",
+     "Nie"
+    ],
+    "explanation": "Ein „blue moon“ ist ein zweiter Vollmond im selben Monat."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0120",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"to pull someone's leg\" mean?",
+    "answer": "To tease someone",
+    "wrong": [
+     "To trip someone up",
+     "To help someone",
+     "To drag someone along"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „to pull someone's leg“?",
+    "answer": "Jemanden auf den Arm nehmen",
+    "wrong": [
+     "Jemandem ein Bein stellen",
+     "Jemandem helfen",
+     "Jemanden ziehen"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0121",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"to spill the beans\" mean?",
+    "answer": "To give away a secret",
+    "wrong": [
+     "To spill something",
+     "To cook",
+     "To be lazy"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „to spill the beans“?",
+    "answer": "Ein Geheimnis ausplaudern",
+    "wrong": [
+     "Etwas verschütten",
+     "Kochen",
+     "Faul sein"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0122",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"to feel under the weather\" mean?",
+    "answer": "To feel slightly ill",
+    "wrong": [
+     "To walk in the rain",
+     "To feel cold",
+     "To be in a good mood"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „to feel under the weather“?",
+    "answer": "Sich angeschlagen fühlen",
+    "wrong": [
+     "Bei Regen spazieren",
+     "Frieren",
+     "Gut gelaunt sein"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0123",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"it's not my cup of tea\" mean?",
+    "answer": "It's not my thing",
+    "wrong": [
+     "I don't drink tea",
+     "That isn't mine",
+     "I'm not thirsty"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „It's not my cup of tea“?",
+    "answer": "Das ist nicht mein Ding",
+    "wrong": [
+     "Ich trinke keinen Tee",
+     "Das gehört mir nicht",
+     "Ich habe keinen Durst"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0124",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"to bite the bullet\" mean?",
+    "answer": "To grit your teeth and do something unpleasant",
+    "wrong": [
+     "To shoot bullets",
+     "To lie",
+     "To give up"
+    ],
+    "explanation": "Wounded soldiers once bit on a bullet during operations without anaesthetic."
+   },
+   "de": {
+    "question": "Was bedeutet „to bite the bullet“?",
+    "answer": "In den sauren Apfel beißen",
+    "wrong": [
+     "Kugeln schießen",
+     "Lügen",
+     "Aufgeben"
+    ],
+    "explanation": "Früher bissen Verwundete bei Operationen ohne Narkose auf eine Kugel."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0125",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What German saying matches \"the early bird catches the worm\"?",
+    "answer": "Morgenstund hat Gold im Mund (the morning hour has gold in its mouth)",
+    "wrong": [
+     "Wer zuletzt lacht, lacht am besten",
+     "Viele Köche verderben den Brei",
+     "Übung macht den Meister"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „the early bird catches the worm“?",
+    "answer": "Morgenstund hat Gold im Mund",
+    "wrong": [
+     "Vögel fressen Würmer",
+     "Wer zuletzt lacht, lacht am besten",
+     "Viele Köche verderben den Brei"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0126",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German phrase \"Das ist mir Wurst\" mean?",
+    "answer": "I couldn't care less",
+    "wrong": [
+     "That's my sausage",
+     "It's very easy",
+     "I'm hungry"
+    ],
+    "explanation": "Literally \"That's sausage to me\"."
+   },
+   "de": {
+    "question": "Was ist das englische Gegenstück zu „Das ist mir Wurst“?",
+    "answer": "I couldn't care less",
+    "wrong": [
+     "That's my sausage",
+     "It's a piece of cake",
+     "Not my cup of tea"
+    ],
+    "explanation": "Wörtlich: „Das ist mir Wurst.“"
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0127",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German phrase \"Tomaten auf den Augen haben\" mean?",
+    "answer": "Not to see what is obvious",
+    "wrong": [
+     "To be very tired",
+     "To blush",
+     "To cry"
+    ],
+    "explanation": "Literally \"to have tomatoes on your eyes\"."
+   },
+   "de": {
+    "question": "Was bedeutet „Tomaten auf den Augen haben“ auf Englisch?",
+    "answer": "Not to see what is obvious",
+    "wrong": [
+     "To be very tired",
+     "To blush",
+     "To cry"
+    ],
+    "explanation": "Wörtlich: „Tomaten auf den Augen haben“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0128",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"Schmetterling\" in English?",
+    "answer": "Butterfly",
+    "wrong": [
+     "Bumblebee",
+     "Dragonfly",
+     "Ladybird"
+    ],
+    "explanation": "Literally \"butter fly\"."
+   },
+   "de": {
+    "question": "Was heißt „Schmetterling“ auf Englisch?",
+    "answer": "Butterfly",
+    "wrong": [
+     "Bumblebee",
+     "Dragonfly",
+     "Ladybird"
+    ],
+    "explanation": "Wörtlich „Butterfliege“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0129",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the German word \"Eichhörnchen\"?",
+    "answer": "Squirrel",
+    "wrong": [
+     "Hedgehog",
+     "Rabbit",
+     "Mole"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Eichhörnchen“ auf Englisch?",
+    "answer": "Squirrel",
+    "wrong": [
+     "Hedgehog",
+     "Rabbit",
+     "Mole"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0130",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"Danke\" in English?",
+    "answer": "Thank you",
+    "wrong": [
+     "Please",
+     "Sorry",
+     "Hello"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Danke“ auf Englisch?",
+    "answer": "Thank you",
+    "wrong": [
+     "Please",
+     "Sorry",
+     "Hello"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0131",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which colour is \"gelb\" in German?",
+    "answer": "Yellow",
+    "wrong": [
+     "Green",
+     "Blue",
+     "Purple"
+    ]
+   },
+   "de": {
+    "question": "Welche Farbe ist „yellow“?",
+    "answer": "Gelb",
+    "wrong": [
+     "Grün",
+     "Blau",
+     "Lila"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0132",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which animal is \"ein Hund\"?",
+    "answer": "A dog",
+    "wrong": [
+     "A cat",
+     "A mouse",
+     "A horse"
+    ]
+   },
+   "de": {
+    "question": "Welches Tier ist „a dog“?",
+    "answer": "Ein Hund",
+    "wrong": [
+     "Eine Katze",
+     "Eine Maus",
+     "Ein Pferd"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0133",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la fraise\" in French?",
+    "answer": "The strawberry",
+    "wrong": [
+     "The hairstyle",
+     "The raspberry",
+     "The frog"
+    ],
+    "explanation": "The raspberry is \"la framboise\"."
+   },
+   "de": {
+    "question": "Was ist „la fraise“?",
+    "answer": "Die Erdbeere",
+    "wrong": [
+     "Die Frisur",
+     "Die Himbeere",
+     "Der Frosch"
+    ],
+    "explanation": "Die Himbeere heißt „la framboise“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0134",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la grenouille\" in French?",
+    "answer": "The frog",
+    "wrong": [
+     "The grandmother",
+     "The toad",
+     "The pomegranate"
+    ],
+    "explanation": "Grandmother is \"la grand-mère\"."
+   },
+   "de": {
+    "question": "Was ist „la grenouille“?",
+    "answer": "Der Frosch",
+    "wrong": [
+     "Die Großmutter",
+     "Die Kröte",
+     "Der Granatapfel"
+    ],
+    "explanation": "Die Großmutter heißt „la grand-mère“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0135",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"l'escargot\" in French?",
+    "answer": "The snail",
+    "wrong": [
+     "The scarf",
+     "The staircase",
+     "The crab"
+    ],
+    "explanation": "The staircase is \"l'escalier\"."
+   },
+   "de": {
+    "question": "Was ist „l'escargot“?",
+    "answer": "Die Schnecke",
+    "wrong": [
+     "Der Schal",
+     "Die Treppe",
+     "Der Krebs"
+    ],
+    "explanation": "Die Treppe heißt „l'escalier“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0136",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"bonne nuit\" mean?",
+    "answer": "Good night",
+    "wrong": [
+     "Good evening",
+     "Have a good trip",
+     "Get well soon"
+    ],
+    "explanation": "Good evening is \"bonsoir\"."
+   },
+   "de": {
+    "question": "Was bedeutet „Bonne nuit“?",
+    "answer": "Gute Nacht",
+    "wrong": [
+     "Guten Abend",
+     "Gute Reise",
+     "Gute Besserung"
+    ],
+    "explanation": "Guten Abend heißt „bonsoir“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0137",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"le jardin d'enfants\"?",
+    "answer": "Kindergarten",
+    "wrong": [
+     "The playground",
+     "School",
+     "The zoo"
+    ],
+    "explanation": "A literal translation of the German word coined by Friedrich Fröbel."
+   },
+   "de": {
+    "question": "Was ist „le jardin d'enfants“?",
+    "answer": "Der Kindergarten",
+    "wrong": [
+     "Der Spielplatz",
+     "Die Schule",
+     "Der Zoo"
+    ],
+    "explanation": "Eine wörtliche Übersetzung des deutschen Wortes, das Friedrich Fröbel erfand."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0138",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"ça ne fait rien\" mean?",
+    "answer": "It doesn't matter",
+    "wrong": [
+     "It costs nothing",
+     "It's nothing",
+     "That doesn't work"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Ça ne fait rien“?",
+    "answer": "Das macht nichts",
+    "wrong": [
+     "Das kostet nichts",
+     "Das ist nichts",
+     "Das geht nicht"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0139",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"excusez-moi\" mean?",
+    "answer": "Excuse me",
+    "wrong": [
+     "Explain",
+     "Come here",
+     "Wait"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Excusez-moi“?",
+    "answer": "Entschuldigen Sie",
+    "wrong": [
+     "Erklären Sie",
+     "Kommen Sie",
+     "Warten Sie"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0140",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch",
+    "Zahlen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which number is \"cent\" in French?",
+    "answer": "100",
+    "wrong": [
+     "1",
+     "10",
+     "1000"
+    ],
+    "explanation": "A thousand is \"mille\"."
+   },
+   "de": {
+    "question": "Welche Zahl ist „cent“?",
+    "answer": "100",
+    "wrong": [
+     "1",
+     "10",
+     "1000"
+    ],
+    "explanation": "Tausend heißt „mille“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0141",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Französisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"le petit-déjeuner\"?",
+    "answer": "Breakfast",
+    "wrong": [
+     "Lunch",
+     "A snack",
+     "Dinner"
+    ],
+    "explanation": "Literally \"the little lunch\"; lunch is \"le déjeuner\"."
+   },
+   "de": {
+    "question": "Was ist „le petit-déjeuner“?",
+    "answer": "Das Frühstück",
+    "wrong": [
+     "Das Mittagessen",
+     "Die Jause",
+     "Das Abendessen"
+    ],
+    "explanation": "Wörtlich „das kleine Mittagessen“. Das Mittagessen ist „le déjeuner“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0142",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Französisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "How do you say \"hi\" to friends in French?",
+    "answer": "Salut",
+    "wrong": [
+     "Merci",
+     "Bon",
+     "Allô"
+    ],
+    "explanation": "\"Allô\" is only used on the phone."
+   },
+   "de": {
+    "question": "Was heißt „Hallo“ unter Freunden auf Französisch?",
+    "answer": "Salut",
+    "wrong": [
+     "Merci",
+     "Bon",
+     "Allô"
+    ],
+    "explanation": "„Allô“ sagt man nur am Telefon."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0143",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"el pan\" in Spanish?",
+    "answer": "Bread",
+    "wrong": [
+     "The pan",
+     "The plan",
+     "The break"
+    ],
+    "explanation": "The bakery is \"la panadería\"."
+   },
+   "de": {
+    "question": "Was ist „el pan“?",
+    "answer": "Das Brot",
+    "wrong": [
+     "Die Pfanne",
+     "Der Plan",
+     "Die Pause"
+    ],
+    "explanation": "Die Bäckerei heißt „la panadería“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0144",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la manzana\" in Spanish?",
+    "answer": "The apple",
+    "wrong": [
+     "The tangerine",
+     "The almond",
+     "The morning"
+    ],
+    "explanation": "The morning is \"la mañana\"."
+   },
+   "de": {
+    "question": "Was ist „la manzana“?",
+    "answer": "Der Apfel",
+    "wrong": [
+     "Die Mandarine",
+     "Die Mandel",
+     "Der Morgen"
+    ],
+    "explanation": "Der Morgen heißt „la mañana“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0145",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"mañana\" mean?",
+    "answer": "Tomorrow (or morning)",
+    "wrong": [
+     "Yesterday",
+     "Today",
+     "Never"
+    ],
+    "explanation": "\"Mañana, mañana\" is a joking phrase for putting things off."
+   },
+   "de": {
+    "question": "Was bedeutet „mañana“?",
+    "answer": "Morgen (der Tag nach heute oder der Vormittag)",
+    "wrong": [
+     "Gestern",
+     "Heute",
+     "Nie"
+    ],
+    "explanation": "„Mañana, mañana“ steht scherzhaft fürs Aufschieben."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0146",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la casa\" in Spanish?",
+    "answer": "The house",
+    "wrong": [
+     "The till",
+     "The cup",
+     "The cheese"
+    ]
+   },
+   "de": {
+    "question": "Was ist „la casa“?",
+    "answer": "Das Haus",
+    "wrong": [
+     "Die Kasse",
+     "Die Tasse",
+     "Der Käse"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0147",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"el caballo\" in Spanish?",
+    "answer": "The horse",
+    "wrong": [
+     "The gentleman",
+     "The head",
+     "The cow"
+    ],
+    "explanation": "\"Caballero\", the rider, came to mean gentleman."
+   },
+   "de": {
+    "question": "Was ist „el caballo“?",
+    "answer": "Das Pferd",
+    "wrong": [
+     "Der Herr",
+     "Der Kopf",
+     "Die Kuh"
+    ],
+    "explanation": "„Caballero“, der Reiter, wurde zum Wort für Herr."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0148",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"¡Salud!\" mean?",
+    "answer": "Cheers! (or bless you after a sneeze)",
+    "wrong": [
+     "Hello!",
+     "Careful!",
+     "Bravo!"
+    ],
+    "explanation": "Literally \"health\"."
+   },
+   "de": {
+    "question": "Was bedeutet „¡Salud!“",
+    "answer": "Prost! (oder Gesundheit beim Niesen)",
+    "wrong": [
+     "Hallo!",
+     "Vorsicht!",
+     "Bravo!"
+    ],
+    "explanation": "Wörtlich „Gesundheit“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0149",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"el abuelo\" in Spanish?",
+    "answer": "The grandfather",
+    "wrong": [
+     "The uncle",
+     "The brother",
+     "The grandson"
+    ],
+    "explanation": "The grandmother is \"la abuela\"."
+   },
+   "de": {
+    "question": "Was ist „el abuelo“?",
+    "answer": "Der Großvater",
+    "wrong": [
+     "Der Onkel",
+     "Der Bruder",
+     "Der Enkel"
+    ],
+    "explanation": "Die Großmutter ist „la abuela“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0150",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which day is \"domingo\" in Spanish?",
+    "answer": "Sunday",
+    "wrong": [
+     "Saturday",
+     "Monday",
+     "Thursday"
+    ],
+    "explanation": "From the Latin \"dies dominica\", the Lord's day."
+   },
+   "de": {
+    "question": "Welcher Wochentag ist „domingo“?",
+    "answer": "Sonntag",
+    "wrong": [
+     "Samstag",
+     "Montag",
+     "Donnerstag"
+    ],
+    "explanation": "Vom lateinischen „dies dominica“, Tag des Herrn."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0151",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"¡Vamos!\" mean?",
+    "answer": "Let's go!",
+    "wrong": [
+     "We're done",
+     "Come here",
+     "Look"
+    ],
+    "explanation": "Popular in daily life and on tennis courts alike."
+   },
+   "de": {
+    "question": "Was bedeutet „Vamos“?",
+    "answer": "Gehen wir!",
+    "wrong": [
+     "Wir sind fertig",
+     "Kommt her",
+     "Schaut mal"
+    ],
+    "explanation": "Im Spanischen und auf dem Tennisplatz gleich beliebt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0152",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Spanisch"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which number is \"tres\" in Spanish?",
+    "answer": "3",
+    "wrong": [
+     "2",
+     "13",
+     "30"
+    ]
+   },
+   "de": {
+    "question": "Welche Zahl ist „tres“?",
+    "answer": "3",
+    "wrong": [
+     "2",
+     "13",
+     "30"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0153",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Spanisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"la biblioteca\"?",
+    "answer": "The library",
+    "wrong": [
+     "The Bible",
+     "The bookshop",
+     "The pharmacy"
+    ],
+    "explanation": "The bookshop is \"la librería\" – a false friend for English speakers."
+   },
+   "de": {
+    "question": "Was ist „la biblioteca“?",
+    "answer": "Die Bücherei",
+    "wrong": [
+     "Die Bibel",
+     "Die Buchhandlung",
+     "Die Apotheke"
+    ],
+    "explanation": "Die Buchhandlung ist „la librería“ – ein falscher Freund fürs Englische."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0154",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"qalb\" in Arabic?",
+    "answer": "The heart",
+    "wrong": [
+     "The dog",
+     "The calf",
+     "The head"
+    ],
+    "explanation": "The dog is \"kalb\" – it sounds almost the same."
+   },
+   "de": {
+    "question": "Was ist auf Arabisch „qalb“?",
+    "answer": "Das Herz",
+    "wrong": [
+     "Der Hund",
+     "Das Kalb",
+     "Der Kopf"
+    ],
+    "explanation": "Der Hund heißt „kalb“ – fast gleich klingend."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0155",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"qamar\" in Arabic?",
+    "answer": "The moon",
+    "wrong": [
+     "The sun",
+     "The camel",
+     "The sky"
+    ],
+    "explanation": "The camel is \"jamal\"."
+   },
+   "de": {
+    "question": "Was ist auf Arabisch „qamar“?",
+    "answer": "Der Mond",
+    "wrong": [
+     "Die Sonne",
+     "Das Kamel",
+     "Der Himmel"
+    ],
+    "explanation": "Das Kamel heißt „dschamal“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0156",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"ma'\" in Arabic?",
+    "answer": "Water",
+    "wrong": [
+     "Mother",
+     "The sea",
+     "Milk"
+    ],
+    "explanation": "Mother is \"umm\"."
+   },
+   "de": {
+    "question": "Was ist auf Arabisch „ma'“?",
+    "answer": "Das Wasser",
+    "wrong": [
+     "Die Mutter",
+     "Das Meer",
+     "Die Milch"
+    ],
+    "explanation": "Die Mutter heißt „umm“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0157",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter",
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"jamal\" in Arabic?",
+    "answer": "The camel",
+    "wrong": [
+     "The donkey",
+     "The goat",
+     "The horse"
+    ],
+    "explanation": "Our word \"camel\" comes from it via Greek and Latin."
+   },
+   "de": {
+    "question": "Was ist auf Arabisch „dschamal“?",
+    "answer": "Das Kamel",
+    "wrong": [
+     "Der Esel",
+     "Die Ziege",
+     "Das Pferd"
+    ],
+    "explanation": "Davon kommt über Griechisch und Latein auch unser „Kamel“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0158",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch",
+    "Zahlen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which number is \"ashara\" in Arabic?",
+    "answer": "10",
+    "wrong": [
+     "1",
+     "3",
+     "100"
+    ],
+    "explanation": "A hundred is \"mi'a\"."
+   },
+   "de": {
+    "question": "Welche Zahl ist auf Arabisch „aschara“?",
+    "answer": "10",
+    "wrong": [
+     "1",
+     "3",
+     "100"
+    ],
+    "explanation": "Hundert heißt „mi'a“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0159",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Arabisch",
+    "Lehnwörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which language does the word \"tariff\" come from?",
+    "answer": "Arabic",
+    "wrong": [
+     "French",
+     "Italian",
+     "Greek"
+    ],
+    "explanation": "Arabic \"ta'rif\" means announcement."
+   },
+   "de": {
+    "question": "Aus welcher Sprache kommt das Wort „Tarif“?",
+    "answer": "Aus dem Arabischen",
+    "wrong": [
+     "Aus dem Französischen",
+     "Aus dem Italienischen",
+     "Aus dem Griechischen"
+    ],
+    "explanation": "Arabisch „ta'rif“ heißt Bekanntmachung."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0160",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Arabisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"kalb\" in Arabic?",
+    "answer": "Dog",
+    "wrong": [
+     "Calf",
+     "Cat",
+     "Sheep"
+    ],
+    "explanation": "A funny case: German \"Kalb\" (calf) means dog in Arabic."
+   },
+   "de": {
+    "question": "Was bedeutet „kalb“ auf Arabisch?",
+    "answer": "Hund",
+    "wrong": [
+     "Kalb",
+     "Katze",
+     "Schaf"
+    ],
+    "explanation": "Ein lustiger Fall: Das deutsche „Kalb“ ist auf Arabisch ein Hund."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0161",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"also\" mean?",
+    "answer": "So, therefore",
+    "wrong": [
+     "Also (too)",
+     "Alone",
+     "However"
+    ],
+    "explanation": "A common translation trap."
+   },
+   "de": {
+    "question": "Was bedeutet das englische „also“?",
+    "answer": "Auch",
+    "wrong": [
+     "Also (folglich)",
+     "Allein",
+     "Allerdings"
+    ],
+    "explanation": "Ein häufiger Stolperstein beim Übersetzen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0162",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"bald\" mean?",
+    "answer": "Soon",
+    "wrong": [
+     "Bald (hairless)",
+     "Brave",
+     "Old"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet das englische „bald“?",
+    "answer": "Glatzköpfig",
+    "wrong": [
+     "Bald (demnächst)",
+     "Mutig",
+     "Alt"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0163",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"fast\" mean?",
+    "answer": "Almost",
+    "wrong": [
+     "Fast (quick)",
+     "Slow",
+     "Firm"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet das englische „fast“?",
+    "answer": "Schnell",
+    "wrong": [
+     "Fast (beinahe)",
+     "Langsam",
+     "Fest"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0164",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"Mappe\" mean?",
+    "answer": "Folder",
+    "wrong": [
+     "Map",
+     "Notebook",
+     "Bag"
+    ],
+    "explanation": "In English, a \"Mappe\" is a folder."
+   },
+   "de": {
+    "question": "Was bedeutet das englische „map“?",
+    "answer": "Landkarte",
+    "wrong": [
+     "Mappe",
+     "Notizbuch",
+     "Ordner"
+    ],
+    "explanation": "Die Mappe heißt auf Englisch „folder“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0165",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Falsche Freunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the German word \"Mist\" mean?",
+    "answer": "Dung (also: rubbish!)",
+    "wrong": [
+     "Mist (fog)",
+     "Mistake",
+     "Dirt"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet das englische „mist“?",
+    "answer": "Nebel, Dunst",
+    "wrong": [
+     "Mist (Dung)",
+     "Fehler",
+     "Schmutz"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0166",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"to have butterflies in one's stomach\" mean?",
+    "answer": "To be nervous (before something)",
+    "wrong": [
+     "To be in love",
+     "To be hungry",
+     "To have a stomach ache"
+    ],
+    "explanation": "In German, \"butterflies in the stomach\" usually means being in love."
+   },
+   "de": {
+    "question": "Was bedeutet „to have butterflies in one's stomach“?",
+    "answer": "Aufgeregt sein (vor etwas)",
+    "wrong": [
+     "Verliebt sein",
+     "Hunger haben",
+     "Bauchweh haben"
+    ],
+    "explanation": "Im Deutschen meinen „Schmetterlinge im Bauch“ eher Verliebtheit."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0167",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What German saying matches \"to kill two birds with one stone\"?",
+    "answer": "Zwei Fliegen mit einer Klappe schlagen (to swat two flies with one swatter)",
+    "wrong": [
+     "Den Vogel abschießen",
+     "Die Katze im Sack kaufen",
+     "Tomaten auf den Augen haben"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „to kill two birds with one stone“?",
+    "answer": "Zwei Fliegen mit einer Klappe schlagen",
+    "wrong": [
+     "Jagen gehen",
+     "Gewaltig übertreiben",
+     "Viel Glück haben"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0168",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Englisch",
+    "Redewendungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"to let the cat out of the bag\" mean?",
+    "answer": "To reveal a secret",
+    "wrong": [
+     "To buy a pig in a poke",
+     "To run away",
+     "To buy a pet"
+    ],
+    "explanation": "The German \"die Katze im Sack kaufen\" means something else: to buy without checking."
+   },
+   "de": {
+    "question": "Was bedeutet „to let the cat out of the bag“?",
+    "answer": "Ein Geheimnis verraten",
+    "wrong": [
+     "Die Katze im Sack kaufen",
+     "Weglaufen",
+     "Ein Haustier kaufen"
+    ],
+    "explanation": "Die deutsche „Katze im Sack kaufen“ bedeutet etwas anderes: ungeprüft kaufen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0169",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"Apfel\" in English?",
+    "answer": "Apple",
+    "wrong": [
+     "Pear",
+     "Plum",
+     "Peach"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Apfel“ auf Englisch?",
+    "answer": "Apple",
+    "wrong": [
+     "Pear",
+     "Plum",
+     "Peach"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sp-0170",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Englisch"
+   ],
+   "kids": {
+    "stufe": "1-2",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is \"Guten Morgen\" in English?",
+    "answer": "Good morning",
+    "wrong": [
+     "Good night",
+     "Goodbye",
+     "Good evening"
+    ]
+   },
+   "de": {
+    "question": "Was heißt „Guten Morgen“ auf Englisch?",
+    "answer": "Good morning",
+    "wrong": [
+     "Good night",
+     "Goodbye",
+     "Good evening"
+    ]
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}

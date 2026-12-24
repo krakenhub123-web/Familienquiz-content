@@ -1,12 +1,12 @@
 {
  "format": 1,
- "version": 26,
+ "version": 29,
  "generated": "2026-12-24",
  "minAppVersion": "0.5.0",
- "contentHash": "c44c0e07e0fe9fde6a06e1e02f297eea78ad346046545eec8c23e6a80a2d1e53",
+ "contentHash": "ebd4e0edbc7bb7d3e9bb9734f20090eed3c21a72bb00e14cbba6621802916d81",
  "categories": {
   "file": "categories.json",
-  "sha256": "7e11a35cf96d21e781ebd3fe139783d627c589fceb55e7f8cba6686455a2150f"
+  "sha256": "fd09510a214bf95809995bf9a16085c8244a5278aaa8dc3dbd484fef361de5e7"
  },
  "packs": [
   {
@@ -141,6 +141,13 @@
    "title": "Österreichische Geschichte",
    "count": 50,
    "sha256": "fba58b7f1037f4d77ddb0d1d4208a8edcb68f867a014887ce80ca892b488a699"
+  },
+  {
+   "id": "sprachen-01",
+   "file": "packs/sprachen-01.json",
+   "title": "Sprachen",
+   "count": 170,
+   "sha256": "8a18762f63021886cf6f2239176eafccb83650392d88190ba2213cf69a893b2c"
   },
   {
    "id": "triest-01",
