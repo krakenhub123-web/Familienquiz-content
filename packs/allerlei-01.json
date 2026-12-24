@@ -20099,6 +20099,6861 @@
     "factCheck": "claude",
     "humanReviewed": false
    }
+  },
+  {
+   "id": "gk-0422",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Griechenland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country do its people call \"Hellas\"?",
+    "answer": "Greece",
+    "wrong": [
+     "Cyprus",
+     "Albania",
+     "Malta"
+    ],
+    "explanation": "That is why Greek stamps say \"Ελλάς\"."
+   },
+   "de": {
+    "question": "Welches Land nennen seine Bewohner „Hellas“?",
+    "answer": "Griechenland",
+    "wrong": [
+     "Zypern",
+     "Albanien",
+     "Malta"
+    ],
+    "explanation": "Darum steht auf griechischen Briefmarken „Ελλάς“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Griechenland",
+    "location": {
+     "quiz": 2,
+     "number": 68
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0423",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Indien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Indian city are jodhpur riding breeches named after?",
+    "answer": "Jodhpur",
+    "wrong": [
+     "Jaipur",
+     "Mumbai",
+     "Delhi"
+    ],
+    "explanation": "It lies in Rajasthan and is called the \"Blue City\" for its houses."
+   },
+   "de": {
+    "question": "Nach welcher indischen Stadt ist die Reithose „Jodhpur“ benannt?",
+    "answer": "Jodhpur",
+    "wrong": [
+     "Jaipur",
+     "Mumbai",
+     "Delhi"
+    ],
+    "explanation": "Sie liegt in Rajasthan und heißt wegen ihrer Häuser auch „blaue Stadt“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Jodhpur",
+    "location": {
+     "quiz": 2,
+     "number": 73
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0424",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Naher Osten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country is the Negev desert?",
+    "answer": "Israel",
+    "wrong": [
+     "Jordan",
+     "Egypt",
+     "Syria"
+    ],
+    "explanation": "It covers more than half the country."
+   },
+   "de": {
+    "question": "In welchem Land liegt die Wüste Negev?",
+    "answer": "In Israel",
+    "wrong": [
+     "In Jordanien",
+     "In Ägypten",
+     "In Syrien"
+    ],
+    "explanation": "Sie bedeckt mehr als die Hälfte des Landes."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Israel",
+    "location": {
+     "quiz": 2,
+     "number": 85
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0425",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the capital of Sicily?",
+    "answer": "Palermo",
+    "wrong": [
+     "Catania",
+     "Messina",
+     "Syracuse"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt Siziliens?",
+    "answer": "Palermo",
+    "wrong": [
+     "Catania",
+     "Messina",
+     "Syrakus"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Palermo",
+    "location": {
+     "quiz": 2,
+     "number": 90
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0426",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the longest river in Italy?",
+    "answer": "The Po",
+    "wrong": [
+     "The Tiber",
+     "The Arno",
+     "The Adige"
+    ],
+    "explanation": "It flows from the western Alps to the Adriatic south of Venice."
+   },
+   "de": {
+    "question": "Welcher ist der längste Fluss Italiens?",
+    "answer": "Der Po",
+    "wrong": [
+     "Der Tiber",
+     "Der Arno",
+     "Die Etsch"
+    ],
+    "explanation": "Er fließt von den Westalpen bis in die Adria südlich von Venedig."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Po",
+    "location": {
+     "quiz": 3,
+     "number": 12
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0427",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Australien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Brisbane is the capital of which Australian state?",
+    "answer": "Queensland",
+    "wrong": [
+     "New South Wales",
+     "Victoria",
+     "Tasmania"
+    ]
+   },
+   "de": {
+    "question": "Von welchem australischen Bundesstaat ist Brisbane die Hauptstadt?",
+    "answer": "Queensland",
+    "wrong": [
+     "New South Wales",
+     "Victoria",
+     "Tasmanien"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Queensland",
+    "location": {
+     "quiz": 3,
+     "number": 23
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0428",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Schweiz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country is divided into cantons?",
+    "answer": "Switzerland",
+    "wrong": [
+     "Austria",
+     "Belgium",
+     "Luxembourg"
+    ],
+    "explanation": "There are 26 cantons."
+   },
+   "de": {
+    "question": "Welches Land ist in Kantone gegliedert?",
+    "answer": "Die Schweiz",
+    "wrong": [
+     "Österreich",
+     "Belgien",
+     "Luxemburg"
+    ],
+    "explanation": "Es sind 26 Kantone."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Schweiz",
+    "location": {
+     "quiz": 3,
+     "number": 64
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0429",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Meere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which sea has no coastline?",
+    "answer": "The Sargasso Sea",
+    "wrong": [
+     "The Dead Sea",
+     "The Baltic",
+     "The Caspian Sea"
+    ],
+    "explanation": "It lies in the middle of the Atlantic, bounded only by ocean currents."
+   },
+   "de": {
+    "question": "Welches Meer hat keine Küste?",
+    "answer": "Die Sargassosee",
+    "wrong": [
+     "Das Tote Meer",
+     "Die Ostsee",
+     "Das Kaspische Meer"
+    ],
+    "explanation": "Sie liegt mitten im Atlantik und wird nur von Meeresströmungen begrenzt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Sargassosee",
+    "location": {
+     "quiz": 4,
+     "number": 21
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0430",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Italien",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city did the first public opera house open, in 1637?",
+    "answer": "Venice",
+    "wrong": [
+     "Vienna",
+     "Milan",
+     "Paris"
+    ],
+    "explanation": "It was the Teatro San Cassiano."
+   },
+   "de": {
+    "question": "In welcher Stadt öffnete 1637 das erste öffentliche Opernhaus?",
+    "answer": "In Venedig",
+    "wrong": [
+     "In Wien",
+     "In Mailand",
+     "In Paris"
+    ],
+    "explanation": "Es war das Teatro San Cassiano."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Venedig",
+    "location": {
+     "quiz": 5,
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0431",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Finnland",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country were women first elected to a national parliament, in 1907?",
+    "answer": "Finland",
+    "wrong": [
+     "New Zealand",
+     "Norway",
+     "Switzerland"
+    ],
+    "explanation": "New Zealand let women vote from 1893 but not stand for election."
+   },
+   "de": {
+    "question": "In welchem Land zogen 1907 als erstem Land weltweit Frauen ins Parlament ein?",
+    "answer": "In Finnland",
+    "wrong": [
+     "In Neuseeland",
+     "In Norwegen",
+     "In der Schweiz"
+    ],
+    "explanation": "Neuseeland erlaubte Frauen schon 1893 zu wählen, aber nicht gewählt zu werden."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Finnland",
+    "location": {
+     "quiz": 5,
+     "number": 91
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0432",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Ozeanien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did the island nation of Nauru depend on almost entirely for decades?",
+    "answer": "Mining bird-dung phosphate (guano)",
+    "wrong": [
+     "Fishing",
+     "Tourism",
+     "Coconuts"
+    ],
+    "explanation": "Today most of the island has been mined out and is uninhabitable."
+   },
+   "de": {
+    "question": "Wovon lebte der Inselstaat Nauru lange fast ausschließlich?",
+    "answer": "Vom Abbau von Vogelmist (Guano-Phosphat)",
+    "wrong": [
+     "Vom Fischfang",
+     "Vom Tourismus",
+     "Von Kokosnüssen"
+    ],
+    "explanation": "Heute ist der Großteil der Insel abgebaut und unbewohnbar."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Vom Abbau von Vogelmist (Guano-Phosphat)",
+    "location": {
+     "quiz": 6,
+     "number": 55
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0433",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Afrika",
+    "Währung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country do you pay with the kwanza?",
+    "answer": "Angola",
+    "wrong": [
+     "Kenya",
+     "Tanzania",
+     "Mozambique"
+    ],
+    "explanation": "Named after the Kwanza river."
+   },
+   "de": {
+    "question": "In welchem Land zahlt man mit Kwanza?",
+    "answer": "In Angola",
+    "wrong": [
+     "In Kenia",
+     "In Tansania",
+     "In Mosambik"
+    ],
+    "explanation": "Benannt nach dem Fluss Kwanza."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Angola",
+    "location": {
+     "quiz": 6,
+     "number": 89
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0434",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city celebrated a yearly \"marriage to the sea\"?",
+    "answer": "Venice",
+    "wrong": [
+     "Genoa",
+     "Trieste",
+     "Naples"
+    ],
+    "explanation": "The Doge threw a gold ring into the sea."
+   },
+   "de": {
+    "question": "Welche Stadt feierte jedes Jahr ihre „Vermählung mit dem Meer“?",
+    "answer": "Venedig",
+    "wrong": [
+     "Genua",
+     "Triest",
+     "Neapel"
+    ],
+    "explanation": "Der Doge warf dabei einen goldenen Ring ins Meer."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Venedig",
+    "location": {
+     "quiz": 7,
+     "number": 72
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0435",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Portugal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country does the airline TAP belong to?",
+    "answer": "Portugal",
+    "wrong": [
+     "Spain",
+     "Brazil",
+     "Italy"
+    ]
+   },
+   "de": {
+    "question": "Zu welchem Land gehört die Fluglinie TAP?",
+    "answer": "Portugal",
+    "wrong": [
+     "Spanien",
+     "Brasilien",
+     "Italien"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Portugal",
+    "location": {
+     "quiz": 7,
+     "number": 96
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0436",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Lateinamerika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country is the port of Fray Bentos?",
+    "answer": "Uruguay",
+    "wrong": [
+     "Argentina",
+     "Chile",
+     "Paraguay"
+    ],
+    "explanation": "Its meat-packing plant is now a UNESCO World Heritage Site."
+   },
+   "de": {
+    "question": "In welchem Land liegt die Hafenstadt Fray Bentos?",
+    "answer": "In Uruguay",
+    "wrong": [
+     "In Argentinien",
+     "In Chile",
+     "In Paraguay"
+    ],
+    "explanation": "Ihre Fleischfabrik ist heute UNESCO-Welterbe."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Uruguay",
+    "location": {
+     "quiz": 7,
+     "number": 97
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0437",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Türkei",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river in today's Turkey gave the \"meander\" its name?",
+    "answer": "The Maeander (today the Büyük Menderes)",
+    "wrong": [
+     "The Euphrates",
+     "The Tigris",
+     "The Halys"
+    ],
+    "explanation": "It winds in great loops to the Aegean."
+   },
+   "de": {
+    "question": "Von welchem Fluss in der heutigen Türkei hat der „Mäander“ seinen Namen?",
+    "answer": "Vom Mäander (heute Büyük Menderes)",
+    "wrong": [
+     "Vom Euphrat",
+     "Vom Tigris",
+     "Vom Halys"
+    ],
+    "explanation": "Er schlängelt sich in großen Schleifen zur Ägäis."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Vom Mäander (heute Büyük Menderes)",
+    "location": {
+     "quiz": 8,
+     "number": 53
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0438",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the longest river in France?",
+    "answer": "The Loire",
+    "wrong": [
+     "The Seine",
+     "The Rhône",
+     "The Garonne"
+    ],
+    "explanation": "It is over 1,000 km long and famous for its châteaux."
+   },
+   "de": {
+    "question": "Welcher ist der längste Fluss Frankreichs?",
+    "answer": "Die Loire",
+    "wrong": [
+     "Die Seine",
+     "Die Rhône",
+     "Die Garonne"
+    ],
+    "explanation": "Sie ist über 1000 km lang und für ihre Schlösser bekannt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Loire",
+    "location": {
+     "quiz": 8,
+     "number": 69
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0439",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Afrika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country comes last alphabetically in English?",
+    "answer": "Zimbabwe",
+    "wrong": [
+     "Zambia",
+     "Yemen",
+     "Vietnam"
+    ],
+    "explanation": "In German it would be Cyprus (Zypern)."
+   },
+   "de": {
+    "question": "Welches Land steht alphabetisch an letzter Stelle?",
+    "answer": "Simbabwe (Zimbabwe)",
+    "wrong": [
+     "Sambia",
+     "Zypern",
+     "Jemen"
+    ],
+    "explanation": "Auf Deutsch wäre es Zypern."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Simbabwe (Zimbabwe)",
+    "location": {
+     "quiz": 9,
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0440",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Donau",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Through how many capital cities does the Danube flow?",
+    "answer": "Four",
+    "wrong": [
+     "Two",
+     "Three",
+     "Six"
+    ],
+    "explanation": "Vienna, Bratislava, Budapest and Belgrade – more than any other river."
+   },
+   "de": {
+    "question": "Durch wie viele Hauptstädte fließt die Donau?",
+    "answer": "Vier",
+    "wrong": [
+     "Zwei",
+     "Drei",
+     "Sechs"
+    ],
+    "explanation": "Wien, Bratislava, Budapest und Belgrad. Kein anderer Fluss der Welt schafft so viele."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Vier",
+    "location": {
+     "quiz": 11,
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0441",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does Latin \"desertus\", source of \"desert\", mean?",
+    "answer": "Abandoned",
+    "wrong": [
+     "Dry",
+     "Hot",
+     "Sandy"
+    ],
+    "explanation": "That is also where \"deserter\" comes from."
+   },
+   "de": {
+    "question": "Was bedeutet das lateinische „desertus“, von dem „Desert“ (Wüste) kommt?",
+    "answer": "Verlassen",
+    "wrong": [
+     "Trocken",
+     "Heiß",
+     "Sandig"
+    ],
+    "explanation": "Daher auch „Deserteur“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Verlassen",
+    "location": {
+     "quiz": 11,
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0442",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Ozeanien",
+    "Geld"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Pacific island of Yap famous for?",
+    "answer": "Huge stone discs used as money",
+    "wrong": [
+     "Giant tortoises",
+     "The highest volcano",
+     "Pearl farming"
+    ],
+    "explanation": "Some are over three metres across and are never moved – only their ownership changes."
+   },
+   "de": {
+    "question": "Wofür ist die Insel Yap im Pazifik berühmt?",
+    "answer": "Für riesige steinerne Geldscheiben",
+    "wrong": [
+     "Für Riesenschildkröten",
+     "Für den höchsten Vulkan",
+     "Für Perlenzucht"
+    ],
+    "explanation": "Manche sind über drei Meter groß und werden nie bewegt. Der Besitz wechselt nur."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Für riesige steinerne Geldscheiben",
+    "location": {
+     "quiz": 11,
+     "number": 15
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0443",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "hard",
+   "tags": [
+    "Japan",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which language are Tuesday, Wednesday and Thursday \"fire day\", \"water day\" and \"wood day\"?",
+    "answer": "Japanese",
+    "wrong": [
+     "Chinese",
+     "Korean",
+     "Hindi"
+    ],
+    "explanation": "As in Europe, the planets Mars, Mercury and Jupiter are behind them."
+   },
+   "de": {
+    "question": "In welcher Sprache heißen Dienstag, Mittwoch und Donnerstag „Feuertag“, „Wassertag“ und „Holztag“?",
+    "answer": "Japanisch",
+    "wrong": [
+     "Chinesisch",
+     "Koreanisch",
+     "Hindi"
+    ],
+    "explanation": "Wie bei uns stehen dahinter die Planeten Mars, Merkur und Jupiter."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Japanisch",
+    "location": {
+     "quiz": 11,
+     "number": 25
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0444",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Norwegen",
+    "Hunde"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country does the elkhound come from?",
+    "answer": "Norway",
+    "wrong": [
+     "Sweden",
+     "Canada",
+     "Finland"
+    ],
+    "explanation": "It is Norway's national dog."
+   },
+   "de": {
+    "question": "Aus welchem Land stammt der Elchhund?",
+    "answer": "Aus Norwegen",
+    "wrong": [
+     "Aus Schweden",
+     "Aus Kanada",
+     "Aus Finnland"
+    ],
+    "explanation": "Er ist Norwegens Nationalhund."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus Norwegen",
+    "location": {
+     "quiz": 12,
+     "number": 71
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0445",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Griechenland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the main mountain range of Greece?",
+    "answer": "The Pindus",
+    "wrong": [
+     "The Balkans",
+     "The Rhodopes",
+     "The Taurus"
+    ],
+    "explanation": "It runs north to south like a spine."
+   },
+   "de": {
+    "question": "Welches Gebirge ist das Hauptgebirge Griechenlands?",
+    "answer": "Das Pindos-Gebirge",
+    "wrong": [
+     "Der Balkan",
+     "Die Rhodopen",
+     "Das Taurus-Gebirge"
+    ],
+    "explanation": "Es zieht sich wie ein Rückgrat von Norden nach Süden."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Pindos-Gebirge",
+    "location": {
+     "quiz": 13,
+     "number": 39
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0446",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Australien",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Australian word for an oxbow lake?",
+    "answer": "Billabong",
+    "wrong": [
+     "Outback",
+     "Creek",
+     "Bush"
+    ],
+    "explanation": "The word comes from an Aboriginal language and appears in \"Waltzing Matilda\"."
+   },
+   "de": {
+    "question": "Wie nennt man in Australien einen abgeschnittenen Altarm eines Flusses?",
+    "answer": "Billabong",
+    "wrong": [
+     "Outback",
+     "Creek",
+     "Bush"
+    ],
+    "explanation": "Das Wort kommt aus einer Sprache der Aborigines und kommt im Lied „Waltzing Matilda“ vor."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Billabong",
+    "location": {
+     "quiz": 13,
+     "number": 54
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0447",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Japan"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was Tokyo once called?",
+    "answer": "Edo",
+    "wrong": [
+     "Kyoto",
+     "Osaka",
+     "Nara"
+    ],
+    "explanation": "The emperor moved there in 1868; Tokyo means \"eastern capital\"."
+   },
+   "de": {
+    "question": "Wie hieß Tokio früher?",
+    "answer": "Edo",
+    "wrong": [
+     "Kyoto",
+     "Osaka",
+     "Nara"
+    ],
+    "explanation": "1868 zog der Kaiser dorthin. Tokio heißt „östliche Hauptstadt“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Edo",
+    "location": {
+     "quiz": 14,
+     "number": 48
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0448",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Australien",
+    "Vögel"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does the black swan come from?",
+    "answer": "Australia",
+    "wrong": [
+     "Canada",
+     "Russia",
+     "South Africa"
+    ],
+    "explanation": "It is the emblem of Western Australia."
+   },
+   "de": {
+    "question": "Woher stammt der schwarze Schwan?",
+    "answer": "Aus Australien",
+    "wrong": [
+     "Aus Kanada",
+     "Aus Russland",
+     "Aus Südafrika"
+    ],
+    "explanation": "Er ist das Wappentier von Westaustralien."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus Australien",
+    "location": {
+     "quiz": 14,
+     "number": 53
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0449",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Island"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country has the Althing, one of the world's oldest parliaments?",
+    "answer": "Iceland",
+    "wrong": [
+     "Norway",
+     "Denmark",
+     "England"
+    ],
+    "explanation": "It first met in 930 in the open air at Thingvellir."
+   },
+   "de": {
+    "question": "Welches Land hat mit dem Althing eines der ältesten Parlamente der Welt?",
+    "answer": "Island",
+    "wrong": [
+     "Norwegen",
+     "Dänemark",
+     "England"
+    ],
+    "explanation": "Es tagte erstmals 930 unter freiem Himmel in Thingvellir."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Island",
+    "location": {
+     "quiz": 14,
+     "number": 98
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0450",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Norwegen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country calls its parliament the Storting?",
+    "answer": "Norway",
+    "wrong": [
+     "Sweden",
+     "Denmark",
+     "Finland"
+    ],
+    "explanation": "Sweden's is the Riksdag, Denmark's the Folketing."
+   },
+   "de": {
+    "question": "Welches Land nennt sein Parlament „Storting“?",
+    "answer": "Norwegen",
+    "wrong": [
+     "Schweden",
+     "Dänemark",
+     "Finnland"
+    ],
+    "explanation": "Das schwedische heißt Riksdag, das dänische Folketing."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Norwegen",
+    "location": {
+     "quiz": 15,
+     "number": 27
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0451",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Lateinamerika",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which capital city's name means \"good airs\"?",
+    "answer": "Buenos Aires",
+    "wrong": [
+     "Montevideo",
+     "Caracas",
+     "Santiago"
+    ],
+    "explanation": "Named after Our Lady of Good Winds, protector of sailors."
+   },
+   "de": {
+    "question": "Welche Hauptstadt heißt übersetzt „gute Lüfte“?",
+    "answer": "Buenos Aires",
+    "wrong": [
+     "Montevideo",
+     "Caracas",
+     "Santiago"
+    ],
+    "explanation": "Benannt nach der Jungfrau der guten Winde, der Schutzpatronin der Seefahrer."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Buenos Aires",
+    "location": {
+     "quiz": 15,
+     "number": 35
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0452",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Türkei"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city is the Blue Mosque?",
+    "answer": "Istanbul",
+    "wrong": [
+     "Ankara",
+     "Cairo",
+     "Tehran"
+    ],
+    "explanation": "It is named after the blue tiles inside."
+   },
+   "de": {
+    "question": "In welcher Stadt steht die Blaue Moschee?",
+    "answer": "In Istanbul",
+    "wrong": [
+     "In Ankara",
+     "In Kairo",
+     "In Teheran"
+    ],
+    "explanation": "Ihren Namen hat sie von den blauen Fliesen im Inneren."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Istanbul",
+    "location": {
+     "quiz": 15,
+     "number": 65
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0453",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Finnland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do Finns call their country?",
+    "answer": "Suomi",
+    "wrong": [
+     "Sápmi",
+     "Karelia",
+     "Eesti"
+    ],
+    "explanation": "Eesti is Estonia."
+   },
+   "de": {
+    "question": "Wie nennen die Finnen ihr Land?",
+    "answer": "Suomi",
+    "wrong": [
+     "Sápmi",
+     "Karjala",
+     "Eesti"
+    ],
+    "explanation": "Eesti ist Estland."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Suomi",
+    "location": {
+     "quiz": 26,
+     "number": 23
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0454",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Niederlande"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which is the Dutch airline?",
+    "answer": "KLM",
+    "wrong": [
+     "SAS",
+     "Lufthansa",
+     "Sabena"
+    ],
+    "explanation": "Founded in 1919, it is the oldest airline still flying under its original name."
+   },
+   "de": {
+    "question": "Welche Fluglinie ist die niederländische?",
+    "answer": "KLM",
+    "wrong": [
+     "SAS",
+     "Lufthansa",
+     "Sabena"
+    ],
+    "explanation": "Sie wurde 1919 gegründet und ist die älteste noch unter ihrem Namen fliegende Fluglinie."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "KLM",
+    "location": {
+     "quiz": 16,
+     "number": 52
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0455",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Australien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the world's largest sand island, off Queensland?",
+    "answer": "K'gari (Fraser Island)",
+    "wrong": [
+     "Kangaroo Island",
+     "Tasmania",
+     "Moreton Island"
+    ],
+    "explanation": "Since 2023 it has officially carried its Aboriginal name K'gari again."
+   },
+   "de": {
+    "question": "Wie heißt die größte Sandinsel der Welt vor der Küste von Queensland?",
+    "answer": "K'gari (Fraser Island)",
+    "wrong": [
+     "Kangaroo Island",
+     "Tasmanien",
+     "Moreton Island"
+    ],
+    "explanation": "Seit 2023 trägt sie offiziell wieder ihren Aborigine-Namen K'gari."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "K'gari (Fraser Island)",
+    "location": {
+     "quiz": 16,
+     "number": 88
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0456",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Island"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which capital's name means \"smoky bay\" and is heated by hot springs?",
+    "answer": "Reykjavík",
+    "wrong": [
+     "Oslo",
+     "Helsinki",
+     "Tallinn"
+    ],
+    "explanation": "The first settlers took the steam from the springs for smoke."
+   },
+   "de": {
+    "question": "Welche Hauptstadt heißt übersetzt „Rauchbucht“ und wird mit heißen Quellen geheizt?",
+    "answer": "Reykjavík",
+    "wrong": [
+     "Oslo",
+     "Helsinki",
+     "Tallinn"
+    ],
+    "explanation": "Die ersten Siedler hielten den Dampf der Quellen für Rauch."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Reykjavík",
+    "location": {
+     "quiz": 48,
+     "number": 90
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0457",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kanada"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who founded Quebec City in 1608?",
+    "answer": "Samuel de Champlain",
+    "wrong": [
+     "Jacques Cartier",
+     "Henry Hudson",
+     "John Cabot"
+    ]
+   },
+   "de": {
+    "question": "Wer gründete 1608 die Stadt Québec?",
+    "answer": "Samuel de Champlain",
+    "wrong": [
+     "Jacques Cartier",
+     "Henry Hudson",
+     "John Cabot"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Samuel de Champlain",
+    "location": {
+     "quiz": 17,
+     "number": 31
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0458",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the capital of Sardinia?",
+    "answer": "Cagliari",
+    "wrong": [
+     "Sassari",
+     "Olbia",
+     "Alghero"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt Sardiniens?",
+    "answer": "Cagliari",
+    "wrong": [
+     "Sassari",
+     "Olbia",
+     "Alghero"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Cagliari",
+    "location": {
+     "quiz": 17,
+     "number": 65
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0459",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Afrika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country are the Drakensberg mountains?",
+    "answer": "South Africa",
+    "wrong": [
+     "Kenya",
+     "Namibia",
+     "Ethiopia"
+    ],
+    "explanation": "The name means \"dragon mountains\"; Lesotho shares them too."
+   },
+   "de": {
+    "question": "In welchem Land liegen die Drakensberge?",
+    "answer": "In Südafrika",
+    "wrong": [
+     "In Kenia",
+     "In Namibia",
+     "In Äthiopien"
+    ],
+    "explanation": "Der Name heißt „Drachenberge“, auch Lesotho teilt sie."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Südafrika",
+    "location": {
+     "quiz": 17,
+     "number": 69
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0460",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Irland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city is called \"Baile Átha Cliath\" in Irish?",
+    "answer": "Dublin",
+    "wrong": [
+     "Cork",
+     "Galway",
+     "Limerick"
+    ],
+    "explanation": "It means \"town of the hurdled ford\"."
+   },
+   "de": {
+    "question": "Welche Stadt heißt auf Irisch „Baile Átha Cliath“?",
+    "answer": "Dublin",
+    "wrong": [
+     "Cork",
+     "Galway",
+     "Limerick"
+    ],
+    "explanation": "Es heißt „Stadt an der Hürdenfurt“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Dublin",
+    "location": {
+     "quiz": 18,
+     "number": 46
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0461",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Flaggen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country has a map of itself on its flag?",
+    "answer": "Cyprus",
+    "wrong": [
+     "Malta",
+     "Iceland",
+     "Kosovo"
+    ],
+    "explanation": "Kosovo also shows its outline, but Cyprus was first."
+   },
+   "de": {
+    "question": "Welches Land hat seine eigene Landkarte auf der Flagge?",
+    "answer": "Zypern",
+    "wrong": [
+     "Malta",
+     "Island",
+     "Kosovo"
+    ],
+    "explanation": "Auch das Kosovo zeigt seine Umrisse. Zypern war aber das erste Land."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Zypern",
+    "location": {
+     "quiz": 18,
+     "number": 80
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0462",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Belgien",
+    "Niederlande"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city was Audrey Hepburn born?",
+    "answer": "Brussels",
+    "wrong": [
+     "London",
+     "Amsterdam",
+     "Paris"
+    ],
+    "explanation": "She spent her childhood in the Netherlands, in Arnhem."
+   },
+   "de": {
+    "question": "In welcher Stadt wurde Audrey Hepburn geboren?",
+    "answer": "In Brüssel",
+    "wrong": [
+     "In London",
+     "In Amsterdam",
+     "In Paris"
+    ],
+    "explanation": "Ihre Kindheit verbrachte sie in den Niederlanden, in Arnheim."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Brüssel",
+    "location": {
+     "quiz": 18,
+     "number": 88
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0463",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Afrika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country is Timbuktu?",
+    "answer": "Mali",
+    "wrong": [
+     "Niger",
+     "Mauritania",
+     "Morocco"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt Timbuktu?",
+    "answer": "In Mali",
+    "wrong": [
+     "In Niger",
+     "In Mauretanien",
+     "In Marokko"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Mali",
+    "location": {
+     "quiz": 21,
+     "number": 94
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0464",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city's motto is \"Fluctuat nec mergitur\" – tossed but not sunk?",
+    "answer": "Paris",
+    "wrong": [
+     "Venice",
+     "Amsterdam",
+     "Hamburg"
+    ],
+    "explanation": "After the 2015 attacks it became a symbol worldwide."
+   },
+   "de": {
+    "question": "Welche Stadt hat den Wahlspruch „Fluctuat nec mergitur“ – sie schwankt, geht aber nicht unter?",
+    "answer": "Paris",
+    "wrong": [
+     "Venedig",
+     "Amsterdam",
+     "Hamburg"
+    ],
+    "explanation": "Nach den Anschlägen 2015 wurde er weltweit zum Symbol."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Paris",
+    "location": {
+     "quiz": 22,
+     "number": 26
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0465",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Deutschland",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which saint is called the \"Apostle of the Germans\"?",
+    "answer": "Boniface",
+    "wrong": [
+     "Benedict",
+     "Martin",
+     "Nicholas"
+    ],
+    "explanation": "His tomb is in Fulda."
+   },
+   "de": {
+    "question": "Welcher Heilige gilt als „Apostel der Deutschen“?",
+    "answer": "Bonifatius",
+    "wrong": [
+     "Benedikt",
+     "Martin",
+     "Nikolaus"
+    ],
+    "explanation": "Sein Grab liegt in Fulda."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bonifatius",
+    "location": {
+     "quiz": 22,
+     "number": 36
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0466",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Italien",
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which town was buried by Vesuvius along with Pompeii in AD 79?",
+    "answer": "Herculaneum",
+    "wrong": [
+     "Naples",
+     "Ostia",
+     "Capua"
+    ],
+    "explanation": "Even wood and food survived there."
+   },
+   "de": {
+    "question": "Welche Stadt wurde 79 n. Chr. zusammen mit Pompeji vom Vesuv verschüttet?",
+    "answer": "Herculaneum",
+    "wrong": [
+     "Neapel",
+     "Ostia",
+     "Capua"
+    ],
+    "explanation": "Dort blieben sogar Holz und Speisen erhalten."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Herculaneum",
+    "location": {
+     "quiz": 23,
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0467",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Dänemark"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country did the first Legoland open?",
+    "answer": "Denmark",
+    "wrong": [
+     "Germany",
+     "Sweden",
+     "The Netherlands"
+    ],
+    "explanation": "In 1968 in Billund, Lego's home town."
+   },
+   "de": {
+    "question": "In welchem Land wurde das erste Legoland eröffnet?",
+    "answer": "In Dänemark",
+    "wrong": [
+     "In Deutschland",
+     "In Schweden",
+     "In den Niederlanden"
+    ],
+    "explanation": "1968 in Billund, dem Heimatort von Lego."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Dänemark",
+    "location": {
+     "quiz": 23,
+     "number": 53
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0468",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country celebrates its national day on 14 July?",
+    "answer": "France",
+    "wrong": [
+     "Belgium",
+     "Italy",
+     "Spain"
+    ],
+    "explanation": "It marks the storming of the Bastille in 1789."
+   },
+   "de": {
+    "question": "Welches Land feiert am 14. Juli seinen Nationalfeiertag?",
+    "answer": "Frankreich",
+    "wrong": [
+     "Belgien",
+     "Italien",
+     "Spanien"
+    ],
+    "explanation": "Er erinnert an den Sturm auf die Bastille 1789."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Frankreich",
+    "location": {
+     "quiz": 24,
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0469",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Afrika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river crosses the equator twice?",
+    "answer": "The Congo",
+    "wrong": [
+     "The Nile",
+     "The Amazon",
+     "The Niger"
+    ]
+   },
+   "de": {
+    "question": "Welcher Fluss überquert gleich zweimal den Äquator?",
+    "answer": "Der Kongo",
+    "wrong": [
+     "Der Nil",
+     "Der Amazonas",
+     "Der Niger"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Kongo",
+    "location": {
+     "quiz": 24,
+     "number": 68
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0470",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Deutschland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river does Berlin stand on?",
+    "answer": "The Spree",
+    "wrong": [
+     "The Elbe",
+     "The Oder",
+     "The Havel"
+    ],
+    "explanation": "The Havel also passes through the city's edge."
+   },
+   "de": {
+    "question": "An welchem Fluss liegt Berlin?",
+    "answer": "An der Spree",
+    "wrong": [
+     "An der Elbe",
+     "An der Oder",
+     "An der Havel"
+    ],
+    "explanation": "Die Havel fließt am Stadtrand auch durch Berlin."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "An der Spree",
+    "location": {
+     "quiz": 26,
+     "number": 79
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0471",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Flaggen",
+    "Schweiz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which two countries have square flags?",
+    "answer": "Switzerland and the Vatican",
+    "wrong": [
+     "Denmark and Norway",
+     "Nepal and Bhutan",
+     "Monaco and Malta"
+    ]
+   },
+   "de": {
+    "question": "Welche zwei Staaten haben eine quadratische Flagge?",
+    "answer": "Die Schweiz und der Vatikan",
+    "wrong": [
+     "Dänemark und Norwegen",
+     "Nepal und Bhutan",
+     "Monaco und Malta"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Schweiz und der Vatikan",
+    "location": {
+     "quiz": 27,
+     "number": 17
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0472",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Deutschland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river is Frankfurt on?",
+    "answer": "The Main",
+    "wrong": [
+     "The Rhine",
+     "The Neckar",
+     "The Moselle"
+    ],
+    "explanation": "Hence its full name, Frankfurt am Main, unlike Frankfurt an der Oder."
+   },
+   "de": {
+    "question": "An welchem Fluss liegt Frankfurt?",
+    "answer": "Am Main",
+    "wrong": [
+     "Am Rhein",
+     "Am Neckar",
+     "An der Mosel"
+    ],
+    "explanation": "Darum heißt die Stadt genau „Frankfurt am Main“, im Unterschied zu Frankfurt an der Oder."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Am Main",
+    "location": {
+     "quiz": 27,
+     "number": 34
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0473",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Portugal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river does Lisbon stand on?",
+    "answer": "The Tagus",
+    "wrong": [
+     "The Douro",
+     "The Guadiana",
+     "The Ebro"
+    ]
+   },
+   "de": {
+    "question": "An welchem Fluss liegt Lissabon?",
+    "answer": "Am Tejo",
+    "wrong": [
+     "Am Douro",
+     "Am Guadiana",
+     "Am Ebro"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Am Tejo",
+    "location": {
+     "quiz": 27,
+     "number": 57
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0474",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Niederlande",
+    "Rotterdam"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river does Rotterdam stand on?",
+    "answer": "The Maas (Meuse)",
+    "wrong": [
+     "The Rhine",
+     "The Scheldt",
+     "The Amstel"
+    ],
+    "explanation": "Strictly on the Nieuwe Maas, a distributary of the Rhine and Maas."
+   },
+   "de": {
+    "question": "An welchem Fluss liegt Rotterdam?",
+    "answer": "An der Maas",
+    "wrong": [
+     "Am Rhein",
+     "An der Schelde",
+     "An der Amstel"
+    ],
+    "explanation": "Genau genommen an der Nieuwe Maas, einem Mündungsarm von Rhein und Maas."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "An der Maas",
+    "location": {
+     "quiz": 27,
+     "number": 80
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0475",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Deutschland",
+    "Sagen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which river did the Pied Piper of Hamelin drown the rats?",
+    "answer": "The Weser",
+    "wrong": [
+     "The Elbe",
+     "The Rhine",
+     "The Leine"
+    ]
+   },
+   "de": {
+    "question": "In welchem Fluss ertränkte der Rattenfänger von Hameln die Ratten?",
+    "answer": "In der Weser",
+    "wrong": [
+     "In der Elbe",
+     "Im Rhein",
+     "In der Leine"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In der Weser",
+    "location": {
+     "quiz": 29,
+     "number": 54
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0476",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Afrika",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country is called \"al-Maghrib\" in Arabic?",
+    "answer": "Morocco",
+    "wrong": [
+     "Algeria",
+     "Tunisia",
+     "Libya"
+    ],
+    "explanation": "It means \"the west\" or \"where the sun sets\"."
+   },
+   "de": {
+    "question": "Welches Land heißt auf Arabisch „al-Maghrib“?",
+    "answer": "Marokko",
+    "wrong": [
+     "Algerien",
+     "Tunesien",
+     "Libyen"
+    ],
+    "explanation": "Es heißt „der Westen“ oder „wo die Sonne untergeht“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Marokko",
+    "location": {
+     "quiz": 30,
+     "number": 15
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0477",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kanada"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which capital city was once called Bytown?",
+    "answer": "Ottawa",
+    "wrong": [
+     "Toronto",
+     "Montreal",
+     "Quebec"
+    ],
+    "explanation": "Named after John By, the engineer who built the Rideau Canal."
+   },
+   "de": {
+    "question": "Welche Hauptstadt hieß früher Bytown?",
+    "answer": "Ottawa",
+    "wrong": [
+     "Toronto",
+     "Montreal",
+     "Québec"
+    ],
+    "explanation": "Benannt nach dem Ingenieur John By, der den Rideau-Kanal baute."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ottawa",
+    "location": {
+     "quiz": 33,
+     "number": 69
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0478",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Naher Osten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which rock-cut city in Jordan is called the \"rose-red city\"?",
+    "answer": "Petra",
+    "wrong": [
+     "Jerash",
+     "Aqaba",
+     "Amman"
+    ]
+   },
+   "de": {
+    "question": "Welche Felsenstadt in Jordanien nennt man die „rosarote Stadt“?",
+    "answer": "Petra",
+    "wrong": [
+     "Jerasch",
+     "Akaba",
+     "Amman"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Petra",
+    "location": {
+     "quiz": 33,
+     "number": 73
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0479",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city was Mother Teresa born?",
+    "answer": "Skopje",
+    "wrong": [
+     "Tirana",
+     "Calcutta",
+     "Belgrade"
+    ],
+    "explanation": "Skopje is today the capital of North Macedonia; she was ethnically Albanian."
+   },
+   "de": {
+    "question": "In welcher Stadt wurde Mutter Teresa geboren?",
+    "answer": "In Skopje",
+    "wrong": [
+     "In Tirana",
+     "In Kalkutta",
+     "In Belgrad"
+    ],
+    "explanation": "Skopje ist heute die Hauptstadt Nordmazedoniens. Sie war Albanerin. Das Buch nennt fälschlich Albanien als Geburtsland."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Skopje",
+    "location": {
+     "quiz": 33,
+     "number": 28
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0480",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Afrika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Africa's second-highest mountain?",
+    "answer": "Mount Kenya",
+    "wrong": [
+     "Mount Stanley",
+     "Mount Meru",
+     "Mount Elgon"
+    ],
+    "explanation": "Kenya is named after it."
+   },
+   "de": {
+    "question": "Wie heißt der zweithöchste Berg Afrikas?",
+    "answer": "Mount Kenya",
+    "wrong": [
+     "Ruwenzori",
+     "Mount Meru",
+     "Mount Elgon"
+    ],
+    "explanation": "Nach ihm ist das Land Kenia benannt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mount Kenya",
+    "location": {
+     "quiz": 34,
+     "number": 62
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0481",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kroatien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do Croatians call their country?",
+    "answer": "Hrvatska",
+    "wrong": [
+     "Srbija",
+     "Slovenija",
+     "Crna Gora"
+    ],
+    "explanation": "Hence the code \"HR\"."
+   },
+   "de": {
+    "question": "Wie nennen die Kroaten ihr Land?",
+    "answer": "Hrvatska",
+    "wrong": [
+     "Srbija",
+     "Slovenija",
+     "Crna Gora"
+    ],
+    "explanation": "Daher auch das Kürzel „HR“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Hrvatska",
+    "location": {
+     "quiz": 35,
+     "number": 79
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0482",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Australien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Australia's highest mountain?",
+    "answer": "Mount Kosciuszko",
+    "wrong": [
+     "Uluru",
+     "Mount Townsend",
+     "Mount Wellington"
+    ],
+    "explanation": "Named after the Polish freedom fighter Tadeusz Kościuszko."
+   },
+   "de": {
+    "question": "Wie heißt der höchste Berg Australiens?",
+    "answer": "Mount Kosciuszko",
+    "wrong": [
+     "Uluru",
+     "Mount Townsend",
+     "Mount Wellington"
+    ],
+    "explanation": "Benannt nach dem polnischen Freiheitskämpfer Tadeusz Kościuszko."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mount Kosciuszko",
+    "location": {
+     "quiz": 36,
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0483",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Niederlande",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country has one of the world's oldest national anthems, the \"Wilhelmus\"?",
+    "answer": "The Netherlands",
+    "wrong": [
+     "Denmark",
+     "Britain",
+     "Spain"
+    ],
+    "explanation": "Its melody dates from the 16th century."
+   },
+   "de": {
+    "question": "Welches Land hat eine der ältesten Nationalhymnen der Welt, den „Wilhelmus“?",
+    "answer": "Die Niederlande",
+    "wrong": [
+     "Dänemark",
+     "Großbritannien",
+     "Spanien"
+    ],
+    "explanation": "Die Melodie stammt aus dem 16. Jahrhundert."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Niederlande",
+    "location": {
+     "quiz": 36,
+     "number": 24
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0484",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Asien",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which capital's name simply means \"capital\"?",
+    "answer": "Seoul",
+    "wrong": [
+     "Beijing",
+     "Tokyo",
+     "Bangkok"
+    ],
+    "explanation": "Beijing means \"northern capital\", Tokyo \"eastern capital\"."
+   },
+   "de": {
+    "question": "Welche Hauptstadt heißt übersetzt einfach „Hauptstadt“?",
+    "answer": "Seoul",
+    "wrong": [
+     "Peking",
+     "Tokio",
+     "Bangkok"
+    ],
+    "explanation": "Peking heißt „nördliche Hauptstadt“, Tokio „östliche Hauptstadt“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Seoul",
+    "location": {
+     "quiz": 39,
+     "number": 45
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0485",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Afrika",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the name Sierra Leone mean?",
+    "answer": "Lion mountains",
+    "wrong": [
+     "Green coast",
+     "Gold land",
+     "Sun hills"
+    ],
+    "explanation": "Portuguese sailors gave it the name."
+   },
+   "de": {
+    "question": "Was bedeutet der Name Sierra Leone?",
+    "answer": "Löwenberge",
+    "wrong": [
+     "Grüne Küste",
+     "Goldland",
+     "Sonnenhügel"
+    ],
+    "explanation": "Portugiesische Seefahrer gaben den Namen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Löwenberge",
+    "location": {
+     "quiz": 45,
+     "number": 25
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0486",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Australien",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the name of Australia's Nullarbor Plain mean?",
+    "answer": "No tree",
+    "wrong": [
+     "Red earth",
+     "Great nothing",
+     "Hot land"
+    ],
+    "explanation": "From the Latin \"nullus arbor\"."
+   },
+   "de": {
+    "question": "Was bedeutet der Name der australischen Nullarbor-Ebene?",
+    "answer": "Kein Baum",
+    "wrong": [
+     "Rote Erde",
+     "Großes Nichts",
+     "Heißes Land"
+    ],
+    "explanation": "Aus dem Lateinischen „nullus arbor“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Kein Baum",
+    "location": {
+     "quiz": 43,
+     "number": 73
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0487",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city is called the \"City of Lilies\"?",
+    "answer": "Florence",
+    "wrong": [
+     "Paris",
+     "Siena",
+     "Lyon"
+    ],
+    "explanation": "The red lily is its emblem."
+   },
+   "de": {
+    "question": "Welche Stadt nennt man die „Stadt der Lilien“?",
+    "answer": "Florenz",
+    "wrong": [
+     "Paris",
+     "Siena",
+     "Lyon"
+    ],
+    "explanation": "Die rote Lilie ist ihr Wappen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Florenz",
+    "location": {
+     "quiz": 44,
+     "number": 45
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0488",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Albanien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country is called \"Shqipëria\" in its own language?",
+    "answer": "Albania",
+    "wrong": [
+     "Kosovo",
+     "Montenegro",
+     "Bulgaria"
+    ],
+    "explanation": "Often taken to mean \"land of the eagles\"."
+   },
+   "de": {
+    "question": "Welches Land heißt in seiner eigenen Sprache „Shqipëria“?",
+    "answer": "Albanien",
+    "wrong": [
+     "Kosovo",
+     "Montenegro",
+     "Bulgarien"
+    ],
+    "explanation": "Oft als „Land der Adler“ gedeutet."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Albanien",
+    "location": {
+     "quiz": 48,
+     "number": 52
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0489",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Karibik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which island group is named after a type of crocodile?",
+    "answer": "The Cayman Islands",
+    "wrong": [
+     "The Galápagos",
+     "The Bahamas",
+     "The Maldives"
+    ],
+    "explanation": "Galápagos is named after the giant tortoises."
+   },
+   "de": {
+    "question": "Welche Inselgruppe ist nach einer Krokodilart benannt?",
+    "answer": "Die Kaimaninseln",
+    "wrong": [
+     "Die Galápagosinseln",
+     "Die Bahamas",
+     "Die Malediven"
+    ],
+    "explanation": "Galápagos ist nach den Riesenschildkröten benannt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Kaimaninseln",
+    "location": {
+     "quiz": 49,
+     "number": 80
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0490",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Italien",
+    "Alpen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the highest peak in the Dolomites?",
+    "answer": "Marmolada",
+    "wrong": [
+     "Sassolungo",
+     "Tre Cime",
+     "Catinaccio"
+    ],
+    "explanation": "At 3,343 m it carries the Dolomites' only large glacier."
+   },
+   "de": {
+    "question": "Welcher ist der höchste Gipfel der Dolomiten?",
+    "answer": "Die Marmolata",
+    "wrong": [
+     "Der Langkofel",
+     "Die Drei Zinnen",
+     "Der Rosengarten"
+    ],
+    "explanation": "Sie ist 3343 m hoch und trägt den einzigen größeren Gletscher der Dolomiten."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Marmolata",
+    "location": {
+     "quiz": 51,
+     "number": 26
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0491",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Italien",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the name Naples mean?",
+    "answer": "New city",
+    "wrong": [
+     "Beautiful city",
+     "City by the mountain",
+     "Port city"
+    ],
+    "explanation": "From the Greek \"Neapolis\"."
+   },
+   "de": {
+    "question": "Was bedeutet der Name Neapel?",
+    "answer": "Neue Stadt",
+    "wrong": [
+     "Schöne Stadt",
+     "Stadt am Berg",
+     "Hafenstadt"
+    ],
+    "explanation": "Griechisch „Neapolis“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Neue Stadt",
+    "location": {
+     "quiz": 52,
+     "number": 83
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0492",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Neuseeland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is New Zealand called in the Maori language?",
+    "answer": "Aotearoa",
+    "wrong": [
+     "Waitangi",
+     "Rotorua",
+     "Hawaiki"
+    ],
+    "explanation": "Usually translated as \"land of the long white cloud\"."
+   },
+   "de": {
+    "question": "Wie heißt Neuseeland in der Sprache der Maori?",
+    "answer": "Aotearoa",
+    "wrong": [
+     "Waitangi",
+     "Rotorua",
+     "Hawaiki"
+    ],
+    "explanation": "Meist übersetzt mit „Land der langen weißen Wolke“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aotearoa",
+    "location": {
+     "quiz": 52,
+     "number": 50
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0493",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Edelsteine",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which gemstone's name means \"sea water\"?",
+    "answer": "Aquamarine",
+    "wrong": [
+     "Sapphire",
+     "Turquoise",
+     "Emerald"
+    ]
+   },
+   "de": {
+    "question": "Welcher Edelstein heißt übersetzt „Meerwasser“?",
+    "answer": "Aquamarin",
+    "wrong": [
+     "Saphir",
+     "Türkis",
+     "Smaragd"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aquamarin",
+    "location": {
+     "quiz": 52,
+     "number": 89
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0494",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Niederlande",
+    "Kunst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city is the Rijksmuseum?",
+    "answer": "Amsterdam",
+    "wrong": [
+     "Rotterdam",
+     "The Hague",
+     "Utrecht"
+    ],
+    "explanation": "Rembrandt's \"Night Watch\" hangs there."
+   },
+   "de": {
+    "question": "In welcher Stadt steht das Rijksmuseum?",
+    "answer": "In Amsterdam",
+    "wrong": [
+     "In Rotterdam",
+     "In Den Haag",
+     "In Utrecht"
+    ],
+    "explanation": "Dort hängt Rembrandts „Nachtwache“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Amsterdam",
+    "location": {
+     "quiz": 53,
+     "number": 37
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0495",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Asien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which capital city is considered the coldest in the world?",
+    "answer": "Ulaanbaatar",
+    "wrong": [
+     "Reykjavík",
+     "Moscow",
+     "Ottawa"
+    ],
+    "explanation": "In January it often drops below minus 20 °C."
+   },
+   "de": {
+    "question": "Welche Hauptstadt gilt als kälteste der Welt?",
+    "answer": "Ulaanbaatar",
+    "wrong": [
+     "Reykjavík",
+     "Moskau",
+     "Ottawa"
+    ],
+    "explanation": "Im Jänner hat es dort oft unter minus 20 Grad."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ulaanbaatar",
+    "location": {
+     "quiz": 55,
+     "number": 45
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0496",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Afrika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country has three capitals, for government, parliament and courts?",
+    "answer": "South Africa",
+    "wrong": [
+     "Bolivia",
+     "The Netherlands",
+     "Switzerland"
+    ],
+    "explanation": "Pretoria, Cape Town and Bloemfontein."
+   },
+   "de": {
+    "question": "Welches Land hat drei Hauptstädte für Regierung, Parlament und Gerichte?",
+    "answer": "Südafrika",
+    "wrong": [
+     "Bolivien",
+     "Niederlande",
+     "Schweiz"
+    ],
+    "explanation": "Pretoria, Kapstadt und Bloemfontein."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Südafrika",
+    "location": {
+     "quiz": 55,
+     "number": 52
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0497",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Belgien",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country does the duffel bag originally come from?",
+    "answer": "Belgium",
+    "wrong": [
+     "The Netherlands",
+     "England",
+     "Denmark"
+    ],
+    "explanation": "The coarse cloth came from the town of Duffel near Antwerp."
+   },
+   "de": {
+    "question": "Aus welchem Land kommt die Duffel-Tasche ursprünglich?",
+    "answer": "Aus Belgien",
+    "wrong": [
+     "Aus den Niederlanden",
+     "Aus England",
+     "Aus Dänemark"
+    ],
+    "explanation": "Der grobe Stoff kam aus dem Ort Duffel bei Antwerpen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus Belgien",
+    "location": {
+     "quiz": 55,
+     "number": 71
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0498",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "hard",
+   "tags": [
+    "Lateinamerika",
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which lake has sharks living in fresh water?",
+    "answer": "Lake Nicaragua",
+    "wrong": [
+     "Lake Victoria",
+     "Lake Baikal",
+     "Lake Titicaca"
+    ],
+    "explanation": "They are bull sharks that swim up a river from the sea."
+   },
+   "de": {
+    "question": "In welchem See leben Haie im Süßwasser?",
+    "answer": "Im Nicaraguasee",
+    "wrong": [
+     "Im Victoriasee",
+     "Im Baikalsee",
+     "Im Titicacasee"
+    ],
+    "explanation": "Es sind Bullenhaie, die über einen Fluss aus dem Meer kommen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Im Nicaraguasee",
+    "location": {
+     "quiz": 55,
+     "number": 82
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0499",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Arktis"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What lies across the Davis Strait from Canada?",
+    "answer": "Greenland",
+    "wrong": [
+     "Iceland",
+     "Norway",
+     "Russia"
+    ]
+   },
+   "de": {
+    "question": "Welches Land liegt auf der anderen Seite der Davisstraße, gegenüber von Kanada?",
+    "answer": "Grönland",
+    "wrong": [
+     "Island",
+     "Norwegen",
+     "Russland"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Grönland",
+    "location": {
+     "quiz": 56,
+     "number": 24
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0500",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Türkei"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country is Mount Ararat?",
+    "answer": "Turkey",
+    "wrong": [
+     "Armenia",
+     "Iran",
+     "Georgia"
+    ],
+    "explanation": "It is a national symbol for Armenians though it lies just over their border; Noah's Ark is said to have landed there."
+   },
+   "de": {
+    "question": "In welchem Land steht der Berg Ararat?",
+    "answer": "In der Türkei",
+    "wrong": [
+     "In Armenien",
+     "Im Iran",
+     "In Georgien"
+    ],
+    "explanation": "Für die Armenier ist er ein Nationalsymbol, obwohl er knapp jenseits ihrer Grenze liegt. Dort soll die Arche Noah gestrandet sein."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In der Türkei",
+    "location": {
+     "quiz": 57,
+     "number": 14
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0501",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Deutschland",
+    "Auto"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country was the Trabant made?",
+    "answer": "East Germany (GDR)",
+    "wrong": [
+     "Czechoslovakia",
+     "Poland",
+     "Hungary"
+    ],
+    "explanation": "Its body was made of plastic."
+   },
+   "de": {
+    "question": "In welchem Land wurde der Trabant gebaut?",
+    "answer": "In der DDR",
+    "wrong": [
+     "In der Tschechoslowakei",
+     "In Polen",
+     "In Ungarn"
+    ],
+    "explanation": "Die Karosserie war aus Kunststoff."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In der DDR",
+    "location": {
+     "quiz": 57,
+     "number": 93
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0502",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Ungarn"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which king founded Christian Hungary around the year 1000?",
+    "answer": "Stephen I (Saint Stephen)",
+    "wrong": [
+     "Matthias Corvinus",
+     "Ladislaus",
+     "Béla IV"
+    ],
+    "explanation": "His crown is still the symbol of Hungary."
+   },
+   "de": {
+    "question": "Welcher König gründete um das Jahr 1000 das christliche Ungarn?",
+    "answer": "Stephan I. (der Heilige)",
+    "wrong": [
+     "Matthias Corvinus",
+     "Ladislaus",
+     "Béla IV."
+    ],
+    "explanation": "Seine Krone ist bis heute das Symbol Ungarns."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Stephan I. (der Heilige)",
+    "location": {
+     "quiz": 58,
+     "number": 81
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0503",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Ungarn",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country speaks Magyar?",
+    "answer": "Hungary",
+    "wrong": [
+     "Romania",
+     "Slovakia",
+     "Finland"
+    ],
+    "explanation": "Hungarian is distantly related to Finnish."
+   },
+   "de": {
+    "question": "Welches Land spricht Magyarisch?",
+    "answer": "Ungarn",
+    "wrong": [
+     "Rumänien",
+     "Slowakei",
+     "Finnland"
+    ],
+    "explanation": "Ungarisch ist mit dem Finnischen entfernt verwandt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ungarn",
+    "location": {
+     "quiz": 59,
+     "number": 25
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0504",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Deutschland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which duke founded Munich in 1158?",
+    "answer": "Henry the Lion",
+    "wrong": [
+     "Frederick Barbarossa",
+     "Louis the Bavarian",
+     "Otto the Great"
+    ]
+   },
+   "de": {
+    "question": "Welcher Herzog gründete 1158 München?",
+    "answer": "Heinrich der Löwe",
+    "wrong": [
+     "Friedrich Barbarossa",
+     "Ludwig der Bayer",
+     "Otto der Große"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Heinrich der Löwe",
+    "location": {
+     "quiz": 60,
+     "number": 39
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0505",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Italien",
+    "Kunst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city is the Uffizi Gallery?",
+    "answer": "Florence",
+    "wrong": [
+     "Rome",
+     "Venice",
+     "Milan"
+    ],
+    "explanation": "Botticelli's \"Birth of Venus\" hangs there."
+   },
+   "de": {
+    "question": "In welcher Stadt sind die Uffizien?",
+    "answer": "In Florenz",
+    "wrong": [
+     "In Rom",
+     "In Venedig",
+     "In Mailand"
+    ],
+    "explanation": "Dort hängt Botticellis „Geburt der Venus“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Florenz",
+    "location": {
+     "quiz": 60,
+     "number": 49
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0506",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the largest island in the Mediterranean?",
+    "answer": "Sicily",
+    "wrong": [
+     "Sardinia",
+     "Cyprus",
+     "Crete"
+    ]
+   },
+   "de": {
+    "question": "Welche ist die größte Insel im Mittelmeer?",
+    "answer": "Sizilien",
+    "wrong": [
+     "Sardinien",
+     "Zypern",
+     "Kreta"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sizilien",
+    "location": {
+     "quiz": 60,
+     "number": 62
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0507",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Indien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which Indian city is the Taj Mahal?",
+    "answer": "Agra",
+    "wrong": [
+     "Delhi",
+     "Jaipur",
+     "Varanasi"
+    ],
+    "explanation": "A Mughal emperor built it as a tomb for his wife."
+   },
+   "de": {
+    "question": "In welcher indischen Stadt steht das Taj Mahal?",
+    "answer": "In Agra",
+    "wrong": [
+     "In Delhi",
+     "In Jaipur",
+     "In Varanasi"
+    ],
+    "explanation": "Ein Großmogul ließ es als Grabmal für seine Frau bauen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Agra",
+    "location": {
+     "quiz": 61,
+     "number": 33
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0508",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Norwegen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country is the Nobel Peace Prize awarded?",
+    "answer": "Norway",
+    "wrong": [
+     "Sweden",
+     "Switzerland",
+     "Denmark"
+    ],
+    "explanation": "All the other Nobel Prizes are awarded in Stockholm."
+   },
+   "de": {
+    "question": "In welchem Land wird der Friedensnobelpreis verliehen?",
+    "answer": "In Norwegen",
+    "wrong": [
+     "In Schweden",
+     "In der Schweiz",
+     "In Dänemark"
+    ],
+    "explanation": "Alle anderen Nobelpreise werden in Stockholm vergeben."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Norwegen",
+    "location": {
+     "quiz": 61,
+     "number": 55
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0509",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Spanien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where is Mount Teide, Spain's highest mountain?",
+    "answer": "On Tenerife",
+    "wrong": [
+     "In the Sierra Nevada",
+     "In the Pyrenees",
+     "On Majorca"
+    ],
+    "explanation": "It is a 3,715 m volcano."
+   },
+   "de": {
+    "question": "Wo steht der Teide, der höchste Berg Spaniens?",
+    "answer": "Auf Teneriffa",
+    "wrong": [
+     "In der Sierra Nevada",
+     "In den Pyrenäen",
+     "Auf Mallorca"
+    ],
+    "explanation": "Er ist 3715 m hoch und ein Vulkan."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Auf Teneriffa",
+    "location": {
+     "quiz": 62,
+     "number": 27
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0510",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Zypern"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which capital city is still divided by a border line?",
+    "answer": "Nicosia",
+    "wrong": [
+     "Jerusalem",
+     "Belfast",
+     "Sarajevo"
+    ],
+    "explanation": "Since 1974 it has separated the Greek and Turkish parts of Cyprus."
+   },
+   "de": {
+    "question": "Welche Hauptstadt ist bis heute durch eine Grenzlinie geteilt?",
+    "answer": "Nikosia",
+    "wrong": [
+     "Jerusalem",
+     "Belfast",
+     "Sarajevo"
+    ],
+    "explanation": "Seit 1974 trennt sie den griechischen vom türkischen Teil Zyperns."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nikosia",
+    "location": {
+     "quiz": 62,
+     "number": 75
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0511",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Afrika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which desert is considered the oldest in the world?",
+    "answer": "The Namib",
+    "wrong": [
+     "The Sahara",
+     "The Gobi",
+     "The Atacama"
+    ],
+    "explanation": "It is over 50 million years old and gave Namibia its name."
+   },
+   "de": {
+    "question": "Welche Wüste gilt als älteste der Welt?",
+    "answer": "Die Namib",
+    "wrong": [
+     "Die Sahara",
+     "Die Gobi",
+     "Die Atacama"
+    ],
+    "explanation": "Sie ist über 50 Millionen Jahre alt und gab Namibia den Namen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Namib",
+    "location": {
+     "quiz": 63,
+     "number": 9
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0512",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which expedition sailed on a raft from Peru to Polynesia in 1947?",
+    "answer": "The Kon-Tiki expedition",
+    "wrong": [
+     "The Ra expedition",
+     "The voyage of the Beagle",
+     "The Fram expedition"
+    ],
+    "explanation": "It was led by the Norwegian Thor Heyerdahl."
+   },
+   "de": {
+    "question": "Welche Expedition segelte 1947 auf einem Floß von Peru nach Polynesien?",
+    "answer": "Die Kon-Tiki-Expedition",
+    "wrong": [
+     "Die Ra-Expedition",
+     "Die Beagle-Reise",
+     "Die Fram-Expedition"
+    ],
+    "explanation": "Leiter war der Norweger Thor Heyerdahl."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Kon-Tiki-Expedition",
+    "location": {
+     "quiz": 63,
+     "number": 14
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0513",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Flaggen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country's flag looks different on each side?",
+    "answer": "Paraguay",
+    "wrong": [
+     "Uruguay",
+     "Bolivia",
+     "Ecuador"
+    ],
+    "explanation": "The front shows the national arms, the back the treasury seal."
+   },
+   "de": {
+    "question": "Welches Land hat eine Flagge mit zwei verschiedenen Seiten?",
+    "answer": "Paraguay",
+    "wrong": [
+     "Uruguay",
+     "Bolivien",
+     "Ecuador"
+    ],
+    "explanation": "Vorne ist das Staatswappen, hinten das Siegel des Schatzamts."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Paraguay",
+    "location": {
+     "quiz": 63,
+     "number": 22
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0514",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Portugal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river is Porto on?",
+    "answer": "The Douro",
+    "wrong": [
+     "The Tagus",
+     "The Minho",
+     "The Mondego"
+    ],
+    "explanation": "Port wine matures in the cellars on the opposite bank."
+   },
+   "de": {
+    "question": "An welchem Fluss liegt Porto?",
+    "answer": "Am Douro",
+    "wrong": [
+     "Am Tejo",
+     "Am Minho",
+     "Am Mondego"
+    ],
+    "explanation": "In den Kellern auf dem anderen Ufer reift der Portwein."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Am Douro",
+    "location": {
+     "quiz": 64,
+     "number": 40
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0515",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Brasilien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which mountain rises above the bay of Rio de Janeiro?",
+    "answer": "Sugarloaf Mountain",
+    "wrong": [
+     "Corcovado",
+     "Pico da Neblina",
+     "Aconcagua"
+    ],
+    "explanation": "The Christ statue stands on Corcovado."
+   },
+   "de": {
+    "question": "Welcher Berg erhebt sich über der Bucht von Rio de Janeiro?",
+    "answer": "Der Zuckerhut",
+    "wrong": [
+     "Der Corcovado",
+     "Der Pico da Neblina",
+     "Der Aconcagua"
+    ],
+    "explanation": "Auf dem Corcovado steht die Christusstatue."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Zuckerhut",
+    "location": {
+     "quiz": 64,
+     "number": 59
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0516",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Irland",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city was Handel's \"Messiah\" first performed, in 1742?",
+    "answer": "Dublin",
+    "wrong": [
+     "London",
+     "Halle",
+     "Hamburg"
+    ]
+   },
+   "de": {
+    "question": "In welcher Stadt wurde Händels „Messias“ 1742 uraufgeführt?",
+    "answer": "In Dublin",
+    "wrong": [
+     "In London",
+     "In Halle",
+     "In Hamburg"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Dublin",
+    "location": {
+     "quiz": 64,
+     "number": 69
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0517",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which two countries have no native snakes?",
+    "answer": "Ireland and New Zealand",
+    "wrong": [
+     "Iceland and Malta",
+     "Norway and Finland",
+     "Japan and Korea"
+    ],
+    "explanation": "Iceland has none either; legend says Saint Patrick drove the snakes out of Ireland."
+   },
+   "de": {
+    "question": "Welche zwei Länder haben keine heimischen Schlangen?",
+    "answer": "Irland und Neuseeland",
+    "wrong": [
+     "Island und Malta",
+     "Norwegen und Finnland",
+     "Japan und Korea"
+    ],
+    "explanation": "Auch Island hat keine. Der Legende nach vertrieb der heilige Patrick die Schlangen aus Irland."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Irland und Neuseeland",
+    "location": {
+     "quiz": 64,
+     "number": 77
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0518",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Meere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which sea did the Greeks call the \"Euxine\"?",
+    "answer": "The Black Sea",
+    "wrong": [
+     "The Red Sea",
+     "The Adriatic",
+     "The Caspian Sea"
+    ],
+    "explanation": "It means \"hospitable sea\" – probably wishful thinking, as it was so stormy."
+   },
+   "de": {
+    "question": "Welches Meer nannten die Griechen „Pontos Euxeinos“?",
+    "answer": "Das Schwarze Meer",
+    "wrong": [
+     "Das Rote Meer",
+     "Die Adria",
+     "Das Kaspische Meer"
+    ],
+    "explanation": "Es heißt „gastfreundliches Meer“. Wohl ein Schönreden, weil es so stürmisch war."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Schwarze Meer",
+    "location": {
+     "quiz": 64,
+     "number": 100
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0519",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city was Interpol founded in 1923?",
+    "answer": "Vienna",
+    "wrong": [
+     "Paris",
+     "Geneva",
+     "Lyon"
+    ],
+    "explanation": "Today Interpol is based in Lyon."
+   },
+   "de": {
+    "question": "In welcher Stadt wurde 1923 Interpol gegründet?",
+    "answer": "In Wien",
+    "wrong": [
+     "In Paris",
+     "In Genf",
+     "In Lyon"
+    ],
+    "explanation": "Heute sitzt Interpol in Lyon."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Wien",
+    "location": {
+     "quiz": 65,
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0520",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Naher Osten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river flows through Baghdad?",
+    "answer": "The Tigris",
+    "wrong": [
+     "The Euphrates",
+     "The Jordan",
+     "The Nile"
+    ]
+   },
+   "de": {
+    "question": "Welcher Fluss fließt durch Bagdad?",
+    "answer": "Der Tigris",
+    "wrong": [
+     "Der Euphrat",
+     "Der Jordan",
+     "Der Nil"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Tigris",
+    "location": {
+     "quiz": 65,
+     "number": 65
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0521",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Schweiz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river does Bern stand on?",
+    "answer": "The Aare",
+    "wrong": [
+     "The Reuss",
+     "The Limmat",
+     "The Rhine"
+    ],
+    "explanation": "In summer locals like to float through town in the Aare."
+   },
+   "de": {
+    "question": "An welchem Fluss liegt Bern?",
+    "answer": "An der Aare",
+    "wrong": [
+     "An der Reuss",
+     "An der Limmat",
+     "Am Rhein"
+    ],
+    "explanation": "Im Sommer lässt man sich gern in der Aare durch die Stadt treiben."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "An der Aare",
+    "location": {
+     "quiz": 66,
+     "number": 20
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0522",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Karibik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which is the largest island of the Greater Antilles?",
+    "answer": "Cuba",
+    "wrong": [
+     "Hispaniola",
+     "Jamaica",
+     "Puerto Rico"
+    ]
+   },
+   "de": {
+    "question": "Welche ist die größte Insel der Großen Antillen?",
+    "answer": "Kuba",
+    "wrong": [
+     "Hispaniola",
+     "Jamaika",
+     "Puerto Rico"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Kuba",
+    "location": {
+     "quiz": 66,
+     "number": 50
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0523",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Karibik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Trinidad's Pitch Lake?",
+    "answer": "A natural lake of asphalt",
+    "wrong": [
+     "A salt lake",
+     "A crater lake",
+     "A pink lake"
+    ],
+    "explanation": "It is the world's largest natural deposit of asphalt."
+   },
+   "de": {
+    "question": "Was ist der „Pitch Lake“ auf Trinidad?",
+    "answer": "Ein natürlicher See aus Asphalt",
+    "wrong": [
+     "Ein Salzsee",
+     "Ein Kratersee",
+     "Ein rosa See"
+    ],
+    "explanation": "Es ist das größte natürliche Asphaltvorkommen der Welt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ein natürlicher See aus Asphalt",
+    "location": {
+     "quiz": 66,
+     "number": 61
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0524",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Griechenland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Greece's second-largest city after Athens?",
+    "answer": "Thessaloniki",
+    "wrong": [
+     "Patras",
+     "Heraklion",
+     "Piraeus"
+    ]
+   },
+   "de": {
+    "question": "Welche ist nach Athen die zweitgrößte Stadt Griechenlands?",
+    "answer": "Thessaloniki",
+    "wrong": [
+     "Patras",
+     "Heraklion",
+     "Piräus"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Thessaloniki",
+    "location": {
+     "quiz": 66,
+     "number": 73
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0525",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Asien",
+    "Währung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country do you pay with the tugrik?",
+    "answer": "Mongolia",
+    "wrong": [
+     "Kazakhstan",
+     "Nepal",
+     "Tibet"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land zahlt man mit dem Tugrik?",
+    "answer": "In der Mongolei",
+    "wrong": [
+     "In Kasachstan",
+     "In Nepal",
+     "In Tibet"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In der Mongolei",
+    "location": {
+     "quiz": 67,
+     "number": 90
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0526",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Asien",
+    "Währung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country do you pay with the ringgit?",
+    "answer": "Malaysia",
+    "wrong": [
+     "Indonesia",
+     "Thailand",
+     "Singapore"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land zahlt man mit dem Ringgit?",
+    "answer": "In Malaysia",
+    "wrong": [
+     "In Indonesien",
+     "In Thailand",
+     "In Singapur"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Malaysia",
+    "location": {
+     "quiz": 68,
+     "number": 61
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0527",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city is the Arch of Titus?",
+    "answer": "Rome",
+    "wrong": [
+     "Athens",
+     "Istanbul",
+     "Trier"
+    ],
+    "explanation": "It shows the looting of the Temple in Jerusalem in AD 70."
+   },
+   "de": {
+    "question": "In welcher Stadt steht der Titusbogen?",
+    "answer": "In Rom",
+    "wrong": [
+     "In Athen",
+     "In Istanbul",
+     "In Trier"
+    ],
+    "explanation": "Er zeigt die Plünderung des Tempels von Jerusalem im Jahr 70."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Rom",
+    "location": {
+     "quiz": 68,
+     "number": 72
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0528",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Asien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the world's third-largest island?",
+    "answer": "Borneo",
+    "wrong": [
+     "Madagascar",
+     "Sumatra",
+     "New Guinea"
+    ],
+    "explanation": "Three countries share it: Indonesia, Malaysia and Brunei."
+   },
+   "de": {
+    "question": "Welche ist die drittgrößte Insel der Welt?",
+    "answer": "Borneo",
+    "wrong": [
+     "Madagaskar",
+     "Sumatra",
+     "Neuguinea"
+    ],
+    "explanation": "Sie teilen sich drei Staaten: Indonesien, Malaysia und Brunei."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Borneo",
+    "location": {
+     "quiz": 69,
+     "number": 16
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0529",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Finnland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country borders Russia, Sweden and Norway?",
+    "answer": "Finland",
+    "wrong": [
+     "Estonia",
+     "Denmark",
+     "Latvia"
+    ]
+   },
+   "de": {
+    "question": "Welches Land grenzt an Russland, Schweden und Norwegen?",
+    "answer": "Finnland",
+    "wrong": [
+     "Estland",
+     "Dänemark",
+     "Lettland"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Finnland",
+    "location": {
+     "quiz": 70,
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0530",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Rumänien",
+    "Währung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country do you pay with the leu?",
+    "answer": "Romania",
+    "wrong": [
+     "Bulgaria",
+     "Hungary",
+     "Albania"
+    ],
+    "explanation": "Leu means \"lion\"; Moldova also uses a leu."
+   },
+   "de": {
+    "question": "In welchem Land zahlt man mit dem Leu?",
+    "answer": "In Rumänien",
+    "wrong": [
+     "In Bulgarien",
+     "In Ungarn",
+     "In Albanien"
+    ],
+    "explanation": "Leu heißt „Löwe“. Auch Moldau hat einen Leu."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Rumänien",
+    "location": {
+     "quiz": 70,
+     "number": 33
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0531",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Asien",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which capital city's name means \"city of Islam\"?",
+    "answer": "Islamabad",
+    "wrong": [
+     "Riyadh",
+     "Kabul",
+     "Dhaka"
+    ],
+    "explanation": "It was built from scratch in the 1960s."
+   },
+   "de": {
+    "question": "Welche Hauptstadt heißt übersetzt „Stadt des Islam“?",
+    "answer": "Islamabad",
+    "wrong": [
+     "Riad",
+     "Kabul",
+     "Dhaka"
+    ],
+    "explanation": "Sie wurde in den 1960er Jahren neu gebaut."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Islamabad",
+    "location": {
+     "quiz": 72,
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0532",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Spanien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which island group does Majorca belong to?",
+    "answer": "The Balearic Islands",
+    "wrong": [
+     "The Canary Islands",
+     "The Azores",
+     "The Aeolian Islands"
+    ]
+   },
+   "de": {
+    "question": "Zu welcher Inselgruppe gehört Mallorca?",
+    "answer": "Zu den Balearen",
+    "wrong": [
+     "Zu den Kanaren",
+     "Zu den Azoren",
+     "Zu den Liparischen Inseln"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Zu den Balearen",
+    "location": {
+     "quiz": 72,
+     "number": 83
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0533",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Europa"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country is the world's second smallest after the Vatican?",
+    "answer": "Monaco",
+    "wrong": [
+     "San Marino",
+     "Liechtenstein",
+     "Malta"
+    ],
+    "explanation": "It covers only about two square kilometres."
+   },
+   "de": {
+    "question": "Welcher Staat ist nach dem Vatikan der zweitkleinste der Welt?",
+    "answer": "Monaco",
+    "wrong": [
+     "San Marino",
+     "Liechtenstein",
+     "Malta"
+    ],
+    "explanation": "Es ist nur etwa zwei Quadratkilometer groß."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Monaco",
+    "location": {
+     "quiz": 73,
+     "number": 11
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0534",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the capital of Tuscany?",
+    "answer": "Florence",
+    "wrong": [
+     "Siena",
+     "Pisa",
+     "Lucca"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt der Toskana?",
+    "answer": "Florenz",
+    "wrong": [
+     "Siena",
+     "Pisa",
+     "Lucca"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Florenz",
+    "location": {
+     "quiz": 73,
+     "number": 42
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0535",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Lateinamerika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country does the Amazon rise?",
+    "answer": "Peru",
+    "wrong": [
+     "Brazil",
+     "Colombia",
+     "Bolivia"
+    ],
+    "explanation": "Its source is high in the Andes."
+   },
+   "de": {
+    "question": "In welchem Land entspringt der Amazonas?",
+    "answer": "In Peru",
+    "wrong": [
+     "In Brasilien",
+     "In Kolumbien",
+     "In Bolivien"
+    ],
+    "explanation": "Seine Quelle liegt hoch in den Anden."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Peru",
+    "location": {
+     "quiz": 73,
+     "number": 59
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0536",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Österreich",
+    "Triest"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city is the Spanish Riding School?",
+    "answer": "Vienna",
+    "wrong": [
+     "Madrid",
+     "Salzburg",
+     "Seville"
+    ],
+    "explanation": "Its Lipizzaner horses originally came from Lipica near Trieste."
+   },
+   "de": {
+    "question": "In welcher Stadt ist die Spanische Hofreitschule?",
+    "answer": "In Wien",
+    "wrong": [
+     "In Madrid",
+     "In Salzburg",
+     "In Sevilla"
+    ],
+    "explanation": "Ihre Lipizzaner stammen ursprünglich aus Lipica bei Triest."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Wien",
+    "location": {
+     "quiz": 74,
+     "number": 38
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0537",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Ägypten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city lies at the Mediterranean end of the Suez Canal?",
+    "answer": "Port Said",
+    "wrong": [
+     "Alexandria",
+     "Ismailia",
+     "Cairo"
+    ]
+   },
+   "de": {
+    "question": "Welche Stadt liegt am Mittelmeer-Ende des Suezkanals?",
+    "answer": "Port Said",
+    "wrong": [
+     "Alexandria",
+     "Ismailia",
+     "Kairo"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Port Said",
+    "location": {
+     "quiz": 74,
+     "number": 48
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0538",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kanada"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Canada's highest mountain?",
+    "answer": "Mount Logan",
+    "wrong": [
+     "Mount Robson",
+     "Denali",
+     "Mount Columbia"
+    ],
+    "explanation": "At 5,959 m it lies in the Yukon."
+   },
+   "de": {
+    "question": "Welcher ist der höchste Berg Kanadas?",
+    "answer": "Mount Logan",
+    "wrong": [
+     "Mount Robson",
+     "Mount McKinley",
+     "Mount Columbia"
+    ],
+    "explanation": "Er ist 5959 m hoch und liegt im Yukon."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mount Logan",
+    "location": {
+     "quiz": 75,
+     "number": 41
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0539",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Lateinamerika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which capital city lies on the slopes of the volcano Pichincha?",
+    "answer": "Quito",
+    "wrong": [
+     "Bogotá",
+     "La Paz",
+     "Lima"
+    ]
+   },
+   "de": {
+    "question": "Welche Hauptstadt liegt am Hang des Vulkans Pichincha?",
+    "answer": "Quito",
+    "wrong": [
+     "Bogotá",
+     "La Paz",
+     "Lima"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Quito",
+    "location": {
+     "quiz": 76,
+     "number": 85
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0540",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Japan"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country were cultured pearls first grown?",
+    "answer": "Japan",
+    "wrong": [
+     "China",
+     "India",
+     "Australia"
+    ],
+    "explanation": "Kokichi Mikimoto succeeded around 1893."
+   },
+   "de": {
+    "question": "In welchem Land wurden die ersten Zuchtperlen gezogen?",
+    "answer": "In Japan",
+    "wrong": [
+     "In China",
+     "In Indien",
+     "In Australien"
+    ],
+    "explanation": "Kokichi Mikimoto gelang es um 1893."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Japan",
+    "location": {
+     "quiz": 78,
+     "number": 67
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0541",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Indien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country is called \"Bharat\" in Hindi?",
+    "answer": "India",
+    "wrong": [
+     "Nepal",
+     "Pakistan",
+     "Bangladesh"
+    ]
+   },
+   "de": {
+    "question": "Welches Land heißt in Hindi „Bharat“?",
+    "answer": "Indien",
+    "wrong": [
+     "Nepal",
+     "Pakistan",
+     "Bangladesch"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Indien",
+    "location": {
+     "quiz": 78,
+     "number": 89
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0542",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Flaggen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country's flag is white on top and red below?",
+    "answer": "Poland",
+    "wrong": [
+     "Indonesia",
+     "Monaco",
+     "Austria"
+    ],
+    "explanation": "Indonesia and Monaco have red on top."
+   },
+   "de": {
+    "question": "Welches Land hat eine Flagge mit Weiß oben und Rot unten?",
+    "answer": "Polen",
+    "wrong": [
+     "Indonesien",
+     "Monaco",
+     "Österreich"
+    ],
+    "explanation": "Bei Indonesien und Monaco ist Rot oben."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Polen",
+    "location": {
+     "quiz": 79,
+     "number": 77
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0543",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Asien",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city's name means \"fragrant harbour\"?",
+    "answer": "Hong Kong",
+    "wrong": [
+     "Singapore",
+     "Shanghai",
+     "Macau"
+    ],
+    "explanation": "Fragrant incense wood was once shipped from there."
+   },
+   "de": {
+    "question": "Welche Stadt heißt übersetzt „Duftender Hafen“?",
+    "answer": "Hongkong",
+    "wrong": [
+     "Singapur",
+     "Shanghai",
+     "Macau"
+    ],
+    "explanation": "Früher wurde dort duftendes Räucherholz verschifft."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Hongkong",
+    "location": {
+     "quiz": 79,
+     "number": 89
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0544",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Deutschland",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which cathedral holds the relics of the Three Kings?",
+    "answer": "Cologne Cathedral",
+    "wrong": [
+     "Aachen Cathedral",
+     "Milan Cathedral",
+     "St Stephen's in Vienna"
+    ],
+    "explanation": "Barbarossa's chancellor brought them from Milan to Cologne in 1164."
+   },
+   "de": {
+    "question": "In welchem Dom liegen die Gebeine der Heiligen Drei Könige?",
+    "answer": "Im Kölner Dom",
+    "wrong": [
+     "Im Aachener Dom",
+     "Im Mailänder Dom",
+     "Im Stephansdom"
+    ],
+    "explanation": "Barbarossas Kanzler Rainald von Dassel brachte sie 1164 aus Mailand nach Köln."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Im Kölner Dom",
+    "location": {
+     "quiz": 80,
+     "number": 12
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0545",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Deutschland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river do the Lahn and the Moselle flow into?",
+    "answer": "The Rhine",
+    "wrong": [
+     "The Danube",
+     "The Main",
+     "The Weser"
+    ],
+    "explanation": "The Moselle joins it at the Deutsches Eck in Koblenz."
+   },
+   "de": {
+    "question": "In welchen Fluss münden Lahn und Mosel?",
+    "answer": "In den Rhein",
+    "wrong": [
+     "In die Donau",
+     "In den Main",
+     "In die Weser"
+    ],
+    "explanation": "Die Mosel mündet am Deutschen Eck in Koblenz."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In den Rhein",
+    "location": {
+     "quiz": 80,
+     "number": 92
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0546",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Donau",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Europe's second-longest river after the Volga?",
+    "answer": "The Danube",
+    "wrong": [
+     "The Rhine",
+     "The Dnieper",
+     "The Elbe"
+    ]
+   },
+   "de": {
+    "question": "Welcher ist nach der Wolga der zweitlängste Fluss Europas?",
+    "answer": "Die Donau",
+    "wrong": [
+     "Der Rhein",
+     "Der Dnepr",
+     "Die Elbe"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Donau",
+    "location": {
+     "quiz": 81,
+     "number": 47
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0547",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Tschechien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city is called the \"Golden City\"?",
+    "answer": "Prague",
+    "wrong": [
+     "Vienna",
+     "Budapest",
+     "Kraków"
+    ],
+    "explanation": "Because of its many golden spires."
+   },
+   "de": {
+    "question": "Welche Stadt nennt man die „Goldene Stadt“?",
+    "answer": "Prag",
+    "wrong": [
+     "Wien",
+     "Budapest",
+     "Krakau"
+    ],
+    "explanation": "Wegen der vielen goldenen Turmspitzen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Prag",
+    "location": {
+     "quiz": 82,
+     "number": 36
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0548",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Schweiz",
+    "Vorarlberg"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country does the Rhine rise?",
+    "answer": "Switzerland",
+    "wrong": [
+     "Austria",
+     "Germany",
+     "Liechtenstein"
+    ],
+    "explanation": "It then forms the border between Switzerland and Vorarlberg."
+   },
+   "de": {
+    "question": "In welchem Land entspringt der Rhein?",
+    "answer": "In der Schweiz",
+    "wrong": [
+     "In Österreich",
+     "In Deutschland",
+     "In Liechtenstein"
+    ],
+    "explanation": "Danach bildet er die Grenze zwischen der Schweiz und Vorarlberg."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In der Schweiz",
+    "location": {
+     "quiz": 83,
+     "number": 26
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0549",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Naher Osten",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is another name for the Sea of Galilee?",
+    "answer": "Lake Tiberias",
+    "wrong": [
+     "The Dead Sea",
+     "The Bitter Lake",
+     "Lake Hula"
+    ],
+    "explanation": "Jesus is said to have walked on water on its shore."
+   },
+   "de": {
+    "question": "Wie heißt der See Genezareth noch?",
+    "answer": "See von Tiberias",
+    "wrong": [
+     "Totes Meer",
+     "Bittersee",
+     "Hulasee"
+    ],
+    "explanation": "An seinem Ufer soll Jesus übers Wasser gegangen sein."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "See von Tiberias",
+    "location": {
+     "quiz": 83,
+     "number": 31
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0550",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Italien",
+    "Griechenland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city did Archimedes live?",
+    "answer": "Syracuse in Sicily",
+    "wrong": [
+     "Athens",
+     "Alexandria",
+     "Rome"
+    ],
+    "explanation": "He died when the Romans took the city."
+   },
+   "de": {
+    "question": "In welcher Stadt lebte Archimedes?",
+    "answer": "In Syrakus auf Sizilien",
+    "wrong": [
+     "In Athen",
+     "In Alexandria",
+     "In Rom"
+    ],
+    "explanation": "Er starb bei der Eroberung der Stadt durch die Römer."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Syrakus auf Sizilien",
+    "location": {
+     "quiz": 83,
+     "number": 44
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0551",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Karibik",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which island takes its name from the Portuguese word for \"bearded\"?",
+    "answer": "Barbados",
+    "wrong": [
+     "Bermuda",
+     "Barbuda",
+     "The Bahamas"
+    ],
+    "explanation": "Probably after the beard-like roots of its fig trees."
+   },
+   "de": {
+    "question": "Welche Insel hat ihren Namen vom portugiesischen Wort für „bärtig“?",
+    "answer": "Barbados",
+    "wrong": [
+     "Bermuda",
+     "Barbuda",
+     "Bahamas"
+    ],
+    "explanation": "Gemeint sind wohl die bartartigen Luftwurzeln der Feigenbäume."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Barbados",
+    "location": {
+     "quiz": 83,
+     "number": 67
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0552",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Finnland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country is Nokia based?",
+    "answer": "Finland",
+    "wrong": [
+     "Sweden",
+     "Denmark",
+     "Norway"
+    ],
+    "explanation": "It started out making paper and rubber boots."
+   },
+   "de": {
+    "question": "In welchem Land hat Nokia seinen Sitz?",
+    "answer": "In Finnland",
+    "wrong": [
+     "In Schweden",
+     "In Dänemark",
+     "In Norwegen"
+    ],
+    "explanation": "Anfangs machte die Firma Papier und Gummistiefel."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Finnland",
+    "location": {
+     "quiz": 85,
+     "number": 9
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0553",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Niederlande",
+    "Karibik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which kingdom does the island of Aruba belong to?",
+    "answer": "The Netherlands",
+    "wrong": [
+     "Spain",
+     "Britain",
+     "Denmark"
+    ],
+    "explanation": "It is a country within the Kingdom, like Curaçao and Sint Maarten."
+   },
+   "de": {
+    "question": "Zu welchem Königreich gehört die Insel Aruba?",
+    "answer": "Zu den Niederlanden",
+    "wrong": [
+     "Zu Spanien",
+     "Zu Großbritannien",
+     "Zu Dänemark"
+    ],
+    "explanation": "Ein eigenes Land im Königreich, wie Curaçao und Sint Maarten."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Zu den Niederlanden",
+    "location": {
+     "quiz": 85,
+     "number": 19
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0554",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Indien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city is now called Mumbai?",
+    "answer": "Bombay",
+    "wrong": [
+     "Calcutta",
+     "Madras",
+     "Bangalore"
+    ],
+    "explanation": "Calcutta is now Kolkata, Madras Chennai."
+   },
+   "de": {
+    "question": "Welche Stadt heißt heute Mumbai?",
+    "answer": "Bombay",
+    "wrong": [
+     "Kalkutta",
+     "Madras",
+     "Bangalore"
+    ],
+    "explanation": "Kalkutta heißt heute Kolkata, Madras Chennai."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bombay",
+    "location": {
+     "quiz": 85,
+     "number": 43
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0555",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Niederlande",
+    "Technik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country was Philips founded?",
+    "answer": "The Netherlands",
+    "wrong": [
+     "Belgium",
+     "Germany",
+     "Sweden"
+    ],
+    "explanation": "In 1891 in Eindhoven, as a light-bulb factory."
+   },
+   "de": {
+    "question": "In welchem Land wurde die Firma Philips gegründet?",
+    "answer": "In den Niederlanden",
+    "wrong": [
+     "In Belgien",
+     "In Deutschland",
+     "In Schweden"
+    ],
+    "explanation": "1891 in Eindhoven, als Glühbirnenfabrik."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In den Niederlanden",
+    "location": {
+     "quiz": 85,
+     "number": 52
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0556",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Naher Osten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the capital of Qatar?",
+    "answer": "Doha",
+    "wrong": [
+     "Abu Dhabi",
+     "Manama",
+     "Muscat"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt von Katar?",
+    "answer": "Doha",
+    "wrong": [
+     "Abu Dhabi",
+     "Manama",
+     "Maskat"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Doha",
+    "location": {
+     "quiz": 85,
+     "number": 85
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0557",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kanada"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city can you skate for kilometres on the Rideau Canal in winter?",
+    "answer": "Ottawa",
+    "wrong": [
+     "Montreal",
+     "Toronto",
+     "Quebec"
+    ],
+    "explanation": "Almost eight kilometres – one of the longest skating rinks in the world."
+   },
+   "de": {
+    "question": "In welcher Stadt kann man im Winter auf dem Rideau-Kanal kilometerweit eislaufen?",
+    "answer": "In Ottawa",
+    "wrong": [
+     "In Montreal",
+     "In Toronto",
+     "In Québec"
+    ],
+    "explanation": "Fast acht Kilometer – eine der längsten Eisbahnen der Welt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Ottawa",
+    "location": {
+     "quiz": 87,
+     "number": 34
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0558",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Österreich",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country introduced the postcard first, in 1869?",
+    "answer": "Austria-Hungary",
+    "wrong": [
+     "Germany",
+     "Britain",
+     "France"
+    ],
+    "explanation": "It was called the \"Correspondenz-Karte\"."
+   },
+   "de": {
+    "question": "Welches Land führte 1869 als erstes die Postkarte ein?",
+    "answer": "Österreich-Ungarn",
+    "wrong": [
+     "Deutschland",
+     "Großbritannien",
+     "Frankreich"
+    ],
+    "explanation": "Sie hieß „Correspondenz-Karte“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Österreich-Ungarn",
+    "location": {
+     "quiz": 88,
+     "number": 21
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0559",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Asien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country calls itself \"Druk Yul\", land of the thunder dragon?",
+    "answer": "Bhutan",
+    "wrong": [
+     "Nepal",
+     "Tibet",
+     "Sikkim"
+    ],
+    "explanation": "The dragon is on its flag too."
+   },
+   "de": {
+    "question": "Welches Land nennt sich „Druk Yul“, Land des Donnerdrachens?",
+    "answer": "Bhutan",
+    "wrong": [
+     "Nepal",
+     "Tibet",
+     "Sikkim"
+    ],
+    "explanation": "Der Drache ist auch auf der Flagge."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bhutan",
+    "location": {
+     "quiz": 88,
+     "number": 92
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0560",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Asien",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country has the most Hindus after India?",
+    "answer": "Nepal",
+    "wrong": [
+     "Bangladesh",
+     "Indonesia",
+     "Sri Lanka"
+    ]
+   },
+   "de": {
+    "question": "Welches Land hat nach Indien die meisten Hindus?",
+    "answer": "Nepal",
+    "wrong": [
+     "Bangladesch",
+     "Indonesien",
+     "Sri Lanka"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nepal",
+    "location": {
+     "quiz": 89,
+     "number": 46
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0561",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Afrika",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the name Khartoum mean?",
+    "answer": "Elephant's trunk",
+    "wrong": [
+     "Two rivers",
+     "Green island",
+     "Hot sand"
+    ],
+    "explanation": "The spit of land where the Blue and White Nile meet looks like one."
+   },
+   "de": {
+    "question": "Was bedeutet der Name Khartum?",
+    "answer": "Elefantenrüssel",
+    "wrong": [
+     "Zwei Flüsse",
+     "Grüne Insel",
+     "Heißer Sand"
+    ],
+    "explanation": "Die Landzunge, wo Blauer und Weißer Nil zusammenfließen, sieht so aus."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Elefantenrüssel",
+    "location": {
+     "quiz": 90,
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0562",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many islands is Venice built on?",
+    "answer": "Over 100",
+    "wrong": [
+     "3",
+     "12",
+     "40"
+    ],
+    "explanation": "Some 400 bridges link them."
+   },
+   "de": {
+    "question": "Auf wie vielen Inseln ist Venedig ungefähr gebaut?",
+    "answer": "Auf über 100",
+    "wrong": [
+     "Auf 3",
+     "Auf 12",
+     "Auf 40"
+    ],
+    "explanation": "Rund 400 Brücken verbinden sie."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Auf über 100",
+    "location": {
+     "quiz": 92,
+     "number": 11
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0563",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Portugal",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What language do \"Lusophone\" countries speak?",
+    "answer": "Portuguese",
+    "wrong": [
+     "Spanish",
+     "French",
+     "Italian"
+    ],
+    "explanation": "After Lusitania, the Roman name for Portugal."
+   },
+   "de": {
+    "question": "Welche Sprache sprechen „lusophone“ Länder?",
+    "answer": "Portugiesisch",
+    "wrong": [
+     "Spanisch",
+     "Französisch",
+     "Italienisch"
+    ],
+    "explanation": "Nach Lusitania, dem römischen Namen Portugals."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Portugiesisch",
+    "location": {
+     "quiz": 92,
+     "number": 33
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0564",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich",
+    "Verkehr"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city did the first public bus line, a horse-drawn coach, run in 1662?",
+    "answer": "Paris",
+    "wrong": [
+     "London",
+     "Vienna",
+     "Amsterdam"
+    ],
+    "explanation": "The idea came from the mathematician Blaise Pascal."
+   },
+   "de": {
+    "question": "In welcher Stadt fuhr 1662 der erste öffentliche Linienbus, eine Pferdekutsche?",
+    "answer": "In Paris",
+    "wrong": [
+     "In London",
+     "In Wien",
+     "In Amsterdam"
+    ],
+    "explanation": "Die Idee stammte vom Mathematiker Blaise Pascal."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Paris",
+    "location": {
+     "quiz": 90,
+     "number": 85
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
   }
  ]
 }
