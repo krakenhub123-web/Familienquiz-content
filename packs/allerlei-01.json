@@ -14280,6 +14280,5825 @@
     "factCheck": "claude",
     "humanReviewed": false
    }
+  },
+  {
+   "id": "gk-0300",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Russland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which month did Russia's \"October Revolution\" take place by our calendar?",
+    "answer": "In November",
+    "wrong": [
+     "In October",
+     "In September",
+     "In December"
+    ],
+    "explanation": "Russia still used the Julian calendar, 13 days behind ours."
+   },
+   "de": {
+    "question": "In welchem Monat fand die russische „Oktoberrevolution“ nach unserem Kalender statt?",
+    "answer": "Im November",
+    "wrong": [
+     "Im Oktober",
+     "Im September",
+     "Im Dezember"
+    ],
+    "explanation": "Russland zählte damals noch nach dem julianischen Kalender, 13 Tage hinter dem unseren."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Im November",
+    "location": {
+     "quiz": 6,
+     "number": 21
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0301",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Ägypten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did Howard Carter discover in 1922?",
+    "answer": "Tutankhamun's tomb",
+    "wrong": [
+     "The pyramids of Giza",
+     "The Rosetta Stone",
+     "The city of Troy"
+    ]
+   },
+   "de": {
+    "question": "Was entdeckte Howard Carter 1922?",
+    "answer": "Das Grab des Tutanchamun",
+    "wrong": [
+     "Die Pyramiden von Gizeh",
+     "Den Stein von Rosette",
+     "Die Stadt Troja"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Grab des Tutanchamun",
+    "location": {
+     "quiz": 2,
+     "number": 23
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0302",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Ägypten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which find from 1799 helped decipher hieroglyphs?",
+    "answer": "The Rosetta Stone",
+    "wrong": [
+     "Tutankhamun's death mask",
+     "The Dead Sea Scrolls",
+     "The Code of Hammurabi"
+    ],
+    "explanation": "It carries the same text in hieroglyphs, demotic and Greek."
+   },
+   "de": {
+    "question": "Welcher Fund half ab 1799, die Hieroglyphen zu entziffern?",
+    "answer": "Der Stein von Rosette",
+    "wrong": [
+     "Die Totenmaske Tutanchamuns",
+     "Die Schriftrollen vom Toten Meer",
+     "Der Codex Hammurapi"
+    ],
+    "explanation": "Darauf steht derselbe Text in Hieroglyphen, Demotisch und Griechisch."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Stein von Rosette",
+    "location": {
+     "quiz": 3,
+     "number": 41
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0303",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who killed the Gorgon Medusa in Greek myth?",
+    "answer": "Perseus",
+    "wrong": [
+     "Heracles",
+     "Theseus",
+     "Achilles"
+    ],
+    "explanation": "He looked at her only in his shield's reflection, or he would have turned to stone."
+   },
+   "de": {
+    "question": "Wer tötete in der griechischen Sage die Gorgone Medusa?",
+    "answer": "Perseus",
+    "wrong": [
+     "Herakles",
+     "Theseus",
+     "Achilles"
+    ],
+    "explanation": "Er sah sie nur im Spiegel seines Schildes an, sonst wäre er versteinert."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Perseus",
+    "location": {
+     "quiz": 3,
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0304",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was the last king of Troy?",
+    "answer": "Priam",
+    "wrong": [
+     "Hector",
+     "Paris",
+     "Agamemnon"
+    ],
+    "explanation": "Hector and Paris were his sons."
+   },
+   "de": {
+    "question": "Wer war der letzte König von Troja?",
+    "answer": "Priamos",
+    "wrong": [
+     "Hektor",
+     "Paris",
+     "Agamemnon"
+    ],
+    "explanation": "Hektor und Paris waren seine Söhne."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Priamos",
+    "location": {
+     "quiz": 3,
+     "number": 16
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0305",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the final battle at the end of the world called in Norse myth?",
+    "answer": "Ragnarök",
+    "wrong": [
+     "Valhalla",
+     "Asgard",
+     "Midgard"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt in der nordischen Sage die letzte große Schlacht am Weltende?",
+    "answer": "Ragnarök",
+    "wrong": [
+     "Walhall",
+     "Asgard",
+     "Midgard"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ragnarök",
+    "location": {
+     "quiz": 3,
+     "number": 24
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0306",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Rom",
+    "Mathematik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which number does not exist in Roman numerals?",
+    "answer": "Zero",
+    "wrong": [
+     "One",
+     "Five",
+     "Ten"
+    ]
+   },
+   "de": {
+    "question": "Welche Ziffer gibt es bei den römischen Zahlen nicht?",
+    "answer": "Die Null",
+    "wrong": [
+     "Die Eins",
+     "Die Fünf",
+     "Die Zehn"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Null",
+    "location": {
+     "quiz": 3,
+     "number": 39
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0307",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which mythical king stood in water yet could never reach the grapes or the water?",
+    "answer": "Tantalus",
+    "wrong": [
+     "Sisyphus",
+     "Midas",
+     "Oedipus"
+    ],
+    "explanation": "That is where \"tantalise\" comes from."
+   },
+   "de": {
+    "question": "Welcher König der Sage stand im Wasser und erreichte doch nie Trauben und Wasser?",
+    "answer": "Tantalus",
+    "wrong": [
+     "Sisyphos",
+     "Midas",
+     "Ödipus"
+    ],
+    "explanation": "Davon kommt das Wort „Tantalusqualen“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Tantalus",
+    "location": {
+     "quiz": 3,
+     "number": 67
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0308",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom",
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was the Roman goddess of the hearth?",
+    "answer": "Vesta",
+    "wrong": [
+     "Juno",
+     "Ceres",
+     "Diana"
+    ],
+    "explanation": "Her priestesses, the Vestal Virgins, kept an eternal flame."
+   },
+   "de": {
+    "question": "Wer war die römische Göttin des Herdfeuers?",
+    "answer": "Vesta",
+    "wrong": [
+     "Juno",
+     "Ceres",
+     "Diana"
+    ],
+    "explanation": "Ihre Priesterinnen, die Vestalinnen, hüteten ein ewiges Feuer."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Vesta",
+    "location": {
+     "quiz": 3,
+     "number": 84
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0309",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do the letters INRI above Jesus's cross stand for?",
+    "answer": "Jesus of Nazareth, King of the Jews",
+    "wrong": [
+     "In the name of Rome, Jerusalem",
+     "I take revenge in heaven",
+     "Jesus nears, rescue Israel"
+    ],
+    "explanation": "Latin: Iesus Nazarenus Rex Iudaeorum."
+   },
+   "de": {
+    "question": "Wofür stehen die Buchstaben INRI über dem Kreuz Jesu?",
+    "answer": "Jesus von Nazareth, König der Juden",
+    "wrong": [
+     "Im Namen Roms, Jerusalem",
+     "Ich nehme Rache im Himmel",
+     "Jesus naht, rettet Israel"
+    ],
+    "explanation": "Lateinisch: Iesus Nazarenus Rex Iudaeorum."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Jesus von Nazareth, König der Juden",
+    "location": {
+     "quiz": 4,
+     "number": 80
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0310",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Astronomie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"zodiac\" mean in Greek?",
+    "answer": "Circle of animals",
+    "wrong": [
+     "Path of the stars",
+     "Wheel of heaven",
+     "House of the gods"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Zodiak“, der Tierkreis, auf Griechisch?",
+    "answer": "Kreis der Tiere",
+    "wrong": [
+     "Weg der Sterne",
+     "Rad des Himmels",
+     "Haus der Götter"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Kreis der Tiere",
+    "location": {
+     "quiz": 4,
+     "number": 82
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0311",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom",
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Roman god looked after farming and sowing?",
+    "answer": "Saturn",
+    "wrong": [
+     "Mars",
+     "Mercury",
+     "Neptune"
+    ],
+    "explanation": "His festival, the Saturnalia, was a merry feast in December."
+   },
+   "de": {
+    "question": "Welcher römische Gott war für Ackerbau und Saat zuständig?",
+    "answer": "Saturn",
+    "wrong": [
+     "Mars",
+     "Merkur",
+     "Neptun"
+    ],
+    "explanation": "Die Saturnalien im Dezember waren ein fröhliches Fest."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Saturn",
+    "location": {
+     "quiz": 4,
+     "number": 83
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0312",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was the Greek goddess of love?",
+    "answer": "Aphrodite",
+    "wrong": [
+     "Athena",
+     "Hera",
+     "Artemis"
+    ],
+    "explanation": "The Romans called her Venus."
+   },
+   "de": {
+    "question": "Wer war die griechische Göttin der Liebe?",
+    "answer": "Aphrodite",
+    "wrong": [
+     "Athene",
+     "Hera",
+     "Artemis"
+    ],
+    "explanation": "Die Römer nannten sie Venus."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aphrodite",
+    "location": {
+     "quiz": 5,
+     "number": 65
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0313",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mathematik",
+    "Griechenland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which shape did Archimedes want on his gravestone?",
+    "answer": "A sphere inside a cylinder",
+    "wrong": [
+     "A circle with a triangle",
+     "A spiral",
+     "A cube"
+    ],
+    "explanation": "He had proved the sphere fills exactly two thirds of the cylinder."
+   },
+   "de": {
+    "question": "Welche Form hat der griechische Mathematiker Archimedes auf seinem Grabstein verewigen lassen?",
+    "answer": "Eine Kugel in einem Zylinder",
+    "wrong": [
+     "Einen Kreis mit Dreieck",
+     "Eine Spirale",
+     "Einen Würfel"
+    ],
+    "explanation": "Er hatte bewiesen, dass die Kugel genau zwei Drittel des Zylinders füllt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Eine Kugel in einem Zylinder",
+    "location": {
+     "quiz": 6,
+     "number": 67
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0314",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich",
+    "Chemie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why did Napoleon III serve his grandest guests on aluminium plates?",
+    "answer": "Aluminium was then more costly than gold",
+    "wrong": [
+     "It was lighter to carry",
+     "It kept food warm",
+     "Gold was banned"
+    ],
+    "explanation": "Cheap production only became possible in 1886."
+   },
+   "de": {
+    "question": "Warum ließ Napoleon III. bei Festessen auf Aluminium-Geschirr servieren?",
+    "answer": "Aluminium war damals teurer als Gold",
+    "wrong": [
+     "Es war leichter zu tragen",
+     "Es hielt das Essen warm",
+     "Gold war verboten"
+    ],
+    "explanation": "Erst ab 1886 konnte man es billig herstellen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aluminium war damals teurer als Gold",
+    "location": {
+     "quiz": 7,
+     "number": 17
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0315",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Italien",
+    "Literatur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which 16th-century Italian wrote \"The Prince\"?",
+    "answer": "Niccolò Machiavelli",
+    "wrong": [
+     "Dante Alighieri",
+     "Galileo Galilei",
+     "Lorenzo de' Medici"
+    ]
+   },
+   "de": {
+    "question": "Welcher Italiener schrieb im 16. Jahrhundert „Der Fürst“?",
+    "answer": "Niccolò Machiavelli",
+    "wrong": [
+     "Dante Alighieri",
+     "Galileo Galilei",
+     "Lorenzo de' Medici"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Niccolò Machiavelli",
+    "location": {
+     "quiz": 8,
+     "number": 52
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0316",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which medicine was discovered in 1928 but used only from around 1940?",
+    "answer": "Penicillin",
+    "wrong": [
+     "Aspirin",
+     "Insulin",
+     "Morphine"
+    ],
+    "explanation": "Alexander Fleming found the mould by chance on a forgotten culture."
+   },
+   "de": {
+    "question": "Welches Medikament wurde 1928 entdeckt, aber erst um 1940 eingesetzt?",
+    "answer": "Penicillin",
+    "wrong": [
+     "Aspirin",
+     "Insulin",
+     "Morphium"
+    ],
+    "explanation": "Alexander Fleming fand den Schimmelpilz zufällig auf einer vergessenen Kultur."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Penicillin",
+    "location": {
+     "quiz": 8,
+     "number": 74
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0317",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Griechenland",
+    "Theater"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who is regarded as the founder of Greek theatre?",
+    "answer": "Thespis",
+    "wrong": [
+     "Sophocles",
+     "Homer",
+     "Socrates"
+    ],
+    "explanation": "That is why actors are called \"thespians\"."
+   },
+   "de": {
+    "question": "Wer gilt als Begründer des griechischen Theaters?",
+    "answer": "Thespis",
+    "wrong": [
+     "Sophokles",
+     "Homer",
+     "Sokrates"
+    ],
+    "explanation": "Schauspieler heißen deshalb auf Englisch auch „thespians“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Thespis",
+    "location": {
+     "quiz": 9,
+     "number": 29
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0318",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the goddess Demeter in charge of?",
+    "answer": "The harvest",
+    "wrong": [
+     "The sea",
+     "War",
+     "Wisdom"
+    ],
+    "explanation": "The Romans called her Ceres – hence \"cereal\"."
+   },
+   "de": {
+    "question": "Wofür war die Göttin Demeter zuständig?",
+    "answer": "Für die Ernte",
+    "wrong": [
+     "Für das Meer",
+     "Für den Krieg",
+     "Für die Weisheit"
+    ],
+    "explanation": "Bei den Römern hieß sie Ceres, daher „Cerealien“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Für die Ernte",
+    "location": {
+     "quiz": 9,
+     "number": 52
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0319",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mathematik",
+    "Griechenland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Greek mathematician wrote \"The Elements\"?",
+    "answer": "Euclid",
+    "wrong": [
+     "Pythagoras",
+     "Archimedes",
+     "Thales"
+    ],
+    "explanation": "It was the standard geometry textbook for 2,000 years."
+   },
+   "de": {
+    "question": "Welcher griechische Mathematiker schrieb „Die Elemente“?",
+    "answer": "Euklid",
+    "wrong": [
+     "Pythagoras",
+     "Archimedes",
+     "Thales"
+    ],
+    "explanation": "Das Werk war 2000 Jahre lang das Lehrbuch der Geometrie."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Euklid",
+    "location": {
+     "quiz": 9,
+     "number": 90
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0320",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was the Greek goddess of retribution?",
+    "answer": "Nemesis",
+    "wrong": [
+     "Athena",
+     "Nike",
+     "Eris"
+    ],
+    "explanation": "Today an arch-enemy is called a \"nemesis\"."
+   },
+   "de": {
+    "question": "Wer war die griechische Göttin der gerechten Strafe?",
+    "answer": "Nemesis",
+    "wrong": [
+     "Athene",
+     "Nike",
+     "Eris"
+    ],
+    "explanation": "Heute nennt man einen Erzfeind „Nemesis“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nemesis",
+    "location": {
+     "quiz": 10,
+     "number": 35
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0321",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Rom",
+    "Mathematik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which number is the Roman M?",
+    "answer": "1000",
+    "wrong": [
+     "100",
+     "500",
+     "50"
+    ]
+   },
+   "de": {
+    "question": "Welche Zahl ist das römische M?",
+    "answer": "1000",
+    "wrong": [
+     "100",
+     "500",
+     "50"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "1000",
+    "location": {
+     "quiz": 10,
+     "number": 100
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0322",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Ägypten",
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In what form did the Egyptians show the god Sobek?",
+    "answer": "As a crocodile",
+    "wrong": [
+     "As a falcon",
+     "As a cat",
+     "As a bull"
+    ]
+   },
+   "de": {
+    "question": "In welcher Gestalt zeigten die Ägypter den Gott Sobek?",
+    "answer": "Als Krokodil",
+    "wrong": [
+     "Als Falke",
+     "Als Katze",
+     "Als Stier"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Als Krokodil",
+    "location": {
+     "quiz": 11,
+     "number": 53
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0323",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Philosophie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Greek philosopher wrote \"The Republic\"?",
+    "answer": "Plato",
+    "wrong": [
+     "Aristotle",
+     "Socrates",
+     "Diogenes"
+    ],
+    "explanation": "Socrates wrote nothing down himself."
+   },
+   "de": {
+    "question": "Welcher griechische Philosoph schrieb „Der Staat“ (Politeia)?",
+    "answer": "Platon",
+    "wrong": [
+     "Aristoteles",
+     "Sokrates",
+     "Diogenes"
+    ],
+    "explanation": "Sokrates schrieb selbst gar nichts auf."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Platon",
+    "location": {
+     "quiz": 11,
+     "number": 88
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0324",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Italien",
+    "Farben"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which colour is named after an 1859 battle in Italy?",
+    "answer": "Magenta",
+    "wrong": [
+     "Bordeaux",
+     "Sienna",
+     "Solferino"
+    ],
+    "explanation": "The dye came out that year; the Red Cross also grew out of a battle in that war, at Solferino."
+   },
+   "de": {
+    "question": "Welche Farbe ist nach einer Schlacht in Italien im Jahr 1859 benannt?",
+    "answer": "Magenta",
+    "wrong": [
+     "Bordeaux",
+     "Siena",
+     "Solferino"
+    ],
+    "explanation": "Der Farbstoff kam im selben Jahr auf. Auch das Rote Kreuz entstand nach einer Schlacht dieses Krieges, bei Solferino."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Magenta",
+    "location": {
+     "quiz": 13,
+     "number": 47
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0325",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Roman emperor had Saint Peter crucified?",
+    "answer": "Nero",
+    "wrong": [
+     "Caligula",
+     "Tiberius",
+     "Augustus"
+    ],
+    "explanation": "According to tradition he was crucified upside down."
+   },
+   "de": {
+    "question": "Welcher römische Kaiser ließ Petrus kreuzigen?",
+    "answer": "Nero",
+    "wrong": [
+     "Caligula",
+     "Tiberius",
+     "Augustus"
+    ],
+    "explanation": "Der Überlieferung nach wurde Petrus mit dem Kopf nach unten gekreuzigt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nero",
+    "location": {
+     "quiz": 14,
+     "number": 38
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0326",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did \"economy\" originally mean in Greek?",
+    "answer": "Household management",
+    "wrong": [
+     "Counting money",
+     "Trade",
+     "Thrift"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Ökonomie“ ursprünglich auf Griechisch?",
+    "answer": "Haushaltsführung",
+    "wrong": [
+     "Geldzählen",
+     "Handel",
+     "Sparsamkeit"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Haushaltsführung",
+    "location": {
+     "quiz": 15,
+     "number": 49
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0327",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Deutschland",
+    "Literatur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which German baron told the most outrageous tall tales?",
+    "answer": "Münchhausen",
+    "wrong": [
+     "Frankenstein",
+     "Barbarossa",
+     "Richthofen"
+    ],
+    "explanation": "He supposedly rode on a cannonball."
+   },
+   "de": {
+    "question": "Welcher deutsche Baron erzählte die unglaublichsten Lügengeschichten?",
+    "answer": "Münchhausen",
+    "wrong": [
+     "Frankenstein",
+     "Rotbart",
+     "Richthofen"
+    ],
+    "explanation": "Er ritt angeblich auf einer Kanonenkugel."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Münchhausen",
+    "location": {
+     "quiz": 16,
+     "number": 11
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0328",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Griechenland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who is known as the \"father of history\"?",
+    "answer": "Herodotus",
+    "wrong": [
+     "Thucydides",
+     "Homer",
+     "Plutarch"
+    ]
+   },
+   "de": {
+    "question": "Wer gilt als „Vater der Geschichtsschreibung“?",
+    "answer": "Herodot",
+    "wrong": [
+     "Thukydides",
+     "Homer",
+     "Plutarch"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Herodot",
+    "location": {
+     "quiz": 16,
+     "number": 24
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0329",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Pope's ambassador called?",
+    "answer": "A nuncio",
+    "wrong": [
+     "A legate",
+     "A cardinal",
+     "A prelate"
+    ]
+   },
+   "de": {
+    "question": "Wie heißt der Botschafter des Papstes?",
+    "answer": "Nuntius",
+    "wrong": [
+     "Legat",
+     "Kardinal",
+     "Prälat"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nuntius",
+    "location": {
+     "quiz": 16,
+     "number": 55
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0330",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did the Romans call Ireland?",
+    "answer": "Hibernia",
+    "wrong": [
+     "Britannia",
+     "Caledonia",
+     "Gallia"
+    ],
+    "explanation": "Caledonia was Scotland."
+   },
+   "de": {
+    "question": "Wie nannten die Römer Irland?",
+    "answer": "Hibernia",
+    "wrong": [
+     "Britannia",
+     "Caledonia",
+     "Gallia"
+    ],
+    "explanation": "Caledonia war Schottland."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Hibernia",
+    "location": {
+     "quiz": 16,
+     "number": 63
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0331",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who defeated Mark Antony and Cleopatra at Actium in 31 BC?",
+    "answer": "Octavian (later Emperor Augustus)",
+    "wrong": [
+     "Julius Caesar",
+     "Pompey",
+     "Nero"
+    ],
+    "explanation": "Caesar had been dead for 13 years."
+   },
+   "de": {
+    "question": "Wer besiegte 31 v. Chr. bei Actium Marcus Antonius und Kleopatra?",
+    "answer": "Octavian (später Kaiser Augustus)",
+    "wrong": [
+     "Julius Caesar",
+     "Pompeius",
+     "Nero"
+    ],
+    "explanation": "Caesar war damals schon 13 Jahre tot."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Octavian (später Kaiser Augustus)",
+    "location": {
+     "quiz": 18,
+     "number": 36
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0332",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Griechenland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the agora in ancient Greece?",
+    "answer": "The market square and meeting place",
+    "wrong": [
+     "The temple",
+     "The theatre",
+     "The citadel"
+    ]
+   },
+   "de": {
+    "question": "Was war die Agora im alten Griechenland?",
+    "answer": "Der Marktplatz und Versammlungsort",
+    "wrong": [
+     "Der Tempel",
+     "Das Theater",
+     "Die Burg"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Marktplatz und Versammlungsort",
+    "location": {
+     "quiz": 18,
+     "number": 41
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0333",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where was Napoleon born?",
+    "answer": "Ajaccio, on Corsica",
+    "wrong": [
+     "Paris",
+     "Marseille",
+     "Nice"
+    ],
+    "explanation": "Corsica had become French only a year earlier."
+   },
+   "de": {
+    "question": "In welcher Stadt wurde Napoleon geboren?",
+    "answer": "In Ajaccio auf Korsika",
+    "wrong": [
+     "In Paris",
+     "In Marseille",
+     "In Nizza"
+    ],
+    "explanation": "Korsika war erst ein Jahr zuvor französisch geworden."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Ajaccio auf Korsika",
+    "location": {
+     "quiz": 18,
+     "number": 43
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0334",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"sarcophagus\" literally mean?",
+    "answer": "Flesh eater",
+    "wrong": [
+     "Stone box",
+     "House of the dead",
+     "King's coffin"
+    ],
+    "explanation": "Some limestone was thought to consume the bodies."
+   },
+   "de": {
+    "question": "Was bedeutet „Sarkophag“ wörtlich?",
+    "answer": "Fleischfresser",
+    "wrong": [
+     "Steinkiste",
+     "Totenhaus",
+     "Königssarg"
+    ],
+    "explanation": "Man glaubte, bestimmter Kalkstein zersetze die Leichen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Fleischfresser",
+    "location": {
+     "quiz": 19,
+     "number": 29
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0335",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"skeleton\" literally mean in Greek?",
+    "answer": "Dried up",
+    "wrong": [
+     "Frame",
+     "Bones",
+     "Stand"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Skelett“ wörtlich auf Griechisch?",
+    "answer": "Ausgetrocknet",
+    "wrong": [
+     "Gerüst",
+     "Knochen",
+     "Gestell"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ausgetrocknet",
+    "location": {
+     "quiz": 19,
+     "number": 75
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0336",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Greek translation of the Old Testament called?",
+    "answer": "The Septuagint",
+    "wrong": [
+     "The Vulgate",
+     "The Torah",
+     "The Talmud"
+    ],
+    "explanation": "The name means \"seventy\" – 70 scholars are said to have translated it."
+   },
+   "de": {
+    "question": "Wie heißt die griechische Übersetzung des Alten Testaments?",
+    "answer": "Septuaginta",
+    "wrong": [
+     "Vulgata",
+     "Thora",
+     "Talmud"
+    ],
+    "explanation": "Der Name heißt „siebzig“: 70 Gelehrte sollen sie übersetzt haben."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Septuaginta",
+    "location": {
+     "quiz": 20,
+     "number": 63
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0337",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did Julius Caesar introduce in 59 BC with the \"Acta Diurna\"?",
+    "answer": "A daily public notice board of news",
+    "wrong": [
+     "The calendar",
+     "The census",
+     "The mail coach"
+    ],
+    "explanation": "It was posted in the Forum."
+   },
+   "de": {
+    "question": "Was führte Julius Caesar 59 v. Chr. mit den „Acta diurna“ ein?",
+    "answer": "Eine öffentlich ausgehängte Tageszeitung",
+    "wrong": [
+     "Den Kalender",
+     "Die Volkszählung",
+     "Die Postkutsche"
+    ],
+    "explanation": "Sie hing auf dem Forum aus."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Eine öffentlich ausgehängte Tageszeitung",
+    "location": {
+     "quiz": 21,
+     "number": 13
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0338",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Theater"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"tragedy\" literally mean?",
+    "answer": "Goat song",
+    "wrong": [
+     "Sad play",
+     "Lament",
+     "Hero's death"
+    ],
+    "explanation": "Probably after a goat sacrifice at the festivals of Dionysus."
+   },
+   "de": {
+    "question": "Was bedeutet „Tragödie“ wörtlich?",
+    "answer": "Bocksgesang",
+    "wrong": [
+     "Trauerspiel",
+     "Klagelied",
+     "Heldentod"
+    ],
+    "explanation": "Vermutlich nach einem Ziegenopfer bei den Festen des Dionysos."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bocksgesang",
+    "location": {
+     "quiz": 21,
+     "number": 92
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0339",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was the first woman in Greek myth?",
+    "answer": "Pandora",
+    "wrong": [
+     "Eve",
+     "Hera",
+     "Gaia"
+    ],
+    "explanation": "Her name means \"all-gifted\"."
+   },
+   "de": {
+    "question": "Wer war nach der griechischen Sage die erste Frau?",
+    "answer": "Pandora",
+    "wrong": [
+     "Eva",
+     "Hera",
+     "Gaia"
+    ],
+    "explanation": "Ihr Name heißt „die Allbeschenkte“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Pandora",
+    "location": {
+     "quiz": 22,
+     "number": 56
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0340",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was found in the caves at Qumran from 1947?",
+    "answer": "The Dead Sea Scrolls",
+    "wrong": [
+     "The Rosetta Stone",
+     "A pharaoh's tomb",
+     "The Holy Grail"
+    ],
+    "explanation": "A shepherd boy found the first jars."
+   },
+   "de": {
+    "question": "Was fand man ab 1947 in den Höhlen von Qumran?",
+    "answer": "Die Schriftrollen vom Toten Meer",
+    "wrong": [
+     "Den Stein von Rosette",
+     "Das Grab des Pharao",
+     "Den Heiligen Gral"
+    ],
+    "explanation": "Ein Hirtenjunge fand die ersten Krüge."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Schriftrollen vom Toten Meer",
+    "location": {
+     "quiz": 22,
+     "number": 94
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0341",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country did the Romans call Lusitania?",
+    "answer": "Portugal",
+    "wrong": [
+     "Spain",
+     "France",
+     "Morocco"
+    ],
+    "explanation": "Spain was Hispania."
+   },
+   "de": {
+    "question": "Welches Land hieß bei den Römern Lusitania?",
+    "answer": "Portugal",
+    "wrong": [
+     "Spanien",
+     "Frankreich",
+     "Marokko"
+    ],
+    "explanation": "Spanien hieß Hispania."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Portugal",
+    "location": {
+     "quiz": 23,
+     "number": 13
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0342",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Griechenland",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Greek name for Corfu?",
+    "answer": "Kerkyra",
+    "wrong": [
+     "Kriti",
+     "Kythira",
+     "Korinthos"
+    ],
+    "explanation": "Empress Sisi had the Achilleion palace built there."
+   },
+   "de": {
+    "question": "Wie heißt Korfu auf Griechisch?",
+    "answer": "Kerkyra",
+    "wrong": [
+     "Kreta",
+     "Kythira",
+     "Korinth"
+    ],
+    "explanation": "Kaiserin Sisi ließ sich dort das Achilleion bauen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Kerkyra",
+    "location": {
+     "quiz": 23,
+     "number": 23
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0343",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Spanien",
+    "Architektur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city is the world's largest Gothic cathedral?",
+    "answer": "Seville",
+    "wrong": [
+     "Cologne",
+     "Milan",
+     "Paris"
+    ],
+    "explanation": "Christopher Columbus is said to be buried there."
+   },
+   "de": {
+    "question": "In welcher Stadt steht die größte gotische Kathedrale der Welt?",
+    "answer": "In Sevilla",
+    "wrong": [
+     "In Köln",
+     "In Mailand",
+     "In Paris"
+    ],
+    "explanation": "Darin liegt angeblich Christoph Kolumbus begraben."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Sevilla",
+    "location": {
+     "quiz": 23,
+     "number": 81
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0344",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which god created the world for the Babylonians?",
+    "answer": "Marduk",
+    "wrong": [
+     "Ra",
+     "Baal",
+     "Gilgamesh"
+    ]
+   },
+   "de": {
+    "question": "Welcher Gott schuf bei den Babyloniern die Welt?",
+    "answer": "Marduk",
+    "wrong": [
+     "Ra",
+     "Baal",
+     "Gilgamesch"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Marduk",
+    "location": {
+     "quiz": 23,
+     "number": 97
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0345",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the name \"Caligula\" mean?",
+    "answer": "Little boot",
+    "wrong": [
+     "Little emperor",
+     "The cruel one",
+     "Golden head"
+    ],
+    "explanation": "Soldiers named him after his tiny army boots."
+   },
+   "de": {
+    "question": "Was bedeutet der Name „Caligula“?",
+    "answer": "Stiefelchen",
+    "wrong": [
+     "Kleiner Kaiser",
+     "Der Grausame",
+     "Goldkopf"
+    ],
+    "explanation": "Soldaten nannten das Kind so wegen seiner kleinen Soldatenstiefel. Das Buch sagt fälschlich „Boote“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Stiefelchen",
+    "location": {
+     "quiz": 32,
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0346",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did the Romans call the Mediterranean?",
+    "answer": "Mare Nostrum (Our Sea)",
+    "wrong": [
+     "Mare Magnum",
+     "Mare Romanum",
+     "Mare Album"
+    ]
+   },
+   "de": {
+    "question": "Wie nannten die Römer das Mittelmeer?",
+    "answer": "Mare Nostrum (Unser Meer)",
+    "wrong": [
+     "Mare Magnum",
+     "Mare Internum Romanum",
+     "Mare Album"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mare Nostrum (Unser Meer)",
+    "location": {
+     "quiz": 33,
+     "number": 70
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0347",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which sorceress turned Odysseus's men into pigs?",
+    "answer": "Circe",
+    "wrong": [
+     "Calypso",
+     "Medea",
+     "Penelope"
+    ]
+   },
+   "de": {
+    "question": "Welche Zauberin verwandelte die Gefährten des Odysseus in Schweine?",
+    "answer": "Kirke",
+    "wrong": [
+     "Kalypso",
+     "Medea",
+     "Penelope"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Kirke",
+    "location": {
+     "quiz": 34,
+     "number": 22
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0348",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Indien",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Sanskrit word \"maharaja\" mean?",
+    "answer": "Great king",
+    "wrong": [
+     "Wise man",
+     "Rich prince",
+     "Holy ruler"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet das Sanskrit-Wort „Maharadscha“?",
+    "answer": "Großer König",
+    "wrong": [
+     "Weiser Mann",
+     "Reicher Fürst",
+     "Heiliger Herrscher"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Großer König",
+    "location": {
+     "quiz": 34,
+     "number": 84
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0349",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where did the Appian Way lead from Rome?",
+    "answer": "To Brindisi",
+    "wrong": [
+     "To Naples",
+     "To Florence",
+     "To Milan"
+    ],
+    "explanation": "Ships left there for Greece."
+   },
+   "de": {
+    "question": "Wohin führte die Via Appia von Rom aus?",
+    "answer": "Nach Brindisi",
+    "wrong": [
+     "Nach Neapel",
+     "Nach Florenz",
+     "Nach Mailand"
+    ],
+    "explanation": "Dort legten die Schiffe nach Griechenland ab."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nach Brindisi",
+    "location": {
+     "quiz": 35,
+     "number": 66
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0350",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Ägypten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which pharaoh's face is thought to be on the Great Sphinx?",
+    "answer": "Khafre",
+    "wrong": [
+     "Tutankhamun",
+     "Ramesses II",
+     "Khufu"
+    ]
+   },
+   "de": {
+    "question": "Welcher Pharao soll der Sphinx von Gizeh sein Gesicht geliehen haben?",
+    "answer": "Chephren",
+    "wrong": [
+     "Tutanchamun",
+     "Ramses II.",
+     "Cheops"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Chephren",
+    "location": {
+     "quiz": 37,
+     "number": 72
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0351",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did Odysseus's men eat among the Lotus-eaters that made them forget home?",
+    "answer": "Lotus fruit",
+    "wrong": [
+     "Figs",
+     "Poppy seeds",
+     "Honey"
+    ],
+    "explanation": "The land is often placed on the Tunisian island of Djerba."
+   },
+   "de": {
+    "question": "Was aßen die Gefährten des Odysseus bei den Lotophagen, sodass sie die Heimkehr vergaßen?",
+    "answer": "Lotosfrüchte",
+    "wrong": [
+     "Feigen",
+     "Mohn",
+     "Honig"
+    ],
+    "explanation": "Man verortet das Land oft auf der tunesischen Insel Djerba."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Lotosfrüchte",
+    "location": {
+     "quiz": 38,
+     "number": 28
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0352",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie",
+    "Bier"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the goddess Ninkasi in charge of for the Sumerians?",
+    "answer": "Beer",
+    "wrong": [
+     "Wine",
+     "Bread",
+     "Rain"
+    ],
+    "explanation": "A hymn to her is also one of the oldest beer recipes."
+   },
+   "de": {
+    "question": "Wofür war die Göttin Ninkasi bei den Sumerern zuständig?",
+    "answer": "Für das Bier",
+    "wrong": [
+     "Für den Wein",
+     "Für das Brot",
+     "Für den Regen"
+    ],
+    "explanation": "Ein Loblied auf sie ist zugleich eines der ältesten Bierrezepte. Das Buch nennt sie fälschlich ägyptisch."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Für das Bier",
+    "location": {
+     "quiz": 41,
+     "number": 61
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0353",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which creature did Napoleon choose as an imperial emblem alongside the eagle?",
+    "answer": "The bee",
+    "wrong": [
+     "The lion",
+     "The rooster",
+     "The stag"
+    ],
+    "explanation": "Golden bees had been found in the grave of the Frankish king Childeric."
+   },
+   "de": {
+    "question": "Welches Tier wählte Napoleon als kaiserliches Wappentier neben dem Adler?",
+    "answer": "Die Biene",
+    "wrong": [
+     "Den Löwen",
+     "Den Hahn",
+     "Den Hirsch"
+    ],
+    "explanation": "Goldene Bienen fand man im Grab des Frankenkönigs Childerich."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Biene",
+    "location": {
+     "quiz": 42,
+     "number": 78
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0354",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Literatur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who told the king a story every night in \"One Thousand and One Nights\"?",
+    "answer": "Scheherazade",
+    "wrong": [
+     "Aladdin",
+     "Sinbad",
+     "Jasmine"
+    ],
+    "explanation": "That way she kept putting off her execution."
+   },
+   "de": {
+    "question": "Wer erzählte dem König in „Tausendundeine Nacht“ jede Nacht eine Geschichte?",
+    "answer": "Scheherazade",
+    "wrong": [
+     "Aladin",
+     "Sindbad",
+     "Jasmin"
+    ],
+    "explanation": "So schob sie ihre Hinrichtung immer weiter auf."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Scheherazade",
+    "location": {
+     "quiz": 44,
+     "number": 14
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0355",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "From which underworld river did souls drink to forget everything?",
+    "answer": "Lethe",
+    "wrong": [
+     "Styx",
+     "Acheron",
+     "Nile"
+    ]
+   },
+   "de": {
+    "question": "Aus welchem Fluss der Unterwelt tranken die Seelen, um alles zu vergessen?",
+    "answer": "Lethe",
+    "wrong": [
+     "Styx",
+     "Acheron",
+     "Nil"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Lethe",
+    "location": {
+     "quiz": 44,
+     "number": 51
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0356",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was the last king of Rome?",
+    "answer": "Tarquinius Superbus",
+    "wrong": [
+     "Romulus",
+     "Numa Pompilius",
+     "Julius Caesar"
+    ],
+    "explanation": "After he was driven out, Rome became a republic in 509 BC."
+   },
+   "de": {
+    "question": "Wer war der letzte König von Rom?",
+    "answer": "Tarquinius Superbus",
+    "wrong": [
+     "Romulus",
+     "Numa Pompilius",
+     "Julius Caesar"
+    ],
+    "explanation": "Nach seiner Vertreibung wurde Rom 509 v. Chr. eine Republik."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Tarquinius Superbus",
+    "location": {
+     "quiz": 44,
+     "number": 58
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0357",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who placed the eyes of hundred-eyed Argus in the peacock's tail?",
+    "answer": "Hera",
+    "wrong": [
+     "Athena",
+     "Zeus",
+     "Hermes"
+    ],
+    "explanation": "The peacock was her sacred bird."
+   },
+   "de": {
+    "question": "Wer setzte die Augen des hundertäugigen Argus in die Federn des Pfaus?",
+    "answer": "Hera",
+    "wrong": [
+     "Athene",
+     "Zeus",
+     "Hermes"
+    ],
+    "explanation": "Der Pfau war ihr heiliger Vogel. Das Buch nennt fälschlich Argus selbst."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Hera",
+    "location": {
+     "quiz": 44,
+     "number": 61
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0358",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Roman crushed Spartacus's slave revolt?",
+    "answer": "Crassus",
+    "wrong": [
+     "Pompey",
+     "Caesar",
+     "Cicero"
+    ],
+    "explanation": "Pompey later claimed some of the glory."
+   },
+   "de": {
+    "question": "Welcher Römer schlug den Sklavenaufstand des Spartacus nieder?",
+    "answer": "Crassus",
+    "wrong": [
+     "Pompeius",
+     "Caesar",
+     "Cicero"
+    ],
+    "explanation": "Pompeius heimste danach einen Teil des Ruhms ein."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Crassus",
+    "location": {
+     "quiz": 45,
+     "number": 27
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0359",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the great chariot racing track in ancient Rome?",
+    "answer": "The Circus Maximus",
+    "wrong": [
+     "The Colosseum",
+     "The Roman Forum",
+     "The Pantheon"
+    ],
+    "explanation": "It held around 150,000 people."
+   },
+   "de": {
+    "question": "Wie hieß die große Wagenrennbahn im alten Rom?",
+    "answer": "Circus Maximus",
+    "wrong": [
+     "Kolosseum",
+     "Forum Romanum",
+     "Pantheon"
+    ],
+    "explanation": "Sie bot Platz für rund 150 000 Menschen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Circus Maximus",
+    "location": {
+     "quiz": 45,
+     "number": 35
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0360",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city was called Ilium in Latin?",
+    "answer": "Troy",
+    "wrong": [
+     "Athens",
+     "Carthage",
+     "Rome"
+    ],
+    "explanation": "That is where the title \"Iliad\" comes from."
+   },
+   "de": {
+    "question": "Welche Stadt hieß auf Lateinisch Ilium?",
+    "answer": "Troja",
+    "wrong": [
+     "Athen",
+     "Karthago",
+     "Rom"
+    ],
+    "explanation": "Davon kommt der Titel „Ilias“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Troja",
+    "location": {
+     "quiz": 45,
+     "number": 42
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0361",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom",
+    "Kalender"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which month was the eighth in the original Roman calendar?",
+    "answer": "October",
+    "wrong": [
+     "August",
+     "September",
+     "December"
+    ],
+    "explanation": "\"Octo\" means eight; the year began in March."
+   },
+   "de": {
+    "question": "Welcher Monat war im ursprünglichen römischen Kalender der achte?",
+    "answer": "Der Oktober",
+    "wrong": [
+     "Der August",
+     "Der September",
+     "Der Dezember"
+    ],
+    "explanation": "„Octo“ heißt acht. Das Jahr begann im März."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Oktober",
+    "location": {
+     "quiz": 45,
+     "number": 78
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0362",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which nymph kept Odysseus on her island for seven years?",
+    "answer": "Calypso",
+    "wrong": [
+     "Circe",
+     "Nausicaa",
+     "Penelope"
+    ]
+   },
+   "de": {
+    "question": "Welche Nymphe hielt Odysseus sieben Jahre auf ihrer Insel fest?",
+    "answer": "Kalypso",
+    "wrong": [
+     "Kirke",
+     "Nausikaa",
+     "Penelope"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Kalypso",
+    "location": {
+     "quiz": 45,
+     "number": 81
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0363",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the name \"Cicero\" mean?",
+    "answer": "Chickpea",
+    "wrong": [
+     "Orator",
+     "Wart",
+     "Lion"
+    ],
+    "explanation": "An ancestor may have had a chickpea-shaped nose."
+   },
+   "de": {
+    "question": "Was bedeutet der Name „Cicero“?",
+    "answer": "Kichererbse",
+    "wrong": [
+     "Redner",
+     "Warze",
+     "Löwe"
+    ],
+    "explanation": "Ein Vorfahr hatte wohl eine Nase in der Form einer Kichererbse."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Kichererbse",
+    "location": {
+     "quiz": 47,
+     "number": 32
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0364",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Roman emperor was the first to convert to Christianity?",
+    "answer": "Constantine the Great",
+    "wrong": [
+     "Nero",
+     "Augustus",
+     "Hadrian"
+    ],
+    "explanation": "In 321 he also made Sunday a day of rest."
+   },
+   "de": {
+    "question": "Welcher römische Kaiser trat als erster zum Christentum über?",
+    "answer": "Konstantin der Große",
+    "wrong": [
+     "Nero",
+     "Augustus",
+     "Hadrian"
+    ],
+    "explanation": "Er machte 321 auch den Sonntag zum Ruhetag."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Konstantin der Große",
+    "location": {
+     "quiz": 48,
+     "number": 84
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0365",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which race of gods did Atlas, who holds up the sky, belong to?",
+    "answer": "The Titans",
+    "wrong": [
+     "The Olympians",
+     "The Cyclopes",
+     "The Giants"
+    ]
+   },
+   "de": {
+    "question": "Zu welchem Göttergeschlecht gehörte Atlas, der den Himmel trägt?",
+    "answer": "Zu den Titanen",
+    "wrong": [
+     "Zu den Olympiern",
+     "Zu den Zyklopen",
+     "Zu den Giganten"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Zu den Titanen",
+    "location": {
+     "quiz": 50,
+     "number": 37
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0366",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Zweiter Weltkrieg",
+    "Niederlande"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did the Allied Operation Market Garden target in 1944?",
+    "answer": "The bridges around Arnhem",
+    "wrong": [
+     "Normandy",
+     "Sicily",
+     "Berlin"
+    ],
+    "explanation": "The Arnhem bridge proved \"a bridge too far\"."
+   },
+   "de": {
+    "question": "Wohin zielte die alliierte Operation „Market Garden“ 1944?",
+    "answer": "Auf die Brücken bei Arnheim",
+    "wrong": [
+     "Auf die Normandie",
+     "Auf Sizilien",
+     "Auf Berlin"
+    ],
+    "explanation": "Die Brücke bei Arnheim blieb „eine Brücke zu weit“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Auf die Brücken bei Arnheim",
+    "location": {
+     "quiz": 50,
+     "number": 56
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0367",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which hero tamed the winged horse Pegasus?",
+    "answer": "Bellerophon",
+    "wrong": [
+     "Perseus",
+     "Heracles",
+     "Jason"
+    ],
+    "explanation": "Athena gave him a golden bridle for it."
+   },
+   "de": {
+    "question": "Welcher Held zähmte das geflügelte Pferd Pegasus?",
+    "answer": "Bellerophon",
+    "wrong": [
+     "Perseus",
+     "Herakles",
+     "Jason"
+    ],
+    "explanation": "Athene gab ihm dafür ein goldenes Zaumzeug."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bellerophon",
+    "location": {
+     "quiz": 52,
+     "number": 32
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0368",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Liechtenstein"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who reigns as prince of Liechtenstein?",
+    "answer": "Hans-Adam II",
+    "wrong": [
+     "Albert II",
+     "Rainier III",
+     "Carl XVI Gustaf"
+    ],
+    "explanation": "His son Alois has run the day-to-day affairs since 2004."
+   },
+   "de": {
+    "question": "Wer regiert als Fürst das Nachbarland Liechtenstein?",
+    "answer": "Hans-Adam II.",
+    "wrong": [
+     "Albert II.",
+     "Rainier III.",
+     "Carl XVI. Gustaf"
+    ],
+    "explanation": "Die Amtsgeschäfte führt seit 2004 sein Sohn Alois."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Hans-Adam II.",
+    "location": {
+     "quiz": 52,
+     "number": 72
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0369",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which god was the sky itself to the Greeks?",
+    "answer": "Uranus",
+    "wrong": [
+     "Zeus",
+     "Helios",
+     "Apollo"
+    ],
+    "explanation": "The planet Uranus is named after him."
+   },
+   "de": {
+    "question": "Welcher Gott war für die Griechen der Himmel selbst?",
+    "answer": "Uranos",
+    "wrong": [
+     "Zeus",
+     "Helios",
+     "Apollon"
+    ],
+    "explanation": "Nach ihm ist der Planet Uranus benannt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Uranos",
+    "location": {
+     "quiz": 56,
+     "number": 37
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0370",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which pope set up the Inquisition?",
+    "answer": "Gregory IX",
+    "wrong": [
+     "Innocent III",
+     "Urban II",
+     "Leo X"
+    ]
+   },
+   "de": {
+    "question": "Welcher Papst setzte die Inquisition ein?",
+    "answer": "Gregor IX.",
+    "wrong": [
+     "Innozenz III.",
+     "Urban II.",
+     "Leo X."
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Gregor IX.",
+    "location": {
+     "quiz": 56,
+     "number": 14
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0371",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was Plutus, not to be confused with Pluto, the god of?",
+    "answer": "Wealth",
+    "wrong": [
+     "The underworld",
+     "Sleep",
+     "Wine"
+    ],
+    "explanation": "That is where \"plutocracy\", rule by the rich, comes from."
+   },
+   "de": {
+    "question": "Wofür war Plutos, nicht zu verwechseln mit Pluto, zuständig?",
+    "answer": "Für den Reichtum",
+    "wrong": [
+     "Für die Unterwelt",
+     "Für den Schlaf",
+     "Für den Wein"
+    ],
+    "explanation": "Daher kommt „Plutokratie“, die Herrschaft der Reichen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Für den Reichtum",
+    "location": {
+     "quiz": 58,
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0372",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"angelos\", the source of \"angel\", mean?",
+    "answer": "Messenger",
+    "wrong": [
+     "Guardian",
+     "Winged one",
+     "Holy one"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Angelos“, von dem „Engel“ kommt?",
+    "answer": "Bote",
+    "wrong": [
+     "Wächter",
+     "Geflügelter",
+     "Heiliger"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bote",
+    "location": {
+     "quiz": 60,
+     "number": 81
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0373",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Ägypten",
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which jackal-headed Egyptian god watched over the dead?",
+    "answer": "Anubis",
+    "wrong": [
+     "Horus",
+     "Thoth",
+     "Osiris"
+    ]
+   },
+   "de": {
+    "question": "Welcher Ägyptergott mit Schakalkopf wachte über die Toten?",
+    "answer": "Anubis",
+    "wrong": [
+     "Horus",
+     "Thot",
+     "Osiris"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Anubis",
+    "location": {
+     "quiz": 63,
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0374",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who built the labyrinth on Crete for the Minotaur?",
+    "answer": "Daedalus",
+    "wrong": [
+     "Minos",
+     "Theseus",
+     "Icarus"
+    ],
+    "explanation": "He later built wings for himself and his son Icarus."
+   },
+   "de": {
+    "question": "Wer baute auf Kreta das Labyrinth für den Minotaurus?",
+    "answer": "Daidalos",
+    "wrong": [
+     "Minos",
+     "Theseus",
+     "Ikarus"
+    ],
+    "explanation": "Er baute später für sich und seinen Sohn Ikarus Flügel."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Daidalos",
+    "location": {
+     "quiz": 63,
+     "number": 16
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0375",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the muse Clio in charge of?",
+    "answer": "History",
+    "wrong": [
+     "Music",
+     "Dance",
+     "Love poetry"
+    ]
+   },
+   "de": {
+    "question": "Wofür war die Muse Klio zuständig?",
+    "answer": "Für die Geschichtsschreibung",
+    "wrong": [
+     "Für die Musik",
+     "Für den Tanz",
+     "Für die Liebesdichtung"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Für die Geschichtsschreibung",
+    "location": {
+     "quiz": 63,
+     "number": 92
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0376",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did Atropos, one of the three Fates, cut?",
+    "answer": "The thread of life",
+    "wrong": [
+     "The hair of the dead",
+     "The bond of marriage",
+     "The vines"
+    ],
+    "explanation": "Clotho spun the thread and Lachesis measured it."
+   },
+   "de": {
+    "question": "Was schnitt Atropos, eine der drei Schicksalsgöttinnen, ab?",
+    "answer": "Den Lebensfaden",
+    "wrong": [
+     "Die Haare der Toten",
+     "Das Band der Ehe",
+     "Die Weinranken"
+    ],
+    "explanation": "Klotho spann den Faden, Lachesis maß ihn ab."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Den Lebensfaden",
+    "location": {
+     "quiz": 64,
+     "number": 95
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0377",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Erster Weltkrieg"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which First World War battle were tanks first used, in 1916?",
+    "answer": "The Somme",
+    "wrong": [
+     "Verdun",
+     "Flanders",
+     "The Marne"
+    ]
+   },
+   "de": {
+    "question": "In welcher Schlacht des Ersten Weltkriegs fuhren 1916 erstmals Panzer?",
+    "answer": "An der Somme",
+    "wrong": [
+     "Bei Verdun",
+     "In Flandern",
+     "An der Marne"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "An der Somme",
+    "location": {
+     "quiz": 64,
+     "number": 61
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0378",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Griechenland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was a hoplite in ancient Greece?",
+    "answer": "A heavily armed foot soldier",
+    "wrong": [
+     "A priest",
+     "A sailor",
+     "A slave"
+    ]
+   },
+   "de": {
+    "question": "Was war ein Hoplit im alten Griechenland?",
+    "answer": "Ein schwer bewaffneter Fußsoldat",
+    "wrong": [
+     "Ein Priester",
+     "Ein Seemann",
+     "Ein Sklave"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ein schwer bewaffneter Fußsoldat",
+    "location": {
+     "quiz": 65,
+     "number": 11
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0379",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which modern country was ancient Carthage in?",
+    "answer": "Tunisia",
+    "wrong": [
+     "Libya",
+     "Egypt",
+     "Morocco"
+    ]
+   },
+   "de": {
+    "question": "In welchem heutigen Land lag das antike Karthago?",
+    "answer": "In Tunesien",
+    "wrong": [
+     "In Libyen",
+     "In Ägypten",
+     "In Marokko"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Tunesien",
+    "location": {
+     "quiz": 65,
+     "number": 48
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0380",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Chemie",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which element is named after the Greek word for lazy?",
+    "answer": "Argon",
+    "wrong": [
+     "Neon",
+     "Lead",
+     "Helium"
+    ],
+    "explanation": "It hardly reacts with anything."
+   },
+   "de": {
+    "question": "Welches Element ist nach dem griechischen Wort für „träge“ benannt?",
+    "answer": "Argon",
+    "wrong": [
+     "Neon",
+     "Blei",
+     "Helium"
+    ],
+    "explanation": "Es geht kaum Verbindungen mit anderen Stoffen ein."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Argon",
+    "location": {
+     "quiz": 65,
+     "number": 27
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0381",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Rom",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city did the Romans call Mediolanum?",
+    "answer": "Milan",
+    "wrong": [
+     "Turin",
+     "Verona",
+     "Bologna"
+    ]
+   },
+   "de": {
+    "question": "Welche Stadt hieß bei den Römern Mediolanum?",
+    "answer": "Mailand",
+    "wrong": [
+     "Turin",
+     "Verona",
+     "Bologna"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mailand",
+    "location": {
+     "quiz": 66,
+     "number": 95
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0382",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the Greek god Thanatos in charge of?",
+    "answer": "Death",
+    "wrong": [
+     "Sleep",
+     "War",
+     "The sea"
+    ],
+    "explanation": "His twin brother Hypnos was the god of sleep."
+   },
+   "de": {
+    "question": "Wofür war der griechische Gott Thanatos zuständig?",
+    "answer": "Für den Tod",
+    "wrong": [
+     "Für den Schlaf",
+     "Für den Krieg",
+     "Für das Meer"
+    ],
+    "explanation": "Sein Zwillingsbruder Hypnos war der Gott des Schlafes."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Für den Tod",
+    "location": {
+     "quiz": 69,
+     "number": 52
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0383",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was queen of the Greek underworld?",
+    "answer": "Persephone",
+    "wrong": [
+     "Hera",
+     "Hecate",
+     "Demeter"
+    ],
+    "explanation": "Because she ate pomegranate seeds there she must return each year – that is how the Greeks explained winter."
+   },
+   "de": {
+    "question": "Wer war die Königin der griechischen Unterwelt?",
+    "answer": "Persephone",
+    "wrong": [
+     "Hera",
+     "Hekate",
+     "Demeter"
+    ],
+    "explanation": "Weil sie dort Granatapfelkerne aß, muss sie jedes Jahr dorthin zurück. So erklärten die Griechen den Winter."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Persephone",
+    "location": {
+     "quiz": 69,
+     "number": 86
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0384",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which god has the same name for Greeks and Romans?",
+    "answer": "Apollo",
+    "wrong": [
+     "Zeus",
+     "Hermes",
+     "Ares"
+    ],
+    "explanation": "Zeus is Jupiter to the Romans, Hermes is Mercury, Ares is Mars."
+   },
+   "de": {
+    "question": "Wie heißt der Gott, den Griechen und Römer gleich nennen?",
+    "answer": "Apollon (Apollo)",
+    "wrong": [
+     "Zeus",
+     "Hermes",
+     "Ares"
+    ],
+    "explanation": "Zeus heißt bei den Römern Jupiter, Hermes Merkur, Ares Mars."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Apollon (Apollo)",
+    "location": {
+     "quiz": 69,
+     "number": 100
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0385",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte",
+    "Spanien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which attack did Admiral Nelson lose his right arm in 1797?",
+    "answer": "At Santa Cruz de Tenerife",
+    "wrong": [
+     "At Trafalgar",
+     "At the Nile",
+     "At Copenhagen"
+    ],
+    "explanation": "He was killed at Trafalgar in 1805."
+   },
+   "de": {
+    "question": "Bei welchem Angriff verlor Admiral Nelson 1797 seinen rechten Arm?",
+    "answer": "Bei Santa Cruz de Tenerife",
+    "wrong": [
+     "Bei Trafalgar",
+     "Am Nil",
+     "Bei Kopenhagen"
+    ],
+    "explanation": "Bei Trafalgar 1805 fiel er."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bei Santa Cruz de Tenerife",
+    "location": {
+     "quiz": 70,
+     "number": 13
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0386",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Rom",
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Roman goddess stood for wisdom?",
+    "answer": "Minerva",
+    "wrong": [
+     "Venus",
+     "Diana",
+     "Juno"
+    ],
+    "explanation": "The Greeks called her Athena."
+   },
+   "de": {
+    "question": "Welche römische Göttin war für Weisheit zuständig?",
+    "answer": "Minerva",
+    "wrong": [
+     "Venus",
+     "Diana",
+     "Juno"
+    ],
+    "explanation": "Die Griechen nannten sie Athene."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Minerva",
+    "location": {
+     "quiz": 70,
+     "number": 99
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0387",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Rom",
+    "Architektur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which temple in Rome was dedicated to all the gods?",
+    "answer": "The Pantheon",
+    "wrong": [
+     "The Colosseum",
+     "St Peter's",
+     "The Capitol"
+    ],
+    "explanation": "Its dome is still the largest made of unreinforced concrete."
+   },
+   "de": {
+    "question": "Welcher Tempel in Rom war allen Göttern geweiht?",
+    "answer": "Das Pantheon",
+    "wrong": [
+     "Das Kolosseum",
+     "Der Petersdom",
+     "Das Kapitol"
+    ],
+    "explanation": "Seine Kuppel ist bis heute die größte aus unbewehrtem Beton."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Pantheon",
+    "location": {
+     "quiz": 71,
+     "number": 45
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0388",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Philosophie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"philosophy\" literally mean?",
+    "answer": "Love of wisdom",
+    "wrong": [
+     "Study of thinking",
+     "Art of speaking",
+     "Search for truth"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Philosophie“ wörtlich?",
+    "answer": "Liebe zur Weisheit",
+    "wrong": [
+     "Lehre vom Denken",
+     "Kunst des Redens",
+     "Suche nach Wahrheit"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Liebe zur Weisheit",
+    "location": {
+     "quiz": 72,
+     "number": 76
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0389",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Griechenland",
+    "Architektur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which three orders of columns are there in Greek architecture?",
+    "answer": "Doric, Ionic and Corinthian",
+    "wrong": [
+     "Gothic, Romanesque and Baroque",
+     "Tuscan, Roman and Attic",
+     "High, middle and low"
+    ]
+   },
+   "de": {
+    "question": "Welche drei Säulenordnungen kennt die griechische Architektur?",
+    "answer": "Dorisch, ionisch und korinthisch",
+    "wrong": [
+     "Gotisch, romanisch und barock",
+     "Toskanisch, römisch und attisch",
+     "Hoch, mittel und niedrig"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Dorisch, ionisch und korinthisch",
+    "location": {
+     "quiz": 72,
+     "number": 90
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0390",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the triclinium in a Roman house?",
+    "answer": "The dining room",
+    "wrong": [
+     "The bath",
+     "The courtyard",
+     "The temple"
+    ],
+    "explanation": "Diners reclined on three couches – hence the name."
+   },
+   "de": {
+    "question": "Was war das Triclinium in einem römischen Haus?",
+    "answer": "Das Speisezimmer",
+    "wrong": [
+     "Das Bad",
+     "Der Innenhof",
+     "Der Tempel"
+    ],
+    "explanation": "Man aß im Liegen auf drei Sofas. Daher der Name."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Speisezimmer",
+    "location": {
+     "quiz": 73,
+     "number": 39
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0391",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mittelalter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was a mangonel in the Middle Ages?",
+    "answer": "A catapult for sieges",
+    "wrong": [
+     "A knight's helmet",
+     "A castle tower",
+     "A minstrel"
+    ]
+   },
+   "de": {
+    "question": "Was war ein Mangonel im Mittelalter?",
+    "answer": "Eine Wurfmaschine für Belagerungen",
+    "wrong": [
+     "Ein Ritterhelm",
+     "Ein Burgturm",
+     "Ein Spielmann"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Eine Wurfmaschine für Belagerungen",
+    "location": {
+     "quiz": 74,
+     "number": 25
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0392",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where did Jason and the Argonauts sail to fetch the Golden Fleece?",
+    "answer": "Colchis",
+    "wrong": [
+     "Crete",
+     "Troy",
+     "Egypt"
+    ],
+    "explanation": "Colchis lay in today's Georgia on the Black Sea."
+   },
+   "de": {
+    "question": "Wohin segelten Jason und die Argonauten, um das Goldene Vlies zu holen?",
+    "answer": "Nach Kolchis",
+    "wrong": [
+     "Nach Kreta",
+     "Nach Troja",
+     "Nach Ägypten"
+    ],
+    "explanation": "Kolchis lag im heutigen Georgien am Schwarzen Meer."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nach Kolchis",
+    "location": {
+     "quiz": 74,
+     "number": 47
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0393",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was the last emperor of the French?",
+    "answer": "Napoleon III",
+    "wrong": [
+     "Napoleon I",
+     "Louis XVI",
+     "Charles X"
+    ],
+    "explanation": "He was a nephew of Napoleon I."
+   },
+   "de": {
+    "question": "Wer war der letzte Kaiser der Franzosen?",
+    "answer": "Napoleon III.",
+    "wrong": [
+     "Napoleon I.",
+     "Ludwig XVI.",
+     "Karl X."
+    ],
+    "explanation": "Er war ein Neffe Napoleons I."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Napoleon III.",
+    "location": {
+     "quiz": 75,
+     "number": 15
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0394",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which mountain in Greece was sacred to the Muses?",
+    "answer": "Mount Helicon",
+    "wrong": [
+     "Mount Olympus",
+     "Mount Parnassus",
+     "Mount Athos"
+    ],
+    "explanation": "Parnassus was also linked to the Muses, especially through Apollo."
+   },
+   "de": {
+    "question": "Welcher Berg in Griechenland war den Musen geweiht?",
+    "answer": "Der Helikon",
+    "wrong": [
+     "Der Olymp",
+     "Der Parnass",
+     "Der Athos"
+    ],
+    "explanation": "Auch der Parnass galt als Musenberg, besonders für Apollon."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Helikon",
+    "location": {
+     "quiz": 77,
+     "number": 37
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0395",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Zweiter Weltkrieg",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which French city did the German army first surrender in May 1945?",
+    "answer": "Reims",
+    "wrong": [
+     "Paris",
+     "Strasbourg",
+     "Compiègne"
+    ],
+    "explanation": "It was repeated a day later in Berlin-Karlshorst."
+   },
+   "de": {
+    "question": "In welcher französischen Stadt kapitulierte die Wehrmacht im Mai 1945 zuerst?",
+    "answer": "In Reims",
+    "wrong": [
+     "In Paris",
+     "In Straßburg",
+     "In Compiègne"
+    ],
+    "explanation": "Einen Tag später wurde die Kapitulation in Berlin-Karlshorst wiederholt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Reims",
+    "location": {
+     "quiz": 78,
+     "number": 47
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0396",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which room do the cardinals elect the Pope?",
+    "answer": "The Sistine Chapel",
+    "wrong": [
+     "St Peter's Basilica",
+     "The Lateran Palace",
+     "Castel Sant'Angelo"
+    ],
+    "explanation": "White smoke shows a pope has been chosen."
+   },
+   "de": {
+    "question": "In welchem Raum wählen die Kardinäle den Papst?",
+    "answer": "In der Sixtinischen Kapelle",
+    "wrong": [
+     "Im Petersdom",
+     "Im Lateranpalast",
+     "In der Engelsburg"
+    ],
+    "explanation": "Weißer Rauch zeigt an, dass gewählt wurde."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In der Sixtinischen Kapelle",
+    "location": {
+     "quiz": 78,
+     "number": 79
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0397",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was the god of dreams and son of Hypnos, god of sleep?",
+    "answer": "Morpheus",
+    "wrong": [
+     "Thanatos",
+     "Eros",
+     "Pan"
+    ],
+    "explanation": "The painkiller morphine is named after him."
+   },
+   "de": {
+    "question": "Wer war in der griechischen Sage der Sohn des Schlafgottes Hypnos und Gott der Träume?",
+    "answer": "Morpheus",
+    "wrong": [
+     "Thanatos",
+     "Eros",
+     "Pan"
+    ],
+    "explanation": "Nach ihm ist das Schmerzmittel Morphium benannt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Morpheus",
+    "location": {
+     "quiz": 80,
+     "number": 15
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0398",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Greek word \"diakonos\", source of \"deacon\", mean?",
+    "answer": "Servant",
+    "wrong": [
+     "Priest",
+     "Teacher",
+     "Leader"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet das griechische Wort „diakonos“, von dem „Diakon“ kommt?",
+    "answer": "Diener",
+    "wrong": [
+     "Priester",
+     "Lehrer",
+     "Vorsteher"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Diener",
+    "location": {
+     "quiz": 80,
+     "number": 16
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0399",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the Roman soldier said to have pierced Jesus with a spear?",
+    "answer": "Longinus",
+    "wrong": [
+     "Pilate",
+     "Barabbas",
+     "Cornelius"
+    ]
+   },
+   "de": {
+    "question": "Wie hieß der römische Soldat, der Jesus der Überlieferung nach mit der Lanze stach?",
+    "answer": "Longinus",
+    "wrong": [
+     "Pilatus",
+     "Barabbas",
+     "Cornelius"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Longinus",
+    "location": {
+     "quiz": 81,
+     "number": 24
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0400",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Rom",
+    "Mathematik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How do you write 40 in Roman numerals?",
+    "answer": "XL",
+    "wrong": [
+     "XXXX",
+     "LX",
+     "IVX"
+    ]
+   },
+   "de": {
+    "question": "Wie schreibt man 40 in römischen Zahlen?",
+    "answer": "XL",
+    "wrong": [
+     "XXXX",
+     "LX",
+     "IVX"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "XL",
+    "location": {
+     "quiz": 81,
+     "number": 66
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0401",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Religion",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"Epiphany\" (6 January) mean in Greek?",
+    "answer": "Appearance (manifestation)",
+    "wrong": [
+     "Birth",
+     "Baptism",
+     "Worship"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Epiphanie“ (6. Jänner) auf Griechisch?",
+    "answer": "Erscheinung",
+    "wrong": [
+     "Geburt",
+     "Taufe",
+     "Anbetung"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Erscheinung",
+    "location": {
+     "quiz": 82,
+     "number": 22
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0402",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the word \"panic\" come from?",
+    "answer": "The shepherd god Pan",
+    "wrong": [
+     "A plant",
+     "A general",
+     "A city"
+    ],
+    "explanation": "Pan was said to frighten travellers in the woods with sudden noises."
+   },
+   "de": {
+    "question": "Wovon hat das Wort „Panik“ seinen Namen?",
+    "answer": "Vom Hirtengott Pan",
+    "wrong": [
+     "Von einer Pflanze",
+     "Von einem Feldherrn",
+     "Von einer Stadt"
+    ],
+    "explanation": "Pan soll Reisende im Wald mit plötzlichem Lärm erschreckt haben."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Vom Hirtengott Pan",
+    "location": {
+     "quiz": 83,
+     "number": 15
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0403",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who is called the \"Black Pope\"?",
+    "answer": "The Superior General of the Jesuits",
+    "wrong": [
+     "The Pope in Avignon",
+     "An antipope",
+     "The Cardinal of Venice"
+    ],
+    "explanation": "Because of his plain black robes."
+   },
+   "de": {
+    "question": "Wen nennt man den „Schwarzen Papst“?",
+    "answer": "Den Generaloberen der Jesuiten",
+    "wrong": [
+     "Den Papst in Avignon",
+     "Einen Gegenpapst",
+     "Den Kardinal von Venedig"
+    ],
+    "explanation": "Wegen seiner schlichten schwarzen Kleidung."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Den Generaloberen der Jesuiten",
+    "location": {
+     "quiz": 83,
+     "number": 21
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0404",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Technik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"xerox\" mean in Greek?",
+    "answer": "Dry",
+    "wrong": [
+     "Copy",
+     "Light",
+     "Fast"
+    ],
+    "explanation": "The process copies without wet chemicals."
+   },
+   "de": {
+    "question": "Was bedeutet „Xerox“ (die Kopiertechnik) auf Griechisch?",
+    "answer": "Trocken",
+    "wrong": [
+     "Kopie",
+     "Licht",
+     "Schnell"
+    ],
+    "explanation": "Das Verfahren kopiert ohne nasse Chemikalien."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Trocken",
+    "location": {
+     "quiz": 83,
+     "number": 12
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0405",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Medizin",
+    "Deutschland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which drug did Felix Hoffmann make at Bayer in 1897?",
+    "answer": "Aspirin",
+    "wrong": [
+     "Penicillin",
+     "Paracetamol",
+     "Insulin"
+    ]
+   },
+   "de": {
+    "question": "Welches Arzneimittel stellte Felix Hoffmann 1897 bei Bayer her?",
+    "answer": "Aspirin",
+    "wrong": [
+     "Penicillin",
+     "Paracetamol",
+     "Insulin"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aspirin",
+    "location": {
+     "quiz": 83,
+     "number": 50
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0406",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"eunuch\" literally mean in Greek?",
+    "answer": "Bed keeper",
+    "wrong": [
+     "Servant",
+     "Singer",
+     "Adviser"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Eunuch“ wörtlich auf Griechisch?",
+    "answer": "Bettwächter",
+    "wrong": [
+     "Diener",
+     "Sänger",
+     "Ratgeber"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bettwächter",
+    "location": {
+     "quiz": 84,
+     "number": 19
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0407",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which wind did the Greek god Boreas stand for?",
+    "answer": "The north wind",
+    "wrong": [
+     "The south wind",
+     "The west wind",
+     "Storms"
+    ],
+    "explanation": "The west wind was Zephyrus."
+   },
+   "de": {
+    "question": "Welchen Wind verkörperte der griechische Gott Boreas?",
+    "answer": "Den Nordwind",
+    "wrong": [
+     "Den Südwind",
+     "Den Westwind",
+     "Den Sturm"
+    ],
+    "explanation": "Der Westwind hieß Zephyros."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Den Nordwind",
+    "location": {
+     "quiz": 84,
+     "number": 70
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0408",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Greek god matches the Roman Jupiter?",
+    "answer": "Zeus",
+    "wrong": [
+     "Poseidon",
+     "Hades",
+     "Apollo"
+    ]
+   },
+   "de": {
+    "question": "Welcher griechische Gott entspricht dem römischen Jupiter?",
+    "answer": "Zeus",
+    "wrong": [
+     "Poseidon",
+     "Hades",
+     "Apollon"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Zeus",
+    "location": {
+     "quiz": 86,
+     "number": 84
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0409",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"cholesterol\" literally mean?",
+    "answer": "Solid bile",
+    "wrong": [
+     "Fatty blood",
+     "Yellow fat",
+     "Thick oil"
+    ],
+    "explanation": "It was first found in gallstones."
+   },
+   "de": {
+    "question": "Was bedeutet „Cholesterin“ wörtlich?",
+    "answer": "Feste Galle",
+    "wrong": [
+     "Fettes Blut",
+     "Gelbes Fett",
+     "Zähes Öl"
+    ],
+    "explanation": "Man fand es zuerst in Gallensteinen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Feste Galle",
+    "location": {
+     "quiz": 88,
+     "number": 86
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0410",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"utopia\" mean in Greek?",
+    "answer": "Nowhere (no place)",
+    "wrong": [
+     "Paradise",
+     "Beautiful place",
+     "Island"
+    ],
+    "explanation": "Thomas More coined it in 1516 for his ideal island."
+   },
+   "de": {
+    "question": "Was bedeutet „Utopia“ auf Griechisch?",
+    "answer": "Nirgendwo (Nicht-Ort)",
+    "wrong": [
+     "Paradies",
+     "Schöner Ort",
+     "Insel"
+    ],
+    "explanation": "Thomas Morus erfand das Wort 1516 für seine ideale Insel."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nirgendwo (Nicht-Ort)",
+    "location": {
+     "quiz": 92,
+     "number": 89
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0411",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What kind of creature was Chiron, teacher of many heroes?",
+    "answer": "A wise centaur",
+    "wrong": [
+     "A Cyclops",
+     "A satyr",
+     "A giant"
+    ],
+    "explanation": "He taught Achilles, Jason and Asclepius."
+   },
+   "de": {
+    "question": "Was für ein Wesen war Chiron, der Lehrer vieler Helden?",
+    "answer": "Ein weiser Kentaur",
+    "wrong": [
+     "Ein Zyklop",
+     "Ein Satyr",
+     "Ein Riese"
+    ],
+    "explanation": "Er unterrichtete Achilles, Jason und Asklepios."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ein weiser Kentaur",
+    "location": {
+     "quiz": 94,
+     "number": 72
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0412",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who were the parents of Zeus?",
+    "answer": "Cronus and Rhea",
+    "wrong": [
+     "Uranus and Gaia",
+     "Hera and Poseidon",
+     "Hades and Demeter"
+    ],
+    "explanation": "Cronus swallowed his children, so Rhea hid Zeus on Crete."
+   },
+   "de": {
+    "question": "Wer waren die Eltern des Göttervaters Zeus?",
+    "answer": "Kronos und Rhea",
+    "wrong": [
+     "Uranos und Gaia",
+     "Hera und Poseidon",
+     "Hades und Demeter"
+    ],
+    "explanation": "Kronos verschlang seine Kinder, Zeus versteckte Rhea auf Kreta."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Kronos und Rhea",
+    "location": {
+     "quiz": 96,
+     "number": 31
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0413",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mongolei"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the title \"Genghis Khan\" mean?",
+    "answer": "Universal ruler",
+    "wrong": [
+     "Terror of the steppe",
+     "Son of heaven",
+     "Great horseman"
+    ],
+    "explanation": "His birth name was Temüjin."
+   },
+   "de": {
+    "question": "Was bedeutet der Titel „Dschingis Khan“?",
+    "answer": "Weltherrscher (Herrscher über alles)",
+    "wrong": [
+     "Schrecken der Steppe",
+     "Sohn des Himmels",
+     "Großer Reiter"
+    ],
+    "explanation": "Mit bürgerlichem Namen hieß er Temüdschin."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Weltherrscher (Herrscher über alles)",
+    "location": {
+     "quiz": 96,
+     "number": 82
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0414",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Philosophie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Greek philosopher taught at the Lyceum in Athens?",
+    "answer": "Aristotle",
+    "wrong": [
+     "Plato",
+     "Socrates",
+     "Epicurus"
+    ],
+    "explanation": "Plato taught at the Academy."
+   },
+   "de": {
+    "question": "Welcher griechische Philosoph lehrte am Lykeion in Athen?",
+    "answer": "Aristoteles",
+    "wrong": [
+     "Platon",
+     "Sokrates",
+     "Epikur"
+    ],
+    "explanation": "Platon lehrte an der Akademie."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aristoteles",
+    "location": {
+     "quiz": 98,
+     "number": 25
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0415",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Schweden",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which of Napoleon's marshals became King of Sweden?",
+    "answer": "Jean-Baptiste Bernadotte",
+    "wrong": [
+     "Michel Ney",
+     "Joachim Murat",
+     "Louis-Nicolas Davout"
+    ],
+    "explanation": "Sweden's royal family still descends from him."
+   },
+   "de": {
+    "question": "Welcher französische Marschall Napoleons wurde König von Schweden?",
+    "answer": "Jean-Baptiste Bernadotte",
+    "wrong": [
+     "Michel Ney",
+     "Joachim Murat",
+     "Louis-Nicolas Davout"
+    ],
+    "explanation": "Das schwedische Königshaus stammt bis heute von ihm ab."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Jean-Baptiste Bernadotte",
+    "location": {
+     "quiz": 98,
+     "number": 44
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0416",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Geschichte",
+    "Niederlande"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which war ended in 1648 with the Peace of Westphalia?",
+    "answer": "The Thirty Years' War",
+    "wrong": [
+     "The Hundred Years' War",
+     "The Seven Years' War",
+     "The War of the Spanish Succession"
+    ],
+    "explanation": "It also recognised the independence of the Netherlands."
+   },
+   "de": {
+    "question": "Welcher Krieg endete 1648 mit dem Westfälischen Frieden?",
+    "answer": "Der Dreißigjährige Krieg",
+    "wrong": [
+     "Der Hundertjährige Krieg",
+     "Der Siebenjährige Krieg",
+     "Der Spanische Erbfolgekrieg"
+    ],
+    "explanation": "Auch die Unabhängigkeit der Niederlande wurde dabei anerkannt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Dreißigjährige Krieg",
+    "location": {
+     "quiz": 98,
+     "number": 52
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0417",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who invented the lyre in Greek myth?",
+    "answer": "Hermes",
+    "wrong": [
+     "Apollo",
+     "Orpheus",
+     "Pan"
+    ],
+    "explanation": "As a baby he made it from a tortoise shell and gave it to Apollo."
+   },
+   "de": {
+    "question": "Wer erfand in der griechischen Sage die Leier?",
+    "answer": "Hermes",
+    "wrong": [
+     "Apollon",
+     "Orpheus",
+     "Pan"
+    ],
+    "explanation": "Er baute sie als Baby aus einem Schildkrötenpanzer und schenkte sie Apollon."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Hermes",
+    "location": {
+     "quiz": 98,
+     "number": 53
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0418",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What people was Penthesilea queen of?",
+    "answer": "The Amazons",
+    "wrong": [
+     "The nymphs",
+     "The Muses",
+     "The Sirens"
+    ],
+    "explanation": "She fought at Troy and was killed by Achilles."
+   },
+   "de": {
+    "question": "Über welches Volk herrschte Penthesilea als Königin?",
+    "answer": "Von den Amazonen",
+    "wrong": [
+     "Von den Nymphen",
+     "Von den Musen",
+     "Von den Sirenen"
+    ],
+    "explanation": "Sie kämpfte vor Troja und fiel durch Achilles."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Von den Amazonen",
+    "location": {
+     "quiz": 99,
+     "number": 70
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0419",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which war ended with the Treaty of Paris in 1856?",
+    "answer": "The Crimean War",
+    "wrong": [
+     "The Franco-Prussian War",
+     "The Seven Years' War",
+     "The Boer War"
+    ]
+   },
+   "de": {
+    "question": "Welcher Krieg endete 1856 mit dem Frieden von Paris?",
+    "answer": "Der Krimkrieg",
+    "wrong": [
+     "Der Deutsch-Französische Krieg",
+     "Der Siebenjährige Krieg",
+     "Der Burenkrieg"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Krimkrieg",
+    "location": {
+     "quiz": 100,
+     "number": 42
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0420",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Mythologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the horn of plenty from the goat Amalthea called?",
+    "answer": "The cornucopia",
+    "wrong": [
+     "Ambrosia",
+     "Pandora's box",
+     "The Golden Fleece"
+    ],
+    "explanation": "She had nursed the infant Zeus."
+   },
+   "de": {
+    "question": "Wie heißt das Füllhorn der griechischen Ziege Amaltheia?",
+    "answer": "Cornucopia",
+    "wrong": [
+     "Ambrosia",
+     "Pandorabüchse",
+     "Goldenes Vlies"
+    ],
+    "explanation": "Sie hatte den kleinen Zeus gesäugt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Cornucopia",
+    "location": {
+     "quiz": 100,
+     "number": 43
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0421",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Lateinamerika"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which two countries fought the Chaco War of 1932 to 1935?",
+    "answer": "Bolivia and Paraguay",
+    "wrong": [
+     "Chile and Peru",
+     "Argentina and Brazil",
+     "Colombia and Ecuador"
+    ]
+   },
+   "de": {
+    "question": "Welche beiden Länder führten 1932 bis 1935 den Chacokrieg?",
+    "answer": "Bolivien und Paraguay",
+    "wrong": [
+     "Chile und Peru",
+     "Argentinien und Brasilien",
+     "Kolumbien und Ecuador"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bolivien und Paraguay",
+    "location": {
+     "quiz": 95,
+     "number": 79
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
   }
  ]
 }
