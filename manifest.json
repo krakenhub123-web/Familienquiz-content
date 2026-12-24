@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": 25,
- "generated": "2026-12-18",
+ "version": 26,
+ "generated": "2026-12-24",
  "minAppVersion": "0.5.0",
- "contentHash": "5f406d395b760b29ab04133561c710791c36ccda76033d598873e9b1321d6007",
+ "contentHash": "c44c0e07e0fe9fde6a06e1e02f297eea78ad346046545eec8c23e6a80a2d1e53",
  "categories": {
   "file": "categories.json",
   "sha256": "7e11a35cf96d21e781ebd3fe139783d627c589fceb55e7f8cba6686455a2150f"
@@ -71,6 +71,13 @@
    "title": "Buchfragen batch-009",
    "count": 142,
    "sha256": "22ab3b63d8fad5c851291c6e70c51205aeb64a8062c5a2091d5423283327a7bd"
+  },
+  {
+   "id": "allerlei-01",
+   "file": "packs/allerlei-01.json",
+   "title": "Allerlei aus 10 000 Fragen",
+   "count": 299,
+   "sha256": "e6e6cd188bed5bae6bc1c95dba329800372884b15ee640f9ba493d14f98adee8"
   },
   {
    "id": "comics-01",
