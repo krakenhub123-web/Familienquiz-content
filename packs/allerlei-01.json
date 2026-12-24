@@ -26954,6 +26954,5501 @@
     "factCheck": "claude",
     "humanReviewed": false
    }
+  },
+  {
+   "id": "gk-0565",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Klassik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who composed the Brandenburg Concertos?",
+    "answer": "Johann Sebastian Bach",
+    "wrong": [
+     "George Frideric Handel",
+     "Antonio Vivaldi",
+     "Joseph Haydn"
+    ],
+    "explanation": "He dedicated them in 1721 to the Margrave of Brandenburg."
+   },
+   "de": {
+    "question": "Wer komponierte die Brandenburgischen Konzerte?",
+    "answer": "Johann Sebastian Bach",
+    "wrong": [
+     "Georg Friedrich Händel",
+     "Antonio Vivaldi",
+     "Joseph Haydn"
+    ],
+    "explanation": "Er widmete sie 1721 dem Markgrafen von Brandenburg."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Johann Sebastian Bach",
+    "location": {
+     "quiz": 2,
+     "number": 28
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0566",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Ballett"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who composed the ballets Sleeping Beauty and The Nutcracker?",
+    "answer": "Pyotr Tchaikovsky",
+    "wrong": [
+     "Igor Stravinsky",
+     "Sergei Prokofiev",
+     "Nikolai Rimsky-Korsakov"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb die Ballette „Dornröschen“ und „Der Nussknacker“?",
+    "answer": "Pjotr Tschaikowsky",
+    "wrong": [
+     "Igor Strawinsky",
+     "Sergei Prokofjew",
+     "Nikolai Rimski-Korsakow"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Pjotr Tschaikowsky",
+    "location": {
+     "quiz": 2,
+     "number": 32
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0567",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Ballett"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"The Firebird\" and \"The Rite of Spring\"?",
+    "answer": "Igor Stravinsky",
+    "wrong": [
+     "Pyotr Tchaikovsky",
+     "Claude Debussy",
+     "Maurice Ravel"
+    ],
+    "explanation": "The premiere of \"The Rite\" in Paris in 1913 ended in uproar."
+   },
+   "de": {
+    "question": "Wer schrieb „Der Feuervogel“ und „Le Sacre du printemps“?",
+    "answer": "Igor Strawinsky",
+    "wrong": [
+     "Pjotr Tschaikowsky",
+     "Claude Debussy",
+     "Maurice Ravel"
+    ],
+    "explanation": "Die Uraufführung des „Sacre“ 1913 in Paris endete in einem Tumult."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Igor Strawinsky",
+    "location": {
+     "quiz": 3,
+     "number": 60
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0568",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Klassik",
+    "Ungarn"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote the Hungarian Rhapsodies?",
+    "answer": "Franz Liszt",
+    "wrong": [
+     "Johannes Brahms",
+     "Béla Bartók",
+     "Franz Schubert"
+    ],
+    "explanation": "Brahms, by contrast, wrote the Hungarian Dances."
+   },
+   "de": {
+    "question": "Wer schrieb die „Ungarischen Rhapsodien“?",
+    "answer": "Franz Liszt",
+    "wrong": [
+     "Johannes Brahms",
+     "Béla Bartók",
+     "Franz Schubert"
+    ],
+    "explanation": "Brahms schrieb dagegen die „Ungarischen Tänze“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Franz Liszt",
+    "location": {
+     "quiz": 4,
+     "number": 70
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0569",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Oper",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Milan's famous opera house called?",
+    "answer": "La Scala",
+    "wrong": [
+     "La Fenice",
+     "San Carlo",
+     "The Arena"
+    ],
+    "explanation": "La Fenice is in Venice and the San Carlo in Naples."
+   },
+   "de": {
+    "question": "Wie heißt das berühmte Opernhaus von Mailand?",
+    "answer": "La Scala",
+    "wrong": [
+     "La Fenice",
+     "San Carlo",
+     "Arena"
+    ],
+    "explanation": "La Fenice steht in Venedig, das San Carlo in Neapel."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "La Scala",
+    "location": {
+     "quiz": 5,
+     "number": 72
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0570",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Oper"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the heroine of Bizet's opera \"Carmen\"?",
+    "answer": "A worker in a cigarette factory",
+    "wrong": [
+     "A queen in Egypt",
+     "A seamstress in Paris",
+     "A peasant in Sicily"
+    ],
+    "explanation": "It is set in Seville."
+   },
+   "de": {
+    "question": "Wovon handelt Bizets Oper „Carmen“?",
+    "answer": "Von einer Arbeiterin in einer Zigarettenfabrik",
+    "wrong": [
+     "Von einer Königin in Ägypten",
+     "Von einer Näherin in Paris",
+     "Von einer Bäuerin in Sizilien"
+    ],
+    "explanation": "Die Oper spielt in Sevilla."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Von einer Arbeiterin in einer Zigarettenfabrik",
+    "location": {
+     "quiz": 11,
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0571",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Oper",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which composer boasted he could set a laundry list to music?",
+    "answer": "Gioachino Rossini",
+    "wrong": [
+     "Giuseppe Verdi",
+     "Richard Wagner",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "explanation": "He supposedly wrote \"The Barber of Seville\" in three weeks."
+   },
+   "de": {
+    "question": "Welcher Komponist prahlte, er könne sogar eine Wäscheliste vertonen?",
+    "answer": "Gioachino Rossini",
+    "wrong": [
+     "Giuseppe Verdi",
+     "Richard Wagner",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "explanation": "Er schrieb „Der Barbier von Sevilla“ angeblich in drei Wochen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Gioachino Rossini",
+    "location": {
+     "quiz": 11,
+     "number": 59
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0572",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What other profession did Antonio Vivaldi have besides composing?",
+    "answer": "Priest",
+    "wrong": [
+     "Doctor",
+     "Merchant",
+     "Soldier"
+    ],
+    "explanation": "His red hair earned him the nickname \"the Red Priest\"."
+   },
+   "de": {
+    "question": "Welchen Beruf hatte Antonio Vivaldi außer Komponist?",
+    "answer": "Priester",
+    "wrong": [
+     "Arzt",
+     "Kaufmann",
+     "Soldat"
+    ],
+    "explanation": "Wegen seiner roten Haare hieß er „der rote Priester“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Priester",
+    "location": {
+     "quiz": 13,
+     "number": 35
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0573",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Ballett",
+    "Russland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"Bolshoi\" mean in Moscow's Bolshoi Theatre?",
+    "answer": "Big",
+    "wrong": [
+     "Royal",
+     "Old",
+     "White"
+    ],
+    "explanation": "The smaller theatre is the Maly, \"small\"."
+   },
+   "de": {
+    "question": "Was bedeutet „Bolschoi“ beim Bolschoi-Theater in Moskau?",
+    "answer": "Groß",
+    "wrong": [
+     "Königlich",
+     "Alt",
+     "Weiß"
+    ],
+    "explanation": "Das kleinere Haus heißt Maly, „klein“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Groß",
+    "location": {
+     "quiz": 13,
+     "number": 70
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0574",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Instrumente"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which instrument is also called the octave flute?",
+    "answer": "The piccolo",
+    "wrong": [
+     "The recorder",
+     "The panpipes",
+     "The oboe"
+    ],
+    "explanation": "Piccolo is Italian for \"small\"."
+   },
+   "de": {
+    "question": "Welches Instrument nennt man auch Oktavflöte?",
+    "answer": "Die Piccoloflöte",
+    "wrong": [
+     "Die Blockflöte",
+     "Die Panflöte",
+     "Die Oboe"
+    ],
+    "explanation": "Piccolo heißt auf Italienisch „klein“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Piccoloflöte",
+    "location": {
+     "quiz": 14,
+     "number": 57
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0575",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Instrumente"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which instrument did the trombone develop from?",
+    "answer": "The sackbut",
+    "wrong": [
+     "The horn",
+     "The trumpet",
+     "The tuba"
+    ]
+   },
+   "de": {
+    "question": "Aus welchem Instrument entwickelte sich die Posaune?",
+    "answer": "Aus dem Sackbut (Barockposaune)",
+    "wrong": [
+     "Aus dem Horn",
+     "Aus der Trompete",
+     "Aus der Tuba"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus dem Sackbut (Barockposaune)",
+    "location": {
+     "quiz": 15,
+     "number": 36
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0576",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Oper"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who composed the opera \"The Tales of Hoffmann\"?",
+    "answer": "Jacques Offenbach",
+    "wrong": [
+     "Georges Bizet",
+     "Charles Gounod",
+     "Giacomo Meyerbeer"
+    ],
+    "explanation": "Offenbach was born in Cologne."
+   },
+   "de": {
+    "question": "Wer schrieb die Oper „Hoffmanns Erzählungen“?",
+    "answer": "Jacques Offenbach",
+    "wrong": [
+     "Georges Bizet",
+     "Charles Gounod",
+     "Giacomo Meyerbeer"
+    ],
+    "explanation": "Offenbach stammte aus Köln."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Jacques Offenbach",
+    "location": {
+     "quiz": 16,
+     "number": 95
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0577",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Instrumente"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which instrument is called the \"clown of the orchestra\"?",
+    "answer": "The bassoon",
+    "wrong": [
+     "The tuba",
+     "The timpani",
+     "The piccolo"
+    ]
+   },
+   "de": {
+    "question": "Welches Instrument nennt man den „Clown des Orchesters“?",
+    "answer": "Das Fagott",
+    "wrong": [
+     "Die Tuba",
+     "Die Pauke",
+     "Das Piccolo"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Fagott",
+    "location": {
+     "quiz": 16,
+     "number": 99
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0578",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Instrumente"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which instrument did Mstislav Rostropovich play?",
+    "answer": "Cello",
+    "wrong": [
+     "Violin",
+     "Piano",
+     "Viola"
+    ],
+    "explanation": "In 1989 he played spontaneously at the falling Berlin Wall."
+   },
+   "de": {
+    "question": "Welches Instrument spielte Mstislaw Rostropowitsch?",
+    "answer": "Cello",
+    "wrong": [
+     "Violine",
+     "Klavier",
+     "Bratsche"
+    ],
+    "explanation": "1989 spielte er spontan an der fallenden Berliner Mauer."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Cello",
+    "location": {
+     "quiz": 18,
+     "number": 21
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0579",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Instrumente",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"ukulele\" roughly mean in Hawaiian?",
+    "answer": "Jumping flea",
+    "wrong": [
+     "Little guitar",
+     "Singing wave",
+     "Palm wood"
+    ],
+    "explanation": "Probably because of the quick finger movements."
+   },
+   "de": {
+    "question": "Was heißt „Ukulele“ auf Hawaiianisch ungefähr?",
+    "answer": "Hüpfender Floh",
+    "wrong": [
+     "Kleine Gitarre",
+     "Singende Welle",
+     "Palmenholz"
+    ],
+    "explanation": "Wohl wegen der flinken Finger beim Spielen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Hüpfender Floh",
+    "location": {
+     "quiz": 30,
+     "number": 66
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0580",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "hard",
+   "tags": [
+    "Klassik",
+    "Russland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was composer Alexander Borodin's main job?",
+    "answer": "Chemistry professor",
+    "wrong": [
+     "Doctor",
+     "Army officer",
+     "Priest"
+    ],
+    "explanation": "Composing was his Sunday hobby."
+   },
+   "de": {
+    "question": "Welchen Beruf hatte der Komponist Alexander Borodin hauptsächlich?",
+    "answer": "Chemieprofessor",
+    "wrong": [
+     "Arzt",
+     "Offizier",
+     "Pfarrer"
+    ],
+    "explanation": "Komponieren war für ihn ein Sonntagshobby."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Chemieprofessor",
+    "location": {
+     "quiz": 30,
+     "number": 42
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0581",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Instrumente"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which woodwind instrument is between the clarinet and the bassoon in size?",
+    "answer": "The cor anglais",
+    "wrong": [
+     "The flute",
+     "The saxophone",
+     "The piccolo"
+    ],
+    "explanation": "It is neither English nor a horn, but a low oboe."
+   },
+   "de": {
+    "question": "Welches Holzblasinstrument liegt in der Größe zwischen Klarinette und Fagott?",
+    "answer": "Das Englischhorn",
+    "wrong": [
+     "Die Querflöte",
+     "Das Saxofon",
+     "Die Piccoloflöte"
+    ],
+    "explanation": "Es ist weder englisch noch ein Horn, sondern eine tiefe Oboe."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Englischhorn",
+    "location": {
+     "quiz": 30,
+     "number": 98
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0582",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Oper",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which Puccini opera does the prince sing \"Nessun dorma\"?",
+    "answer": "Turandot",
+    "wrong": [
+     "Tosca",
+     "La Bohème",
+     "Madama Butterfly"
+    ],
+    "explanation": "Puccini died before he could finish it."
+   },
+   "de": {
+    "question": "In welcher Puccini-Oper singt der Prinz „Nessun dorma“?",
+    "answer": "Turandot",
+    "wrong": [
+     "Tosca",
+     "La Bohème",
+     "Madama Butterfly"
+    ],
+    "explanation": "Puccini starb, bevor er sie ganz fertig hatte."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Turandot",
+    "location": {
+     "quiz": 33,
+     "number": 80
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0583",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Klassik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Vivaldi's first name?",
+    "answer": "Antonio",
+    "wrong": [
+     "Giuseppe",
+     "Giovanni",
+     "Luigi"
+    ]
+   },
+   "de": {
+    "question": "Wie lautet der Vorname des Komponisten Vivaldi?",
+    "answer": "Antonio",
+    "wrong": [
+     "Giuseppe",
+     "Giovanni",
+     "Luigi"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Antonio",
+    "location": {
+     "quiz": 35,
+     "number": 16
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0584",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which instrument did Arturo Toscanini play before he became a conductor?",
+    "answer": "Cello",
+    "wrong": [
+     "Violin",
+     "Piano",
+     "Trumpet"
+    ],
+    "explanation": "At 19 he stood in as conductor at a performance in Rio – from memory."
+   },
+   "de": {
+    "question": "Welches Instrument spielte Arturo Toscanini, bevor er Dirigent wurde?",
+    "answer": "Cello",
+    "wrong": [
+     "Geige",
+     "Klavier",
+     "Trompete"
+    ],
+    "explanation": "Mit 19 sprang er bei einer Aufführung in Rio als Dirigent ein – auswendig."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Cello",
+    "location": {
+     "quiz": 42,
+     "number": 71
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0585",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Weihnachten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Jingle Bells\"?",
+    "answer": "James Lord Pierpont",
+    "wrong": [
+     "Irving Berlin",
+     "Stephen Foster",
+     "Bing Crosby"
+    ],
+    "explanation": "It was originally a Thanksgiving song."
+   },
+   "de": {
+    "question": "Wer schrieb das Lied „Jingle Bells“?",
+    "answer": "James Lord Pierpont",
+    "wrong": [
+     "Irving Berlin",
+     "Stephen Foster",
+     "Bing Crosby"
+    ],
+    "explanation": "Ursprünglich war es ein Lied für Thanksgiving."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "James Lord Pierpont",
+    "location": {
+     "quiz": 44,
+     "number": 17
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0586",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Handel's aria \"Ombra mai fu\" from \"Xerxes\" often called?",
+    "answer": "Largo",
+    "wrong": [
+     "Hallelujah",
+     "Water Music",
+     "Messiah"
+    ],
+    "explanation": "In it the king sings to the shade of a plane tree."
+   },
+   "de": {
+    "question": "Wie nennt man die berühmte Arie „Ombra mai fu“ aus Händels Oper „Xerxes“ oft?",
+    "answer": "Largo",
+    "wrong": [
+     "Halleluja",
+     "Wassermusik",
+     "Messias"
+    ],
+    "explanation": "Darin besingt der König den Schatten einer Platane."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Largo",
+    "location": {
+     "quiz": 49,
+     "number": 71
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0587",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Oper"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who is Violetta Valéry in opera?",
+    "answer": "The heroine of Verdi's \"La Traviata\"",
+    "wrong": [
+     "The heroine of \"Carmen\"",
+     "The Queen of the Night",
+     "The Countess in \"Figaro\""
+    ]
+   },
+   "de": {
+    "question": "Wer ist Violetta Valéry in der Oper?",
+    "answer": "Die Heldin in Verdis „La Traviata“",
+    "wrong": [
+     "Die Heldin in „Carmen“",
+     "Die Königin der Nacht",
+     "Die Gräfin im „Figaro“"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Heldin in Verdis „La Traviata“",
+    "location": {
+     "quiz": 50,
+     "number": 17
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0588",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Oper",
+    "Niederlande"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Wagner opera grew out of a stormy sea voyage?",
+    "answer": "The Flying Dutchman",
+    "wrong": [
+     "Lohengrin",
+     "Tristan and Isolde",
+     "Parsifal"
+    ]
+   },
+   "de": {
+    "question": "Welche Oper Wagners entstand nach einer stürmischen Seereise?",
+    "answer": "Der fliegende Holländer",
+    "wrong": [
+     "Lohengrin",
+     "Tristan und Isolde",
+     "Parsifal"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der fliegende Holländer",
+    "location": {
+     "quiz": 52,
+     "number": 82
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0589",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Oper"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Floria Tosca's job in Puccini's opera?",
+    "answer": "A singer",
+    "wrong": [
+     "A painter",
+     "An actress",
+     "A dancer"
+    ],
+    "explanation": "Her lover Cavaradossi is the painter."
+   },
+   "de": {
+    "question": "Was ist Floria Tosca in Puccinis Oper von Beruf?",
+    "answer": "Sängerin",
+    "wrong": [
+     "Malerin",
+     "Schauspielerin",
+     "Tänzerin"
+    ],
+    "explanation": "Ihr Geliebter Cavaradossi ist der Maler."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sängerin",
+    "location": {
+     "quiz": 57,
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0590",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which instrument plays the wolf in \"Peter and the Wolf\"?",
+    "answer": "The French horns",
+    "wrong": [
+     "The bassoon",
+     "The timpani",
+     "The tuba"
+    ],
+    "explanation": "The grandfather is the bassoon, the hunters the timpani."
+   },
+   "de": {
+    "question": "Welches Instrument ist in „Peter und der Wolf“ der Wolf?",
+    "answer": "Die Hörner",
+    "wrong": [
+     "Das Fagott",
+     "Die Pauke",
+     "Die Tuba"
+    ],
+    "explanation": "Der Großvater ist das Fagott, die Jäger die Pauken."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Hörner",
+    "location": {
+     "quiz": 60,
+     "number": 42
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0591",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which instrument is the cat in \"Peter and the Wolf\"?",
+    "answer": "The clarinet",
+    "wrong": [
+     "The flute",
+     "The oboe",
+     "The violin"
+    ],
+    "explanation": "The bird is the flute and the duck the oboe."
+   },
+   "de": {
+    "question": "Welches Instrument ist in „Peter und der Wolf“ die Katze?",
+    "answer": "Die Klarinette",
+    "wrong": [
+     "Die Querflöte",
+     "Die Oboe",
+     "Die Geige"
+    ],
+    "explanation": "Der Vogel ist die Querflöte, die Ente die Oboe."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Klarinette",
+    "location": {
+     "quiz": 88,
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0592",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did Hector Berlioz study before becoming a composer?",
+    "answer": "Medicine",
+    "wrong": [
+     "Law",
+     "Theology",
+     "Architecture"
+    ],
+    "explanation": "He gave up, supposedly sickened by the dissecting room."
+   },
+   "de": {
+    "question": "Was studierte Hector Berlioz, bevor er Komponist wurde?",
+    "answer": "Medizin",
+    "wrong": [
+     "Jura",
+     "Theologie",
+     "Architektur"
+    ],
+    "explanation": "Er brach ab, angeblich vor Ekel im Seziersaal."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Medizin",
+    "location": {
+     "quiz": 64,
+     "number": 29
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0593",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What nickname does Beethoven's 9th Symphony have?",
+    "answer": "The Choral",
+    "wrong": [
+     "The Eroica",
+     "The Pastoral",
+     "The Fate Symphony"
+    ],
+    "explanation": "Its final chorus, the \"Ode to Joy\", is Europe's anthem."
+   },
+   "de": {
+    "question": "Welchen Beinamen hat Beethovens 9. Sinfonie?",
+    "answer": "Die Chorsinfonie",
+    "wrong": [
+     "Die Eroica",
+     "Die Pastorale",
+     "Die Schicksalssinfonie"
+    ],
+    "explanation": "Ihr Schlusschor „Freude, schöner Götterfunken“ ist die Europahymne."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Chorsinfonie",
+    "location": {
+     "quiz": 64,
+     "number": 83
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0594",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Oper",
+    "Ägypten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was Verdi's \"Aida\" originally commissioned for?",
+    "answer": "A new opera house in Cairo",
+    "wrong": [
+     "A king's coronation",
+     "The unification of Italy",
+     "The Paris World Fair"
+    ],
+    "explanation": "The opera house had been built for the opening of the Suez Canal; the opera followed in 1871."
+   },
+   "de": {
+    "question": "Zu welchem Anlass wurde Verdis „Aida“ ursprünglich bestellt?",
+    "answer": "Für ein neues Opernhaus in Kairo",
+    "wrong": [
+     "Für die Krönung eines Königs",
+     "Für die Einigung Italiens",
+     "Für die Weltausstellung in Paris"
+    ],
+    "explanation": "Das Opernhaus war zur Eröffnung des Suezkanals gebaut worden. Die Oper kam erst 1871."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Für ein neues Opernhaus in Kairo",
+    "location": {
+     "quiz": 65,
+     "number": 10
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0595",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What nickname does Beethoven's 3rd Symphony have?",
+    "answer": "The Eroica",
+    "wrong": [
+     "The Pastoral",
+     "The Unfinished",
+     "The Titan"
+    ],
+    "explanation": "He originally meant to dedicate it to Napoleon."
+   },
+   "de": {
+    "question": "Welchen Beinamen hat Beethovens 3. Sinfonie?",
+    "answer": "Eroica",
+    "wrong": [
+     "Pastorale",
+     "Unvollendete",
+     "Titan"
+    ],
+    "explanation": "Ursprünglich wollte er sie Napoleon widmen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Eroica",
+    "location": {
+     "quiz": 65,
+     "number": 74
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0596",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Ballett"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are the two swans in \"Swan Lake\" called?",
+    "answer": "Odette and Odile",
+    "wrong": [
+     "Giselle and Albrecht",
+     "Clara and Fritz",
+     "Aurora and Florimund"
+    ],
+    "explanation": "Usually the same ballerina dances both roles."
+   },
+   "de": {
+    "question": "Wie heißen die beiden Schwäne in „Schwanensee“?",
+    "answer": "Odette und Odile",
+    "wrong": [
+     "Giselle und Albrecht",
+     "Clara und Fritz",
+     "Aurora und Florimund"
+    ],
+    "explanation": "Meist tanzt beide Rollen dieselbe Ballerina."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Odette und Odile",
+    "location": {
+     "quiz": 66,
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0597",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which symphony is called the \"Symphony of a Thousand\"?",
+    "answer": "Gustav Mahler's Eighth",
+    "wrong": [
+     "Beethoven's Ninth",
+     "Bruckner's Seventh",
+     "Haydn's Creation"
+    ],
+    "explanation": "More than 1,000 performers took part in its 1910 premiere in Munich."
+   },
+   "de": {
+    "question": "Welche Sinfonie nennt man die „Sinfonie der Tausend“?",
+    "answer": "Gustav Mahlers Achte",
+    "wrong": [
+     "Beethovens Neunte",
+     "Bruckners Siebte",
+     "Haydns Schöpfung"
+    ],
+    "explanation": "Bei der Uraufführung 1910 in München wirkten über 1000 Menschen mit."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Gustav Mahlers Achte",
+    "location": {
+     "quiz": 66,
+     "number": 72
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0598",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote the \"Symphonie fantastique\"?",
+    "answer": "Hector Berlioz",
+    "wrong": [
+     "Camille Saint-Saëns",
+     "Claude Debussy",
+     "César Franck"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb die „Symphonie fantastique“?",
+    "answer": "Hector Berlioz",
+    "wrong": [
+     "Camille Saint-Saëns",
+     "Claude Debussy",
+     "César Franck"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Hector Berlioz",
+    "location": {
+     "quiz": 66,
+     "number": 94
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0599",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Oper",
+    "Russland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which opera does \"Flight of the Bumblebee\" come from?",
+    "answer": "\"The Tale of Tsar Saltan\"",
+    "wrong": [
+     "\"Boris Godunov\"",
+     "\"Eugene Onegin\"",
+     "\"Prince Igor\""
+    ],
+    "explanation": "The composer was Nikolai Rimsky-Korsakov."
+   },
+   "de": {
+    "question": "Aus welcher Oper stammt der „Hummelflug“?",
+    "answer": "Aus „Das Märchen vom Zaren Saltan“",
+    "wrong": [
+     "Aus „Boris Godunow“",
+     "Aus „Eugen Onegin“",
+     "Aus „Fürst Igor“"
+    ],
+    "explanation": "Komponist ist Nikolai Rimski-Korsakow."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus „Das Märchen vom Zaren Saltan“",
+    "location": {
+     "quiz": 67,
+     "number": 32
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0600",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Instrumente"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which instrument does an orchestra usually tune to?",
+    "answer": "The oboe",
+    "wrong": [
+     "The violin",
+     "The piano",
+     "The trumpet"
+    ],
+    "explanation": "Its note is especially clear and hard to change."
+   },
+   "de": {
+    "question": "Nach welchem Instrument stimmt das Orchester üblicherweise?",
+    "answer": "Nach der Oboe",
+    "wrong": [
+     "Nach der Geige",
+     "Nach dem Klavier",
+     "Nach der Trompete"
+    ],
+    "explanation": "Ihr Ton ist besonders klar und schwer zu verändern."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nach der Oboe",
+    "location": {
+     "quiz": 68,
+     "number": 69
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0601",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which composer wrote a symphony nicknamed \"The Hen\"?",
+    "answer": "Joseph Haydn",
+    "wrong": [
+     "Wolfgang Amadeus Mozart",
+     "Ludwig van Beethoven",
+     "Franz Schubert"
+    ],
+    "explanation": "One tune in it sounds like clucking; Haydn wrote over 100 symphonies."
+   },
+   "de": {
+    "question": "Welcher Komponist schrieb eine Sinfonie mit dem Beinamen „Die Henne“?",
+    "answer": "Joseph Haydn",
+    "wrong": [
+     "Wolfgang Amadeus Mozart",
+     "Ludwig van Beethoven",
+     "Franz Schubert"
+    ],
+    "explanation": "Eine Melodie darin klingt nach Gackern. Haydn schrieb über 100 Sinfonien."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Joseph Haydn",
+    "location": {
+     "quiz": 68,
+     "number": 80
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0602",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Oper",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Mozart opera has the subtitle \"The School for Lovers\"?",
+    "answer": "Così fan tutte",
+    "wrong": [
+     "The Marriage of Figaro",
+     "Don Giovanni",
+     "The Magic Flute"
+    ]
+   },
+   "de": {
+    "question": "Welche Mozart-Oper hat den Untertitel „Die Schule der Liebenden“?",
+    "answer": "Così fan tutte",
+    "wrong": [
+     "Die Hochzeit des Figaro",
+     "Don Giovanni",
+     "Die Zauberflöte"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Così fan tutte",
+    "location": {
+     "quiz": 67,
+     "number": 99
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0603",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Mozart symphony is named after a city where he was celebrated?",
+    "answer": "The Prague Symphony",
+    "wrong": [
+     "The Vienna Symphony",
+     "The Salzburg Symphony",
+     "The Linz Symphony"
+    ],
+    "explanation": "He also wrote a \"Paris\" and a \"Linz\" symphony, but no \"Salzburg\"."
+   },
+   "de": {
+    "question": "Welche Sinfonie Mozarts trägt den Namen einer Stadt, in der er sehr gefeiert wurde?",
+    "answer": "Die Prager Sinfonie",
+    "wrong": [
+     "Die Wiener Sinfonie",
+     "Die Salzburger Sinfonie",
+     "Die Pariser Sinfonie"
+    ],
+    "explanation": "Er schrieb auch eine „Pariser“ und eine „Linzer“ Sinfonie, aber keine Salzburger."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Prager Sinfonie",
+    "location": {
+     "quiz": 71,
+     "number": 31
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0604",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik",
+    "Russland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Shostakovich symphony was written during the siege of a city?",
+    "answer": "The 7th, the \"Leningrad\"",
+    "wrong": [
+     "The 5th, the \"Moscow\"",
+     "The 9th, the \"Kiev\"",
+     "The 1st, the \"Petersburg\""
+    ],
+    "explanation": "In 1942 it was performed in besieged Leningrad by half-starved musicians."
+   },
+   "de": {
+    "question": "Welche Sinfonie Schostakowitschs entstand während der Belagerung einer Stadt?",
+    "answer": "Die 7., die „Leningrader“",
+    "wrong": [
+     "Die 5., die „Moskauer“",
+     "Die 9., die „Kiewer“",
+     "Die 1., die „Petersburger“"
+    ],
+    "explanation": "1942 wurde sie im belagerten Leningrad aufgeführt – von halb verhungerten Musikern."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die 7., die „Leningrader“",
+    "location": {
+     "quiz": 77,
+     "number": 25
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0605",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik",
+    "Russland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the composer Mussorgsky's first name?",
+    "answer": "Modest",
+    "wrong": [
+     "Pyotr",
+     "Sergei",
+     "Igor"
+    ],
+    "explanation": "He is best known for \"Pictures at an Exhibition\"."
+   },
+   "de": {
+    "question": "Wie lautet der Vorname des Komponisten Mussorgsky?",
+    "answer": "Modest",
+    "wrong": [
+     "Pjotr",
+     "Sergei",
+     "Igor"
+    ],
+    "explanation": "Bekannt sind seine „Bilder einer Ausstellung“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Modest",
+    "location": {
+     "quiz": 77,
+     "number": 70
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0606",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Klassik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Mendelssohn symphony is called the \"Italian\"?",
+    "answer": "The 4th",
+    "wrong": [
+     "The 1st",
+     "The 3rd",
+     "The 5th"
+    ],
+    "explanation": "The 3rd is called the \"Scottish\"."
+   },
+   "de": {
+    "question": "Welche Mendelssohn-Sinfonie heißt die „Italienische“?",
+    "answer": "Die 4.",
+    "wrong": [
+     "Die 1.",
+     "Die 3.",
+     "Die 5."
+    ],
+    "explanation": "Die 3. heißt die „Schottische“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die 4.",
+    "location": {
+     "quiz": 97,
+     "number": 31
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0607",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Klassik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote the \"Music for the Royal Fireworks\" for the English king?",
+    "answer": "George Frideric Handel",
+    "wrong": [
+     "Henry Purcell",
+     "Johann Sebastian Bach",
+     "Joseph Haydn"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb die „Feuerwerksmusik“ für den englischen König?",
+    "answer": "Georg Friedrich Händel",
+    "wrong": [
+     "Henry Purcell",
+     "Johann Sebastian Bach",
+     "Joseph Haydn"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Georg Friedrich Händel",
+    "location": {
+     "quiz": 99,
+     "number": 47
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0608",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Oper",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does \"opera\" mean in Latin?",
+    "answer": "Works (plural of opus)",
+    "wrong": [
+     "Singing",
+     "Stage",
+     "Play"
+    ]
+   },
+   "de": {
+    "question": "Was bedeutet „Opera“ auf Lateinisch?",
+    "answer": "Werke (Mehrzahl von Opus)",
+    "wrong": [
+     "Gesang",
+     "Bühne",
+     "Spiel"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Werke (Mehrzahl von Opus)",
+    "location": {
+     "quiz": 95,
+     "number": 99
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0609",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Weihnachten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote the tune of \"Hark! The Herald Angels Sing\"?",
+    "answer": "Felix Mendelssohn",
+    "wrong": [
+     "Johann Sebastian Bach",
+     "George Frideric Handel",
+     "Franz Gruber"
+    ],
+    "explanation": "He actually wrote it for a festival honouring Gutenberg."
+   },
+   "de": {
+    "question": "Welcher Komponist schrieb die Melodie von „Hark! The Herald Angels Sing“?",
+    "answer": "Felix Mendelssohn Bartholdy",
+    "wrong": [
+     "Johann Sebastian Bach",
+     "Georg Friedrich Händel",
+     "Franz Gruber"
+    ],
+    "explanation": "Er schrieb sie eigentlich für ein Fest zu Ehren Gutenbergs."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Felix Mendelssohn Bartholdy",
+    "location": {
+     "quiz": 99,
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0610",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kunst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Mona Lisa painted on?",
+    "answer": "A wooden panel",
+    "wrong": [
+     "Canvas",
+     "A wall",
+     "Copper"
+    ],
+    "explanation": "It is poplar wood."
+   },
+   "de": {
+    "question": "Worauf ist die Mona Lisa gemalt?",
+    "answer": "Auf eine Holztafel",
+    "wrong": [
+     "Auf Leinwand",
+     "Auf eine Wand",
+     "Auf Kupfer"
+    ],
+    "explanation": "Es ist Pappelholz."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Auf eine Holztafel",
+    "location": {
+     "quiz": 5,
+     "number": 29
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0611",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Niederlande"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which painter did Han van Meegeren forge so well that even Göring was fooled?",
+    "answer": "Johannes Vermeer",
+    "wrong": [
+     "Rembrandt",
+     "Frans Hals",
+     "Vincent van Gogh"
+    ],
+    "explanation": "To escape a treason charge he painted a new \"Vermeer\" before witnesses in 1945."
+   },
+   "de": {
+    "question": "Welchen Maler fälschte Han van Meegeren so gut, dass sogar Göring darauf hereinfiel?",
+    "answer": "Jan Vermeer",
+    "wrong": [
+     "Rembrandt",
+     "Frans Hals",
+     "Vincent van Gogh"
+    ],
+    "explanation": "Um nicht als Verräter verurteilt zu werden, malte er 1945 vor Zeugen einen neuen „Vermeer“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Jan Vermeer",
+    "location": {
+     "quiz": 5,
+     "number": 90
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0612",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kunst",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who kept painting the water lilies in his garden at Giverny?",
+    "answer": "Claude Monet",
+    "wrong": [
+     "Auguste Renoir",
+     "Édouard Manet",
+     "Paul Gauguin"
+    ]
+   },
+   "de": {
+    "question": "Wer malte immer wieder die Seerosen in seinem Garten in Giverny?",
+    "answer": "Claude Monet",
+    "wrong": [
+     "Auguste Renoir",
+     "Édouard Manet",
+     "Paul Gauguin"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Claude Monet",
+    "location": {
+     "quiz": 12,
+     "number": 12
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0613",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did Impressionism take its name from?",
+    "answer": "Monet's painting \"Impression, Sunrise\"",
+    "wrong": [
+     "A critic named Impress",
+     "A Paris gallery",
+     "A poem"
+    ],
+    "explanation": "A critic meant it as mockery."
+   },
+   "de": {
+    "question": "Wovon hat der Impressionismus seinen Namen?",
+    "answer": "Von Monets Bild „Impression, Sonnenaufgang“",
+    "wrong": [
+     "Von einem Kunstkritiker namens Impress",
+     "Von einer Pariser Galerie",
+     "Von einem Gedicht"
+    ],
+    "explanation": "Ein Kritiker meinte es spöttisch."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Von Monets Bild „Impression, Sonnenaufgang“",
+    "location": {
+     "quiz": 64,
+     "number": 79
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0614",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which cathedral did Claude Monet paint over 30 times in different light?",
+    "answer": "Rouen Cathedral",
+    "wrong": [
+     "Notre-Dame de Paris",
+     "Cologne Cathedral",
+     "Chartres Cathedral"
+    ]
+   },
+   "de": {
+    "question": "Welche Kathedrale malte Claude Monet über 30 Mal bei verschiedenem Licht?",
+    "answer": "Die Kathedrale von Rouen",
+    "wrong": [
+     "Notre-Dame de Paris",
+     "Den Kölner Dom",
+     "Die Kathedrale von Chartres"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Kathedrale von Rouen",
+    "location": {
+     "quiz": 61,
+     "number": 32
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0615",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kunst",
+    "Norwegen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who painted \"The Scream\"?",
+    "answer": "Edvard Munch",
+    "wrong": [
+     "Gustav Klimt",
+     "Egon Schiele",
+     "Vincent van Gogh"
+    ],
+    "explanation": "The Norwegian painted several versions."
+   },
+   "de": {
+    "question": "Wer malte „Der Schrei“?",
+    "answer": "Edvard Munch",
+    "wrong": [
+     "Gustav Klimt",
+     "Egon Schiele",
+     "Vincent van Gogh"
+    ],
+    "explanation": "Der Norweger malte mehrere Fassungen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Edvard Munch",
+    "location": {
+     "quiz": 72,
+     "number": 95
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0616",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kunst",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which subject did Edgar Degas paint especially often?",
+    "answer": "Ballet dancers",
+    "wrong": [
+     "Water lilies",
+     "Horses on the beach",
+     "Sunflowers"
+    ],
+    "explanation": "He also painted many horse races."
+   },
+   "de": {
+    "question": "Welches Thema malte Edgar Degas besonders oft?",
+    "answer": "Balletttänzerinnen",
+    "wrong": [
+     "Seerosen",
+     "Pferde am Strand",
+     "Sonnenblumen"
+    ],
+    "explanation": "Er malte aber auch viele Pferderennen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Balletttänzerinnen",
+    "location": {
+     "quiz": 56,
+     "number": 36
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0617",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who was court painter to Henry VIII?",
+    "answer": "Hans Holbein the Younger",
+    "wrong": [
+     "Albrecht Dürer",
+     "Lucas Cranach",
+     "Anthony van Dyck"
+    ],
+    "explanation": "He came from Augsburg."
+   },
+   "de": {
+    "question": "Wer war Hofmaler des englischen Königs Heinrich VIII.?",
+    "answer": "Hans Holbein der Jüngere",
+    "wrong": [
+     "Albrecht Dürer",
+     "Lucas Cranach",
+     "Anthonis van Dyck"
+    ],
+    "explanation": "Er stammte aus Augsburg."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Hans Holbein der Jüngere",
+    "location": {
+     "quiz": 57,
+     "number": 19
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0618",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "By what name is the painter Jacopo Robusti known?",
+    "answer": "Tintoretto",
+    "wrong": [
+     "Titian",
+     "Veronese",
+     "Canaletto"
+    ],
+    "explanation": "It means \"little dyer\"; his father was a cloth dyer in Venice."
+   },
+   "de": {
+    "question": "Unter welchem Namen kennt man den Maler Jacopo Robusti?",
+    "answer": "Tintoretto",
+    "wrong": [
+     "Tizian",
+     "Veronese",
+     "Canaletto"
+    ],
+    "explanation": "Der Name heißt „kleiner Färber“, sein Vater war Tuchfärber in Venedig."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Tintoretto",
+    "location": {
+     "quiz": 67,
+     "number": 97
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0619",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which artist was nicknamed \"Jack the Dripper\"?",
+    "answer": "Jackson Pollock",
+    "wrong": [
+     "Andy Warhol",
+     "Mark Rothko",
+     "Roy Lichtenstein"
+    ],
+    "explanation": "He dripped paint onto canvases laid on the floor."
+   },
+   "de": {
+    "question": "Welcher Künstler bekam den Spitznamen „Jack the Dripper“?",
+    "answer": "Jackson Pollock",
+    "wrong": [
+     "Andy Warhol",
+     "Mark Rothko",
+     "Roy Lichtenstein"
+    ],
+    "explanation": "Er ließ die Farbe auf am Boden liegende Leinwände tropfen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Jackson Pollock",
+    "location": {
+     "quiz": 33,
+     "number": 42
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0620",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who painted \"The Gleaners\"?",
+    "answer": "Jean-François Millet",
+    "wrong": [
+     "Gustave Courbet",
+     "Camille Corot",
+     "Paul Cézanne"
+    ]
+   },
+   "de": {
+    "question": "Wer malte „Die Ährenleserinnen“?",
+    "answer": "Jean-François Millet",
+    "wrong": [
+     "Gustave Courbet",
+     "Camille Corot",
+     "Paul Cézanne"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Jean-François Millet",
+    "location": {
+     "quiz": 80,
+     "number": 77
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0621",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Niederlande"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which painter produced around 60 self-portraits?",
+    "answer": "Rembrandt",
+    "wrong": [
+     "Vincent van Gogh",
+     "Albrecht Dürer",
+     "Frida Kahlo"
+    ],
+    "explanation": "Van Gogh also painted over 35."
+   },
+   "de": {
+    "question": "Welcher Maler schuf rund 60 Selbstbildnisse?",
+    "answer": "Rembrandt",
+    "wrong": [
+     "Vincent van Gogh",
+     "Albrecht Dürer",
+     "Frida Kahlo"
+    ],
+    "explanation": "Auch van Gogh malte über 35."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Rembrandt",
+    "location": {
+     "quiz": 65,
+     "number": 26
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0622",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which painter spent his last years on the run for murder?",
+    "answer": "Caravaggio",
+    "wrong": [
+     "Raphael",
+     "Michelangelo",
+     "Titian"
+    ],
+    "explanation": "In 1606 he had killed a man in a quarrel in Rome."
+   },
+   "de": {
+    "question": "Welcher Maler war die letzten Lebensjahre wegen Mordes auf der Flucht?",
+    "answer": "Caravaggio",
+    "wrong": [
+     "Raffael",
+     "Michelangelo",
+     "Tizian"
+    ],
+    "explanation": "1606 hatte er in Rom einen Mann bei einem Streit getötet."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Caravaggio",
+    "location": {
+     "quiz": 96,
+     "number": 11
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0623",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Ballett"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who founded the famous Ballets Russes?",
+    "answer": "Sergei Diaghilev",
+    "wrong": [
+     "Rudolf Nureyev",
+     "Vaslav Nijinsky",
+     "George Balanchine"
+    ],
+    "explanation": "Picasso and Matisse designed sets for him."
+   },
+   "de": {
+    "question": "Wer gründete die berühmte Ballett-Truppe „Ballets Russes“?",
+    "answer": "Sergei Djagilew",
+    "wrong": [
+     "Rudolf Nurejew",
+     "Vaslav Nijinsky",
+     "George Balanchine"
+    ],
+    "explanation": "Für ihn entwarfen Picasso und Matisse Bühnenbilder."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sergei Djagilew",
+    "location": {
+     "quiz": 72,
+     "number": 44
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0624",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which poet is Rodin's \"The Thinker\" said to represent?",
+    "answer": "Dante",
+    "wrong": [
+     "Petrarch",
+     "Homer",
+     "Victor Hugo"
+    ],
+    "explanation": "It was originally part of \"The Gates of Hell\"."
+   },
+   "de": {
+    "question": "Welcher Dichter soll in Rodins „Der Denker“ dargestellt sein?",
+    "answer": "Dante",
+    "wrong": [
+     "Petrarca",
+     "Homer",
+     "Victor Hugo"
+    ],
+    "explanation": "Die Figur gehörte ursprünglich zum „Höllentor“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Dante",
+    "location": {
+     "quiz": 71,
+     "number": 94
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0625",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What binds the colours in tempera painting?",
+    "answer": "Egg yolk",
+    "wrong": [
+     "Oil",
+     "Wax",
+     "Lime"
+    ],
+    "explanation": "Until oil painting it was the usual technique."
+   },
+   "de": {
+    "question": "Womit mischt man die Farben bei der Tempera-Malerei?",
+    "answer": "Mit Eigelb",
+    "wrong": [
+     "Mit Öl",
+     "Mit Wachs",
+     "Mit Kalk"
+    ],
+    "explanation": "Bis zur Ölmalerei war das die übliche Technik."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mit Eigelb",
+    "location": {
+     "quiz": 77,
+     "number": 57
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0626",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the Louvre before it became a palace and a museum?",
+    "answer": "A fortress",
+    "wrong": [
+     "A monastery",
+     "A market",
+     "A prison"
+    ],
+    "explanation": "Philip II built it around 1190."
+   },
+   "de": {
+    "question": "Was war der Louvre, bevor er Schloss und Museum wurde?",
+    "answer": "Eine Festung",
+    "wrong": [
+     "Ein Kloster",
+     "Ein Markt",
+     "Ein Gefängnis"
+    ],
+    "explanation": "Philipp II. baute sie um 1190."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Eine Festung",
+    "location": {
+     "quiz": 22,
+     "number": 63
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0627",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Les Misérables\"?",
+    "answer": "Victor Hugo",
+    "wrong": [
+     "Alexandre Dumas",
+     "Émile Zola",
+     "Gustave Flaubert"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb „Die Elenden“ (Les Misérables)?",
+    "answer": "Victor Hugo",
+    "wrong": [
+     "Alexandre Dumas",
+     "Émile Zola",
+     "Gustave Flaubert"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Victor Hugo",
+    "location": {
+     "quiz": 5,
+     "number": 32
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0628",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"The Hunchback of Notre-Dame\"?",
+    "answer": "Victor Hugo",
+    "wrong": [
+     "Honoré de Balzac",
+     "Jules Verne",
+     "Molière"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb „Der Glöckner von Notre-Dame“?",
+    "answer": "Victor Hugo",
+    "wrong": [
+     "Honoré de Balzac",
+     "Jules Verne",
+     "Molière"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Victor Hugo",
+    "location": {
+     "quiz": 50,
+     "number": 15
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0629",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Russland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Doctor Zhivago\"?",
+    "answer": "Boris Pasternak",
+    "wrong": [
+     "Leo Tolstoy",
+     "Fyodor Dostoevsky",
+     "Aleksandr Solzhenitsyn"
+    ],
+    "explanation": "He was forced by the Soviet Union to turn down the 1958 Nobel Prize."
+   },
+   "de": {
+    "question": "Wer schrieb „Doktor Schiwago“?",
+    "answer": "Boris Pasternak",
+    "wrong": [
+     "Leo Tolstoi",
+     "Fjodor Dostojewski",
+     "Alexander Solschenizyn"
+    ],
+    "explanation": "Den Nobelpreis 1958 musste er auf Druck der Sowjetunion ablehnen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Boris Pasternak",
+    "location": {
+     "quiz": 5,
+     "number": 54
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0630",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"The Man in the Iron Mask\"?",
+    "answer": "Alexandre Dumas",
+    "wrong": [
+     "Victor Hugo",
+     "Jules Verne",
+     "Stendhal"
+    ],
+    "explanation": "It is part of the Three Musketeers saga."
+   },
+   "de": {
+    "question": "Wer schrieb „Der Mann mit der eisernen Maske“?",
+    "answer": "Alexandre Dumas",
+    "wrong": [
+     "Victor Hugo",
+     "Jules Verne",
+     "Stendhal"
+    ],
+    "explanation": "Es gehört zur Geschichte der drei Musketiere."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Alexandre Dumas",
+    "location": {
+     "quiz": 2,
+     "number": 10
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0631",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the sequel to \"The Three Musketeers\" called?",
+    "answer": "\"Twenty Years After\"",
+    "wrong": [
+     "\"The Count of Monte Cristo\"",
+     "\"The Return of the Musketeers\"",
+     "\"Queen Margot\""
+    ]
+   },
+   "de": {
+    "question": "Wie heißt die Fortsetzung der „Drei Musketiere“?",
+    "answer": "„Zwanzig Jahre danach“",
+    "wrong": [
+     "„Der Graf von Monte Christo“",
+     "„Die Rückkehr der Musketiere“",
+     "„Die Königin Margot“"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "„Zwanzig Jahre danach“",
+    "location": {
+     "quiz": 100,
+     "number": 17
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0632",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Pseudonyme"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Under what name did Eric Arthur Blair write?",
+    "answer": "George Orwell",
+    "wrong": [
+     "Aldous Huxley",
+     "H. G. Wells",
+     "Joseph Conrad"
+    ]
+   },
+   "de": {
+    "question": "Unter welchem Namen schrieb Eric Arthur Blair?",
+    "answer": "George Orwell",
+    "wrong": [
+     "Aldous Huxley",
+     "H. G. Wells",
+     "Joseph Conrad"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "George Orwell",
+    "location": {
+     "quiz": 2,
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0633",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Science-Fiction"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Brave New World\"?",
+    "answer": "Aldous Huxley",
+    "wrong": [
+     "George Orwell",
+     "Ray Bradbury",
+     "H. G. Wells"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb „Schöne neue Welt“?",
+    "answer": "Aldous Huxley",
+    "wrong": [
+     "George Orwell",
+     "Ray Bradbury",
+     "H. G. Wells"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aldous Huxley",
+    "location": {
+     "quiz": 2,
+     "number": 71
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0634",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "USA"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Catch-22\"?",
+    "answer": "Joseph Heller",
+    "wrong": [
+     "Kurt Vonnegut",
+     "Norman Mailer",
+     "Ernest Hemingway"
+    ],
+    "explanation": "The title became a phrase for a no-win situation."
+   },
+   "de": {
+    "question": "Wer schrieb „Catch-22“?",
+    "answer": "Joseph Heller",
+    "wrong": [
+     "Kurt Vonnegut",
+     "Norman Mailer",
+     "Ernest Hemingway"
+    ],
+    "explanation": "Der Titel wurde zum Wort für eine ausweglose Lage."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Joseph Heller",
+    "location": {
+     "quiz": 2,
+     "number": 43
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0635",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Irland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Gulliver's Travels\"?",
+    "answer": "Jonathan Swift",
+    "wrong": [
+     "Daniel Defoe",
+     "Robert Louis Stevenson",
+     "Lewis Carroll"
+    ],
+    "explanation": "Swift was Irish and dean of a Dublin cathedral."
+   },
+   "de": {
+    "question": "Wer schrieb „Gullivers Reisen“?",
+    "answer": "Jonathan Swift",
+    "wrong": [
+     "Daniel Defoe",
+     "Robert Louis Stevenson",
+     "Lewis Carroll"
+    ],
+    "explanation": "Swift war Ire und Dekan in Dublin."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Jonathan Swift",
+    "location": {
+     "quiz": 2,
+     "number": 63
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0636",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Philosophie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Athenian philosopher never wrote anything down?",
+    "answer": "Socrates",
+    "wrong": [
+     "Plato",
+     "Aristotle",
+     "Epicurus"
+    ],
+    "explanation": "We know him mostly from the dialogues of his pupil Plato."
+   },
+   "de": {
+    "question": "Welcher Philosoph aus Athen schrieb selbst nichts auf?",
+    "answer": "Sokrates",
+    "wrong": [
+     "Platon",
+     "Aristoteles",
+     "Epikur"
+    ],
+    "explanation": "Wir kennen ihn vor allem aus den Dialogen seines Schülers Platon."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sokrates",
+    "location": {
+     "quiz": 3,
+     "number": 53
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0637",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Dickens"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was Charles Dickens's last, unfinished novel?",
+    "answer": "The Mystery of Edwin Drood",
+    "wrong": [
+     "Great Expectations",
+     "Our Mutual Friend",
+     "Bleak House"
+    ],
+    "explanation": "So we never learn who the murderer is."
+   },
+   "de": {
+    "question": "Wie heißt der unvollendete letzte Roman von Charles Dickens?",
+    "answer": "Das Geheimnis des Edwin Drood",
+    "wrong": [
+     "Große Erwartungen",
+     "Unser gemeinsamer Freund",
+     "Bleak House"
+    ],
+    "explanation": "Wer der Mörder ist, wird darum nie verraten."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Geheimnis des Edwin Drood",
+    "location": {
+     "quiz": 4,
+     "number": 20
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0638",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Dickens"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Dickens novel is considered semi-autobiographical?",
+    "answer": "David Copperfield",
+    "wrong": [
+     "Oliver Twist",
+     "Great Expectations",
+     "A Christmas Carol"
+    ],
+    "explanation": "Like Dickens, David has to work in a factory as a child."
+   },
+   "de": {
+    "question": "Welcher Roman von Dickens gilt als halb autobiografisch?",
+    "answer": "David Copperfield",
+    "wrong": [
+     "Oliver Twist",
+     "Große Erwartungen",
+     "Eine Weihnachtsgeschichte"
+    ],
+    "explanation": "Wie Dickens musste David als Kind in einer Fabrik arbeiten."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "David Copperfield",
+    "location": {
+     "quiz": 7,
+     "number": 76
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0639",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Griechenland",
+    "Theater"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which playwright wrote \"Oedipus the King\"?",
+    "answer": "Sophocles",
+    "wrong": [
+     "Aeschylus",
+     "Euripides",
+     "Aristophanes"
+    ]
+   },
+   "de": {
+    "question": "Welcher Dichter schrieb „König Ödipus“?",
+    "answer": "Sophokles",
+    "wrong": [
+     "Aischylos",
+     "Euripides",
+     "Aristophanes"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sophokles",
+    "location": {
+     "quiz": 16,
+     "number": 77
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0640",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote the satire \"Candide\"?",
+    "answer": "Voltaire",
+    "wrong": [
+     "Rousseau",
+     "Molière",
+     "Montesquieu"
+    ],
+    "explanation": "The hero learns that not everything is \"for the best\"."
+   },
+   "de": {
+    "question": "Wer schrieb die Satire „Candide“?",
+    "answer": "Voltaire",
+    "wrong": [
+     "Rousseau",
+     "Molière",
+     "Montesquieu"
+    ],
+    "explanation": "Der Held lernt, dass nicht „alles zum Besten“ ist."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Voltaire",
+    "location": {
+     "quiz": 18,
+     "number": 99
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0641",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Rom"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Roman poet wrote \"Omnia vincit amor\" – love conquers all?",
+    "answer": "Virgil",
+    "wrong": [
+     "Ovid",
+     "Horace",
+     "Catullus"
+    ]
+   },
+   "de": {
+    "question": "Welcher römische Dichter schrieb „Omnia vincit amor“ – die Liebe besiegt alles?",
+    "answer": "Vergil",
+    "wrong": [
+     "Ovid",
+     "Horaz",
+     "Catull"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Vergil",
+    "location": {
+     "quiz": 19,
+     "number": 25
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0642",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Märchen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who first wrote down \"Sleeping Beauty\", \"Puss in Boots\" and \"Little Red Riding Hood\"?",
+    "answer": "Charles Perrault",
+    "wrong": [
+     "Hans Christian Andersen",
+     "The Brothers Grimm",
+     "Wilhelm Hauff"
+    ],
+    "explanation": "The Frenchman published them in 1697, over 100 years before the Grimms."
+   },
+   "de": {
+    "question": "Wer schrieb die Märchen „Dornröschen“, „Der gestiefelte Kater“ und „Rotkäppchen“ als Erster auf?",
+    "answer": "Charles Perrault",
+    "wrong": [
+     "Hans Christian Andersen",
+     "Die Brüder Grimm",
+     "Wilhelm Hauff"
+    ],
+    "explanation": "Der Franzose veröffentlichte sie 1697, über 100 Jahre vor den Grimms."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Charles Perrault",
+    "location": {
+     "quiz": 26,
+     "number": 83
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0643",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Science-Fiction"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which author has a book in every main class of the Dewey Decimal System?",
+    "answer": "Isaac Asimov",
+    "wrong": [
+     "Stephen King",
+     "Ray Bradbury",
+     "Arthur C. Clarke"
+    ],
+    "explanation": "He wrote or edited over 500 books."
+   },
+   "de": {
+    "question": "Welcher Autor hat in jeder Hauptgruppe der Bibliotheks-Dezimalklassifikation ein Buch?",
+    "answer": "Isaac Asimov",
+    "wrong": [
+     "Stephen King",
+     "Ray Bradbury",
+     "Arthur C. Clarke"
+    ],
+    "explanation": "Er schrieb oder gab über 500 Bücher heraus."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Isaac Asimov",
+    "location": {
+     "quiz": 27,
+     "number": 20
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0644",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Science-Fiction"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote the \"Dune\" novels?",
+    "answer": "Frank Herbert",
+    "wrong": [
+     "Isaac Asimov",
+     "Arthur C. Clarke",
+     "Robert Heinlein"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb die „Dune“-Romane?",
+    "answer": "Frank Herbert",
+    "wrong": [
+     "Isaac Asimov",
+     "Arthur C. Clarke",
+     "Robert Heinlein"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Frank Herbert",
+    "location": {
+     "quiz": 27,
+     "number": 52
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0645",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Schweiz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Heidi\"?",
+    "answer": "Johanna Spyri",
+    "wrong": [
+     "Astrid Lindgren",
+     "Selma Lagerlöf",
+     "Erich Kästner"
+    ],
+    "explanation": "The book wrongly calls her \"Johannes\"."
+   },
+   "de": {
+    "question": "Wer schrieb „Heidi“?",
+    "answer": "Johanna Spyri",
+    "wrong": [
+     "Astrid Lindgren",
+     "Selma Lagerlöf",
+     "Erich Kästner"
+    ],
+    "explanation": "Das Buch nennt sie fälschlich „Johannes“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Johanna Spyri",
+    "location": {
+     "quiz": 29,
+     "number": 90
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0646",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Theater",
+    "Irland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Waiting for Godot\"?",
+    "answer": "Samuel Beckett",
+    "wrong": [
+     "Eugène Ionesco",
+     "Bertolt Brecht",
+     "Harold Pinter"
+    ],
+    "explanation": "Godot never arrives."
+   },
+   "de": {
+    "question": "Wer schrieb „Warten auf Godot“?",
+    "answer": "Samuel Beckett",
+    "wrong": [
+     "Eugène Ionesco",
+     "Bertolt Brecht",
+     "Harold Pinter"
+    ],
+    "explanation": "Godot kommt bis zum Schluss nicht."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Samuel Beckett",
+    "location": {
+     "quiz": 29,
+     "number": 96
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0647",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Lyrik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote the poem \"Kubla Khan\"?",
+    "answer": "Samuel Taylor Coleridge",
+    "wrong": [
+     "William Wordsworth",
+     "Lord Byron",
+     "John Keats"
+    ],
+    "explanation": "A visitor interrupted him while writing it down, and the rest of the dream was lost."
+   },
+   "de": {
+    "question": "Wer schrieb das Gedicht „Kubla Khan“?",
+    "answer": "Samuel Taylor Coleridge",
+    "wrong": [
+     "William Wordsworth",
+     "Lord Byron",
+     "John Keats"
+    ],
+    "explanation": "Ein Besucher unterbrach ihn beim Aufschreiben, danach war der Traum vergessen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Samuel Taylor Coleridge",
+    "location": {
+     "quiz": 29,
+     "number": 72
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0648",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Klassiker"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was Jane Austen's \"Pride and Prejudice\" originally called?",
+    "answer": "\"First Impressions\"",
+    "wrong": [
+     "\"Sense and Sensibility\"",
+     "\"The Bennet Sisters\"",
+     "\"Love's Detours\""
+    ]
+   },
+   "de": {
+    "question": "Wie hieß Jane Austens „Stolz und Vorurteil“ ursprünglich?",
+    "answer": "„Erste Eindrücke“",
+    "wrong": [
+     "„Verstand und Gefühl“",
+     "„Die Schwestern Bennet“",
+     "„Liebe auf Umwegen“"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "„Erste Eindrücke“",
+    "location": {
+     "quiz": 32,
+     "number": 54
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0649",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Shakespeare",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Shakespeare play is set in Vienna?",
+    "answer": "Measure for Measure",
+    "wrong": [
+     "The Merchant of Venice",
+     "Twelfth Night",
+     "As You Like It"
+    ]
+   },
+   "de": {
+    "question": "Welche Shakespeare-Komödie spielt in Wien?",
+    "answer": "Maß für Maß",
+    "wrong": [
+     "Der Kaufmann von Venedig",
+     "Was ihr wollt",
+     "Wie es euch gefällt"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Maß für Maß",
+    "location": {
+     "quiz": 22,
+     "number": 93
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0650",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Shakespeare",
+    "Italien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Shakespeare play is set in Venice and Cyprus?",
+    "answer": "Othello",
+    "wrong": [
+     "Romeo and Juliet",
+     "The Tempest",
+     "Hamlet"
+    ],
+    "explanation": "In it Iago warns of the \"green-eyed monster\", jealousy."
+   },
+   "de": {
+    "question": "Welches Shakespeare-Stück spielt in Venedig und auf Zypern?",
+    "answer": "Othello",
+    "wrong": [
+     "Romeo und Julia",
+     "Der Sturm",
+     "Hamlet"
+    ],
+    "explanation": "Darin warnt Jago vor dem „grünäugigen Ungeheuer“ Eifersucht."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Othello",
+    "location": {
+     "quiz": 19,
+     "number": 40
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0651",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Shakespeare"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Shakespeare play features Prospero, Miranda and Caliban?",
+    "answer": "The Tempest",
+    "wrong": [
+     "A Midsummer Night's Dream",
+     "As You Like It",
+     "King Lear"
+    ]
+   },
+   "de": {
+    "question": "In welchem Shakespeare-Stück kommen Prospero, Miranda und Caliban vor?",
+    "answer": "Der Sturm",
+    "wrong": [
+     "Ein Sommernachtstraum",
+     "Wie es euch gefällt",
+     "König Lear"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Sturm",
+    "location": {
+     "quiz": 69,
+     "number": 96
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0652",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Shakespeare"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Shakespeare play has the subtitle \"What You Will\"?",
+    "answer": "Twelfth Night",
+    "wrong": [
+     "As You Like It",
+     "Much Ado About Nothing",
+     "All's Well That Ends Well"
+    ],
+    "explanation": "That is why its German title is \"Was ihr wollt\"."
+   },
+   "de": {
+    "question": "Welches Shakespeare-Stück hatte den Untertitel „What You Will“?",
+    "answer": "Was ihr wollt (Twelfth Night)",
+    "wrong": [
+     "Wie es euch gefällt",
+     "Viel Lärm um nichts",
+     "Ende gut, alles gut"
+    ],
+    "explanation": "Auf Deutsch heißt das Stück deshalb „Was ihr wollt“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Was ihr wollt (Twelfth Night)",
+    "location": {
+     "quiz": 93,
+     "number": 80
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0653",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Shakespeare"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which Shakespeare play do Benedick and Beatrice marry at the end?",
+    "answer": "Much Ado About Nothing",
+    "wrong": [
+     "Twelfth Night",
+     "As You Like It",
+     "A Midsummer Night's Dream"
+    ]
+   },
+   "de": {
+    "question": "In welchem Shakespeare-Stück heiraten am Ende Benedikt und Beatrice?",
+    "answer": "Viel Lärm um nichts",
+    "wrong": [
+     "Was ihr wollt",
+     "Wie es euch gefällt",
+     "Ein Sommernachtstraum"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Viel Lärm um nichts",
+    "location": {
+     "quiz": 81,
+     "number": 57
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0654",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Shakespeare"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which play does Shakespeare write \"The course of true love never did run smooth\"?",
+    "answer": "A Midsummer Night's Dream",
+    "wrong": [
+     "Romeo and Juliet",
+     "Othello",
+     "The Tempest"
+    ]
+   },
+   "de": {
+    "question": "In welchem Stück sagt Shakespeare „Der Lauf der wahren Liebe war nie glatt“?",
+    "answer": "Ein Sommernachtstraum",
+    "wrong": [
+     "Romeo und Julia",
+     "Othello",
+     "Der Sturm"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ein Sommernachtstraum",
+    "location": {
+     "quiz": 67,
+     "number": 21
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0655",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Klassiker"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was \"Treasure Island\" originally called?",
+    "answer": "\"The Sea Cook\"",
+    "wrong": [
+     "\"The Captain's Treasure\"",
+     "\"Jim Hawkins\"",
+     "\"Pirate Island\""
+    ],
+    "explanation": "It refers to Long John Silver."
+   },
+   "de": {
+    "question": "Wie hieß „Die Schatzinsel“ ursprünglich?",
+    "answer": "„Der Schiffskoch“ (The Sea Cook)",
+    "wrong": [
+     "„Der Schatz des Kapitäns“",
+     "„Jim Hawkins“",
+     "„Die Insel der Piraten“"
+    ],
+    "explanation": "Gemeint ist Long John Silver."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "„Der Schiffskoch“ (The Sea Cook)",
+    "location": {
+     "quiz": 47,
+     "number": 95
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0656",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "USA"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Ben-Hur\"?",
+    "answer": "Lew Wallace",
+    "wrong": [
+     "Mark Twain",
+     "Henry James",
+     "Herman Melville"
+    ],
+    "explanation": "The author was a Civil War general and governor of New Mexico."
+   },
+   "de": {
+    "question": "Wer schrieb „Ben Hur“?",
+    "answer": "Lew Wallace",
+    "wrong": [
+     "Mark Twain",
+     "Henry James",
+     "Herman Melville"
+    ],
+    "explanation": "Der Autor war General im Bürgerkrieg und Gouverneur von New Mexico."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Lew Wallace",
+    "location": {
+     "quiz": 48,
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0657",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Russland",
+    "Theater"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Three Sisters\" and \"The Cherry Orchard\"?",
+    "answer": "Anton Chekhov",
+    "wrong": [
+     "Leo Tolstoy",
+     "Maxim Gorky",
+     "Ivan Turgenev"
+    ],
+    "explanation": "Chekhov was also a doctor."
+   },
+   "de": {
+    "question": "Wer schrieb „Drei Schwestern“ und „Der Kirschgarten“?",
+    "answer": "Anton Tschechow",
+    "wrong": [
+     "Leo Tolstoi",
+     "Maxim Gorki",
+     "Iwan Turgenjew"
+    ],
+    "explanation": "Tschechow war auch Arzt."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Anton Tschechow",
+    "location": {
+     "quiz": 48,
+     "number": 37
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0658",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Pseudonyme",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Under what name did Aurore Dupin write her novels?",
+    "answer": "George Sand",
+    "wrong": [
+     "George Eliot",
+     "Colette",
+     "Madame de Staël"
+    ],
+    "explanation": "She was Chopin's partner."
+   },
+   "de": {
+    "question": "Unter welchem Namen schrieb Aurore Dupin ihre Romane?",
+    "answer": "George Sand",
+    "wrong": [
+     "George Eliot",
+     "Colette",
+     "Madame de Staël"
+    ],
+    "explanation": "Sie war mit Chopin liiert."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "George Sand",
+    "location": {
+     "quiz": 54,
+     "number": 15
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0659",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Kurioses"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is special about Ernest Vincent Wright's 50,000-word novel \"Gadsby\"?",
+    "answer": "It never uses the letter E",
+    "wrong": [
+     "It has no full stops",
+     "It rhymes throughout",
+     "It reads the same backwards"
+    ],
+    "explanation": "He supposedly tied down the E key of his typewriter."
+   },
+   "de": {
+    "question": "Was ist besonders an Ernest Vincent Wrights Roman „Gadsby“ mit 50 000 Wörtern?",
+    "answer": "Er kommt ohne den Buchstaben E aus",
+    "wrong": [
+     "Er hat keinen einzigen Punkt",
+     "Er reimt sich durchgehend",
+     "Man kann ihn rückwärts lesen"
+    ],
+    "explanation": "Er band angeblich die E-Taste seiner Schreibmaschine fest."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Er kommt ohne den Buchstaben E aus",
+    "location": {
+     "quiz": 53,
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0660",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Fantasy"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the alternative title of Tolkien's \"The Hobbit\"?",
+    "answer": "\"There and Back Again\"",
+    "wrong": [
+     "\"Journey to the Dragon\"",
+     "\"The Ring\"",
+     "\"The Shire\""
+    ]
+   },
+   "de": {
+    "question": "Wie lautet der andere Titel von Tolkiens „Der Hobbit“?",
+    "answer": "„Hin und zurück“",
+    "wrong": [
+     "„Die Reise zum Drachen“",
+     "„Der Ring“",
+     "„Das Auenland“"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "„Hin und zurück“",
+    "location": {
+     "quiz": 63,
+     "number": 31
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0661",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Fantasy"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do the initials J. R. R. in Tolkien stand for?",
+    "answer": "John Ronald Reuel",
+    "wrong": [
+     "John Robert Reuel",
+     "James Ronald Richard",
+     "John Richard Robert"
+    ],
+    "explanation": "The book wrongly gives \"Robert\"."
+   },
+   "de": {
+    "question": "Wofür stehen die Initialen J. R. R. bei Tolkien?",
+    "answer": "John Ronald Reuel",
+    "wrong": [
+     "John Robert Reuel",
+     "James Ronald Richard",
+     "John Richard Robert"
+    ],
+    "explanation": "Das Buch nennt fälschlich „Robert“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "John Ronald Reuel",
+    "location": {
+     "quiz": 42,
+     "number": 35
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0662",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Klassiker"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Robinson Crusoe\"?",
+    "answer": "Daniel Defoe",
+    "wrong": [
+     "Jonathan Swift",
+     "Robert Louis Stevenson",
+     "Walter Scott"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb „Robinson Crusoe“?",
+    "answer": "Daniel Defoe",
+    "wrong": [
+     "Jonathan Swift",
+     "Robert Louis Stevenson",
+     "Walter Scott"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Daniel Defoe",
+    "location": {
+     "quiz": 67,
+     "number": 17
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0663",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Lyrik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote the poem \"If—\"?",
+    "answer": "Rudyard Kipling",
+    "wrong": [
+     "Alfred Tennyson",
+     "Robert Frost",
+     "Walt Whitman"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb das Gedicht „If“ mit dem Rat „Wenn du den Kopf behältst“?",
+    "answer": "Rudyard Kipling",
+    "wrong": [
+     "Alfred Tennyson",
+     "Robert Frost",
+     "Walt Whitman"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Rudyard Kipling",
+    "location": {
+     "quiz": 27,
+     "number": 85
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0664",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "USA"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"To Kill a Mockingbird\"?",
+    "answer": "Harper Lee",
+    "wrong": [
+     "Truman Capote",
+     "John Steinbeck",
+     "William Faulkner"
+    ],
+    "explanation": "She was a childhood friend of Truman Capote."
+   },
+   "de": {
+    "question": "Wer schrieb „Wer die Nachtigall stört“?",
+    "answer": "Harper Lee",
+    "wrong": [
+     "Truman Capote",
+     "John Steinbeck",
+     "William Faulkner"
+    ],
+    "explanation": "Sie war eine Kindheitsfreundin von Truman Capote."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Harper Lee",
+    "location": {
+     "quiz": 73,
+     "number": 16
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0665",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "USA"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"Breakfast at Tiffany's\"?",
+    "answer": "Truman Capote",
+    "wrong": [
+     "F. Scott Fitzgerald",
+     "J. D. Salinger",
+     "Ernest Hemingway"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb „Frühstück bei Tiffany“?",
+    "answer": "Truman Capote",
+    "wrong": [
+     "F. Scott Fitzgerald",
+     "J. D. Salinger",
+     "Ernest Hemingway"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Truman Capote",
+    "location": {
+     "quiz": 72,
+     "number": 41
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0666",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Krimi"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote \"The Talented Mr Ripley\"?",
+    "answer": "Patricia Highsmith",
+    "wrong": [
+     "Agatha Christie",
+     "Dorothy L. Sayers",
+     "Daphne du Maurier"
+    ]
+   },
+   "de": {
+    "question": "Wer schrieb „Der talentierte Mr. Ripley“?",
+    "answer": "Patricia Highsmith",
+    "wrong": [
+     "Agatha Christie",
+     "Dorothy L. Sayers",
+     "Daphne du Maurier"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Patricia Highsmith",
+    "location": {
+     "quiz": 71,
+     "number": 43
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0667",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Griechenland",
+    "Sagen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who first wrote about the lost island of Atlantis?",
+    "answer": "Plato",
+    "wrong": [
+     "Homer",
+     "Herodotus",
+     "Aristotle"
+    ]
+   },
+   "de": {
+    "question": "Wer erzählte als Erster von der versunkenen Insel Atlantis?",
+    "answer": "Platon",
+    "wrong": [
+     "Homer",
+     "Herodot",
+     "Aristoteles"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Platon",
+    "location": {
+     "quiz": 79,
+     "number": 34
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0668",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Klassiker"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which novel opens and closes with letters by a captain called Robert Walton?",
+    "answer": "Frankenstein",
+    "wrong": [
+     "Moby-Dick",
+     "Dracula",
+     "Twenty Thousand Leagues Under the Sea"
+    ],
+    "explanation": "Mary Shelley wrote it at 18 on Lake Geneva."
+   },
+   "de": {
+    "question": "Welcher Roman beginnt und endet mit Briefen eines Kapitäns namens Robert Walton?",
+    "answer": "Frankenstein",
+    "wrong": [
+     "Moby Dick",
+     "Dracula",
+     "20 000 Meilen unter dem Meer"
+    ],
+    "explanation": "Mary Shelley schrieb es mit 18 Jahren am Genfersee."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Frankenstein",
+    "location": {
+     "quiz": 100,
+     "number": 74
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0669",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Russland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which language does Tolstoy's \"War and Peace\" begin?",
+    "answer": "French",
+    "wrong": [
+     "German",
+     "Latin",
+     "English"
+    ],
+    "explanation": "The Russian nobility often spoke French."
+   },
+   "de": {
+    "question": "In welcher Sprache beginnt Tolstois „Krieg und Frieden“?",
+    "answer": "Auf Französisch",
+    "wrong": [
+     "Auf Deutsch",
+     "Auf Latein",
+     "Auf Englisch"
+    ],
+    "explanation": "Der russische Adel sprach damals oft Französisch."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Auf Französisch",
+    "location": {
+     "quiz": 100,
+     "number": 83
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0670",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Russland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What title was first planned for \"War and Peace\"?",
+    "answer": "\"All's Well That Ends Well\"",
+    "wrong": [
+     "\"Moscow Burns\"",
+     "\"The Year 1812\"",
+     "\"The Rostov Family\""
+    ]
+   },
+   "de": {
+    "question": "Welcher Titel war für „Krieg und Frieden“ zuerst geplant?",
+    "answer": "„Ende gut, alles gut“",
+    "wrong": [
+     "„Moskau brennt“",
+     "„Das Jahr 1812“",
+     "„Die Familie Rostow“"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "„Ende gut, alles gut“",
+    "location": {
+     "quiz": 86,
+     "number": 18
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0671",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Klassiker"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which novel does a boy called Piggy have asthma and glasses?",
+    "answer": "Lord of the Flies",
+    "wrong": [
+     "The Catcher in the Rye",
+     "Treasure Island",
+     "Oliver Twist"
+    ],
+    "explanation": "The boys use his glasses to light fires."
+   },
+   "de": {
+    "question": "In welchem Roman hat ein Junge namens Piggy Asthma und eine Brille?",
+    "answer": "Herr der Fliegen",
+    "wrong": [
+     "Der Fänger im Roggen",
+     "Die Schatzinsel",
+     "Oliver Twist"
+    ],
+    "explanation": "Seine Brille dient den Jungen zum Feuermachen."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Herr der Fliegen",
+    "location": {
+     "quiz": 99,
+     "number": 74
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0672",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Italien",
+    "Kurioses"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which dictator wrote the novel \"The Cardinal's Mistress\" as a young man?",
+    "answer": "Benito Mussolini",
+    "wrong": [
+     "Adolf Hitler",
+     "Joseph Stalin",
+     "Francisco Franco"
+    ],
+    "explanation": "It appeared as a serial in 1910, when Mussolini was a journalist in then-Austrian Trento."
+   },
+   "de": {
+    "question": "Welcher Diktator schrieb in jungen Jahren den Roman „Die Mätresse des Kardinals“?",
+    "answer": "Benito Mussolini",
+    "wrong": [
+     "Adolf Hitler",
+     "Josef Stalin",
+     "Francisco Franco"
+    ],
+    "explanation": "Er erschien 1910 als Fortsetzungsroman, als Mussolini noch Journalist im damals österreichischen Trient war."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Benito Mussolini",
+    "location": {
+     "quiz": 67,
+     "number": 64
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0673",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Pseudonyme"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Under what name did Charles Dodgson publish \"Alice in Wonderland\"?",
+    "answer": "Lewis Carroll",
+    "wrong": [
+     "Edward Lear",
+     "J. M. Barrie",
+     "Kenneth Grahame"
+    ],
+    "explanation": "He turned his first names Charles Lutwidge into Latin and back."
+   },
+   "de": {
+    "question": "Unter welchem Namen veröffentlichte Charles Dodgson „Alice im Wunderland“?",
+    "answer": "Lewis Carroll",
+    "wrong": [
+     "Edward Lear",
+     "J. M. Barrie",
+     "Kenneth Grahame"
+    ],
+    "explanation": "Er drehte seine Vornamen Charles Lutwidge ins Lateinische und wieder zurück."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Lewis Carroll",
+    "location": {
+     "quiz": 50,
+     "number": 97
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0674",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Pseudonyme",
+    "Krimi"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Under what name did former spy David Cornwell write?",
+    "answer": "John le Carré",
+    "wrong": [
+     "Ian Fleming",
+     "Frederick Forsyth",
+     "Len Deighton"
+    ]
+   },
+   "de": {
+    "question": "Unter welchem Namen schreibt der frühere Geheimdienstler David Cornwell?",
+    "answer": "John le Carré",
+    "wrong": [
+     "Ian Fleming",
+     "Frederick Forsyth",
+     "Len Deighton"
+    ]
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "John le Carré",
+    "location": {
+     "quiz": 82,
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": null,
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0675",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Pseudonyme"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which author also published as \"Richard Bachman\"?",
+    "answer": "Stephen King",
+    "wrong": [
+     "Dean Koontz",
+     "John Grisham",
+     "Clive Barker"
+    ],
+    "explanation": "He wanted to see whether his books would sell without his name."
+   },
+   "de": {
+    "question": "Welcher Autor veröffentlichte auch als „Richard Bachman“?",
+    "answer": "Stephen King",
+    "wrong": [
+     "Dean Koontz",
+     "John Grisham",
+     "Clive Barker"
+    ],
+    "explanation": "Er wollte testen, ob seine Bücher auch ohne seinen Namen Erfolg hätten."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Stephen King",
+    "location": {
+     "quiz": 96,
+     "number": 51
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0676",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "USA"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do the initials J. D. in Salinger stand for?",
+    "answer": "Jerome David",
+    "wrong": [
+     "James Daniel",
+     "John Douglas",
+     "Joseph Dean"
+    ],
+    "explanation": "He wrote \"The Catcher in the Rye\"."
+   },
+   "de": {
+    "question": "Wofür stehen die Initialen J. D. bei Salinger?",
+    "answer": "Jerome David",
+    "wrong": [
+     "James Daniel",
+     "John Douglas",
+     "Joseph Dean"
+    ],
+    "explanation": "Er schrieb „Der Fänger im Roggen“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Jerome David",
+    "location": {
+     "quiz": 61,
+     "number": 43
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0677",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "USA"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote the 1952 novel \"Invisible Man\" about a Black man in America?",
+    "answer": "Ralph Ellison",
+    "wrong": [
+     "Ralph Waldo Emerson",
+     "James Baldwin",
+     "Richard Wright"
+    ],
+    "explanation": "The book wrongly names Emerson, who died in 1882."
+   },
+   "de": {
+    "question": "Wer schrieb „Unsichtbarer Mann“ (Invisible Man) von 1952 über einen Schwarzen in Amerika?",
+    "answer": "Ralph Ellison",
+    "wrong": [
+     "Ralph Waldo Emerson",
+     "James Baldwin",
+     "Richard Wright"
+    ],
+    "explanation": "Das Buch nennt fälschlich Emerson, der schon 1882 starb."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ralph Ellison",
+    "location": {
+     "quiz": 45,
+     "number": 91
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0678",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinderlieder"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who wrote the words of \"Twinkle, Twinkle, Little Star\"?",
+    "answer": "Jane Taylor",
+    "wrong": [
+     "Beatrix Potter",
+     "Lewis Carroll",
+     "Edward Lear"
+    ],
+    "explanation": "In German the tune is known as \"Morgen kommt der Weihnachtsmann\"."
+   },
+   "de": {
+    "question": "Wer schrieb das Kinderlied „Twinkle, Twinkle, Little Star“?",
+    "answer": "Jane Taylor",
+    "wrong": [
+     "Beatrix Potter",
+     "Lewis Carroll",
+     "Edward Lear"
+    ],
+    "explanation": "Die Melodie kennen wir als „Morgen kommt der Weihnachtsmann“."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Jane Taylor",
+    "location": {
+     "quiz": 61,
+     "number": 39
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "gk-0679",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Deutschland",
+    "Theater"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where is the famous Passion Play performed every ten years?",
+    "answer": "Oberammergau",
+    "wrong": [
+     "Bayreuth",
+     "Salzburg",
+     "Erl"
+    ],
+    "explanation": "The village vowed it in 1633 if spared from the plague."
+   },
+   "de": {
+    "question": "Wo werden alle zehn Jahre die berühmten Passionsspiele aufgeführt?",
+    "answer": "In Oberammergau",
+    "wrong": [
+     "In Bayreuth",
+     "In Salzburg",
+     "In Erl"
+    ],
+    "explanation": "Das Dorf versprach es 1633, wenn die Pest es verschone."
+   },
+   "source": {
+    "type": "book",
+    "title": "10000 general knowledge questions and answers",
+    "file": "10000-general-knowledge-questions-and-answers.pdf",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Oberammergau",
+    "location": {
+     "quiz": 64,
+     "number": 55
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": 31,
+ "version": 32,
  "generated": "2026-12-25",
  "minAppVersion": "0.5.0",
- "contentHash": "6c33708206802ee855d704c71a04f2ed7fbb60dd991ba298d85c010461cf0be3",
+ "contentHash": "ac4f35bc436881b20f9c2b9a45a7e133f6090320b65aa46eb91aa4670c45b70c",
  "categories": {
   "file": "categories.json",
   "sha256": "fd09510a214bf95809995bf9a16085c8244a5278aaa8dc3dbd484fef361de5e7"
@@ -76,8 +76,8 @@
    "id": "allerlei-01",
    "file": "packs/allerlei-01.json",
    "title": "Allerlei aus 10 000 Fragen",
-   "count": 564,
-   "sha256": "e3698c53f90e1bd5bbf0052fb36a21e3b01f51721cb58397b267615da4d0e617"
+   "count": 679,
+   "sha256": "9bd6ae6b1e3b55454b70fdad4b1d7d50a30173b2830910370141da024e85c215"
   },
   {
    "id": "comics-01",
