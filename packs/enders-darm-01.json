@@ -1,0 +1,4359 @@
+{
+ "id": "enders-darm-01",
+ "title": "Darm mit Charme",
+ "questions": [
+  {
+   "id": "edc-0001",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many sphincter muscles does the anus have?",
+    "answer": "Two, an inner and an outer one",
+    "wrong": [
+     "One",
+     "Three",
+     "Four"
+    ],
+    "explanation": "We control the outer one consciously but not the inner one. It first lets a small sample through so that sensors can check whether it is solid or gas."
+   },
+   "de": {
+    "question": "Wie viele Schließmuskeln hat der Darmausgang?",
+    "answer": "Zwei, einen inneren und einen äußeren",
+    "wrong": [
+     "Einen",
+     "Drei",
+     "Vier"
+    ],
+    "explanation": "Den äußeren steuern wir bewusst, den inneren nicht. Er lässt zuerst eine kleine Probe durch, damit Sensoren prüfen können, ob es fest oder Luft ist."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Zwei, einen inneren und einen äußeren",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0002",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which position does the bowel empty most easily?",
+    "answer": "Squatting",
+    "wrong": [
+     "Sitting",
+     "Standing",
+     "Lying down"
+    ],
+    "explanation": "When sitting, a muscle keeps the rectum kinked. When squatting it straightens. In one study squatting took about 50 seconds on average, sitting about 130."
+   },
+   "de": {
+    "question": "In welcher Haltung leert sich der Darm am leichtesten?",
+    "answer": "In der Hocke",
+    "wrong": [
+     "Im Sitzen",
+     "Im Stehen",
+     "Im Liegen"
+    ],
+    "explanation": "Im Sitzen hält ein Muskel den Enddarm geknickt. In der Hocke wird er gerade. In einer Studie dauerte es hockend im Schnitt rund 50 Sekunden, sitzend rund 130."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In der Hocke",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0003",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to doctors, what helps you “squat while sitting” on a normal toilet?",
+    "answer": "A small stool under your feet",
+    "wrong": [
+     "Softer toilet paper",
+     "Sitting up straight and holding in your stomach",
+     "A glass of water beforehand"
+    ],
+    "explanation": "Leaning forward slightly with your feet raised gives almost the same angle as squatting."
+   },
+   "de": {
+    "question": "Was hilft laut Ärzten auf der normalen Toilette, damit man „im Sitzen hockt“?",
+    "answer": "Ein kleiner Hocker unter den Füßen",
+    "wrong": [
+     "Ein weicheres Klopapier",
+     "Gerade sitzen und Bauch einziehen",
+     "Ein Glas Wasser vorher"
+    ],
+    "explanation": "Mit leicht nach vorn gebeugtem Oberkörper und erhöhten Füßen stimmt der Winkel fast wie in der Hocke."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ein kleiner Hocker unter den Füßen",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0004",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the painkiller in human saliva discovered in 2006?",
+    "answer": "Opiorphin",
+    "wrong": [
+     "Salivin",
+     "Dentomorphin",
+     "Mucin"
+    ],
+    "explanation": "In animal tests it worked more strongly than morphine. Chewing makes us release more of it, which is why a sore throat often hurts less after eating."
+   },
+   "de": {
+    "question": "Wie heißt das Schmerzmittel im menschlichen Speichel, das 2006 entdeckt wurde?",
+    "answer": "Opiorphin",
+    "wrong": [
+     "Salivin",
+     "Dentomorphin",
+     "Mucin"
+    ],
+    "explanation": "In Tierversuchen wirkte es stärker als Morphium. Beim Kauen bilden wir mehr davon, deshalb tut Halsweh nach dem Essen oft weniger weh."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Opiorphin",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0005",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much saliva does a person produce in a day?",
+    "answer": "About 1 to 1.5 litres",
+    "wrong": [
+     "About a shot glass",
+     "About 5 litres",
+     "About 10 litres"
+    ],
+    "explanation": "Almost no saliva is produced at night. That is why many people have bad breath in the morning."
+   },
+   "de": {
+    "question": "Wie viel Speichel bildet ein Mensch ungefähr an einem Tag?",
+    "answer": "Etwa 1 bis 1,5 Liter",
+    "wrong": [
+     "Etwa ein Schnapsglas",
+     "Etwa 5 Liter",
+     "Etwa 10 Liter"
+    ],
+    "explanation": "Nachts bildet man fast keinen Speichel. Deshalb haben viele Menschen am Morgen Mundgeruch."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 1 bis 1,5 Liter",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0006",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does tartar build up particularly quickly?",
+    "answer": "Behind the lower front teeth",
+    "wrong": [
+     "On the front of the upper front teeth",
+     "On the wisdom teeth",
+     "On the canines"
+    ],
+    "explanation": "That is exactly where the two openings under the tongue point, which release saliva all the time. Calcium from the saliva hardens there."
+   },
+   "de": {
+    "question": "Wo bildet sich besonders schnell Zahnstein?",
+    "answer": "Hinten an den unteren Schneidezähnen",
+    "wrong": [
+     "Vorne an den oberen Schneidezähnen",
+     "An den Weisheitszähnen",
+     "An den Eckzähnen"
+    ],
+    "explanation": "Genau dorthin zeigen die zwei Öffnungen unter der Zunge, aus denen ständig Speichel fließt. Kalk aus dem Speichel versteinert dort."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Hinten an den unteren Schneidezähnen",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0007",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the ring of immune tissue around the throat that includes the tonsils called?",
+    "answer": "Waldeyer’s ring",
+    "wrong": [
+     "Virchow’s ring",
+     "The pharyngeal belt",
+     "Koch’s wreath"
+    ],
+    "explanation": "It includes the palatine tonsils, the adenoid and the lingual tonsil at the base of the tongue. They train immune cells with everything we swallow."
+   },
+   "de": {
+    "question": "Wie heißt der Ring aus Immungewebe rund um den Rachen, zu dem auch die Mandeln gehören?",
+    "answer": "Waldeyer-Rachenring",
+    "wrong": [
+     "Virchow-Ring",
+     "Pharynx-Gürtel",
+     "Kochscher Kranz"
+    ],
+    "explanation": "Dazu gehören die Gaumenmandeln, die Rachenmandel und die Zungenmandel am Zungengrund. Sie trainieren Immunzellen mit allem, was wir schlucken."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Waldeyer-Rachenring",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0008",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to studies, from what age is it best to remove the tonsils if there is no urgent reason?",
+    "answer": "From about seven",
+    "wrong": [
+     "Right after birth",
+     "From age two",
+     "Only from age 30"
+    ],
+    "explanation": "Before then the tonsils are still an important school for the immune system."
+   },
+   "de": {
+    "question": "Ab welchem Alter entfernt man die Mandeln laut Studien am besten, wenn es keinen dringenden Grund gibt?",
+    "answer": "Ab etwa sieben Jahren",
+    "wrong": [
+     "Gleich nach der Geburt",
+     "Ab zwei Jahren",
+     "Erst ab 30 Jahren"
+    ],
+    "explanation": "Vorher sind die Mandeln noch eine wichtige Schule für das Immunsystem."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ab etwa sieben Jahren",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0009",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much energy does an adult human need?",
+    "answer": "About as much as a 100-watt light bulb",
+    "wrong": [
+     "About as much as a kettle",
+     "About as much as a fridge per year",
+     "About as much as a torch battery"
+    ],
+    "explanation": "An adult needs about 100 watt-hours per hour, roughly 2,000 kilocalories a day."
+   },
+   "de": {
+    "question": "Wie viel Energie braucht ein erwachsener Mensch im Durchschnitt ungefähr?",
+    "answer": "Etwa so viel wie eine 100-Watt-Glühbirne",
+    "wrong": [
+     "Etwa so viel wie ein Wasserkocher",
+     "Etwa so viel wie ein Kühlschrank im Jahr",
+     "Etwa so viel wie eine Taschenlampenbatterie"
+    ],
+    "explanation": "Ein Erwachsener braucht pro Stunde etwa 100 Wattstunden, rund 2000 Kilokalorien am Tag."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa so viel wie eine 100-Watt-Glühbirne",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 9
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0010",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to Giulia Enders, how much of the immune system is trained in the gut?",
+    "answer": "Most of it",
+    "wrong": [
+     "About a tenth",
+     "None of it",
+     "About a quarter"
+    ],
+    "explanation": "Estimates range from two thirds to 80 per cent. The gut also has the largest nervous system after the brain."
+   },
+   "de": {
+    "question": "Wie viel des Immunsystems wird laut Giulia Enders im Darm trainiert?",
+    "answer": "Der größte Teil",
+    "wrong": [
+     "Etwa ein Zehntel",
+     "Gar nichts",
+     "Etwa ein Viertel"
+    ],
+    "explanation": "Je nach Schätzung sind es zwei Drittel bis 80 Prozent. Der Darm ist auch das Organ mit dem größten Nervensystem nach dem Gehirn."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der größte Teil",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 10
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0011",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly where does the stomach begin?",
+    "answer": "Just below the left nipple",
+    "wrong": [
+     "At the belly button",
+     "Low on the right of the belly",
+     "Just above the pelvis"
+    ],
+    "explanation": "It sits much higher than many people think and ends under the right ribs. Pain lower down usually comes from the gut."
+   },
+   "de": {
+    "question": "Wo beginnt der Magen ungefähr?",
+    "answer": "Knapp unter der linken Brustwarze",
+    "wrong": [
+     "Am Bauchnabel",
+     "Rechts unten im Bauch",
+     "Knapp über dem Becken"
+    ],
+    "explanation": "Er liegt viel höher, als viele denken, und endet unter dem rechten Rippenbogen. Was weiter unten weh tut, ist meist der Darm."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Knapp unter der linken Brustwarze",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 11
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0012",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "On which side is it easier to burp while lying down?",
+    "answer": "On the left side",
+    "wrong": [
+     "On the right side",
+     "On your front",
+     "It makes no difference"
+    ],
+    "explanation": "There is an air bubble at the top of the stomach, and the oesophagus joins the stomach from the side. Lying on your left lets the air reach the opening more easily."
+   },
+   "de": {
+    "question": "Auf welcher Seite liegend kann man leichter rülpsen?",
+    "answer": "Auf der linken Seite",
+    "wrong": [
+     "Auf der rechten Seite",
+     "Auf dem Bauch",
+     "Das macht keinen Unterschied"
+    ],
+    "explanation": "Oben im Magen sitzt eine Luftblase. Die Speiseröhre mündet seitlich in den Magen. Links liegend kommt die Luft leichter an den Eingang."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Auf der linken Seite",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 12
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0013",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the surgeon actually remove in an “appendix operation”?",
+    "answer": "The vermiform appendix",
+    "wrong": [
+     "The whole caecum",
+     "A piece of the small intestine",
+     "The gallbladder"
+    ],
+    "explanation": "The caecum itself is an important part of the large intestine. The small appendix only hangs from it and consists almost entirely of immune tissue."
+   },
+   "de": {
+    "question": "Was entfernt der Arzt bei einer „Blinddarm-Operation“ eigentlich?",
+    "answer": "Den Wurmfortsatz",
+    "wrong": [
+     "Den ganzen Blinddarm",
+     "Ein Stück Dünndarm",
+     "Die Gallenblase"
+    ],
+    "explanation": "Der Blinddarm selbst ist ein wichtiger Teil des Dickdarms. Der kleine Wurmfortsatz hängt nur unten daran und besteht fast nur aus Immungewebe."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Den Wurmfortsatz",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 13
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0014",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to a 2007 theory, what might the appendix be for?",
+    "answer": "As a reserve of good gut bacteria, for example after diarrhoea",
+    "wrong": [
+     "As a fat store",
+     "For digesting grass",
+     "It makes bile"
+    ],
+    "explanation": "The researchers Randal Bollinger and William Parker suggest that when gut bacteria are washed out, the team from the appendix recolonises the large intestine."
+   },
+   "de": {
+    "question": "Wozu könnte der Wurmfortsatz laut einer Theorie von 2007 dienen?",
+    "answer": "Als Vorrat guter Darmbakterien, etwa nach Durchfall",
+    "wrong": [
+     "Als Speicher für Fett",
+     "Zum Verdauen von Gras",
+     "Er bildet Gallensaft"
+    ],
+    "explanation": "Die Forscher Randal Bollinger und William Parker vermuten: Sind die Darmbakterien weggespült, besiedelt die Truppe aus dem Wurmfortsatz den Dickdarm neu."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Als Vorrat guter Darmbakterien, etwa nach Durchfall",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 14
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0015",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "By what route does fat get from the gut into the blood?",
+    "answer": "Through the lymph vessels",
+    "wrong": [
+     "Directly through the liver",
+     "Through the kidneys",
+     "Through the lungs"
+    ],
+    "explanation": "The lymph collects in the thoracic duct, which looks milky white after a fatty meal. It drains in close to the heart."
+   },
+   "de": {
+    "question": "Auf welchem Weg gelangt Fett aus dem Darm ins Blut?",
+    "answer": "Über die Lymphgefäße",
+    "wrong": [
+     "Direkt über die Leber",
+     "Über die Nieren",
+     "Über die Lunge"
+    ],
+    "explanation": "Die Lymphe sammelt sich im Milchbrustgang, der nach einem fetten Essen milchig weiß aussieht. Er mündet nahe am Herzen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Über die Lymphgefäße",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 15
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0016",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which provides the most energy per gram?",
+    "answer": "Fat",
+    "wrong": [
+     "Sugar",
+     "Protein",
+     "Fibre"
+    ],
+    "explanation": "A gram of fat has more than twice as much energy as a gram of carbohydrate or protein, about 9 instead of 4 kilocalories."
+   },
+   "de": {
+    "question": "Was liefert pro Gramm am meisten Energie?",
+    "answer": "Fett",
+    "wrong": [
+     "Zucker",
+     "Eiweiß",
+     "Ballaststoffe"
+    ],
+    "explanation": "Ein Gramm Fett hat gut doppelt so viel Energie wie ein Gramm Kohlenhydrate oder Eiweiß, rund 9 statt 4 Kilokalorien."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Fett",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 16
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0017",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why do suppositories often work with less active ingredient than tablets?",
+    "answer": "Because blood from the rectum bypasses the liver",
+    "wrong": [
+     "Because the gut is warmer",
+     "Because suppositories contain alcohol",
+     "Because the stomach dissolves them"
+    ],
+    "explanation": "Whatever else the gut absorbs is first checked and detoxified by the liver, and much of a swallowed medicine is lost there."
+   },
+   "de": {
+    "question": "Warum wirken Zäpfchen oft mit weniger Wirkstoff als Tabletten?",
+    "answer": "Weil das Blut vom Enddarm die Leber umgeht",
+    "wrong": [
+     "Weil der Darm wärmer ist",
+     "Weil Zäpfchen Alkohol enthalten",
+     "Weil der Magen sie auflöst"
+    ],
+    "explanation": "Was der Darm sonst aufnimmt, prüft und entgiftet zuerst die Leber. Dabei geht ein großer Teil eines geschluckten Medikaments verloren."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Weil das Blut vom Enddarm die Leber umgeht",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 17
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0018",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "From how many different amino acids do living things build their proteins?",
+    "answer": "20",
+    "wrong": [
+     "4",
+     "100",
+     "1,000"
+    ],
+    "explanation": "Countless different proteins are made from these building blocks."
+   },
+   "de": {
+    "question": "Aus wie vielen verschiedenen Aminosäuren bauen Lebewesen ihre Eiweiße?",
+    "answer": "20",
+    "wrong": [
+     "4",
+     "100",
+     "1000"
+    ],
+    "explanation": "Aus diesen Bausteinen entstehen unzählige verschiedene Eiweiße."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "20",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 18
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0019",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which plant contains all the essential amino acids in sufficient amounts?",
+    "answer": "Soya",
+    "wrong": [
+     "Maize",
+     "Rice",
+     "Wheat"
+    ],
+    "explanation": "Quinoa and buckwheat do too. Maize, by contrast, lacks lysine and tryptophan."
+   },
+   "de": {
+    "question": "Welche Pflanze enthält alle wichtigen Aminosäuren in ausreichender Menge?",
+    "answer": "Soja",
+    "wrong": [
+     "Mais",
+     "Reis",
+     "Weizen"
+    ],
+    "explanation": "Auch Quinoa und Buchweizen gehören dazu. Mais fehlen dagegen Lysin und Tryptophan."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Soja",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 19
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0020",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many people worldwide lose the ability to digest milk sugar well as they grow older?",
+    "answer": "About three quarters",
+    "wrong": [
+     "About one in a hundred",
+     "About one in ten",
+     "Nobody"
+    ],
+    "explanation": "The gene for the enzyme lactase slowly switches off. Only in Europe, Australia and North America do most adults still tolerate milk."
+   },
+   "de": {
+    "question": "Wie viele Menschen weltweit verlieren im Lauf des Lebens die Fähigkeit, Milchzucker gut zu verdauen?",
+    "answer": "Etwa drei Viertel",
+    "wrong": [
+     "Etwa jeder Hundertste",
+     "Etwa jeder Zehnte",
+     "Niemand"
+    ],
+    "explanation": "Das Gen für das Enzym Laktase schaltet sich langsam ab. Nur in Europa, Australien und Nordamerika vertragen die meisten Erwachsenen weiter Milch."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa drei Viertel",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 20
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0021",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many people have coeliac disease, an inherited intolerance of gluten?",
+    "answer": "About one in a hundred",
+    "wrong": [
+     "About one in two",
+     "About one in a million",
+     "About one in five"
+    ],
+    "explanation": "In coeliac disease gluten from wheat and similar grains destroys the intestinal villi. Gluten sensitivity without such damage is more common."
+   },
+   "de": {
+    "question": "Wie viele Menschen haben ungefähr Zöliakie, also eine angeborene Glutenunverträglichkeit?",
+    "answer": "Etwa einer von hundert",
+    "wrong": [
+     "Etwa jeder Zweite",
+     "Etwa einer von einer Million",
+     "Etwa jeder Fünfte"
+    ],
+    "explanation": "Bei Zöliakie zerstört Gluten aus Weizen und Co. die Darmzotten. Eine Glutensensitivität ohne solche Schäden ist häufiger."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa einer von hundert",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 21
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0022",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What happens to a raw egg in the stomach?",
+    "answer": "It sets, rather like scrambled egg",
+    "wrong": [
+     "It stays liquid",
+     "It turns into sugar",
+     "It is absorbed into the blood immediately"
+    ],
+    "explanation": "Stomach acid unfolds protein just as the heat of a pan does. Cooking saves the stomach this work."
+   },
+   "de": {
+    "question": "Was passiert mit einem rohen Ei im Magen?",
+    "answer": "Es stockt ähnlich wie Rührei",
+    "wrong": [
+     "Es bleibt flüssig",
+     "Es wird zu Zucker",
+     "Es wird sofort ins Blut aufgenommen"
+    ],
+    "explanation": "Magensäure entfaltet Eiweiß genauso wie die Hitze der Pfanne. Kochen nimmt dem Magen diese Arbeit ab."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Es stockt ähnlich wie Rührei",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 22
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0023",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why do ham and Leberkäse stay pink rather than going grey when fried?",
+    "answer": "Because of the curing salt (nitrite)",
+    "wrong": [
+     "Because of paprika",
+     "Because they are raw",
+     "Because of beetroot juice"
+    ],
+    "explanation": "Curing made meat keep. Since 1980 much less nitrite has been allowed in Germany, and stomach cancer has become rarer since."
+   },
+   "de": {
+    "question": "Warum bleiben Schinken und Leberkäse beim Anbraten rötlich statt grau?",
+    "answer": "Wegen des Pökelsalzes (Nitrit)",
+    "wrong": [
+     "Wegen des Paprikas",
+     "Weil sie roh sind",
+     "Wegen Rote-Rüben-Saft"
+    ],
+    "explanation": "Pökeln machte Fleisch haltbar. Seit 1980 ist in Deutschland viel weniger Nitrit erlaubt, seither gibt es auch weniger Magenkrebs."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Wegen des Pökelsalzes (Nitrit)",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 23
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0024",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why does the oesophagus join the stomach from the side rather than at the top?",
+    "answer": "So that it takes less of the pressure in the abdomen",
+    "wrong": [
+     "So that we can swallow faster",
+     "Because the heart is in the way",
+     "So that air gets in more easily"
+    ],
+    "explanation": "Pressure in the abdomen rises with every step and when laughing or coughing. This way we do not keep bringing up food."
+   },
+   "de": {
+    "question": "Warum mündet die Speiseröhre seitlich und nicht oben in der Mitte in den Magen?",
+    "answer": "Damit sie weniger vom Druck im Bauch abbekommt",
+    "wrong": [
+     "Damit man schneller schlucken kann",
+     "Weil dort das Herz im Weg ist",
+     "Damit Luft besser hineinkommt"
+    ],
+    "explanation": "Bei jedem Schritt, beim Lachen oder Husten steigt der Druck im Bauch. So müssen wir nicht ständig aufstoßen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Damit sie weniger vom Druck im Bauch abbekommt",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 24
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0025",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the condition called in which a lot of air in the stomach presses on the heart?",
+    "answer": "Roemheld syndrome",
+    "wrong": [
+     "Munchausen syndrome",
+     "Stockholm syndrome",
+     "Tourette syndrome"
+    ],
+    "explanation": "Sufferers feel dizziness, breathlessness or chest pain like a heart attack. Burping or passing wind can already help."
+   },
+   "de": {
+    "question": "Wie heißt die Beschwerde, bei der viel Luft im Magen auf das Herz drückt?",
+    "answer": "Römheld-Syndrom",
+    "wrong": [
+     "Münchhausen-Syndrom",
+     "Stockholm-Syndrom",
+     "Tourette-Syndrom"
+    ],
+    "explanation": "Betroffene spüren Schwindel, Atemnot oder Brustschmerzen wie bei einem Herzinfarkt. Rülpsen oder Pupsen kann schon helfen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Römheld-Syndrom",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 25
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0026",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which substance in olive oil has an anti-inflammatory effect like ibuprofen, only much weaker?",
+    "answer": "Oleocanthal",
+    "wrong": [
+     "Olivine",
+     "Caffeine",
+     "Lecithin"
+    ],
+    "explanation": "It causes the slight scratchy feeling in the throat that good olive oil gives."
+   },
+   "de": {
+    "question": "Welcher Stoff im Olivenöl wirkt ähnlich entzündungshemmend wie Ibuprofen, nur viel schwächer?",
+    "answer": "Oleocanthal",
+    "wrong": [
+     "Olivin",
+     "Koffein",
+     "Lecithin"
+    ],
+    "explanation": "Er verursacht das leichte Kratzen im Hals, das man bei gutem Olivenöl spürt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Oleocanthal",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 26
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0027",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is faeces mostly made of?",
+    "answer": "Water",
+    "wrong": [
+     "Undigested food",
+     "Fat",
+     "Salt"
+    ],
+    "explanation": "About three quarters is water. Of the rest, about a third is bacteria and a third plant fibre."
+   },
+   "de": {
+    "question": "Woraus besteht Kot zum größten Teil?",
+    "answer": "Aus Wasser",
+    "wrong": [
+     "Aus unverdautem Essen",
+     "Aus Fett",
+     "Aus Salz"
+    ],
+    "explanation": "Etwa drei Viertel sind Wasser. Vom Rest sind rund ein Drittel Bakterien und ein Drittel Pflanzenfasern."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus Wasser",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 27
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0028",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What gives faeces its brown colour?",
+    "answer": "Broken-down blood pigment",
+    "wrong": [
+     "Chocolate",
+     "Coffee",
+     "Stomach acid"
+    ],
+    "explanation": "The red blood pigment first turns green and then yellow, as in a bruise. Gut bacteria then turn it brown."
+   },
+   "de": {
+    "question": "Wem verdankt der Kot seine braune Farbe?",
+    "answer": "Abgebautem Blutfarbstoff",
+    "wrong": [
+     "Der Schokolade",
+     "Dem Kaffee",
+     "Der Magensäure"
+    ],
+    "explanation": "Der rote Blutfarbstoff wird zuerst grün, dann gelb, wie bei einem blauen Fleck. Darmbakterien machen daraus Braun."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Abgebautem Blutfarbstoff",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 28
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0029",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many new red blood cells does the body make every second?",
+    "answer": "About 2.4 million",
+    "wrong": [
+     "About 24",
+     "About 2,400",
+     "About 2.4 billion"
+    ],
+    "explanation": "Just as many are broken down at the same time."
+   },
+   "de": {
+    "question": "Wie viele neue rote Blutkörperchen bildet der Körper ungefähr pro Sekunde?",
+    "answer": "Etwa 2,4 Millionen",
+    "wrong": [
+     "Etwa 24",
+     "Etwa 2400",
+     "Etwa 2,4 Milliarden"
+    ],
+    "explanation": "Genauso viele werden gleichzeitig abgebaut."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 2,4 Millionen",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 29
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0030",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the harmless metabolic quirk called that about eight per cent of people have, and that makes paracetamol less well tolerated?",
+    "answer": "Gilbert’s syndrome (Meulengracht’s disease)",
+    "wrong": [
+     "Crohn’s disease",
+     "Ankylosing spondylitis",
+     "Parkinson’s disease"
+    ],
+    "explanation": "An enzyme for breaking down blood pigment works at only about 30 per cent. Faeces can then be paler."
+   },
+   "de": {
+    "question": "Wie heißt die harmlose Stoffwechselbesonderheit, die etwa acht Prozent der Menschen haben und bei der man Paracetamol schlechter verträgt?",
+    "answer": "Morbus Meulengracht",
+    "wrong": [
+     "Morbus Crohn",
+     "Morbus Bechterew",
+     "Morbus Parkinson"
+    ],
+    "explanation": "Ein Enzym für den Abbau des Blutfarbstoffs arbeitet nur mit etwa 30 Prozent. Der Kot kann dann heller sein."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Morbus Meulengracht",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 30
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0031",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many types of stool does the Bristol Stool Scale distinguish?",
+    "answer": "Seven",
+    "wrong": [
+     "Three",
+     "Five",
+     "Twelve"
+    ],
+    "explanation": "Type 1 is hard lumps, type 7 entirely liquid. Types 3 and 4 are seen as the healthiest."
+   },
+   "de": {
+    "question": "Wie viele Stuhltypen unterscheidet die Bristol-Stuhlformen-Skala?",
+    "answer": "Sieben",
+    "wrong": [
+     "Drei",
+     "Fünf",
+     "Zwölf"
+    ],
+    "explanation": "Typ 1 sind harte Kügelchen, Typ 7 ist ganz flüssig. Am gesündesten gelten Typ 3 und 4."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sieben",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 31
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0032",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What happens to digestion if the nerves between gut and brain are cut?",
+    "answer": "It carries on anyway",
+    "wrong": [
+     "It stops immediately",
+     "The gut reverses direction",
+     "You have to be fed artificially"
+    ],
+    "explanation": "The gut has its own nervous system that runs digestion by itself. Nothing else in the body works like that."
+   },
+   "de": {
+    "question": "Was passiert mit der Verdauung, wenn man die Nerven zwischen Darm und Gehirn durchtrennt?",
+    "answer": "Sie läuft trotzdem weiter",
+    "wrong": [
+     "Sie hört sofort auf",
+     "Der Darm dreht sich um",
+     "Man muss künstlich ernährt werden"
+    ],
+    "explanation": "Der Darm hat ein eigenes Nervensystem, das die Verdauung selbständig steuert. Das gibt es sonst nirgends im Körper."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sie läuft trotzdem weiter",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0033",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the hardest material in the human body?",
+    "answer": "Tooth enamel",
+    "wrong": [
+     "Bone",
+     "Fingernails",
+     "Cartilage"
+    ],
+    "explanation": "It needs to be: our jaws can put up to about 80 kilograms of pressure on a molar."
+   },
+   "de": {
+    "question": "Was ist das härteste Material im menschlichen Körper?",
+    "answer": "Zahnschmelz",
+    "wrong": [
+     "Knochen",
+     "Fingernägel",
+     "Knorpel"
+    ],
+    "explanation": "Das ist nötig: Mit dem Kiefer können wir bis zu etwa 80 Kilogramm Druck auf einen Backenzahn bringen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Zahnschmelz",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0034",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many times a day does an adult swallow?",
+    "answer": "600 to 2,000 times",
+    "wrong": [
+     "10 to 20 times",
+     "50 to 100 times",
+     "20,000 to 50,000 times"
+    ],
+    "explanation": "More than twenty pairs of muscles work together each time."
+   },
+   "de": {
+    "question": "Wie oft schluckt ein Erwachsener ungefähr am Tag?",
+    "answer": "600- bis 2000-mal",
+    "wrong": [
+     "10- bis 20-mal",
+     "50- bis 100-mal",
+     "20.000- bis 50.000-mal"
+    ],
+    "explanation": "Dabei arbeiten mehr als zwanzig Muskelpaare zusammen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "600- bis 2000-mal",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0035",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Can you swallow while doing a handstand?",
+    "answer": "Yes, the oesophagus actively pushes food along",
+    "wrong": [
+     "No, it only works sitting up",
+     "Only liquids",
+     "Only children can"
+    ],
+    "explanation": "The oesophagus moves like a Mexican wave. It widens in front of the mouthful and closes behind it."
+   },
+   "de": {
+    "question": "Kann man im Handstand schlucken?",
+    "answer": "Ja, die Speiseröhre schiebt das Essen aktiv weiter",
+    "wrong": [
+     "Nein, das geht nur im Sitzen",
+     "Nur Flüssiges",
+     "Nur bei Kindern"
+    ],
+    "explanation": "Die Speiseröhre bewegt sich wie eine La-Ola-Welle. Sie weitet sich vor dem Bissen und schließt sich dahinter."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ja, die Speiseröhre schiebt das Essen aktiv weiter",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0036",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do babies practise in the womb by drinking amniotic fluid every day?",
+    "answer": "Swallowing",
+    "wrong": [
+     "Breathing through the mouth",
+     "Talking",
+     "Crying"
+    ],
+    "explanation": "They swallow up to half a litre of amniotic fluid a day as practice. They cannot choke, because their lungs are full of fluid too."
+   },
+   "de": {
+    "question": "Was üben Babys schon im Mutterleib, indem sie täglich Fruchtwasser trinken?",
+    "answer": "Das Schlucken",
+    "wrong": [
+     "Das Atmen durch den Mund",
+     "Das Sprechen",
+     "Das Weinen"
+    ],
+    "explanation": "Bis zu einem halben Liter Fruchtwasser am Tag schlucken sie zur Probe. Verschlucken kann man sich dabei nicht, weil auch die Lunge voll Flüssigkeit ist."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Schlucken",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0037",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How long can a piece of steak stay in the stomach before it has all moved on to the small intestine?",
+    "answer": "About six hours",
+    "wrong": [
+     "About ten minutes",
+     "About three days",
+     "About a week"
+    ],
+    "explanation": "The pylorus holds back protein and fat for a long time but lets pasta or rice through quickly. That is why people often fancy something sweet after meat."
+   },
+   "de": {
+    "question": "Wie lange kann ein Stück Steak im Magen bleiben, bevor es ganz im Dünndarm ist?",
+    "answer": "Etwa sechs Stunden",
+    "wrong": [
+     "Etwa zehn Minuten",
+     "Etwa drei Tage",
+     "Etwa eine Woche"
+    ],
+    "explanation": "Eiweiß und Fett hält der Magenpförtner lange zurück, Nudeln oder Reis lässt er schnell durch. Deshalb hat man nach Fleisch oft Lust auf etwas Süßes."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa sechs Stunden",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0038",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does a “rumbling stomach” mainly come from?",
+    "answer": "The small intestine cleaning itself between meals",
+    "wrong": [
+     "Empty air in the stomach getting cold",
+     "The liver",
+     "The heart beating faster"
+    ],
+    "explanation": "About an hour after digestion a strong wave pushes the leftovers along. Experts call it the “housekeeper”. If you eat, it stops at once."
+   },
+   "de": {
+    "question": "Woher kommt das „Magenknurren“ vor allem?",
+    "answer": "Vom Dünndarm, der sich zwischen den Mahlzeiten selbst putzt",
+    "wrong": [
+     "Von leerer Luft im Magen, die friert",
+     "Von der Leber",
+     "Vom Herzen, das schneller schlägt"
+    ],
+    "explanation": "Etwa eine Stunde nach dem Verdauen schiebt eine kräftige Welle die Reste weiter. Fachleute nennen das den „Haushälter“. Isst man etwas, bricht er sofort ab."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Vom Dünndarm, der sich zwischen den Mahlzeiten selbst putzt",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0039",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "On average, how long does it take from eating to excreting?",
+    "answer": "About one day",
+    "wrong": [
+     "About an hour",
+     "About a week",
+     "About a month"
+    ],
+    "explanation": "Fast guts manage it in eight hours, slow ones take up to three and a half days."
+   },
+   "de": {
+    "question": "Wie lange dauert es im Durchschnitt vom Essen bis zur Ausscheidung?",
+    "answer": "Etwa einen Tag",
+    "wrong": [
+     "Etwa eine Stunde",
+     "Etwa eine Woche",
+     "Etwa einen Monat"
+    ],
+    "explanation": "Schnelle Därme schaffen es in acht Stunden, langsame brauchen bis zu dreieinhalb Tage."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa einen Tag",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0040",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How often is it still healthy to open your bowels?",
+    "answer": "Between three times a day and three times a week",
+    "wrong": [
+     "Exactly once a day only",
+     "At least five times a day",
+     "Once a month"
+    ],
+    "explanation": "What matters more than the number is whether it is easy."
+   },
+   "de": {
+    "question": "Wie oft auf die Toilette gehen gilt noch als gesund?",
+    "answer": "Zwischen dreimal am Tag und dreimal pro Woche",
+    "wrong": [
+     "Nur genau einmal am Tag",
+     "Mindestens fünfmal am Tag",
+     "Einmal im Monat"
+    ],
+    "explanation": "Wichtiger als die Zahl ist, ob es leicht geht."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Zwischen dreimal am Tag und dreimal pro Woche",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 9
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0041",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere",
+    "Körper"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which of these animals cannot vomit?",
+    "answer": "The horse",
+    "wrong": [
+     "The dog",
+     "The cat",
+     "The pig"
+    ],
+    "explanation": "Rats, mice, guinea pigs and rabbits cannot either. That is why rats nibble cautiously at new food first."
+   },
+   "de": {
+    "question": "Welches dieser Tiere kann sich nicht übergeben?",
+    "answer": "Das Pferd",
+    "wrong": [
+     "Der Hund",
+     "Die Katze",
+     "Das Schwein"
+    ],
+    "explanation": "Auch Ratten, Mäuse, Meerschweinchen und Kaninchen können es nicht. Ratten knabbern deshalb erst vorsichtig an neuem Futter."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Pferd",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 10
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0042",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What causes travel sickness, for example when reading in a car?",
+    "answer": "The eyes and the sense of balance report different things",
+    "wrong": [
+     "Too little oxygen in the car",
+     "The smell of petrol",
+     "Too much sugar"
+    ],
+    "explanation": "The brain otherwise only knows such conflicts from poisoning and raises the alarm. Looking far ahead at the horizon helps."
+   },
+   "de": {
+    "question": "Wodurch entsteht Reiseübelkeit, etwa beim Lesen im Auto?",
+    "answer": "Augen und Gleichgewichtssinn melden Verschiedenes",
+    "wrong": [
+     "Durch zu wenig Sauerstoff im Auto",
+     "Durch den Geruch von Benzin",
+     "Durch zu viel Zucker"
+    ],
+    "explanation": "Solche Widersprüche kennt das Gehirn sonst nur von Vergiftungen und schlägt Alarm. Es hilft, weit nach vorne zum Horizont zu schauen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Augen und Gleichgewichtssinn melden Verschiedenes",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 11
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0043",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which root helps against nausea according to several studies?",
+    "answer": "Ginger",
+    "wrong": [
+     "Carrot",
+     "Celery",
+     "Parsnip"
+    ],
+    "explanation": "Substances in ginger damp down the vomiting centre in the brain."
+   },
+   "de": {
+    "question": "Welche Wurzel hilft laut mehreren Studien gegen Übelkeit?",
+    "answer": "Ingwer",
+    "wrong": [
+     "Karotte",
+     "Sellerie",
+     "Pastinake"
+    ],
+    "explanation": "Stoffe aus dem Ingwer dämpfen das Brechzentrum im Gehirn."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ingwer",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 12
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0044",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which birds vomit in self-defence, so that researchers hold out bags to them to check the environment?",
+    "answer": "Fulmars (petrels)",
+    "wrong": [
+     "Gulls",
+     "Sparrows",
+     "Owls"
+    ],
+    "explanation": "In the lab the stomach contents are tested for heavy metals and for the fish the birds have eaten."
+   },
+   "de": {
+    "question": "Welche Vögel erbrechen sich zur Verteidigung, sodass Forscher ihnen Beutel hinhalten, um die Umwelt zu prüfen?",
+    "answer": "Sturmvögel",
+    "wrong": [
+     "Möwen",
+     "Spatzen",
+     "Eulen"
+    ],
+    "explanation": "Im Labor untersucht man den Mageninhalt dann auf Schwermetalle und darauf, welche Fische die Vögel gefressen haben."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sturmvögel",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 13
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0045",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which fruit is known to help against constipation?",
+    "answer": "The plum (prunes)",
+    "wrong": [
+     "The banana",
+     "The lemon",
+     "The coconut"
+    ],
+    "explanation": "Plums contain fibre and substances that draw water into the gut. Psyllium husks work in a similar way."
+   },
+   "de": {
+    "question": "Welche Frucht hilft bekanntlich gut gegen Verstopfung?",
+    "answer": "Die Pflaume",
+    "wrong": [
+     "Die Banane",
+     "Die Zitrone",
+     "Die Kokosnuss"
+    ],
+    "explanation": "Pflaumen enthalten Ballaststoffe und Stoffe, die Wasser in den Darm ziehen. Ähnlich wirken Flohsamenschalen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Pflaume",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 14
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0046",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Erfindungen",
+    "Körper"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the inventor of Vaseline, Robert Chesebrough, said to have eaten every day?",
+    "answer": "A spoonful of Vaseline",
+    "wrong": [
+     "A raw onion",
+     "A glass of cod liver oil",
+     "Two cloves of garlic"
+    ],
+    "explanation": "He lived to 96. It is still not advisable: greasy lubricants flush fat-soluble vitamins out of the body."
+   },
+   "de": {
+    "question": "Was aß der Erfinder der Vaseline, Robert Chesebrough, angeblich jeden Tag?",
+    "answer": "Einen Löffel Vaseline",
+    "wrong": [
+     "Eine rohe Zwiebel",
+     "Ein Glas Lebertran",
+     "Zwei Knoblauchzehen"
+    ],
+    "explanation": "Er wurde 96 Jahre alt. Empfehlenswert ist das trotzdem nicht: Fettige Gleitmittel spülen fettlösliche Vitamine aus dem Körper."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Einen Löffel Vaseline",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 15
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0047",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Ernährung",
+    "Körper"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which sugar substitute is the reason for the warning “excessive consumption may have a laxative effect” on sugar-free sweets?",
+    "answer": "Sorbitol (E420)",
+    "wrong": [
+     "Fructose",
+     "Glucose",
+     "Cane sugar"
+    ],
+    "explanation": "The body barely absorbs sorbitol, so it draws water into the gut. It also occurs naturally in plums, pears and apples."
+   },
+   "de": {
+    "question": "Welcher Zuckeraustauschstoff ist der Grund für den Hinweis „Kann bei übermäßigem Verzehr abführend wirken“ auf zuckerfreien Bonbons?",
+    "answer": "Sorbit (E420)",
+    "wrong": [
+     "Fruchtzucker",
+     "Traubenzucker",
+     "Rohrzucker"
+    ],
+    "explanation": "Der Körper nimmt Sorbit kaum auf, es zieht Wasser in den Darm. Es steckt auch natürlich in Pflaumen, Birnen und Äpfeln."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sorbit (E420)",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 16
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0048",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does a young sea squirt do as soon as it has settled on a rock for good?",
+    "answer": "It digests its own brain",
+    "wrong": [
+     "It lays eggs immediately",
+     "It changes colour",
+     "It builds a house of sand"
+    ],
+    "explanation": "According to a theory of the researcher Daniel Wolpert, a brain is mainly needed for movement. The fixed animal no longer needs one."
+   },
+   "de": {
+    "question": "Was macht eine junge Seescheide, sobald sie sich für immer an einem Felsen festgesetzt hat?",
+    "answer": "Sie verdaut ihr eigenes Gehirn",
+    "wrong": [
+     "Sie legt sofort Eier",
+     "Sie wechselt die Farbe",
+     "Sie baut ein Haus aus Sand"
+    ],
+    "explanation": "Ein Gehirn braucht man nach einer Theorie des Forschers Daniel Wolpert vor allem, um sich zu bewegen. Das fest sitzende Tier braucht es nicht mehr."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sie verdaut ihr eigenes Gehirn",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 17
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0049",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the main nerve that carries signals from the gut to the brain?",
+    "answer": "The vagus nerve",
+    "wrong": [
+     "The sciatic nerve",
+     "The optic nerve",
+     "The trigeminal nerve"
+    ],
+    "explanation": "It runs from the abdomen through the diaphragm along the oesophagus to the brain. In mouse experiments gut bacteria only affected mood while this nerve was intact."
+   },
+   "de": {
+    "question": "Wie heißt der wichtigste Nerv, der Signale vom Darm zum Gehirn leitet?",
+    "answer": "Der Vagusnerv",
+    "wrong": [
+     "Der Ischiasnerv",
+     "Der Sehnerv",
+     "Der Trigeminusnerv"
+    ],
+    "explanation": "Er läuft vom Bauch durch das Zwerchfell an der Speiseröhre entlang bis ins Gehirn. In Mäuseversuchen wirkten Darmbakterien nur auf die Stimmung, solange dieser Nerv intakt war."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Vagusnerv",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 18
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0050",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the “bouncer” in the brain called that decides which sensory signals reach consciousness?",
+    "answer": "The thalamus",
+    "wrong": [
+     "The cerebellum",
+     "The hippocampus",
+     "The pituitary gland"
+    ],
+    "explanation": "He will not let the same living-room curtains through for the twentieth time, but new ones he will."
+   },
+   "de": {
+    "question": "Wie heißt der „Türsteher“ im Gehirn, der entscheidet, welche Sinnesreize ins Bewusstsein gelangen?",
+    "answer": "Der Thalamus",
+    "wrong": [
+     "Das Kleinhirn",
+     "Der Hippocampus",
+     "Die Hypophyse"
+    ],
+    "explanation": "Zum zwanzigsten Mal dieselben Gardinen im Wohnzimmer lässt er nicht durch, neue Vorhänge schon."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Thalamus",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 19
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0051",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why can it take up to three days until the next bowel movement after a strong laxative?",
+    "answer": "Because the whole large intestine has emptied and has to fill up again",
+    "wrong": [
+     "Because the laxative paralyses the gut",
+     "Because the stomach works less",
+     "Because you lose water"
+    ],
+    "explanation": "Normally only the last third of the large intestine empties. People who do not know this often take the next tablet too soon."
+   },
+   "de": {
+    "question": "Warum kann es nach einem starken Abführmittel bis zu drei Tage bis zum nächsten Stuhlgang dauern?",
+    "answer": "Weil sich der ganze Dickdarm geleert hat und erst wieder füllen muss",
+    "wrong": [
+     "Weil das Mittel den Darm lähmt",
+     "Weil der Magen dann weniger arbeitet",
+     "Weil man Wasser verliert"
+    ],
+    "explanation": "Normalerweise leert man nur das letzte Drittel des Dickdarms. Wer das nicht weiß, nimmt oft zu früh die nächste Tablette."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Weil sich der ganze Dickdarm geleert hat und erst wieder füllen muss",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 20
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0052",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What happened when researchers swapped the gut bacteria between timid and bold mice?",
+    "answer": "The mice swapped their behaviour too",
+    "wrong": [
+     "All the mice became tired",
+     "Nothing changed",
+     "The mice all became fat"
+    ],
+    "explanation": "The shy mice became bolder and the curious ones more anxious. Whether the same applies to humans is not yet known."
+   },
+   "de": {
+    "question": "Was geschah, als Forscher ängstlichen und mutigen Mäusen gegenseitig die Darmbakterien austauschten?",
+    "answer": "Die Mäuse tauschten auch ihr Verhalten",
+    "wrong": [
+     "Alle Mäuse wurden müde",
+     "Nichts änderte sich",
+     "Die Mäuse wurden alle dick"
+    ],
+    "explanation": "Die schüchternen Mäuse wurden mutiger, die neugierigen ängstlicher. Ob das beim Menschen genauso ist, weiß man noch nicht."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Mäuse tauschten auch ihr Verhalten",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 21
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0053",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where is most of the “happiness hormone” serotonin made in the body?",
+    "answer": "In the gut",
+    "wrong": [
+     "In the brain",
+     "In the heart",
+     "In the skin"
+    ],
+    "explanation": "Around 95 per cent comes from gut cells. That is why many antidepressants also have side effects on digestion."
+   },
+   "de": {
+    "question": "Wo wird der größte Teil des „Glückshormons“ Serotonin im Körper gebildet?",
+    "answer": "Im Darm",
+    "wrong": [
+     "Im Gehirn",
+     "Im Herzen",
+     "In der Haut"
+    ],
+    "explanation": "Rund 95 Prozent stammen aus Darmzellen. Deshalb haben viele Antidepressiva auch Nebenwirkungen auf die Verdauung."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Im Darm",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 22
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0054",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to the researcher Bud Craig, in which part of the brain does our sense of self arise?",
+    "answer": "In the insula",
+    "wrong": [
+     "In the cerebellum",
+     "In the olfactory bulb",
+     "In the visual cortex"
+    ],
+    "explanation": "The insula assembles feelings from the whole body into one picture. Signals from the gut arrive there too."
+   },
+   "de": {
+    "question": "In welchem Hirnbereich entsteht laut dem Forscher Bud Craig unser Ich-Gefühl?",
+    "answer": "In der Insula",
+    "wrong": [
+     "Im Kleinhirn",
+     "Im Riechkolben",
+     "In der Sehrinde"
+    ],
+    "explanation": "Die Insula setzt Gefühle aus dem ganzen Körper zu einem Bild zusammen. Auch Signale aus dem Darm kommen dort an."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In der Insula",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 23
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0055",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which is bigger: the number of bacteria in one gram of faeces or the number of people on Earth?",
+    "answer": "The number of bacteria in the faeces",
+    "wrong": [
+     "The number of people",
+     "They are the same",
+     "Faeces contains no bacteria"
+    ],
+    "explanation": "One gram of stool contains about a hundred billion bacteria, while just over eight billion people live on Earth."
+   },
+   "de": {
+    "question": "Was ist größer: die Zahl der Bakterien in einem Gramm Kot oder die Zahl der Menschen auf der Erde?",
+    "answer": "Die Zahl der Bakterien im Kot",
+    "wrong": [
+     "Die Zahl der Menschen",
+     "Beide sind gleich groß",
+     "Kot enthält gar keine Bakterien"
+    ],
+    "explanation": "Ein Gramm Stuhl enthält rund hundert Milliarden Bakterien, auf der Erde leben gut acht Milliarden Menschen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Zahl der Bakterien im Kot",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0056",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why do people speak of the gut “flora” even though bacteria are not plants?",
+    "answer": "Bacteria used to be classed as plants",
+    "wrong": [
+     "Because they are green",
+     "Because they form flowers",
+     "Because they need sunlight"
+    ],
+    "explanation": "Experts now say microbiota or microbiome."
+   },
+   "de": {
+    "question": "Warum spricht man von „Darmflora“, obwohl Bakterien keine Pflanzen sind?",
+    "answer": "Früher zählte man Bakterien zu den Pflanzen",
+    "wrong": [
+     "Weil sie grün sind",
+     "Weil sie Blüten bilden",
+     "Weil sie Sonnenlicht brauchen"
+    ],
+    "explanation": "Fachleute sagen heute Mikrobiota oder Mikrobiom."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Früher zählte man Bakterien zu den Pflanzen",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0057",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What share of gut bacteria is made up by the well-known bacterium E. coli?",
+    "answer": "Less than one per cent",
+    "wrong": [
+     "About half",
+     "Almost all",
+     "About a quarter"
+    ],
+    "explanation": "It used to be found every time because it grows well in the lab. But more than a thousand species live in the gut, and many cannot survive outside it."
+   },
+   "de": {
+    "question": "Welchen Anteil der Darmbakterien macht das bekannte Bakterium E. coli aus?",
+    "answer": "Weniger als ein Prozent",
+    "wrong": [
+     "Etwa die Hälfte",
+     "Fast alle",
+     "Etwa ein Viertel"
+    ],
+    "explanation": "Früher fand man es immer, weil es gut im Labor wächst. Im Darm leben aber mehr als tausend Arten, viele davon überleben außerhalb nicht."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Weniger als ein Prozent",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0058",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how long would it take to greet each of your own gut bacteria with a one-second “hello”?",
+    "answer": "About 3 million years",
+    "wrong": [
+     "About one day",
+     "About one year",
+     "About 300 years"
+    ],
+    "explanation": "Giulia Enders works with around 100 trillion gut bacteria. More recent estimates are somewhat lower."
+   },
+   "de": {
+    "question": "Wie lange bräuchte man ungefähr, um jedes eigene Darmbakterium mit einer Sekunde „Hallo“ zu begrüßen?",
+    "answer": "Etwa 3 Millionen Jahre",
+    "wrong": [
+     "Etwa einen Tag",
+     "Etwa ein Jahr",
+     "Etwa 300 Jahre"
+    ],
+    "explanation": "Giulia Enders rechnet mit rund 100 Billionen Darmbakterien. Neuere Schätzungen gehen von etwas weniger aus."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 3 Millionen Jahre",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0059",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why could newborn babies in theory be given blood of any group?",
+    "answer": "Gut bacteria have not yet trained their immune system against foreign markers",
+    "wrong": [
+     "Because babies have no blood group",
+     "Because their blood is still colourless",
+     "Because they only drink breast milk"
+    ],
+    "explanation": "Blood group markers resemble structures on bacteria. In hospital the mother’s blood group is still used, because her antibodies are in the baby’s blood."
+   },
+   "de": {
+    "question": "Warum könnte man Neugeborenen theoretisch Blut jeder Blutgruppe geben?",
+    "answer": "Ihr Immunsystem wurde von Darmbakterien noch nicht auf fremde Merkmale trainiert",
+    "wrong": [
+     "Weil Babys keine Blutgruppe haben",
+     "Weil ihr Blut noch farblos ist",
+     "Weil sie nur Muttermilch trinken"
+    ],
+    "explanation": "Die Blutgruppenmerkmale ähneln Strukturen auf Bakterien. Im Krankenhaus nimmt man trotzdem die Blutgruppe der Mutter, weil ihre Abwehrstoffe im Babyblut sind."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ihr Immunsystem wurde von Darmbakterien noch nicht auf fremde Merkmale trainiert",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0060",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What happened to germ-free lab mice that were given gut bacteria from overweight people?",
+    "answer": "They were more likely to become overweight themselves",
+    "wrong": [
+     "They became faster",
+     "They lost their fur",
+     "They became especially clever"
+    ],
+    "explanation": "This happened less with bacteria from people of normal weight. Germ-free mice are also strikingly reckless and have huge caecums."
+   },
+   "de": {
+    "question": "Was geschah mit keimfreien Labormäusen, denen man Darmbakterien von übergewichtigen Menschen gab?",
+    "answer": "Sie wurden eher selbst übergewichtig",
+    "wrong": [
+     "Sie wurden schneller",
+     "Sie verloren ihr Fell",
+     "Sie wurden besonders schlau"
+    ],
+    "explanation": "Mit Bakterien von Normalgewichtigen passierte das seltener. Keimfreie Mäuse sind außerdem auffällig unvorsichtig und haben einen riesigen Blinddarm."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sie wurden eher selbst übergewichtig",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0061",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Natur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How long do some bacteria take to produce a new generation?",
+    "answer": "About 20 minutes",
+    "wrong": [
+     "About 20 days",
+     "About 20 weeks",
+     "About 20 years"
+    ],
+    "explanation": "While a baby lies in its parents’ arms for two hours, several generations of bacteria arise in its gut."
+   },
+   "de": {
+    "question": "Wie lange brauchen manche Bakterien für eine neue Generation?",
+    "answer": "Etwa 20 Minuten",
+    "wrong": [
+     "Etwa 20 Tage",
+     "Etwa 20 Wochen",
+     "Etwa 20 Jahre"
+    ],
+    "explanation": "Während ein Baby zwei Stunden im Arm der Eltern liegt, entstehen im Darm schon mehrere Bakteriengenerationen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 20 Minuten",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0062",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "At roughly what age does a child have an “adult” gut flora?",
+    "answer": "At about three years old",
+    "wrong": [
+     "Right after birth",
+     "At about twelve",
+     "At about 25"
+    ],
+    "explanation": "Until then many kinds of bacteria come and go, depending on what the child puts in its mouth."
+   },
+   "de": {
+    "question": "Ab welchem Alter hat ein Kind ungefähr eine „erwachsene“ Darmflora?",
+    "answer": "Mit etwa drei Jahren",
+    "wrong": [
+     "Gleich nach der Geburt",
+     "Mit etwa zwölf Jahren",
+     "Mit etwa 25 Jahren"
+    ],
+    "explanation": "Bis dahin wechseln sich viele Bakterienarten ab, je nachdem, was das Kind in den Mund nimmt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mit etwa drei Jahren",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0063",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Do identical twins have the same gut bacteria?",
+    "answer": "No, their gut flora differs",
+    "wrong": [
+     "Yes, exactly the same",
+     "Yes, but only until they start school",
+     "Twins have no gut bacteria"
+    ],
+    "explanation": "They are hardly more alike than those of other siblings. Lifestyle, illness and chance shape gut flora too."
+   },
+   "de": {
+    "question": "Haben eineiige Zwillinge dieselben Darmbakterien?",
+    "answer": "Nein, ihre Darmflora ist nicht gleich",
+    "wrong": [
+     "Ja, genau dieselben",
+     "Ja, aber nur bis zur Schule",
+     "Zwillinge haben keine Darmbakterien"
+    ],
+    "explanation": "Sie ähneln sich kaum mehr als bei anderen Geschwistern. Lebensstil, Krankheiten und Zufall prägen die Darmflora mit."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nein, ihre Darmflora ist nicht gleich",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 9
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0064",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What have the gut bacteria of many Japanese people “borrowed” from marine bacteria?",
+    "answer": "A gene for digesting seaweed",
+    "wrong": [
+     "A gene against seasickness",
+     "A gene for fishy smell",
+     "A gene against sunburn"
+    ],
+    "explanation": "Such seaweed is wrapped around sushi, for example. European guts usually lack this tool."
+   },
+   "de": {
+    "question": "Was haben die Darmbakterien vieler Japaner von Meeresbakterien „geborgt“?",
+    "answer": "Ein Gen zum Verdauen von Meeresalgen",
+    "wrong": [
+     "Ein Gen gegen Seekrankheit",
+     "Ein Gen für Fischgeruch",
+     "Ein Gen gegen Sonnenbrand"
+    ],
+    "explanation": "Solche Algen sind etwa um Sushi gewickelt. Europäischen Därmen fehlt dieses Werkzeug meist."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ein Gen zum Verdauen von Meeresalgen",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 10
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0065",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did bees descend from before gut bacteria let them digest pollen?",
+    "answer": "Meat-eating wasps",
+    "wrong": [
+     "Ants",
+     "Butterflies",
+     "Flies"
+    ],
+    "explanation": "New gut microbes let them get energy from pollen, which turned them into vegetarians."
+   },
+   "de": {
+    "question": "Wovon stammen die Bienen ab, bevor Darmbakterien ihnen das Verdauen von Pollen ermöglichten?",
+    "answer": "Von fleischfressenden Wespen",
+    "wrong": [
+     "Von Ameisen",
+     "Von Schmetterlingen",
+     "Von Fliegen"
+    ],
+    "explanation": "Mit neuen Darmmikroben konnten sie Energie aus Pollen holen und wurden so zu Vegetariern."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Von fleischfressenden Wespen",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 11
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0066",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many genes do all of a person’s gut bacteria have together compared with the person?",
+    "answer": "About 150 times as many",
+    "wrong": [
+     "About half as many",
+     "Just as many",
+     "About ten times fewer"
+    ],
+    "explanation": "This huge collection of genes is called the microbiome."
+   },
+   "de": {
+    "question": "Wie viele Gene haben alle Darmbakterien eines Menschen zusammen im Vergleich zu ihm selbst?",
+    "answer": "Etwa 150-mal so viele",
+    "wrong": [
+     "Etwa halb so viele",
+     "Genauso viele",
+     "Etwa zehnmal weniger"
+    ],
+    "explanation": "Diese riesige Gensammlung nennt man Mikrobiom."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 150-mal so viele",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 12
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0067",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why does soya more often protect people in Asia against some diseases than people in the West?",
+    "answer": "Because of certain gut bacteria that get more out of soya",
+    "wrong": [
+     "Because of different human genes",
+     "Because Asian soya grows differently",
+     "Because people there drink more tea"
+    ],
+    "explanation": "More than half of Asians benefit, but only a quarter to a third of Westerners. Human genes do not explain it."
+   },
+   "de": {
+    "question": "Warum schützt Soja Menschen in Asien öfter vor manchen Krankheiten als Menschen im Westen?",
+    "answer": "Wegen bestimmter Darmbakterien, die mehr aus Soja herausholen",
+    "wrong": [
+     "Wegen anderer menschlicher Gene",
+     "Weil asiatisches Soja anders wächst",
+     "Weil man dort mehr Tee trinkt"
+    ],
+    "explanation": "Mehr als die Hälfte der Asiaten profitiert, im Westen nur ein Viertel bis ein Drittel. Mit den menschlichen Genen lässt sich das nicht erklären."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Wegen bestimmter Darmbakterien, die mehr aus Soja herausholen",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 13
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0068",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many “gut types” (enterotypes) did researchers in Heidelberg discover in 2011?",
+    "answer": "Three",
+    "wrong": [
+     "Two",
+     "Seven",
+     "Twelve"
+    ],
+    "explanation": "In each type one of three bacterial groups is in the majority, such as Bacteroides or Prevotella."
+   },
+   "de": {
+    "question": "Wie viele „Darmtypen“ (Enterotypen) entdeckten Heidelberger Forscher 2011?",
+    "answer": "Drei",
+    "wrong": [
+     "Zwei",
+     "Sieben",
+     "Zwölf"
+    ],
+    "explanation": "In jedem Typ stellt eine von drei Bakteriengruppen die Mehrheit, etwa Bacteroides oder Prevotella."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Drei",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 14
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0069",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which vitamin is also called vitamin H?",
+    "answer": "Biotin",
+    "wrong": [
+     "Folic acid",
+     "Vitamin C",
+     "Vitamin K"
+    ],
+    "explanation": "The H is said to stand for “Haut”, German for skin. A lot of raw egg white can cause a deficiency, because the avidin in it binds biotin."
+   },
+   "de": {
+    "question": "Welches Vitamin nennt man auch Vitamin H?",
+    "answer": "Biotin",
+    "wrong": [
+     "Folsäure",
+     "Vitamin C",
+     "Vitamin K"
+    ],
+    "explanation": "Das H soll für „Haut“ stehen. Viel rohes Eiklar kann einen Mangel auslösen, weil der Stoff Avidin darin Biotin bindet."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Biotin",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 15
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0070",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere",
+    "Körper"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why do some rodents eat their own droppings?",
+    "answer": "To make use of the protein in their gut bacteria",
+    "wrong": [
+     "Out of boredom",
+     "To save water",
+     "To fool predators"
+    ],
+    "explanation": "Like ours, their bacteria live far down the gut. Cows have theirs near the front and later digest the bacteria themselves."
+   },
+   "de": {
+    "question": "Warum fressen manche Nagetiere ihren eigenen Kot?",
+    "answer": "Um das Eiweiß der Darmbakterien zu nutzen",
+    "wrong": [
+     "Aus Langeweile",
+     "Um Wasser zu sparen",
+     "Um Feinde zu täuschen"
+    ],
+    "explanation": "Ihre Bakterien sitzen wie bei uns weit hinten im Darm. Kühe haben sie dagegen weit vorne und verdauen die Bakterien später selbst."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Um das Eiweiß der Darmbakterien zu nutzen",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 17
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0071",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which has more vitamins: fresh white cabbage or the sauerkraut made from it?",
+    "answer": "The sauerkraut",
+    "wrong": [
+     "The fresh cabbage",
+     "Both the same",
+     "Neither has vitamins"
+    ],
+    "explanation": "The lactic acid bacteria produce extra vitamins during fermentation."
+   },
+   "de": {
+    "question": "Was hat mehr Vitamine: frischer Weißkohl oder das Sauerkraut daraus?",
+    "answer": "Das Sauerkraut",
+    "wrong": [
+     "Der frische Weißkohl",
+     "Beide gleich viele",
+     "Keines von beiden hat Vitamine"
+    ],
+    "explanation": "Die Milchsäurebakterien stellen beim Gären zusätzliche Vitamine her."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Sauerkraut",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 18
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0072",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why did Maasai warriors in studies have low cholesterol despite eating lots of meat and milk?",
+    "answer": "Probably because of bacteria in their curdled milk",
+    "wrong": [
+     "Because of their height",
+     "Because they only drank camel milk",
+     "Because they drank a lot of coffee"
+    ],
+    "explanation": "In the 1970s researchers spent a long time looking for a mysterious substance in the milk. With curdled milk cholesterol fell by 18 per cent."
+   },
+   "de": {
+    "question": "Warum hatten Massai-Krieger in Studien trotz viel Fleisch und Milch niedrige Cholesterinwerte?",
+    "answer": "Vermutlich wegen Bakterien in ihrer geronnenen Milch",
+    "wrong": [
+     "Wegen ihrer Größe",
+     "Weil sie nur Kamelmilch tranken",
+     "Weil sie viel Kaffee tranken"
+    ],
+    "explanation": "Die Forscher suchten in den 1970er-Jahren lange nach einem geheimnisvollen Stoff in der Milch. Mit geronnener Milch sank der Cholesterinwert um 18 Prozent."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Vermutlich wegen Bakterien in ihrer geronnenen Milch",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 19
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0073",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does cholesterol get its name?",
+    "answer": "It was first found in gallstones",
+    "wrong": [
+     "It was discovered in cholera patients",
+     "After a researcher called Cholester",
+     "From “chlorine” and “star”"
+    ],
+    "explanation": "Greek “chole” means bile and “stereos” solid."
+   },
+   "de": {
+    "question": "Woher hat das Cholesterin seinen Namen?",
+    "answer": "Es wurde zuerst in Gallensteinen gefunden",
+    "wrong": [
+     "Es wurde in Cholera-Kranken entdeckt",
+     "Nach dem Forscher Cholester",
+     "Von „Chlor“ und „Stern“"
+    ],
+    "explanation": "Griechisch „chole“ heißt Galle, „stereos“ fest."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Es wurde zuerst in Gallensteinen gefunden",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 20
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0074",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "For which animals are salmonella part of the perfectly normal gut flora?",
+    "answer": "Reptiles",
+    "wrong": [
+     "Chickens",
+     "Cows",
+     "Fish"
+    ],
+    "explanation": "In chickens, by contrast, they cause illness. Ten minutes at 75 degrees kills them, but freezing does not."
+   },
+   "de": {
+    "question": "Für welche Tiere gehören Salmonellen zur ganz normalen Darmflora?",
+    "answer": "Für Reptilien",
+    "wrong": [
+     "Für Hühner",
+     "Für Kühe",
+     "Für Fische"
+    ],
+    "explanation": "Bei Hühnern machen sie dagegen krank. Zehn Minuten bei 75 Grad töten sie ab, Einfrieren dagegen nicht."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Für Reptilien",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 21
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0075",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Medizin",
+    "Entdeckungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How did the doctor Barry Marshall prove that the bacterium Helicobacter causes stomach inflammation?",
+    "answer": "He drank the bacteria himself",
+    "wrong": [
+     "He vaccinated his students",
+     "He examined mummies",
+     "He fed it to monkeys"
+    ],
+    "explanation": "Until then stress was thought to cause stomach ulcers. Marshall and John Warren won the Nobel Prize in Medicine in 2005."
+   },
+   "de": {
+    "question": "Wie bewies der Arzt Barry Marshall, dass das Bakterium Helicobacter Magenentzündungen auslöst?",
+    "answer": "Er trank die Bakterien selbst",
+    "wrong": [
+     "Er impfte seine Studenten",
+     "Er untersuchte Mumien",
+     "Er fütterte Affen damit"
+    ],
+    "explanation": "Bis dahin hielt man Stress für die Ursache von Magengeschwüren. Marshall und John Warren bekamen 2005 den Nobelpreis für Medizin."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Er trank die Bakterien selbst",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 22
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0076",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many people carry the stomach bacterium Helicobacter pylori?",
+    "answer": "About half of humanity",
+    "wrong": [
+     "Almost nobody",
+     "Only people in Africa",
+     "One in a thousand"
+    ],
+    "explanation": "It has accompanied humans for more than 50,000 years and migrated with them across the continents. Only some carriers develop problems."
+   },
+   "de": {
+    "question": "Wie viele Menschen tragen das Magenbakterium Helicobacter pylori in sich?",
+    "answer": "Etwa die Hälfte der Menschheit",
+    "wrong": [
+     "Fast niemand",
+     "Nur Menschen in Afrika",
+     "Jeder Tausendste"
+    ],
+    "explanation": "Es begleitet den Menschen seit mehr als 50.000 Jahren und wanderte mit ihm über die Kontinente. Nur ein Teil der Träger bekommt Beschwerden."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa die Hälfte der Menschheit",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 23
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0077",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Tiere",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How did big cats get their own Helicobacter stomach bacterium?",
+    "answer": "Long ago they ate humans and took over their germ",
+    "wrong": [
+     "They caught it from house cats",
+     "It came with fish from the sea",
+     "Through a vaccination at the zoo"
+    ],
+    "explanation": "The cat germ’s genes show it: it has lost abilities it needed for the human stomach."
+   },
+   "de": {
+    "question": "Wie kamen Großkatzen zu ihrem eigenen Magenbakterium Helicobacter?",
+    "answer": "Sie fraßen früher Menschen und übernahmen deren Keim",
+    "wrong": [
+     "Sie bekamen es von Hauskatzen",
+     "Es kam mit Fisch aus dem Meer",
+     "Durch eine Impfung im Zoo"
+    ],
+    "explanation": "Das zeigen die Gene des Katzenkeims: Ihm fehlen Fähigkeiten, die er für den menschlichen Magen brauchte."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sie fraßen früher Menschen und übernahmen deren Keim",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 24
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0078",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How does the parasite Toxoplasma change the behaviour of infected rats?",
+    "answer": "They lose their fear of the smell of cats",
+    "wrong": [
+     "They go blind",
+     "They stop eating",
+     "They can no longer swim"
+    ],
+    "explanation": "The parasite only reproduces in a cat’s gut. If the rats run into the cat’s jaws, it gets there. The rats remain afraid of dog urine."
+   },
+   "de": {
+    "question": "Wie verändert der Parasit Toxoplasma das Verhalten infizierter Ratten?",
+    "answer": "Sie verlieren die Angst vor Katzengeruch",
+    "wrong": [
+     "Sie werden blind",
+     "Sie hören auf zu fressen",
+     "Sie können nicht mehr schwimmen"
+    ],
+    "explanation": "Der Parasit vermehrt sich nur im Katzendarm. Laufen die Ratten der Katze in die Arme, kommt er dorthin. Hundeurin fürchten die Ratten weiterhin."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sie verlieren die Angst vor Katzengeruch",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 25
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0079",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Medizin",
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many people worldwide carry the parasite Toxoplasma?",
+    "answer": "About a third",
+    "wrong": [
+     "Almost nobody",
+     "Only cat owners",
+     "About one in a thousand"
+    ],
+    "explanation": "People are mainly infected via raw meat or cat faeces. That is why pregnant women should not clean the litter tray themselves."
+   },
+   "de": {
+    "question": "Wie viele Menschen weltweit tragen den Parasiten Toxoplasma in sich?",
+    "answer": "Etwa ein Drittel",
+    "wrong": [
+     "Fast niemand",
+     "Nur Katzenbesitzer",
+     "Etwa jeder Tausendste"
+    ],
+    "explanation": "Man steckt sich vor allem über rohes Fleisch oder Katzenkot an. Schwangere sollten deshalb das Katzenklo nicht selbst reinigen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa ein Drittel",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 26
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0080",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere",
+    "Pilze"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why are sows so keen to search for truffles?",
+    "answer": "Truffles smell like a boar",
+    "wrong": [
+     "Truffles taste sweet",
+     "They like the smell of earth",
+     "They are rewarded for it"
+    ],
+    "explanation": "Truffles contain a scent that also occurs in boar saliva. Today dogs are mostly used for the search, because they do not eat the truffles."
+   },
+   "de": {
+    "question": "Warum suchen Sauen so eifrig nach Trüffeln?",
+    "answer": "Trüffel riechen ähnlich wie ein Eber",
+    "wrong": [
+     "Trüffel schmecken süß",
+     "Sie mögen den Geruch von Erde",
+     "Sie werden dafür belohnt"
+    ],
+    "explanation": "Trüffel enthalten einen Duftstoff, der auch im Speichel von Ebern vorkommt. Heute nimmt man für die Suche meist Hunde, weil sie die Trüffel nicht fressen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Trüffel riechen ähnlich wie ein Eber",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 27
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0081",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Medizin",
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "When do pinworms lay their eggs at the anus?",
+    "answer": "At night, when you lie quietly in bed",
+    "wrong": [
+     "While you are eating",
+     "In the morning while you brush your teeth",
+     "Only in winter"
+    ],
+    "explanation": "The itching makes you scratch, and the eggs get back into the mouth on your fingers. Every second person has the worms at least once in their life."
+   },
+   "de": {
+    "question": "Wann legen Madenwürmer ihre Eier am Darmausgang ab?",
+    "answer": "Nachts, wenn man ruhig im Bett liegt",
+    "wrong": [
+     "Beim Essen",
+     "Morgens beim Zähneputzen",
+     "Nur im Winter"
+    ],
+    "explanation": "Das Jucken bringt einen zum Kratzen, und über die Finger gelangen die Eier wieder in den Mund. Jeder zweite Mensch hat die Würmer mindestens einmal im Leben."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nachts, wenn man ruhig im Bett liegt",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 28
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0082",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Natur",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many of all the bacteria in the world are dangerous to humans?",
+    "answer": "Only a very small share",
+    "wrong": [
+     "Almost all",
+     "About half",
+     "Exactly a third"
+    ],
+    "explanation": "More than 95 per cent of all bacteria do us no harm. Many even help us."
+   },
+   "de": {
+    "question": "Wie viele aller Bakterien auf der Welt sind für Menschen gefährlich?",
+    "answer": "Nur ein sehr kleiner Teil",
+    "wrong": [
+     "Fast alle",
+     "Etwa die Hälfte",
+     "Genau ein Drittel"
+    ],
+    "explanation": "Mehr als 95 Prozent aller Bakterien tun uns nichts. Viele helfen uns sogar."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nur ein sehr kleiner Teil",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 29
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0083",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Medizin",
+    "Natur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who makes most antibiotics in nature?",
+    "answer": "Bacteria and fungi",
+    "wrong": [
+     "Plants",
+     "Insects",
+     "Birds"
+    ],
+    "explanation": "They use these substances as weapons against each other. The best-known example is penicillin from a mould."
+   },
+   "de": {
+    "question": "Wer stellt in der Natur die meisten Antibiotika her?",
+    "answer": "Bakterien und Pilze",
+    "wrong": [
+     "Pflanzen",
+     "Insekten",
+     "Vögel"
+    ],
+    "explanation": "Sie benutzen die Stoffe als Waffen gegeneinander. Das bekannteste Beispiel ist das Penicillin aus einem Schimmelpilz."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bakterien und Pilze",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 30
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0084",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Medizin",
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Since when has it been illegal in the EU to add antibiotics to animal feed as “growth promoters”?",
+    "answer": "Since 2006",
+    "wrong": [
+     "Since 1950",
+     "Since 1975",
+     "It is still allowed"
+    ],
+    "explanation": "Small doses of antibiotics made the animals put on weight faster. But resistant germs develop more easily that way."
+   },
+   "de": {
+    "question": "Seit wann ist es in der EU verboten, Antibiotika als „Leistungssteigerer“ ins Tierfutter zu mischen?",
+    "answer": "Seit 2006",
+    "wrong": [
+     "Seit 1950",
+     "Seit 1975",
+     "Das ist bis heute erlaubt"
+    ],
+    "explanation": "Kleine Mengen Antibiotika ließen die Tiere schneller zunehmen. Dabei entstehen aber leichter resistente Keime."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Seit 2006",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 31
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0085",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Medizin",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Whose yoghurt theory made lactic acid bacteria famous in the early 20th century?",
+    "answer": "Ilya Mechnikov’s",
+    "wrong": [
+     "Louis Pasteur’s",
+     "Robert Koch’s",
+     "Alexander Fleming’s"
+    ],
+    "explanation": "He put the long lives of Bulgarian peasants down to their soured milk. That is why the yoghurt bacterium is called Lactobacillus bulgaricus."
+   },
+   "de": {
+    "question": "Wessen Joghurt-Theorie machte Anfang des 20. Jahrhunderts Milchsäurebakterien berühmt?",
+    "answer": "Die von Ilja Metschnikow",
+    "wrong": [
+     "Die von Louis Pasteur",
+     "Die von Robert Koch",
+     "Die von Alexander Fleming"
+    ],
+    "explanation": "Er führte das lange Leben bulgarischer Bauern auf ihre Sauermilch zurück. Das Joghurtbakterium heißt deshalb Lactobacillus bulgaricus."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die von Ilja Metschnikow",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 32
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0086",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Medizin",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the probiotic bacterial strain “E. coli Nissle 1917” named after?",
+    "answer": "The doctor Alfred Nissle, who found it in a soldier in 1917",
+    "wrong": [
+     "A town in Denmark",
+     "A yoghurt from 1917",
+     "A ship"
+    ],
+    "explanation": "In the First World War the soldier was the only one in his group not to catch dysentery. The bacterium is still sold as a medicine."
+   },
+   "de": {
+    "question": "Wonach ist der probiotische Bakterienstamm „E. coli Nissle 1917“ benannt?",
+    "answer": "Nach dem Arzt Alfred Nissle, der ihn 1917 bei einem Soldaten fand",
+    "wrong": [
+     "Nach einer Stadt in Dänemark",
+     "Nach einem Joghurt aus dem Jahr 1917",
+     "Nach einem Schiff"
+    ],
+    "explanation": "Der Soldat war im Ersten Weltkrieg als Einziger seiner Gruppe nicht an Ruhr erkrankt. Das Bakterium wird bis heute als Medikament verkauft."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nach dem Arzt Alfred Nissle, der ihn 1917 bei einem Soldaten fand",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 33
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0087",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How well does a faecal transplant help against severe diarrhoea caused by the germ Clostridium difficile?",
+    "answer": "In about 90 per cent of cases",
+    "wrong": [
+     "In about 5 per cent of cases",
+     "Not at all",
+     "Only in children"
+    ],
+    "explanation": "The patient receives prepared stool from a healthy donor, whose bacteria recolonise the gut."
+   },
+   "de": {
+    "question": "Wie gut hilft eine Stuhltransplantation gegen schweren Durchfall durch den Keim Clostridium difficile?",
+    "answer": "In etwa 90 Prozent der Fälle",
+    "wrong": [
+     "In etwa 5 Prozent der Fälle",
+     "Gar nicht",
+     "Nur bei Kindern"
+    ],
+    "explanation": "Dabei bekommt der Kranke aufbereiteten Stuhl eines gesunden Spenders, dessen Bakterien den Darm neu besiedeln."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In etwa 90 Prozent der Fälle",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 34
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0088",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How much fibre should you eat a day, and how much do most Europeans eat?",
+    "answer": "30 grams, most manage only about half",
+    "wrong": [
+     "5 grams, most eat far more",
+     "100 grams, most eat enough",
+     "1 kilogram, nobody manages it"
+    ],
+    "explanation": "Good sources for gut bacteria include onions, garlic, leeks, asparagus, chicory and artichokes."
+   },
+   "de": {
+    "question": "Wie viel Ballaststoffe sollte man am Tag essen, und wie viel essen die meisten Europäer?",
+    "answer": "30 Gramm, die meisten schaffen nur etwa die Hälfte",
+    "wrong": [
+     "5 Gramm, die meisten essen viel mehr",
+     "100 Gramm, die meisten essen genug",
+     "1 Kilogramm, niemand schafft das"
+    ],
+    "explanation": "Gute Quellen für die Darmbakterien sind etwa Zwiebeln, Knoblauch, Lauch, Spargel, Chicorée und Artischocken."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "30 Gramm, die meisten schaffen nur etwa die Hälfte",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 35
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "edc-0089",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "hard",
+   "tags": [
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much salt do you use for one kilogram of homemade sauerkraut?",
+    "answer": "10 to 15 grams",
+    "wrong": [
+     "Half a kilogram",
+     "None at all",
+     "200 grams"
+    ],
+    "explanation": "The salt draws juice out of the cabbage and keeps bad germs away. The lactic acid bacteria on the vegetables do the rest."
+   },
+   "de": {
+    "question": "Wie viel Salz nimmt man ungefähr für ein Kilogramm selbst gemachtes Sauerkraut?",
+    "answer": "10 bis 15 Gramm",
+    "wrong": [
+     "Ein halbes Kilogramm",
+     "Gar keines",
+     "200 Gramm"
+    ],
+    "explanation": "Das Salz zieht Saft aus dem Kohl und hält schlechte Keime fern. Die Milchsäurebakterien vom Gemüse erledigen den Rest."
+   },
+   "source": {
+    "type": "book",
+    "title": "Darm mit Charme",
+    "file": "Darm mit Charme - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "10 bis 15 Gramm",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}

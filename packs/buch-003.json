@@ -18,7 +18,8 @@
      "Black Bart",
      "Calico Jack",
      "Captain Kidd"
-    ]
+    ],
+    "explanation": "He is said to have twisted burning fuses into his beard to spread fear. He was killed off North Carolina in 1718."
    },
    "de": {
     "question": "Unter welchem Namen war der Pirat Edward Teach besser bekannt?",
@@ -27,7 +28,8 @@
      "Black Bart",
      "Calico Jack",
      "Captain Kidd"
-    ]
+    ],
+    "explanation": "Er soll brennende Lunten in seinen Bart geflochten haben, um Angst zu verbreiten. 1718 wurde er vor North Carolina getötet."
    },
    "source": {
     "type": "book",
@@ -47,7 +49,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -71,7 +73,8 @@
      "Seven",
      "Ten",
      "Twelve"
-    ]
+    ],
+    "explanation": "“Fifteen men on the dead man’s chest – yo ho ho, and a bottle of rum!” sing the pirates in “Treasure Island”."
    },
    "de": {
     "question": "Wie viele Männer saßen laut dem Piratenlied „auf der Kiste des toten Mannes“?",
@@ -80,7 +83,8 @@
      "Sieben",
      "Zehn",
      "Zwölf"
-    ]
+    ],
+    "explanation": "„Fifteen men on the dead man’s chest – yo ho ho, and a bottle of rum!“ singen die Piraten in „Die Schatzinsel“."
    },
    "source": {
     "type": "book",
@@ -100,7 +104,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -124,7 +128,8 @@
      "Sir Walter Raleigh",
      "Christopher Columbus",
      "Ferdinand Magellan"
-    ]
+    ],
+    "explanation": "In it, Drake sailed around the world from 1577 to 1580, the second captain to do so."
    },
    "de": {
     "question": "Wer war Kapitän der „Golden Hind“?",
@@ -133,7 +138,8 @@
      "Sir Walter Raleigh",
      "Christoph Kolumbus",
      "Ferdinand Magellan"
-    ]
+    ],
+    "explanation": "Drake umsegelte damit von 1577 bis 1580 als zweiter Kapitän die Welt."
    },
    "source": {
     "type": "book",
@@ -153,7 +159,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -177,7 +183,8 @@
      "A rapier",
      "A claymore",
      "An épée"
-    ]
+    ],
+    "explanation": "The short, broad blade was handy for fighting on deck, where space was tight."
    },
    "de": {
     "question": "Wie hieß das kurze Säbelschwert, das Piraten und andere Seeleute benutzten?",
@@ -186,7 +193,8 @@
      "Rapier",
      "Claymore",
      "Degen"
-    ]
+    ],
+    "explanation": "Die kurze, breite Klinge war praktisch beim Kampf an Deck, wo wenig Platz war."
    },
    "source": {
     "type": "book",
@@ -206,7 +214,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -230,7 +238,8 @@
      "A shark bit it off",
      "A cannon exploded in his hand",
      "It froze off in a storm"
-    ]
+    ],
+    "explanation": "Peter Pan cut his hand off. The crocodile also swallowed a clock, which is why it ticks."
    },
    "de": {
     "question": "Wie verlor Kapitän Hook in „Peter Pan“ seine Hand?",
@@ -239,7 +248,8 @@
      "Ein Hai biss sie ab",
      "Eine Kanone explodierte",
      "Sie erfror im Sturm"
-    ]
+    ],
+    "explanation": "Peter Pan schlug ihm die Hand ab. Das Krokodil hat auch einen Wecker verschluckt, deshalb tickt es."
    },
    "source": {
     "type": "book",
@@ -259,7 +269,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -283,7 +293,8 @@
      "Mother Courage",
      "Rise and Fall of the City of Mahagonny",
      "The Good Person of Szechwan"
-    ]
+    ],
+    "explanation": "The music is by Kurt Weill. The best-known song is “Mack the Knife”."
    },
    "de": {
     "question": "Welches Musikstück von Bertolt Brecht beruht auf John Gays „The Beggar’s Opera“?",
@@ -292,7 +303,8 @@
      "Mutter Courage",
      "Aufstieg und Fall der Stadt Mahagonny",
      "Der gute Mensch von Sezuan"
-    ]
+    ],
+    "explanation": "Die Musik schrieb Kurt Weill. Bekanntestes Lied ist „Die Moritat von Mackie Messer“."
    },
    "source": {
     "type": "book",
@@ -312,7 +324,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -335,7 +347,8 @@
      "Richard Nixon",
      "Hubert Humphrey",
      "Robert Kennedy"
-    ]
+    ],
+    "explanation": "After the 1963 assassination, Johnson was sworn in as president on board the plane."
    },
    "de": {
     "question": "Wer war Vizepräsident unter John F. Kennedy?",
@@ -344,7 +357,8 @@
      "Richard Nixon",
      "Hubert Humphrey",
      "Robert Kennedy"
-    ]
+    ],
+    "explanation": "Nach dem Attentat 1963 wurde Johnson noch im Flugzeug als Präsident vereidigt."
    },
    "source": {
     "type": "book",
@@ -364,7 +378,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -388,7 +402,8 @@
      "Harry S. Truman",
      "John F. Kennedy",
      "Franklin D. Roosevelt"
-    ]
+    ],
+    "explanation": "Eisenhower led the Normandy landings in the Second World War and was president from 1953 to 1961."
    },
    "de": {
     "question": "Welcher US-Präsident hatte den Spitznamen „Ike“?",
@@ -397,7 +412,8 @@
      "Harry S. Truman",
      "John F. Kennedy",
      "Franklin D. Roosevelt"
-    ]
+    ],
+    "explanation": "Eisenhower führte im Zweiten Weltkrieg die Landung in der Normandie und war von 1953 bis 1961 Präsident."
    },
    "source": {
     "type": "book",
@@ -417,7 +433,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -440,7 +456,8 @@
      "Jezebel",
      "Delilah",
      "Bathsheba"
-    ]
+    ],
+    "explanation": "According to the Bible she danced for King Herod, who promised her any wish. Her mother put her up to it."
    },
    "de": {
     "question": "Wer verlangte den Kopf Johannes des Täufers?",
@@ -449,7 +466,8 @@
      "Isebel",
      "Delila",
      "Batseba"
-    ]
+    ],
+    "explanation": "Laut Bibel tanzte sie für König Herodes, der ihr dafür jeden Wunsch erfüllen wollte. Ihre Mutter stiftete sie an."
    },
    "source": {
     "type": "book",
@@ -469,7 +487,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -492,7 +510,8 @@
      "Horseshoes",
      "Candles",
      "Wheels"
-    ]
+    ],
+    "explanation": "The word comes from the Latin “cupa”, barrel. In English the trade is called “cooper”."
    },
    "de": {
     "question": "Was stellt ein Küfer (Böttcher) her?",
@@ -501,7 +520,8 @@
      "Hufeisen",
      "Kerzen",
      "Räder"
-    ]
+    ],
+    "explanation": "Das Wort kommt vom lateinischen „cupa“, Fass. Im Englischen heißt der Beruf „cooper“."
    },
    "source": {
     "type": "book",
@@ -521,7 +541,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -545,7 +565,8 @@
      "A sett",
      "An eyrie",
      "A form"
-    ]
+    ],
+    "explanation": "The round drey of twigs and moss usually sits high up in the fork of a branch."
    },
    "de": {
     "question": "Wie heißt das Nest eines Eichhörnchens?",
@@ -554,7 +575,8 @@
      "Bau",
      "Horst",
      "Sasse"
-    ]
+    ],
+    "explanation": "Der kugelige Kobel aus Zweigen und Moos sitzt meist hoch oben in einer Astgabel."
    },
    "source": {
     "type": "book",
@@ -574,7 +596,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -597,7 +619,8 @@
      "Pebble Beach, California",
      "Pinehurst, North Carolina",
      "St Andrews, Scotland"
-    ]
+    ],
+    "explanation": "The winner receives a green jacket there."
    },
    "de": {
     "question": "Wo wird das Golfturnier US Masters ausgetragen?",
@@ -606,7 +629,8 @@
      "In Pebble Beach, Kalifornien",
      "In Pinehurst, North Carolina",
      "In St Andrews, Schottland"
-    ]
+    ],
+    "explanation": "Der Sieger bekommt dort ein grünes Jackett."
    },
    "source": {
     "type": "book",
@@ -626,7 +650,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -649,7 +673,8 @@
      "Typhus",
      "The plague",
      "Tuberculosis"
-    ]
+    ],
+    "explanation": "The novella was published in 1912. Luchino Visconti filmed it in 1971."
    },
    "de": {
     "question": "An welcher Krankheit stirbt Gustav von Aschenbach in Thomas Manns „Der Tod in Venedig“?",
@@ -658,7 +683,8 @@
      "Am Typhus",
      "An der Pest",
      "An Tuberkulose"
-    ]
+    ],
+    "explanation": "Die Novelle erschien 1912. Luchino Visconti verfilmte sie 1971."
    },
    "source": {
     "type": "book",
@@ -678,7 +704,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -701,7 +727,8 @@
      "Honda",
      "Nissan",
      "Ford"
-    ]
+    ],
+    "explanation": "The Prius came out in 1997 as the first mass-produced hybrid car."
    },
    "de": {
     "question": "Welcher Autohersteller baut den Highlander, den Prius und den Tundra?",
@@ -710,7 +737,8 @@
      "Honda",
      "Nissan",
      "Ford"
-    ]
+    ],
+    "explanation": "Der Prius kam 1997 als erstes Hybridauto in Großserie auf den Markt."
    },
    "source": {
     "type": "book",
@@ -730,7 +758,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -754,7 +782,8 @@
      "Spandau Ballet",
      "Depeche Mode",
      "A-ha"
-    ]
+    ],
+    "explanation": "The Birmingham band named itself after a character in the film “Barbarella”."
    },
    "de": {
     "question": "Wer hatte Hits mit „Girls on Film“, „Hungry Like the Wolf“ und „Rio“?",
@@ -763,7 +792,8 @@
      "Spandau Ballet",
      "Depeche Mode",
      "A-ha"
-    ]
+    ],
+    "explanation": "Die Band aus Birmingham benannte sich nach einer Figur aus dem Film „Barbarella“."
    },
    "source": {
     "type": "book",
@@ -783,7 +813,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -862,7 +892,8 @@
      "Morocco",
      "Algeria",
      "Egypt"
-    ]
+    ],
+    "explanation": "It is Cape Ras ben Sakka near Bizerte. Sicily is not far from there."
    },
    "de": {
     "question": "In welchem Land liegt der nördlichste Punkt Afrikas?",
@@ -871,7 +902,8 @@
      "In Marokko",
      "In Algerien",
      "In Ägypten"
-    ]
+    ],
+    "explanation": "Es ist das Kap Ras ben Sakka bei Bizerta. Von dort ist Sizilien nicht weit."
    },
    "source": {
     "type": "book",
@@ -891,7 +923,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -915,7 +947,8 @@
      "Brazil",
      "Norway",
      "South Africa"
-    ]
+    ],
+    "explanation": "Angel Falls drops almost 1,000 metres. It is named after the pilot Jimmie Angel."
    },
    "de": {
     "question": "In welchem Land ist der höchste Wasserfall der Welt?",
@@ -924,7 +957,8 @@
      "In Brasilien",
      "In Norwegen",
      "In Südafrika"
-    ]
+    ],
+    "explanation": "Der Salto Ángel stürzt fast 1000 Meter in die Tiefe. Benannt ist er nach dem Piloten Jimmie Angel."
    },
    "source": {
     "type": "book",
@@ -944,7 +978,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -968,7 +1002,8 @@
      "Bosnia and Herzegovina",
      "Slovenia",
      "Belgium"
-    ]
+    ],
+    "explanation": "Monaco has only about four kilometres of Mediterranean coast."
    },
    "de": {
     "question": "Welches Land, das nicht vom Meer abgeschnitten ist, hat die kürzeste Küste?",
@@ -977,7 +1012,8 @@
      "Bosnien und Herzegowina",
      "Slowenien",
      "Belgien"
-    ]
+    ],
+    "explanation": "Monaco hat nur rund vier Kilometer Küste am Mittelmeer."
    },
    "source": {
     "type": "book",
@@ -997,7 +1033,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1021,7 +1057,8 @@
      "Libya",
      "Algeria",
      "Sudan"
-    ]
+    ],
+    "explanation": "The desert depression in the north-west lies up to 133 metres below sea level."
    },
    "de": {
     "question": "In welchem Land liegt die Qattara-Senke?",
@@ -1030,7 +1067,8 @@
      "In Libyen",
      "In Algerien",
      "Im Sudan"
-    ]
+    ],
+    "explanation": "Die Wüstensenke im Nordwesten liegt bis zu 133 Meter unter dem Meeresspiegel."
    },
    "source": {
     "type": "book",
@@ -1050,7 +1088,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1074,7 +1112,8 @@
      "The lithosphere",
      "The outer core",
      "The magma belt"
-    ]
+    ],
+    "explanation": "It reaches almost 2,900 kilometres deep and makes up most of the Earth’s volume."
    },
    "de": {
     "question": "Wie heißt der Teil der Erde zwischen Kern und Kruste?",
@@ -1083,7 +1122,8 @@
      "Die Lithosphäre",
      "Der äußere Kern",
      "Der Magmagürtel"
-    ]
+    ],
+    "explanation": "Er reicht fast 2900 Kilometer tief und macht den größten Teil des Erdvolumens aus."
    },
    "source": {
     "type": "book",
@@ -1103,7 +1143,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1126,7 +1166,8 @@
      "Ocean currents",
      "Mountains",
      "Cocktails"
-    ]
+    ],
+    "explanation": "The Fremantle Doctor is a cooling sea breeze in Western Australia, the Diablo a hot wind in California."
    },
    "de": {
     "question": "Was sind der Diablo, der Elephanta und der Fremantle Doctor?",
@@ -1135,7 +1176,8 @@
      "Meeresströmungen",
      "Berge",
      "Cocktails"
-    ]
+    ],
+    "explanation": "Der Fremantle Doctor ist eine kühlende Seebrise in Westaustralien, der Diablo ein heißer Wind in Kalifornien."
    },
    "source": {
     "type": "book",
@@ -1155,7 +1197,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1179,7 +1221,8 @@
      "The Atlantic",
      "The Indian Ocean",
      "The Arctic Ocean"
-    ]
+    ],
+    "explanation": "In the Mariana Trench it goes down almost 11,000 metres."
    },
    "de": {
     "question": "Das Challengertief ist der tiefste Punkt welches Ozeans?",
@@ -1188,7 +1231,8 @@
      "Des Atlantiks",
      "Des Indischen Ozeans",
      "Des Arktischen Ozeans"
-    ]
+    ],
+    "explanation": "Im Marianengraben geht es fast 11.000 Meter hinunter."
    },
    "source": {
     "type": "book",
@@ -1208,7 +1252,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1231,7 +1275,8 @@
      "The Mediterranean",
      "The Arabian Sea",
      "The Persian Gulf"
-    ]
+    ],
+    "explanation": "It is very salty and warm and famous for its coral reefs."
    },
    "de": {
     "question": "Welches Meer grenzt an Ägypten, Sudan, Eritrea, Dschibuti, Saudi-Arabien und Jemen?",
@@ -1240,7 +1285,8 @@
      "Das Mittelmeer",
      "Das Arabische Meer",
      "Der Persische Golf"
-    ]
+    ],
+    "explanation": "Es ist sehr salzig und warm und für seine Korallenriffe berühmt."
    },
    "source": {
     "type": "book",
@@ -1260,7 +1306,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1284,7 +1330,8 @@
      "Cooked in butter",
      "Lightly salted",
      "Very soft"
-    ]
+    ],
+    "explanation": "The pasta is cooked but still has some bite when you chew it."
    },
    "de": {
     "question": "Was bedeutet „al dente“?",
@@ -1293,7 +1340,8 @@
      "In Butter gegart",
      "Leicht gesalzen",
      "Ganz weich"
-    ]
+    ],
+    "explanation": "Die Nudeln sind gar, haben aber beim Kauen noch etwas Biss."
    },
    "source": {
     "type": "book",
@@ -1313,7 +1361,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1336,7 +1384,8 @@
      "Prawns",
      "Mussels",
      "Cod"
-    ]
+    ],
+    "explanation": "They are usually rings of squid, fried in batter."
    },
    "de": {
     "question": "Was ist die Hauptzutat von Calamares?",
@@ -1345,7 +1394,8 @@
      "Garnelen",
      "Miesmuscheln",
      "Kabeljau"
-    ]
+    ],
+    "explanation": "Meist sind es Ringe vom Kalmar, frittiert in Teig."
    },
    "source": {
     "type": "book",
@@ -1365,7 +1415,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1389,7 +1439,8 @@
      "Romania",
      "Czech Republic",
      "Poland"
-    ]
+    ],
+    "explanation": "The Hungarian “gulyás” was originally the soup of cattle herders."
    },
    "de": {
     "question": "Aus welchem Land stammt das Gulasch?",
@@ -1398,7 +1449,8 @@
      "Aus Rumänien",
      "Aus Tschechien",
      "Aus Polen"
-    ]
+    ],
+    "explanation": "Das ungarische „gulyás“ war ursprünglich die Suppe der Rinderhirten."
    },
    "source": {
     "type": "book",
@@ -1418,7 +1470,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1441,7 +1493,8 @@
      "Mackerel",
      "Sardine",
      "Eel"
-    ]
+    ],
+    "explanation": "The pickled herring fillet is rolled around gherkin and onion and held with a wooden skewer."
    },
    "de": {
     "question": "Aus welchem Fisch wird ein Rollmops gemacht?",
@@ -1450,7 +1503,8 @@
      "Aus Makrele",
      "Aus Sardine",
      "Aus Aal"
-    ]
+    ],
+    "explanation": "Der eingelegte Heringsfilet wird um eine Gurke und Zwiebeln gerollt und mit einem Holzspieß festgesteckt."
    },
    "source": {
     "type": "book",
@@ -1470,7 +1524,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1493,7 +1547,8 @@
      "Lettuce",
      "Apples",
      "Potatoes"
-    ]
+    ],
+    "explanation": "“Savoy” is the savoy cabbage, named after the Savoy region."
    },
    "de": {
     "question": "Christmas Drumhead, January King und Savoy sind Sorten von was?",
@@ -1502,7 +1557,8 @@
      "Salat",
      "Äpfeln",
      "Kartoffeln"
-    ]
+    ],
+    "explanation": "„Savoy“ ist der Wirsing. Benannt ist er nach der Region Savoyen."
    },
    "source": {
     "type": "book",
@@ -1522,7 +1578,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1546,7 +1602,8 @@
      "Butter",
      "Yoghurt",
      "Cream"
-    ]
+    ],
+    "explanation": "The American writer meant that milk only becomes truly long-lasting as cheese."
    },
    "de": {
     "question": "Welches Lebensmittel nannte Clifton Fadiman „den Sprung der Milch in die Unsterblichkeit“?",
@@ -1555,7 +1612,8 @@
      "Butter",
      "Joghurt",
      "Sahne"
-    ]
+    ],
+    "explanation": "Der US-Autor meinte, dass Milch erst im Käse richtig haltbar wird."
    },
    "source": {
     "type": "book",
@@ -1575,7 +1633,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1599,7 +1657,8 @@
      "Juno",
      "Jupiter",
      "Julius Caesar"
-    ]
+    ],
+    "explanation": "Janus has two faces, one looking back and one forward, like the first month of the year."
    },
    "de": {
     "question": "Nach wem ist der Monat Januar benannt?",
@@ -1608,7 +1667,8 @@
      "Nach Juno",
      "Nach Jupiter",
      "Nach Julius Cäsar"
-    ]
+    ],
+    "explanation": "Janus hat zwei Gesichter: eines blickt zurück, eines nach vorn, wie der erste Monat des Jahres."
    },
    "source": {
     "type": "book",
@@ -1628,7 +1688,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1651,7 +1711,8 @@
      "Lentils",
      "Aubergine",
      "Broad beans"
-    ]
+    ],
+    "explanation": "The chickpea purée is mixed with sesame paste, lemon and garlic."
    },
    "de": {
     "question": "Was ist die Hauptzutat von Hummus?",
@@ -1660,7 +1721,8 @@
      "Linsen",
      "Melanzani",
      "Saubohnen"
-    ]
+    ],
+    "explanation": "Das Püree aus Kichererbsen wird mit Sesampaste, Zitrone und Knoblauch angemacht."
    },
    "source": {
     "type": "book",
@@ -1680,7 +1742,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1704,7 +1766,8 @@
      "Aristotle",
      "Socrates",
      "Pythagoras"
-    ]
+    ],
+    "explanation": "The school was in a grove dedicated to the hero Akademos, which gave us the word “academy”."
    },
    "de": {
     "question": "Wer gründete 387 v. Chr. eine berühmte Akademie in Athen?",
@@ -1713,7 +1776,8 @@
      "Aristoteles",
      "Sokrates",
      "Pythagoras"
-    ]
+    ],
+    "explanation": "Die Schule lag in einem Hain, der dem Helden Akademos geweiht war. Daher kommt das Wort „Akademie“."
    },
    "source": {
     "type": "book",
@@ -1733,7 +1797,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1757,7 +1821,8 @@
      "Genesis",
      "Yes",
      "Led Zeppelin"
-    ]
+    ],
+    "explanation": "The 1970 cover shows nothing but a cow in a field."
    },
    "de": {
     "question": "Wer veröffentlichte das Album „Atom Heart Mother“?",
@@ -1766,7 +1831,8 @@
      "Genesis",
      "Yes",
      "Led Zeppelin"
-    ]
+    ],
+    "explanation": "Auf dem Cover von 1970 ist nur eine Kuh auf einer Wiese zu sehen."
    },
    "source": {
     "type": "book",
@@ -1786,7 +1852,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1809,7 +1875,8 @@
      "January",
      "March",
      "April"
-    ]
+    ],
+    "explanation": "In ancient times the purple quartz was thought to protect against drunkenness. “Amethystos” means “not intoxicated”."
    },
    "de": {
     "question": "Der Amethyst ist der Geburtsstein welches Monats?",
@@ -1818,7 +1885,8 @@
      "Jänner",
      "März",
      "April"
-    ]
+    ],
+    "explanation": "Der violette Quarz galt in der Antike als Schutz vor Trunkenheit. „Amethystos“ heißt „nicht berauscht“."
    },
    "source": {
     "type": "book",
@@ -1838,7 +1906,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1862,7 +1930,8 @@
      "Perseus",
      "Theseus",
      "Achilles"
-    ]
+    ],
+    "explanation": "It was the first of his twelve labours. Afterwards he wore the lion’s skin as a cloak."
    },
    "de": {
     "question": "Welcher Held der Mythologie tötete den Nemeischen Löwen?",
@@ -1871,7 +1940,8 @@
      "Perseus",
      "Theseus",
      "Achilles"
-    ]
+    ],
+    "explanation": "Das war die erste seiner zwölf Aufgaben. Danach trug er das Fell des Löwen als Umhang."
    },
    "source": {
     "type": "book",
@@ -1891,7 +1961,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1914,7 +1984,8 @@
      "World War I",
      "The Korean War",
      "The Vietnam War"
-    ]
+    ],
+    "explanation": "Napalm was developed at Harvard and first used in 1944. It became notorious mainly through the Vietnam War."
    },
    "de": {
     "question": "In welchem Krieg wurde Napalm zum ersten Mal als Waffe eingesetzt?",
@@ -1923,7 +1994,8 @@
      "Im Ersten Weltkrieg",
      "Im Koreakrieg",
      "Im Vietnamkrieg"
-    ]
+    ],
+    "explanation": "Napalm wurde in Harvard entwickelt und 1944 erstmals eingesetzt. Bekannt wurde es vor allem durch den Vietnamkrieg."
    },
    "source": {
     "type": "book",
@@ -1943,7 +2015,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1967,7 +2039,8 @@
      "Mia Farrow",
      "Meryl Streep",
      "Goldie Hawn"
-    ]
+    ],
+    "explanation": "Keaton won the Oscar for it. Her menswear look in the film became a fashion trend."
    },
    "de": {
     "question": "Wer spielte 1977 im Film „Der Stadtneurotiker“ (Annie Hall) Woody Allens große Liebe?",
@@ -1976,7 +2049,8 @@
      "Mia Farrow",
      "Meryl Streep",
      "Goldie Hawn"
-    ]
+    ],
+    "explanation": "Keaton gewann dafür den Oscar. Ihr Männerkleidungsstil im Film wurde zum Modetrend."
    },
    "source": {
     "type": "book",
@@ -1996,7 +2070,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2020,7 +2094,8 @@
      "Ferdinand Porsche",
      "Enzo Ferrari",
      "Colin Chapman"
-    ]
+    ],
+    "explanation": "The small car came out in 1959. The wheels sit at the very corners to leave plenty of room inside."
    },
    "de": {
     "question": "Wer entwarf den Mini?",
@@ -2029,7 +2104,8 @@
      "Ferdinand Porsche",
      "Enzo Ferrari",
      "Colin Chapman"
-    ]
+    ],
+    "explanation": "Der Kleinwagen kam 1959 auf den Markt. Die Räder sitzen ganz außen, damit innen viel Platz bleibt."
    },
    "source": {
     "type": "book",
@@ -2049,7 +2125,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2072,7 +2148,8 @@
      "The Charleston",
      "The quickstep",
      "The tango"
-    ]
+    ],
+    "explanation": "The dance is named after the vaudeville performer who showed it in New York."
    },
    "de": {
     "question": "Welchen Tanz erfand Harry Fox im Jahr 1914?",
@@ -2081,7 +2158,8 @@
      "Den Charleston",
      "Den Quickstep",
      "Den Tango"
-    ]
+    ],
+    "explanation": "Der Tanz ist nach dem Varietékünstler benannt, der ihn in New York vorführte."
    },
    "source": {
     "type": "book",
@@ -2101,7 +2179,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2125,7 +2203,8 @@
      "A chopstick",
      "A type of noodle",
      "A tea bowl"
-    ]
+    ],
+    "explanation": "The figure-hugging Chinese dress with a stand-up collar is also called a qipao."
    },
    "de": {
     "question": "Ist ein Cheongsam ein Kleid, ein Essstäbchen oder eine Nudelsorte?",
@@ -2134,7 +2213,8 @@
      "Ein Essstäbchen",
      "Eine Nudelsorte",
      "Eine Teeschale"
-    ]
+    ],
+    "explanation": "Das eng anliegende chinesische Kleid mit Stehkragen heißt auch Qipao."
    },
    "source": {
     "type": "book",
@@ -2154,7 +2234,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2177,7 +2257,8 @@
      "Giuseppe Verdi",
      "Jacques Offenbach",
      "Giacomo Puccini"
-    ]
+    ],
+    "explanation": "At its 1875 premiere in Paris the opera had a cool reception. Bizet died three months later."
    },
    "de": {
     "question": "Wer schrieb die Oper „Carmen“?",
@@ -2186,7 +2267,8 @@
      "Giuseppe Verdi",
      "Jacques Offenbach",
      "Giacomo Puccini"
-    ]
+    ],
+    "explanation": "Bei der Uraufführung 1875 in Paris wurde die Oper eher kühl aufgenommen. Bizet starb drei Monate später."
    },
    "source": {
     "type": "book",
@@ -2206,7 +2288,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2230,7 +2312,8 @@
      "Le Corbusier",
      "Antoni Gaudí",
      "Walter Gropius"
-    ]
+    ],
+    "explanation": "He designed it in 1929 for the German pavilion at the Barcelona International Exposition."
    },
    "de": {
     "question": "Welcher berühmte Architekt entwarf den „Barcelona-Sessel“?",
@@ -2239,7 +2322,8 @@
      "Le Corbusier",
      "Antoni Gaudí",
      "Walter Gropius"
-    ]
+    ],
+    "explanation": "Er entwarf ihn 1929 für den deutschen Pavillon der Weltausstellung in Barcelona."
    },
    "source": {
     "type": "book",
@@ -2259,7 +2343,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2283,7 +2367,8 @@
      "Brego",
      "Snowmane",
      "Bill"
-    ]
+    ],
+    "explanation": "The silver-grey horse is the lord of the Mearas, the noblest horses of Rohan."
    },
    "de": {
     "question": "Wie heißt Gandalfs Pferd in „Der Herr der Ringe“?",
@@ -2292,7 +2377,8 @@
      "Brego",
      "Schneemähne",
      "Lutz"
-    ]
+    ],
+    "explanation": "Das silbergraue Pferd ist der Fürst der Mearas, der edelsten Pferde Rohans."
    },
    "source": {
     "type": "book",
@@ -2312,7 +2398,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2336,7 +2422,8 @@
      "Brave New World",
      "Fahrenheit 451",
      "Animal Farm"
-    ]
+    ],
+    "explanation": "It means believing two contradictory things at once, such as “war is peace”."
    },
    "de": {
     "question": "Mit welchem Roman verbindet man den Begriff „Doppeldenk“?",
@@ -2345,7 +2432,8 @@
      "Schöne neue Welt",
      "Fahrenheit 451",
      "Farm der Tiere"
-    ]
+    ],
+    "explanation": "Gemeint ist, zwei sich widersprechende Dinge gleichzeitig zu glauben, etwa „Krieg ist Frieden“."
    },
    "source": {
     "type": "book",
@@ -2365,7 +2453,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2389,7 +2477,8 @@
      "Casablanca",
      "The Treasure of the Sierra Madre",
      "Key Largo"
-    ]
+    ],
+    "explanation": "Bogart won his only Oscar for the 1951 film, alongside Katharine Hepburn."
    },
    "de": {
     "question": "Welcher in Afrika spielende Roman von C. S. Forester wurde mit Humphrey Bogart ein großer Filmerfolg?",
@@ -2398,7 +2487,8 @@
      "Casablanca",
      "Der Schatz der Sierra Madre",
      "Gangster in Key Largo"
-    ]
+    ],
+    "explanation": "Für den Film von 1951 bekam Bogart seinen einzigen Oscar. An seiner Seite spielte Katharine Hepburn."
    },
    "source": {
     "type": "book",
@@ -2418,7 +2508,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2442,7 +2532,8 @@
      "The Four Feathers",
      "The Three Musketeers",
      "The Count of Monte Cristo"
-    ]
+    ],
+    "explanation": "The novel is by P. C. Wren and has been filmed several times."
    },
    "de": {
     "question": "In welchem Roman von 1924 treten drei Brüder in die Fremdenlegion ein, nachdem sie fälschlich den Diebstahl eines Diamanten gestanden haben?",
@@ -2451,7 +2542,8 @@
      "Die vier Federn",
      "Die drei Musketiere",
      "Der Graf von Monte Christo"
-    ]
+    ],
+    "explanation": "Der Roman stammt von P. C. Wren und wurde mehrmals verfilmt."
    },
    "source": {
     "type": "book",
@@ -2471,7 +2563,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2494,7 +2586,8 @@
      "A coma",
      "Prison",
      "A drug trance"
-    ]
+    ],
+    "explanation": "Chandler used the phrase as a euphemism for death."
    },
    "de": {
     "question": "Was ist in Raymond Chandlers Krimi mit „dem großen Schlaf“ (The Big Sleep) gemeint?",
@@ -2503,7 +2596,8 @@
      "Ein Koma",
      "Das Gefängnis",
      "Ein Drogenrausch"
-    ]
+    ],
+    "explanation": "Chandler verwendete den Ausdruck als Umschreibung für den Tod."
    },
    "source": {
     "type": "book",
@@ -2523,7 +2617,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2547,7 +2641,8 @@
      "Corfu",
      "Crete",
      "Rhodes"
-    ]
+    ],
+    "explanation": "Louis de Bernières’s novel is set during the Italian occupation in the Second World War."
    },
    "de": {
     "question": "Auf welcher griechischen Insel spielt der Roman „Corellis Mandoline“ von 1994?",
@@ -2556,7 +2651,8 @@
      "Korfu",
      "Kreta",
      "Rhodos"
-    ]
+    ],
+    "explanation": "Der Roman von Louis de Bernières spielt während der italienischen Besatzung im Zweiten Weltkrieg."
    },
    "source": {
     "type": "book",
@@ -2576,7 +2672,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2600,7 +2696,8 @@
      "On Mars",
      "In the Pacific",
      "In Antarctica"
-    ]
+    ],
+    "explanation": "Apollo 11 landed there in 1969. The dark patches were once thought to be seas."
    },
    "de": {
     "question": "Wo liegt das Meer der Ruhe (Mare Tranquillitatis)?",
@@ -2609,7 +2706,8 @@
      "Auf dem Mars",
      "Im Pazifik",
      "In der Antarktis"
-    ]
+    ],
+    "explanation": "Dort landete 1969 Apollo 11. Die dunklen Flächen hielt man früher für Meere."
    },
    "source": {
     "type": "book",
@@ -2629,7 +2727,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2653,7 +2751,8 @@
      "The Firebird",
      "Petrushka",
      "Boléro"
-    ]
+    ],
+    "explanation": "At the 1913 Paris premiere the audience booed, laughed and argued so loudly that the orchestra could barely be heard."
    },
    "de": {
     "question": "Welches Werk von Igor Strawinsky löste bei der Uraufführung einen Tumult aus?",
@@ -2662,7 +2761,8 @@
      "Der Feuervogel",
      "Petruschka",
      "Boléro"
-    ]
+    ],
+    "explanation": "Bei der Uraufführung 1913 in Paris buhte, lachte und stritt das Publikum so laut, dass man das Orchester kaum hörte."
    },
    "source": {
     "type": "book",
@@ -2682,7 +2782,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2705,7 +2805,8 @@
      "Coins",
      "Stamps",
      "Maps"
-    ]
+    ],
+    "explanation": "The word comes from the Latin “vexillum”, flag."
    },
    "de": {
     "question": "Womit beschäftigt sich die Vexillologie?",
@@ -2714,7 +2815,8 @@
      "Mit Münzen",
      "Mit Briefmarken",
      "Mit Landkarten"
-    ]
+    ],
+    "explanation": "Das Wort kommt vom lateinischen „vexillum“, Fahne."
    },
    "source": {
     "type": "book",
@@ -2734,7 +2836,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2758,7 +2860,8 @@
      "St. Louis",
      "Kansas City",
      "Springfield"
-    ]
+    ],
+    "explanation": "It is named after President Thomas Jefferson. The largest cities are Kansas City and St. Louis."
    },
    "de": {
     "question": "Wie heißt die Hauptstadt des US-Bundesstaates Missouri?",
@@ -2767,7 +2870,8 @@
      "St. Louis",
      "Kansas City",
      "Springfield"
-    ]
+    ],
+    "explanation": "Benannt ist sie nach Präsident Thomas Jefferson. Die größten Städte sind Kansas City und St. Louis."
    },
    "source": {
     "type": "book",
@@ -2787,7 +2891,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2811,7 +2915,8 @@
      "At Little Bighorn",
      "At Gettysburg",
      "At San Jacinto"
-    ]
+    ],
+    "explanation": "The fort in San Antonio fell to Mexican troops in 1836. “Remember the Alamo!” became the Texans’ battle cry."
    },
    "de": {
     "question": "Wo kamen Davy Crockett und Jim Bowie ums Leben?",
@@ -2820,7 +2925,8 @@
      "Am Little Bighorn",
      "Bei Gettysburg",
      "Bei San Jacinto"
-    ]
+    ],
+    "explanation": "Die Festung in San Antonio fiel 1836 an mexikanische Truppen. „Remember the Alamo!“ wurde zum Schlachtruf der Texaner."
    },
    "source": {
     "type": "book",
@@ -2840,7 +2946,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2864,7 +2970,8 @@
      "Monty Python and the Holy Grail",
      "The Meaning of Life",
      "Ben-Hur"
-    ]
+    ],
+    "explanation": "In the Monty Python comedy, listeners at the Sermon on the Mount mishear “peacemakers”."
    },
    "de": {
     "question": "Aus welchem Film stammt der Satz „Selig sind die Käsemacher!“?",
@@ -2873,7 +2980,8 @@
      "Die Ritter der Kokosnuss",
      "Der Sinn des Lebens",
      "Ben Hur"
-    ]
+    ],
+    "explanation": "In der Komödie von Monty Python verstehen die Zuhörer der Bergpredigt „Friedensstifter“ falsch."
    },
    "source": {
     "type": "book",
@@ -2893,7 +3001,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -2916,7 +3024,8 @@
      "Sweden",
      "Russia",
      "Japan"
-    ]
+    ],
+    "explanation": "Finland has more than three million saunas for about five and a half million people."
    },
    "de": {
     "question": "Aus welchem Land stammt die Sauna?",
@@ -2925,7 +3034,8 @@
      "Aus Schweden",
      "Aus Russland",
      "Aus Japan"
-    ]
+    ],
+    "explanation": "In Finnland gibt es mehr als drei Millionen Saunen, bei etwa fünfeinhalb Millionen Einwohnern."
    },
    "source": {
     "type": "book",
@@ -2945,7 +3055,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3024,7 +3134,8 @@
      "The Aztecs",
      "The Maya",
      "The Olmecs"
-    ]
+    ],
+    "explanation": "The Spanish conqueror Francisco Pizarro captured him in 1532 and had him killed despite a huge ransom."
    },
    "de": {
     "question": "Über wen herrschte Atahualpa?",
@@ -3033,7 +3144,8 @@
      "Über die Azteken",
      "Über die Maya",
      "Über die Olmeken"
-    ]
+    ],
+    "explanation": "Der spanische Eroberer Francisco Pizarro nahm ihn 1532 gefangen und ließ ihn trotz eines riesigen Lösegelds töten."
    },
    "source": {
     "type": "book",
@@ -3053,7 +3165,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3077,7 +3189,8 @@
      "A Celtic drum",
      "A small lake",
      "A narrow sea inlet"
-    ]
+    ],
+    "explanation": "The elongated hills look like upturned spoons and show which way the ice flowed."
    },
    "de": {
     "question": "Was ist ein Drumlin?",
@@ -3086,7 +3199,8 @@
      "Eine keltische Trommel",
      "Ein kleiner See",
      "Eine schmale Meeresbucht"
-    ]
+    ],
+    "explanation": "Die länglichen Hügel sehen aus wie umgedrehte Löffel und zeigen, in welche Richtung das Eis floss."
    },
    "source": {
     "type": "book",
@@ -3106,7 +3220,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3129,7 +3243,8 @@
      "Helium",
      "Oxygen",
      "Carbon"
-    ]
+    ],
+    "explanation": "Hydrogen is the lightest and most abundant element in the universe."
    },
    "de": {
     "question": "Welches Element hat die Ordnungszahl 1?",
@@ -3138,7 +3253,8 @@
      "Helium",
      "Sauerstoff",
      "Kohlenstoff"
-    ]
+    ],
+    "explanation": "Wasserstoff ist das leichteste und häufigste Element im Weltall."
    },
    "source": {
     "type": "book",
@@ -3158,7 +3274,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3182,7 +3298,8 @@
      "The oak",
      "The birch",
      "The cinchona tree"
-    ]
+    ],
+    "explanation": "Willow bark contains salicin. People chewed it for pain even in ancient times."
    },
    "de": {
     "question": "Aus der Rinde welches Baumes wurde der Wirkstoff von Aspirin ursprünglich gewonnen?",
@@ -3191,7 +3308,8 @@
      "Der Eiche",
      "Der Birke",
      "Des Chinarindenbaums"
-    ]
+    ],
+    "explanation": "Weidenrinde enthält Salicin. Schon in der Antike kaute man sie gegen Schmerzen."
    },
    "source": {
     "type": "book",
@@ -3211,7 +3329,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3235,7 +3353,8 @@
      "One kilowatt",
      "One joule",
      "One calorie"
-    ]
+    ],
+    "explanation": "James Watt compared his steam engines with the power of horses. The metric horsepower is slightly smaller, at 735 watts."
    },
    "de": {
     "question": "Welche Einheit entspricht 746 Watt?",
@@ -3244,7 +3363,8 @@
      "Ein Kilowatt",
      "Ein Joule",
      "Eine Kalorie"
-    ]
+    ],
+    "explanation": "James Watt verglich seine Dampfmaschinen mit der Kraft von Pferden. Die metrische PS ist mit 735 Watt etwas kleiner."
    },
    "source": {
     "type": "book",
@@ -3264,7 +3384,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3288,7 +3408,8 @@
      "Lemon juice",
      "Soda water",
      "Bleach"
-    ]
+    ],
+    "explanation": "Table vinegar usually contains five to six per cent acetic acid."
    },
    "de": {
     "question": "Unter welchem Namen kennt man Essigsäure im Alltag?",
@@ -3297,7 +3418,8 @@
      "Zitronensaft",
      "Sodawasser",
      "Bleichmittel"
-    ]
+    ],
+    "explanation": "Speiseessig enthält meist fünf bis sechs Prozent Essigsäure."
    },
    "source": {
     "type": "book",
@@ -3317,7 +3439,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3340,7 +3462,8 @@
      "Potassium nitrate",
      "Calcium carbonate",
      "Sodium bicarbonate"
-    ]
+    ],
+    "explanation": "The formula is NaCl. Sodium on its own is a metal, chlorine a poisonous gas."
    },
    "de": {
     "question": "Wie lautet der chemische Name von Kochsalz?",
@@ -3349,7 +3472,8 @@
      "Kaliumnitrat",
      "Calciumcarbonat",
      "Natriumhydrogencarbonat"
-    ]
+    ],
+    "explanation": "Die Formel ist NaCl. Natrium allein ist ein Metall, Chlor ein giftiges Gas."
    },
    "source": {
     "type": "book",
@@ -3369,7 +3493,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3393,7 +3517,8 @@
      "Speed",
      "Fuel consumption",
      "Engine speed"
-    ]
+    ],
+    "explanation": "The word comes from the Greek “hodos”, way, and “metron”, measure."
    },
    "de": {
     "question": "Was misst man mit einem Odometer (Kilometerzähler)?",
@@ -3402,7 +3527,8 @@
      "Die Geschwindigkeit",
      "Den Spritverbrauch",
      "Die Motordrehzahl"
-    ]
+    ],
+    "explanation": "Das Wort kommt vom griechischen „hodos“, Weg, und „metron“, Maß."
    },
    "source": {
     "type": "book",
@@ -3422,7 +3548,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3445,7 +3571,8 @@
      "The ionosphere",
      "The troposphere",
      "The Van Allen belt"
-    ]
+    ],
+    "explanation": "It lies in the stratosphere, about 15 to 35 kilometres up."
    },
    "de": {
     "question": "Welche Schicht der Erdatmosphäre fängt den größten Teil der UV-Strahlung der Sonne ab?",
@@ -3454,7 +3581,8 @@
      "Die Ionosphäre",
      "Die Troposphäre",
      "Der Van-Allen-Gürtel"
-    ]
+    ],
+    "explanation": "Sie liegt in der Stratosphäre, in rund 15 bis 35 Kilometern Höhe."
    },
    "source": {
     "type": "book",
@@ -3474,7 +3602,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3498,7 +3626,8 @@
      "On Ash Wednesday",
      "On Easter Monday",
      "On Halloween"
-    ]
+    ],
+    "explanation": "“Mardi Gras” is French for “fat Tuesday”. The parades in New Orleans are famous."
    },
    "de": {
     "question": "Wann findet der Mardi Gras statt?",
@@ -3507,7 +3636,8 @@
      "Am Aschermittwoch",
      "Am Ostermontag",
      "An Halloween"
-    ]
+    ],
+    "explanation": "„Mardi Gras“ heißt auf Französisch „fetter Dienstag“. Berühmt sind die Umzüge in New Orleans."
    },
    "source": {
     "type": "book",
@@ -3527,7 +3657,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3550,7 +3680,8 @@
      "7 years",
      "10 years",
      "25 years"
-    ]
+    ],
+    "explanation": "Then come the crystal anniversary after 15 years and the china anniversary after 20."
    },
    "de": {
     "question": "Wie viele Jahre ist ein Paar bei der Spitzenhochzeit verheiratet?",
@@ -3559,7 +3690,8 @@
      "7 Jahre",
      "10 Jahre",
      "25 Jahre"
-    ]
+    ],
+    "explanation": "Danach folgen etwa die Kristallhochzeit nach 15 und die Porzellanhochzeit nach 20 Jahren."
    },
    "source": {
     "type": "book",
@@ -3579,7 +3711,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3603,7 +3735,8 @@
      "The founding of Australia",
      "The Battle of the Somme",
      "The end of World War I"
-    ]
+    ],
+    "explanation": "Australian and New Zealand troops landed there in the First World War. The campaign against the Ottoman Empire failed."
    },
    "de": {
     "question": "Woran erinnert der Anzac Day am 25. April?",
@@ -3612,7 +3745,8 @@
      "An die Gründung Australiens",
      "An die Schlacht an der Somme",
      "An das Ende des Ersten Weltkriegs"
-    ]
+    ],
+    "explanation": "Australische und neuseeländische Truppen landeten dort im Ersten Weltkrieg. Der Feldzug gegen das Osmanische Reich scheiterte."
    },
    "source": {
     "type": "book",
@@ -3632,7 +3766,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3655,7 +3789,8 @@
      "Aliens",
      "Rocky II",
      "The French Connection II"
-    ]
+    ],
+    "explanation": "Francis Ford Coppola’s film won six Oscars in 1975. Robert De Niro plays the young Vito Corleone."
    },
    "de": {
     "question": "Welche Fortsetzung gewann als erste den Oscar als bester Film?",
@@ -3664,7 +3799,8 @@
      "Aliens",
      "Rocky II",
      "French Connection II"
-    ]
+    ],
+    "explanation": "Der Film von Francis Ford Coppola gewann 1975 sechs Oscars. Robert De Niro spielt den jungen Vito Corleone."
    },
    "source": {
     "type": "book",
@@ -3684,7 +3820,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3708,7 +3844,8 @@
      "1912",
      "1952",
      "1972"
-    ]
+    ],
+    "explanation": "Locals call the steel arch bridge “the Coathanger” because of its shape."
    },
    "de": {
     "question": "In welchem Jahr wurde die Sydney Harbour Bridge eröffnet – 1932, 1952 oder 1972?",
@@ -3717,7 +3854,8 @@
      "1912",
      "1952",
      "1972"
-    ]
+    ],
+    "explanation": "Die Einheimischen nennen die Stahlbogenbrücke wegen ihrer Form „den Kleiderbügel“."
    },
    "source": {
     "type": "book",
@@ -3737,7 +3875,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3760,7 +3898,8 @@
      "Sergei Prokofiev",
      "Igor Stravinsky",
      "Johann Strauss"
-    ]
+    ],
+    "explanation": "Tchaikovsky also wrote “The Nutcracker” and “The Sleeping Beauty”."
    },
    "de": {
     "question": "Wer komponierte die Ballettmusik zu „Schwanensee“?",
@@ -3769,7 +3908,8 @@
      "Sergei Prokofjew",
      "Igor Strawinsky",
      "Johann Strauss"
-    ]
+    ],
+    "explanation": "Tschaikowski schrieb auch „Der Nussknacker“ und „Dornröschen“."
    },
    "source": {
     "type": "book",
@@ -3789,7 +3929,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3812,7 +3952,8 @@
      "The Cold War",
      "The Blitzkrieg",
      "The Winter War"
-    ]
+    ],
+    "explanation": "Until the spring of 1940 there was hardly any fighting on the Western Front."
    },
    "de": {
     "question": "Wie nannte man die unruhige Ruhephase nach der Kriegserklärung 1939 im Westen?",
@@ -3821,7 +3962,8 @@
      "Kalter Krieg",
      "Blitzkrieg",
      "Winterkrieg"
-    ]
+    ],
+    "explanation": "Bis zum Frühjahr 1940 gab es an der Westfront kaum Kämpfe."
    },
    "source": {
     "type": "book",
@@ -3841,7 +3983,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3865,7 +4007,8 @@
      "Grease",
      "Little Shop of Horrors",
      "Hair"
-    ]
+    ],
+    "explanation": "Richard O’Brien’s musical came out in 1973. To this day, audiences throw rice in the cinema and dance the “Time Warp”."
    },
    "de": {
     "question": "Aus welchem Bühnenstück und Film stammen Dr. Frank N. Furter und der Butler Riff Raff?",
@@ -3874,7 +4017,8 @@
      "Grease",
      "Der kleine Horrorladen",
      "Hair"
-    ]
+    ],
+    "explanation": "Das Musical von Richard O’Brien kam 1973 heraus. Bis heute werfen Zuschauer im Kino Reis und tanzen den „Time Warp“."
    },
    "source": {
     "type": "book",
@@ -3894,7 +4038,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3918,7 +4062,8 @@
      "Chicago",
      "Las Vegas",
      "Miami"
-    ]
+    ],
+    "explanation": "The nickname stands for the relaxed life in the jazz city."
    },
    "de": {
     "question": "Welche Stadt nennt man „The Big Easy“?",
@@ -3927,7 +4072,8 @@
      "Chicago",
      "Las Vegas",
      "Miami"
-    ]
+    ],
+    "explanation": "Der Spitzname steht für das entspannte Leben in der Jazzstadt."
    },
    "source": {
     "type": "book",
@@ -3947,7 +4093,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -3970,7 +4116,8 @@
      "A sort of catapult",
      "A hat",
      "A musical instrument"
-    ]
+    ],
+    "explanation": "At state funerals the coffin rests on the catafalque."
    },
    "de": {
     "question": "Ist ein Katafalk eine Art Katapult, ein Hut oder ein Gerüst, auf dem ein Toter aufgebahrt wird?",
@@ -3979,7 +4126,8 @@
      "Eine Art Katapult",
      "Ein Hut",
      "Ein Musikinstrument"
-    ]
+    ],
+    "explanation": "Auf dem Katafalk liegt bei Staatsbegräbnissen der Sarg."
    },
    "source": {
     "type": "book",
@@ -3999,7 +4147,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4023,7 +4171,8 @@
      "The Richter scale",
      "The Kelvin scale",
      "The Mohs scale"
-    ]
+    ],
+    "explanation": "He worked in the Carlsberg brewery laboratory. A pH of 7 is neutral, below is acidic, above is alkaline."
    },
    "de": {
     "question": "Was entwickelte der dänische Chemiker Søren Sørensen 1909, um Säuren und Laugen zu messen?",
@@ -4032,7 +4181,8 @@
      "Die Richterskala",
      "Die Kelvin-Skala",
      "Die Mohs-Härteskala"
-    ]
+    ],
+    "explanation": "Er arbeitete im Labor der Brauerei Carlsberg. Ein pH von 7 ist neutral, darunter sauer, darüber basisch."
    },
    "source": {
     "type": "book",
@@ -4052,7 +4202,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4076,7 +4226,8 @@
      "A laurel crown",
      "A silver cup",
      "A bag of gold coins"
-    ]
+    ],
+    "explanation": "The branches were cut from the sacred olive tree at Olympia."
    },
    "de": {
     "question": "Heute bekommen Olympiasieger Goldmedaillen – was bekamen sie in der Antike?",
@@ -4085,7 +4236,8 @@
      "Einen Lorbeerkranz",
      "Einen Silberpokal",
      "Einen Beutel Goldmünzen"
-    ]
+    ],
+    "explanation": "Die Zweige wurden vom heiligen Ölbaum in Olympia geschnitten."
    },
    "source": {
     "type": "book",
@@ -4105,7 +4257,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4128,7 +4280,8 @@
      "Badminton",
      "Squash",
      "Table tennis"
-    ]
+    ],
+    "explanation": "The name is Greek for ball game. Major Walter Wingfield launched the game in 1874."
    },
    "de": {
     "question": "Welcher moderne Sport wurde zuerst unter dem Namen „Sphairistike“ vermarktet?",
@@ -4137,7 +4290,8 @@
      "Badminton",
      "Squash",
      "Tischtennis"
-    ]
+    ],
+    "explanation": "Der Name ist griechisch für Ballspiel. Major Walter Wingfield brachte das Spiel 1874 heraus."
    },
    "source": {
     "type": "book",
@@ -4157,7 +4311,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4181,7 +4335,8 @@
      "Enamel",
      "Lacquer",
      "Glaze"
-    ]
+    ],
+    "explanation": "On copper and bronze it is usually a green layer that protects the metal beneath."
    },
    "de": {
     "question": "Wie nennt man den grünlichen Überzug, den eine Statue mit den Jahren bekommt?",
@@ -4190,7 +4345,8 @@
      "Emaille",
      "Lack",
      "Glasur"
-    ]
+    ],
+    "explanation": "Bei Kupfer und Bronze ist es meist eine grüne Schicht, die das Metall darunter schützt."
    },
    "source": {
     "type": "book",
@@ -4210,7 +4366,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4233,7 +4389,8 @@
      "The Holy Alliance",
      "The Concert of Europe",
      "The Hague Convention"
-    ]
+    ],
+    "explanation": "The League of Nations was based in Geneva. It could not prevent the Second World War."
    },
    "de": {
     "question": "Welcher Vorgänger der Vereinten Nationen trat im April 1946 zum letzten Mal zusammen?",
@@ -4242,7 +4399,8 @@
      "Die Heilige Allianz",
      "Das Europäische Konzert",
      "Die Haager Konvention"
-    ]
+    ],
+    "explanation": "Der Völkerbund saß in Genf. Er konnte den Zweiten Weltkrieg nicht verhindern."
    },
    "source": {
     "type": "book",
@@ -4262,7 +4420,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4286,7 +4444,8 @@
      "Vermeer",
      "Rubens",
      "Frans Hals"
-    ]
+    ],
+    "explanation": "The huge 1642 painting hangs in the Rijksmuseum in Amsterdam. The scene actually takes place in daylight."
    },
    "de": {
     "question": "Wer malte „Die Nachtwache“?",
@@ -4295,7 +4454,8 @@
      "Vermeer",
      "Rubens",
      "Frans Hals"
-    ]
+    ],
+    "explanation": "Das riesige Gemälde von 1642 hängt im Rijksmuseum in Amsterdam. Eigentlich spielt die Szene am Tag."
    },
    "source": {
     "type": "book",
@@ -4315,7 +4475,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4339,7 +4499,8 @@
      "Snowball",
      "Scratchy",
      "Spike"
-    ]
+    ],
+    "explanation": "The greyhound came last in a dog race and was taken home by Homer and Bart."
    },
    "de": {
     "question": "Wie heißt der Hund der Familie Simpson?",
@@ -4348,7 +4509,8 @@
      "Schneeball",
      "Scratchy",
      "Spike"
-    ]
+    ],
+    "explanation": "Der Windhund lief bei einem Hunderennen als Letzter ein und wurde von Homer und Bart mitgenommen."
    },
    "source": {
     "type": "book",
@@ -4368,7 +4530,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4391,7 +4553,8 @@
      "Saruman",
      "Gandalf",
      "Morgoth"
-    ]
+    ],
+    "explanation": "The Dark Lord forged the One Ring to rule all the others."
    },
    "de": {
     "question": "Wer ist in Tolkiens Büchern der „Herr der Ringe“?",
@@ -4400,7 +4563,8 @@
      "Saruman",
      "Gandalf",
      "Morgoth"
-    ]
+    ],
+    "explanation": "Der dunkle Herrscher schmiedete den Einen Ring, um alle anderen zu beherrschen."
    },
    "source": {
     "type": "book",
@@ -4420,7 +4584,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4444,7 +4608,8 @@
      "The Pretenders",
      "Bananarama",
      "The Go-Go’s"
-    ]
+    ],
+    "explanation": "The New York band’s singer is Debbie Harry."
    },
    "de": {
     "question": "Von wem stammen die Hits „Call Me“, „Maria“ und „Picture This“?",
@@ -4453,7 +4618,8 @@
      "The Pretenders",
      "Bananarama",
      "The Go-Go’s"
-    ]
+    ],
+    "explanation": "Sängerin der New Yorker Band ist Debbie Harry."
    },
    "source": {
     "type": "book",
@@ -4473,7 +4639,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4497,7 +4663,8 @@
      "She takes poison",
      "She is stabbed by Scarpia",
      "She is shot by a firing squad"
-    ]
+    ],
+    "explanation": "In Puccini’s opera she leaps to her death in Rome after her lover Cavaradossi is shot."
    },
    "de": {
     "question": "Wie stirbt Tosca in der gleichnamigen Oper?",
@@ -4506,7 +4673,8 @@
      "Sie nimmt Gift",
      "Scarpia ersticht sie",
      "Sie wird erschossen"
-    ]
+    ],
+    "explanation": "In Puccinis Oper springt sie in Rom in den Tod, nachdem ihr Geliebter Cavaradossi erschossen wurde."
    },
    "source": {
     "type": "book",
@@ -4526,7 +4694,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4549,7 +4717,8 @@
      "Swedish",
      "German",
      "Austrian"
-    ]
+    ],
+    "explanation": "Federer won 20 Grand Slam titles, eight of them at Wimbledon."
    },
    "de": {
     "question": "Welche Nationalität hat der Tennisspieler Roger Federer?",
@@ -4558,7 +4727,8 @@
      "Schwede",
      "Deutscher",
      "Österreicher"
-    ]
+    ],
+    "explanation": "Federer gewann 20 Grand-Slam-Titel, davon acht in Wimbledon."
    },
    "source": {
     "type": "book",
@@ -4578,7 +4748,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4601,7 +4771,8 @@
      "The python",
      "The cobra",
      "The viper"
-    ]
+    ],
+    "explanation": "The feather boa wraps around the neck like a constrictor snake."
    },
    "de": {
     "question": "Welche Schlange gab einem verspielten Halsschmuck aus Federn ihren Namen?",
@@ -4610,7 +4781,8 @@
      "Die Python",
      "Die Kobra",
      "Die Viper"
-    ]
+    ],
+    "explanation": "Die Federboa legt sich wie eine Würgeschlange um den Hals."
    },
    "source": {
     "type": "book",
@@ -4630,7 +4802,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4654,7 +4826,8 @@
      "Handbags",
      "Hats",
      "Perfume"
-    ]
+    ],
+    "explanation": "His luxury shoes became world-famous through the series “Sex and the City”."
    },
    "de": {
     "question": "Wofür ist Manolo Blahnik berühmt?",
@@ -4663,7 +4836,8 @@
      "Für Handtaschen",
      "Für Hüte",
      "Für Parfum"
-    ]
+    ],
+    "explanation": "Seine Luxusschuhe wurden durch die Serie „Sex and the City“ weltberühmt."
    },
    "source": {
     "type": "book",
@@ -4683,7 +4857,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4707,7 +4881,8 @@
      "A crinoline",
      "A corset",
      "A petticoat"
-    ]
+    ],
+    "explanation": "It was fashionable from about 1870 to 1890 and gave the dress a prominent rear."
    },
    "de": {
     "question": "Wie heißt das Polster oder Gestell, das einen Damenrock hinten aufbauscht?",
@@ -4716,7 +4891,8 @@
      "Krinoline",
      "Korsett",
      "Petticoat"
-    ]
+    ],
+    "explanation": "Sie war um 1870 bis 1890 in Mode und gab dem Kleid ein ausladendes Hinterteil."
    },
    "source": {
     "type": "book",
@@ -4736,7 +4912,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4760,7 +4936,8 @@
      "Hugo Boss",
      "Ralph Lauren",
      "Giorgio Armani"
-    ]
+    ],
+    "explanation": "CK One came out in 1994 as one of the first fragrances for both women and men."
    },
    "de": {
     "question": "Wer vertreibt die Düfte Obsession, Eternity, Escape und CK One?",
@@ -4769,7 +4946,8 @@
      "Hugo Boss",
      "Ralph Lauren",
      "Giorgio Armani"
-    ]
+    ],
+    "explanation": "CK One kam 1994 als einer der ersten Düfte für Frauen und Männer heraus."
    },
    "source": {
     "type": "book",
@@ -4789,7 +4967,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4813,7 +4991,8 @@
      "Watches",
      "Perfume",
      "Sportswear"
-    ]
+    ],
+    "explanation": "Louis Vuitton started with travel trunks in Paris in 1854. The LV monogram is famous."
    },
    "de": {
     "question": "Worauf hat sich das Unternehmen Louis Vuitton spezialisiert?",
@@ -4822,7 +5001,8 @@
      "Auf Uhren",
      "Auf Parfum",
      "Auf Sportbekleidung"
-    ]
+    ],
+    "explanation": "Louis Vuitton begann 1854 in Paris mit Reisekoffern. Bekannt ist das Monogramm LV."
    },
    "source": {
     "type": "book",
@@ -4842,7 +5022,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4866,7 +5046,8 @@
      "Black",
      "Red",
      "Lime green"
-    ]
+    ],
+    "explanation": "She worked in Paris and collaborated with artists such as Salvador Dalí."
    },
    "de": {
     "question": "Mit welcher Farbe wird die italienische Modeschöpferin Elsa Schiaparelli besonders verbunden?",
@@ -4875,7 +5056,8 @@
      "Schwarz",
      "Rot",
      "Limettengrün"
-    ]
+    ],
+    "explanation": "Sie arbeitete in Paris und mit Künstlern wie Salvador Dalí zusammen."
    },
    "source": {
     "type": "book",
@@ -4895,7 +5077,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4919,7 +5101,8 @@
      "Cuba",
      "Puerto Rico",
      "Jamaica"
-    ]
+    ],
+    "explanation": "Columbus landed on the island in 1492. Haiti is in the west, the Dominican Republic in the east."
    },
    "de": {
     "question": "Welche Karibikinsel teilen sich die Dominikanische Republik und Haiti?",
@@ -4928,7 +5111,8 @@
      "Kuba",
      "Puerto Rico",
      "Jamaika"
-    ]
+    ],
+    "explanation": "Kolumbus landete 1492 auf der Insel. Haiti liegt im Westen, die Dominikanische Republik im Osten."
    },
    "source": {
     "type": "book",
@@ -4948,7 +5132,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -4972,7 +5156,8 @@
      "Maui",
      "Kauai",
      "Hawaii (the Big Island)"
-    ]
+    ],
+    "explanation": "Oʻahu is also home to Honolulu, Hawaii’s capital. The Japanese attack in 1941 brought the USA into the war."
    },
    "de": {
     "question": "Auf welcher Insel liegt Pearl Harbor?",
@@ -4981,7 +5166,8 @@
      "Auf Maui",
      "Auf Kauaʻi",
      "Auf Hawaiʻi (Big Island)"
-    ]
+    ],
+    "explanation": "Auf Oʻahu liegt auch Honolulu, die Hauptstadt von Hawaii. Der japanische Angriff 1941 brachte die USA in den Krieg."
    },
    "source": {
     "type": "book",
@@ -5001,7 +5187,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5025,7 +5211,8 @@
      "Alcatraz",
      "Devil’s Island",
      "St Helena"
-    ]
+    ],
+    "explanation": "He spent 18 of his 27 years in prison there. The island off Cape Town is now a museum."
    },
    "de": {
     "question": "Auf welcher Insel war Nelson Mandela viele Jahre inhaftiert?",
@@ -5034,7 +5221,8 @@
      "Auf Alcatraz",
      "Auf der Teufelsinsel",
      "Auf St. Helena"
-    ]
+    ],
+    "explanation": "Er saß dort 18 seiner 27 Haftjahre. Die Insel vor Kapstadt ist heute ein Museum."
    },
    "source": {
     "type": "book",
@@ -5054,7 +5242,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5078,7 +5266,8 @@
      "Sardinia",
      "Crete",
      "Corsica"
-    ]
+    ],
+    "explanation": "Etna is Europe’s highest active volcano and erupts frequently."
    },
    "de": {
     "question": "Auf welcher Insel liegt der Vulkan Ätna?",
@@ -5087,7 +5276,8 @@
      "Auf Sardinien",
      "Auf Kreta",
      "Auf Korsika"
-    ]
+    ],
+    "explanation": "Der Ätna ist der höchste aktive Vulkan Europas und bricht häufig aus."
    },
    "source": {
     "type": "book",
@@ -5107,7 +5297,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5131,7 +5321,8 @@
      "Malta",
      "Ibiza",
      "Elba"
-    ]
+    ],
+    "explanation": "Sunlight shines through the water below the entrance and turns the cave a glowing blue."
    },
    "de": {
     "question": "Auf welcher Insel kann man die Blaue Grotte besichtigen?",
@@ -5140,7 +5331,8 @@
      "Auf Malta",
      "Auf Ibiza",
      "Auf Elba"
-    ]
+    ],
+    "explanation": "Das Sonnenlicht fällt durch das Wasser unter dem Eingang und färbt die Grotte leuchtend blau."
    },
    "source": {
     "type": "book",
@@ -5160,7 +5352,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5238,7 +5430,8 @@
      "American",
      "Canadian",
      "New Zealander"
-    ]
+    ],
+    "explanation": "The brothers Angus and Malcolm Young founded the band in Sydney in 1973."
    },
    "de": {
     "question": "Welche Nationalität hat die Rockband AC/DC?",
@@ -5247,7 +5440,8 @@
      "Amerikanisch",
      "Kanadisch",
      "Neuseeländisch"
-    ]
+    ],
+    "explanation": "Die Brüder Angus und Malcolm Young gründeten die Band 1973 in Sydney."
    },
    "source": {
     "type": "book",
@@ -5267,7 +5461,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5291,7 +5485,8 @@
      "Gold",
      "Blue",
      "Red"
-    ]
+    ],
+    "explanation": "The word comes from the French “argent”, silver. In heraldry, gold is called “or”."
    },
    "de": {
     "question": "Welche Farbe ist in der Wappenkunde „argent“?",
@@ -5300,7 +5495,8 @@
      "Gold",
      "Blau",
      "Rot"
-    ]
+    ],
+    "explanation": "Das Wort kommt vom französischen „argent“, Silber. Gold heißt in der Heraldik „or“."
    },
    "source": {
     "type": "book",
@@ -5320,7 +5516,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5343,7 +5539,8 @@
      "Iceland",
      "Faroe Islands",
      "Nunavut"
-    ]
+    ],
+    "explanation": "Greenland belongs to Denmark but largely governs itself."
    },
    "de": {
     "question": "Welches Land hat die Hauptstadt Nuuk?",
@@ -5352,7 +5549,8 @@
      "Island",
      "Färöer",
      "Nunavut"
-    ]
+    ],
+    "explanation": "Grönland gehört zu Dänemark, regiert sich aber weitgehend selbst."
    },
    "source": {
     "type": "book",
@@ -5372,7 +5570,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5396,7 +5594,8 @@
      "Pete Sampras",
      "John McEnroe",
      "Björn Borg"
-    ]
+    ],
+    "explanation": "The marriage lasted only until 1999. Agassi later married Steffi Graf."
    },
    "de": {
     "question": "Welchen Tennisstar heiratete die Schauspielerin Brooke Shields 1997?",
@@ -5405,7 +5604,8 @@
      "Pete Sampras",
      "John McEnroe",
      "Björn Borg"
-    ]
+    ],
+    "explanation": "Die Ehe hielt nur bis 1999. Später heiratete Agassi Steffi Graf."
    },
    "source": {
     "type": "book",
@@ -5425,7 +5625,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5448,7 +5648,8 @@
      "Warren G. Harding",
      "Gerald Ford",
      "James Garfield"
-    ]
+    ],
+    "explanation": "Kennedy took office in 1961 and was shot in Dallas in November 1963."
    },
    "de": {
     "question": "Welcher US-Präsident war nur rund 1000 Tage im Amt?",
@@ -5457,7 +5658,8 @@
      "Warren G. Harding",
      "Gerald Ford",
      "James Garfield"
-    ]
+    ],
+    "explanation": "Kennedy trat 1961 sein Amt an und wurde im November 1963 in Dallas erschossen."
    },
    "source": {
     "type": "book",
@@ -5477,7 +5679,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5501,7 +5703,8 @@
      "A griffin",
      "A corbel",
      "A finial"
-    ]
+    ],
+    "explanation": "Rainwater runs off the roof through the figure’s mouth so that it does not damage the walls."
    },
    "de": {
     "question": "Wie nennt man eine fratzenhafte Figur an Kirchen, die oft als Wasserspeier dient?",
@@ -5510,7 +5713,8 @@
      "Greif",
      "Konsole",
      "Kreuzblume"
-    ]
+    ],
+    "explanation": "Durch das Maul der Figur fließt das Regenwasser vom Dach weg, damit es die Mauern nicht beschädigt."
    },
    "source": {
     "type": "book",
@@ -5530,7 +5734,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5554,7 +5758,8 @@
      "Just So Stories",
      "Peter Pan",
      "The Wind in the Willows"
-    ]
+    ],
+    "explanation": "In Rudyard Kipling’s story the brave mongoose saves a family from two cobras."
    },
    "de": {
     "question": "In welchem Buch kommt der Mungo Rikki-Tikki-Tavi vor?",
@@ -5563,7 +5768,8 @@
      "In Genau-so-Geschichten",
      "In Peter Pan",
      "In Der Wind in den Weiden"
-    ]
+    ],
+    "explanation": "Der tapfere Mungo rettet in Rudyard Kiplings Geschichte eine Familie vor zwei Kobras."
    },
    "source": {
     "type": "book",
@@ -5583,7 +5789,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5606,7 +5812,8 @@
      "18",
      "22",
      "100"
-    ]
+    ],
+    "explanation": "18 carats means 18 parts gold out of 24, that is 75 per cent."
    },
    "de": {
     "question": "Wie viel Karat hat reines Gold?",
@@ -5615,7 +5822,8 @@
      "18",
      "22",
      "100"
-    ]
+    ],
+    "explanation": "18 Karat bedeutet 18 von 24 Teilen Gold, also 75 Prozent."
    },
    "source": {
     "type": "book",
@@ -5635,7 +5843,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5659,7 +5867,8 @@
      "Germany",
      "Ireland",
      "Belgium"
-    ]
+    ],
+    "explanation": "In Czechia each person drinks well over 100 litres a year on average. Pilsner was also invented there."
    },
    "de": {
     "question": "Welches Land trinkt pro Kopf das meiste Bier?",
@@ -5668,7 +5877,8 @@
      "Deutschland",
      "Irland",
      "Belgien"
-    ]
+    ],
+    "explanation": "In Tschechien trinkt jeder im Schnitt weit über 100 Liter im Jahr. Hier wurde auch das Pilsner erfunden."
    },
    "source": {
     "type": "book",
@@ -5688,7 +5898,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5712,7 +5922,8 @@
      "Coca-Cola",
      "Sprite",
      "Schweppes"
-    ]
+    ],
+    "explanation": "The name, however, is said to come from the digestive enzyme pepsin."
    },
    "de": {
     "question": "Welches Erfrischungsgetränk hat einen Markennamen, der ein Anagramm des englischen Wortes „episcopal“ (bischöflich) ist?",
@@ -5721,7 +5932,8 @@
      "Coca-Cola",
      "Sprite",
      "Schweppes"
-    ]
+    ],
+    "explanation": "Der Name soll aber vom Verdauungsenzym Pepsin kommen."
    },
    "source": {
     "type": "book",
@@ -5741,7 +5953,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5764,7 +5976,8 @@
      "Ouzo",
      "Grappa",
      "Sambuca"
-    ]
+    ],
+    "explanation": "The “green fairy” was popular with artists in 19th-century Paris and was banned for a long time."
    },
    "de": {
     "question": "Welche starke Spirituose enthält Wermut (Artemisia absinthium)?",
@@ -5773,7 +5986,8 @@
      "Ouzo",
      "Grappa",
      "Sambuca"
-    ]
+    ],
+    "explanation": "Die „grüne Fee“ war im Paris des 19. Jahrhunderts bei Künstlern beliebt und lange verboten."
    },
    "source": {
     "type": "book",
@@ -5793,7 +6007,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5816,7 +6030,8 @@
      "Tonic water",
      "Root beer",
      "Lemonade"
-    ]
+    ],
+    "explanation": "The brand originally comes from Canada. Ginger ale tastes of ginger."
    },
    "de": {
     "question": "Was für ein Getränk ist Canada Dry?",
@@ -5825,7 +6040,8 @@
      "Tonic Water",
      "Root Beer",
      "Limonade"
-    ]
+    ],
+    "explanation": "Die Marke stammt ursprünglich aus Kanada. Ginger Ale schmeckt nach Ingwer."
    },
    "source": {
     "type": "book",
@@ -5845,7 +6061,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5869,7 +6085,8 @@
      "Pepsi-Cola",
      "Dr Pepper",
      "Root beer"
-    ]
+    ],
+    "explanation": "Pemberton first sold the drink in Atlanta as a remedy."
    },
    "de": {
     "question": "Welches kohlensäurehaltige Getränk erfand der US-Apotheker John S. Pemberton 1886?",
@@ -5878,7 +6095,8 @@
      "Pepsi-Cola",
      "Dr Pepper",
      "Root Beer"
-    ]
+    ],
+    "explanation": "Pemberton verkaufte das Getränk zuerst in Atlanta als Heilmittel."
    },
    "source": {
     "type": "book",
@@ -5898,7 +6116,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -5977,7 +6195,8 @@
      "Mozart",
      "Bach",
      "Haydn"
-    ]
+    ],
+    "explanation": "Beethoven was almost completely deaf at the end of his life."
    },
    "de": {
     "question": "Wessen letzte Worte sollen „Im Himmel werde ich hören“ gewesen sein?",
@@ -5986,7 +6205,8 @@
      "Die von Mozart",
      "Die von Bach",
      "Die von Haydn"
-    ]
+    ],
+    "explanation": "Beethoven war am Ende seines Lebens fast völlig taub."
    },
    "source": {
     "type": "book",
@@ -6006,7 +6226,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6030,7 +6250,8 @@
      "Macbeth",
      "King Lear",
      "Othello"
-    ]
+    ],
+    "explanation": "The Danish prince dies at the end of the play from a poisoned blade."
    },
    "de": {
     "question": "Welche Bühnenfigur stirbt mit den Worten „Der Rest ist Schweigen“?",
@@ -6039,7 +6260,8 @@
      "Macbeth",
      "König Lear",
      "Othello"
-    ]
+    ],
+    "explanation": "Der dänische Prinz stirbt am Ende des Stücks an einer vergifteten Klinge."
    },
    "source": {
     "type": "book",
@@ -6059,7 +6281,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6082,7 +6304,8 @@
      "Jesse James",
      "Butch Cassidy",
      "Wild Bill Hickok"
-    ]
+    ],
+    "explanation": "Billy the Kid was only about 21 when the sheriff shot him in New Mexico."
    },
    "de": {
     "question": "Welcher berühmte Gesetzlose wurde 1881 von Pat Garrett erschossen?",
@@ -6091,7 +6314,8 @@
      "Jesse James",
      "Butch Cassidy",
      "Wild Bill Hickok"
-    ]
+    ],
+    "explanation": "Billy the Kid war erst etwa 21 Jahre alt, als ihn der Sheriff in New Mexico erschoss."
    },
    "source": {
     "type": "book",
@@ -6111,7 +6335,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6135,7 +6359,8 @@
      "Allen Ginsberg",
      "Ken Kesey",
      "Jack Kerouac"
-    ]
+    ],
+    "explanation": "The psychologist promoted LSD in the hippie era."
    },
    "de": {
     "question": "Wer forderte 1966 alle auf: „Turn on, tune in, drop out“?",
@@ -6144,7 +6369,8 @@
      "Allen Ginsberg",
      "Ken Kesey",
      "Jack Kerouac"
-    ]
+    ],
+    "explanation": "Der Psychologe warb in der Hippiezeit für LSD."
    },
    "source": {
     "type": "book",
@@ -6164,7 +6390,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6188,7 +6414,8 @@
      "The Missouri",
      "The Hudson",
      "The Colorado"
-    ]
+    ],
+    "explanation": "The song “Ol’ Man River” comes from the musical “Show Boat”."
    },
    "de": {
     "question": "Welcher US-Fluss hat den Spitznamen „Old Man River“?",
@@ -6197,7 +6424,8 @@
      "Der Missouri",
      "Der Hudson",
      "Der Colorado"
-    ]
+    ],
+    "explanation": "Das Lied „Ol’ Man River“ stammt aus dem Musical „Show Boat“."
    },
    "source": {
     "type": "book",
@@ -6217,7 +6445,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6240,7 +6468,8 @@
      "Genghis Khan",
      "Alexander the Great",
      "Charlemagne"
-    ]
+    ],
+    "explanation": "The king of the Huns died in 453 after a wedding feast."
    },
    "de": {
     "question": "Welcher große Feldherr soll in seiner Hochzeitsnacht an Nasenbluten gestorben sein?",
@@ -6249,7 +6478,8 @@
      "Dschingis Khan",
      "Alexander der Große",
      "Karl der Große"
-    ]
+    ],
+    "explanation": "Der Hunnenkönig starb 453 nach einem Hochzeitsfest."
    },
    "source": {
     "type": "book",
@@ -6269,7 +6499,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6293,7 +6523,8 @@
      "The Belize Barrier Reef",
      "The Red Sea Reef",
      "The Florida Reef"
-    ]
+    ],
+    "explanation": "The reef off Australia is more than 2,000 kilometres long and can be seen from space."
    },
    "de": {
     "question": "Wie heißt das längste Riff der Welt?",
@@ -6302,7 +6533,8 @@
      "Das Belize-Barriereriff",
      "Das Riff im Roten Meer",
      "Das Florida-Riff"
-    ]
+    ],
+    "explanation": "Das Riff vor Australien ist über 2000 Kilometer lang und vom Weltall aus zu sehen."
    },
    "source": {
     "type": "book",
@@ -6322,7 +6554,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6345,7 +6577,8 @@
      "The oak",
      "The birch",
      "The maple"
-    ]
+    ],
+    "explanation": "It is made from pine resin and used as a solvent for paints."
    },
    "de": {
     "question": "Von welchem Baum stammt Terpentin?",
@@ -6354,7 +6587,8 @@
      "Von der Eiche",
      "Von der Birke",
      "Vom Ahorn"
-    ]
+    ],
+    "explanation": "Man gewinnt es aus dem Harz von Kiefern und nutzt es als Lösungsmittel für Farben."
    },
    "source": {
     "type": "book",
@@ -6374,7 +6608,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6398,7 +6632,8 @@
      "Yes",
      "Pink Floyd",
      "Jethro Tull"
-    ]
+    ],
+    "explanation": "The 1974 double album was the last with singer Peter Gabriel."
    },
    "de": {
     "question": "Welche Band machte das Album „The Lamb Lies Down on Broadway“?",
@@ -6407,7 +6642,8 @@
      "Yes",
      "Pink Floyd",
      "Jethro Tull"
-    ]
+    ],
+    "explanation": "Das Doppelalbum von 1974 war das letzte mit Sänger Peter Gabriel."
    },
    "source": {
     "type": "book",
@@ -6427,7 +6663,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6451,7 +6687,8 @@
      "Joan Jett",
      "Debbie Harry",
      "Pat Benatar"
-    ]
+    ],
+    "explanation": "The rock singer from Detroit also played bass."
    },
    "de": {
     "question": "Wer fuhr 1974 den „Devil Gate Drive“ hinunter?",
@@ -6460,7 +6697,8 @@
      "Joan Jett",
      "Debbie Harry",
      "Pat Benatar"
-    ]
+    ],
+    "explanation": "Die Rocksängerin aus Detroit spielte auch Bass."
    },
    "source": {
     "type": "book",
@@ -6480,7 +6718,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6504,7 +6742,8 @@
      "The Lusitania",
      "The Britannic",
      "The Andrea Doria"
-    ]
+    ],
+    "explanation": "The Carpathia picked up more than 700 survivors from the lifeboats."
    },
    "de": {
     "question": "Überlebende welches Schiffes rettete die SS Carpathia im Jahr 1912?",
@@ -6513,7 +6752,8 @@
      "Der Lusitania",
      "Der Britannic",
      "Der Andrea Doria"
-    ]
+    ],
+    "explanation": "Die Carpathia nahm über 700 Überlebende aus den Rettungsbooten auf."
    },
    "source": {
     "type": "book",
@@ -6533,7 +6773,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6557,7 +6797,8 @@
      "The Bismarck",
      "The Tirpitz",
      "The Scharnhorst"
-    ]
+    ],
+    "explanation": "After the Battle of the River Plate, Captain Langsdorff scuttled the ship rather than lose it."
    },
    "de": {
     "question": "Welches deutsche Panzerschiff wurde 1939 vor Montevideo selbst versenkt?",
@@ -6566,7 +6807,8 @@
      "Die Bismarck",
      "Die Tirpitz",
      "Die Scharnhorst"
-    ]
+    ],
+    "explanation": "Nach der Schlacht am Río de la Plata ließ Kapitän Langsdorff das Schiff sprengen, statt es zu verlieren."
    },
    "source": {
     "type": "book",
@@ -6586,7 +6828,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6665,7 +6907,8 @@
      "Songlines",
      "Bush time",
      "Walkabout"
-    ]
+    ],
+    "explanation": "In the Dreamtime stories, ancestral beings shaped the land, the animals and the laws."
    },
    "de": {
     "question": "Wie nennen die australischen Ureinwohner die Zeit, in der die Erde und alle Lebewesen erschaffen wurden?",
@@ -6674,7 +6917,8 @@
      "Songlines",
      "Buschzeit",
      "Walkabout"
-    ]
+    ],
+    "explanation": "In den Geschichten der Traumzeit formten Ahnenwesen das Land, die Tiere und die Gesetze."
    },
    "source": {
     "type": "book",
@@ -6694,7 +6938,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6718,7 +6962,8 @@
      "A small furry animal",
      "A kind of boomerang",
      "A dance"
-    ]
+    ],
+    "explanation": "A billabong is a cut-off river bend that often remains in the dry season."
    },
    "de": {
     "question": "Ist ein Billabong ein kleines Pelztier, eine Art Bumerang oder ein Wasserloch?",
@@ -6727,7 +6972,8 @@
      "Ein kleines Pelztier",
      "Eine Art Bumerang",
      "Ein Tanz"
-    ]
+    ],
+    "explanation": "Ein Billabong ist ein abgeschnittener Flussarm, der in der Trockenzeit oft stehen bleibt."
    },
    "source": {
     "type": "book",
@@ -6747,7 +6993,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6771,7 +7017,8 @@
      "Advance Australia Fair",
      "Kookaburra",
      "Down Under"
-    ]
+    ],
+    "explanation": "The song is seen as Australia’s unofficial national anthem. A “swagman” is a tramp."
    },
    "de": {
     "question": "In welchem australischen Lied kommt ein „Jolly Swagman“ vor?",
@@ -6780,7 +7027,8 @@
      "Advance Australia Fair",
      "Kookaburra",
      "Down Under"
-    ]
+    ],
+    "explanation": "Das Lied gilt als heimliche Nationalhymne Australiens. Ein „Swagman“ ist ein Landstreicher."
    },
    "source": {
     "type": "book",
@@ -6800,7 +7048,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6824,7 +7072,8 @@
      "The Beagle",
      "The Bounty",
      "The Discovery"
-    ]
+    ],
+    "explanation": "Cook reached Australia’s east coast in 1770 and landed at Botany Bay."
    },
    "de": {
     "question": "Mit welchem Schiff erkundete James Cook Australien und Neuseeland?",
@@ -6833,7 +7082,8 @@
      "Mit der Beagle",
      "Mit der Bounty",
      "Mit der Discovery"
-    ]
+    ],
+    "explanation": "Cook erreichte 1770 die Ostküste Australiens und landete in der Botany Bay."
    },
    "source": {
     "type": "book",
@@ -6853,7 +7103,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6877,7 +7127,8 @@
      "Manly Beach",
      "Surfers Paradise",
      "Copacabana"
-    ]
+    ],
+    "explanation": "The beach is only a few kilometres from the city centre."
    },
    "de": {
     "question": "Wie heißt der berühmte Surfstrand von Sydney?",
@@ -6886,7 +7137,8 @@
      "Manly Beach",
      "Surfers Paradise",
      "Copacabana"
-    ]
+    ],
+    "explanation": "Der Strand liegt nur wenige Kilometer vom Stadtzentrum entfernt."
    },
    "source": {
     "type": "book",
@@ -6906,7 +7158,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6930,7 +7182,8 @@
      "Cairns",
      "Gold Coast",
      "Darwin"
-    ]
+    ],
+    "explanation": "Brisbane is Australia’s third-largest city."
    },
    "de": {
     "question": "Wie heißt die Hauptstadt des australischen Bundesstaats Queensland?",
@@ -6939,7 +7192,8 @@
      "Cairns",
      "Gold Coast",
      "Darwin"
-    ]
+    ],
+    "explanation": "Brisbane ist die drittgrößte Stadt Australiens."
    },
    "source": {
     "type": "book",
@@ -6959,7 +7213,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -6983,7 +7237,8 @@
      "The Coral Sea",
      "The Timor Sea",
      "The Arafura Sea"
-    ]
+    ],
+    "explanation": "It is named after the Dutchman Abel Tasman, the first European to sight Tasmania, in 1642."
    },
    "de": {
     "question": "Welches Meer liegt zwischen Australien und Neuseeland?",
@@ -6992,7 +7247,8 @@
      "Die Korallensee",
      "Die Timorsee",
      "Die Arafurasee"
-    ]
+    ],
+    "explanation": "Benannt ist sie nach dem Niederländer Abel Tasman, der 1642 als erster Europäer Tasmanien sah."
    },
    "source": {
     "type": "book",
@@ -7012,7 +7268,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -7036,7 +7292,8 @@
      "The Mississippi",
      "The Columbia",
      "The Rio Grande"
-    ]
+    ],
+    "explanation": "The dam on the border of Nevada and Arizona holds back Lake Mead."
    },
    "de": {
     "question": "An welchem Fluss steht der Hoover-Damm?",
@@ -7045,7 +7302,8 @@
      "Am Mississippi",
      "Am Columbia",
      "Am Rio Grande"
-    ]
+    ],
+    "explanation": "Der Damm an der Grenze von Nevada und Arizona staut den Lake Mead."
    },
    "source": {
     "type": "book",
@@ -7065,7 +7323,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -7088,7 +7346,8 @@
      "The Chronicles of Narnia",
      "The Spiderwick Chronicles",
      "Harry Potter"
-    ]
+    ],
+    "explanation": "The Baudelaire orphans are pursued by the evil Count Olaf, who wants their fortune."
    },
    "de": {
     "question": "Welche Kinderbuchreihe begleitet drei Kinder, die nach dem Tod ihrer Eltern bei einem Brand zu Verwandten kommen?",
@@ -7097,7 +7356,8 @@
      "Die Chroniken von Narnia",
      "Die Spiderwick-Geheimnisse",
      "Harry Potter"
-    ]
+    ],
+    "explanation": "Die Baudelaire-Waisen werden vom bösen Graf Olaf verfolgt, der ihr Erbe will."
    },
    "source": {
     "type": "book",
@@ -7117,7 +7377,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -7195,7 +7455,8 @@
      "The FBI",
      "The NSA",
      "The Pentagon"
-    ]
+    ],
+    "explanation": "CIA stands for Central Intelligence Agency, the USA’s foreign intelligence service."
    },
    "de": {
     "question": "Welche US-Behörde hat ihren Hauptsitz in Langley, Virginia?",
@@ -7204,7 +7465,8 @@
      "Das FBI",
      "Die NSA",
      "Das Pentagon"
-    ]
+    ],
+    "explanation": "CIA steht für Central Intelligence Agency, den Auslandsgeheimdienst der USA."
    },
    "source": {
     "type": "book",
@@ -7224,7 +7486,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -7247,7 +7509,8 @@
      "28 June, 1918",
      "8 May, 1918",
      "1 September, 1918"
-    ]
+    ],
+    "explanation": "At 11 o’clock the Armistice of Compiègne came into force."
    },
    "de": {
     "question": "An welchem Tag endete der Erste Weltkrieg?",
@@ -7256,7 +7519,8 @@
      "Am 28. Juni 1918",
      "Am 8. Mai 1918",
      "Am 1. September 1918"
-    ]
+    ],
+    "explanation": "Um 11 Uhr trat der Waffenstillstand von Compiègne in Kraft."
    },
    "source": {
     "type": "book",
@@ -7276,7 +7540,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -7300,7 +7564,8 @@
      "Bowls",
      "Croquet",
      "Synchronised swimming"
-    ]
+    ],
+    "explanation": "In curling the players sweep the ice in front of the stone with brooms."
    },
    "de": {
     "question": "Welchen Sport tat ein Spaßvogel als „Hausarbeit im Wettkampf“ ab?",
@@ -7309,7 +7574,8 @@
      "Boccia",
      "Krocket",
      "Synchronschwimmen"
-    ]
+    ],
+    "explanation": "Beim Curling wischen die Spieler mit Besen das Eis vor dem Stein."
    },
    "source": {
     "type": "book",
@@ -7329,7 +7595,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -7353,7 +7619,8 @@
      "Ronaldo",
      "Kaká",
      "Rivaldo"
-    ]
+    ],
+    "explanation": "The name means “little Ronaldo”, to set him apart from the older striker Ronaldo."
    },
    "de": {
     "question": "Unter welchem Namen kennt man den brasilianischen Fußballer Ronaldo de Assis Moreira?",
@@ -7362,7 +7629,8 @@
      "Ronaldo",
      "Kaká",
      "Rivaldo"
-    ]
+    ],
+    "explanation": "Der Name heißt „kleiner Ronaldo“, zur Unterscheidung vom älteren Stürmer Ronaldo."
    },
    "source": {
     "type": "book",
@@ -7382,7 +7650,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -7406,7 +7674,8 @@
      "Gravity",
      "2001: A Space Odyssey",
      "The Thing"
-    ]
+    ],
+    "explanation": "Ridley Scott’s film came out in 1979. Sigourney Weaver plays Ripley."
    },
    "de": {
     "question": "Welcher Film warb mit dem Satz „Im Weltraum hört dich niemand schreien“?",
@@ -7415,7 +7684,8 @@
      "Gravity",
      "2001: Odyssee im Weltraum",
      "Das Ding aus einer anderen Welt"
-    ]
+    ],
+    "explanation": "Der Film von Ridley Scott kam 1979 heraus. Sigourney Weaver spielt Ripley."
    },
    "source": {
     "type": "book",
@@ -7435,7 +7705,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false

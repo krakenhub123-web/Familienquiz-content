@@ -19,7 +19,8 @@
      "The oak leaf",
      "The pine cone",
      "The snowflake"
-    ]
+    ],
+    "explanation": "The red maple leaf has been on the Canadian flag since 1965. Maple syrup is made from the sap of the sugar maple."
    },
    "de": {
     "question": "Was ist das Nationalsymbol Kanadas?",
@@ -28,7 +29,8 @@
      "Das Eichenblatt",
      "Der Tannenzapfen",
      "Die Schneeflocke"
-    ]
+    ],
+    "explanation": "Das rote Ahornblatt ziert seit 1965 die kanadische Flagge. Aus dem Saft des Zuckerahorns macht man Ahornsirup."
    },
    "source": {
     "type": "book",
@@ -48,7 +50,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -71,7 +73,8 @@
      "The Three Wise Men",
      "The Three Investigators",
      "The Knights of the Round Table"
-    ]
+    ],
+    "explanation": "In Alexandre Dumas’s novel, d’Artagnan joins them as the fourth. Their motto: “All for one, one for all.”"
    },
    "de": {
     "question": "Wer waren Athos, Porthos und Aramis?",
@@ -80,7 +83,8 @@
      "Die Heiligen Drei Könige",
      "Die drei Fragezeichen",
      "Die Ritter der Tafelrunde"
-    ]
+    ],
+    "explanation": "Im Roman von Alexandre Dumas kommt d’Artagnan als vierter dazu. Ihr Motto: „Einer für alle, alle für einen.“"
    },
    "source": {
     "type": "book",
@@ -100,7 +104,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -123,7 +127,8 @@
      "Captain Nemo",
      "Captain Flint",
      "Captain Hook"
-    ]
+    ],
+    "explanation": "Ahab lost a leg to the white whale and hunts it obsessively halfway around the world."
    },
    "de": {
     "question": "Wie heißt der Kapitän des Walfangschiffs Pequod in Herman Melvilles Roman „Moby-Dick“?",
@@ -132,7 +137,8 @@
      "Kapitän Nemo",
      "Kapitän Flint",
      "Kapitän Hook"
-    ]
+    ],
+    "explanation": "Ahab hat durch den weißen Wal ein Bein verloren und jagt ihn besessen um die halbe Welt."
    },
    "source": {
     "type": "book",
@@ -152,7 +158,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -176,7 +182,8 @@
      "A poisoned umbrella",
      "A rifle",
      "A dagger"
-    ]
+    ],
+    "explanation": "The killer, Ramón Mercader, acted on Stalin’s orders. Trotsky died the day after the attack."
    },
    "de": {
     "question": "Mit welcher Waffe wurde der russische Revolutionär Leo Trotzki 1940 in Mexiko-Stadt ermordet?",
@@ -185,7 +192,8 @@
      "Mit einem vergifteten Regenschirm",
      "Mit einem Gewehr",
      "Mit einem Dolch"
-    ]
+    ],
+    "explanation": "Der Täter Ramón Mercader handelte im Auftrag Stalins. Trotzki starb am Tag nach dem Anschlag."
    },
    "source": {
     "type": "book",
@@ -205,7 +213,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -229,7 +237,8 @@
      "The African elephant",
      "The sperm whale",
      "The fin whale"
-    ]
+    ],
+    "explanation": "It grows up to 30 metres long and is even heavier than the largest dinosaurs."
    },
    "de": {
     "question": "Welches ist das größte heute lebende Säugetier?",
@@ -238,7 +247,8 @@
      "Der Afrikanische Elefant",
      "Der Pottwal",
      "Der Finnwal"
-    ]
+    ],
+    "explanation": "Er wird bis zu 30 Meter lang und ist sogar schwerer als die größten Dinosaurier."
    },
    "source": {
     "type": "book",
@@ -258,7 +268,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -281,7 +291,8 @@
      "Tahiti",
      "Fiji",
      "Easter Island"
-    ]
+    ],
+    "explanation": "The mutineers hid on the remote Pacific island in 1790 and burned the Bounty. Their descendants still live there."
    },
    "de": {
     "question": "Auf welcher Insel ließen sich die Meuterer der Bounty schließlich nieder?",
@@ -290,7 +301,8 @@
      "Auf Tahiti",
      "Auf Fidschi",
      "Auf der Osterinsel"
-    ]
+    ],
+    "explanation": "Die Meuterer versteckten sich 1790 auf der abgelegenen Pazifikinsel und verbrannten die Bounty. Ihre Nachkommen leben bis heute dort."
    },
    "source": {
     "type": "book",
@@ -310,7 +322,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -333,7 +345,8 @@
      "Bedřich Smetana",
      "Gustav Mahler",
      "Johannes Brahms"
-    ]
+    ],
+    "explanation": "Dvořák wrote the symphony in 1893 while he was living in New York."
    },
    "de": {
     "question": "Wer komponierte die Sinfonie „Aus der Neuen Welt“?",
@@ -342,7 +355,8 @@
      "Bedřich Smetana",
      "Gustav Mahler",
      "Johannes Brahms"
-    ]
+    ],
+    "explanation": "Dvořák schrieb die Sinfonie 1893, als er in New York lebte."
    },
    "source": {
     "type": "book",
@@ -362,7 +376,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -385,7 +399,8 @@
      "Saffron",
      "Turmeric",
      "Annatto"
-    ]
+    ],
+    "explanation": "The red dye comes from scale insects that live on cacti. It is found in sweets and lipstick, for example."
    },
    "de": {
     "question": "Welcher Lebensmittelfarbstoff wird aus getrockneten, zerriebenen Insekten gewonnen?",
@@ -398,7 +413,8 @@
      "Safran",
      "Kurkuma",
      "Annatto"
-    ]
+    ],
+    "explanation": "Der rote Farbstoff stammt von Schildläusen, die auf Kakteen leben. Er steckt etwa in Süßigkeiten und Lippenstift."
    },
    "source": {
     "type": "book",
@@ -418,7 +434,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -496,7 +512,8 @@
      "Singing voice",
      "Happy song",
      "Small stage"
-    ]
+    ],
+    "explanation": "“Kara” means empty, and “oke” is short for “ōkesutora”, orchestra. You sing along to music without vocals."
    },
    "de": {
     "question": "Was bedeutet das japanische Wort „Karaoke“ wörtlich?",
@@ -505,7 +522,8 @@
      "Singende Stimme",
      "Fröhliches Lied",
      "Kleine Bühne"
-    ]
+    ],
+    "explanation": "„Kara“ heißt leer, „oke“ ist kurz für „ōkesutora“, Orchester. Man singt zur Musik ohne Gesang."
    },
    "source": {
     "type": "book",
@@ -525,7 +543,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -548,7 +566,8 @@
      "Columbia",
      "Apollo",
      "Falcon"
-    ]
+    ],
+    "explanation": "“The Eagle has landed,” Armstrong radioed in 1969. Michael Collins stayed in the command module “Columbia”."
    },
    "de": {
     "question": "Wie hieß die Mondlandefähre, aus der Neil Armstrong zu den ersten Schritten auf dem Mond ausstieg?",
@@ -557,7 +576,8 @@
      "Columbia",
      "Apollo",
      "Falcon"
-    ]
+    ],
+    "explanation": "„The Eagle has landed“, funkte Armstrong 1969. Michael Collins blieb in der Kommandokapsel „Columbia“."
    },
    "source": {
     "type": "book",
@@ -577,7 +597,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -600,7 +620,8 @@
      "Six",
      "Eight",
      "Twelve"
-    ]
+    ],
+    "explanation": "The cube has six faces with 3 × 3 squares each. The Hungarian Ernő Rubik invented it in 1974."
    },
    "de": {
     "question": "Wie viele Felder hat eine Seite eines Zauberwürfels?",
@@ -609,7 +630,8 @@
      "Sechs",
      "Acht",
      "Zwölf"
-    ]
+    ],
+    "explanation": "Der Würfel hat sechs Seiten mit je 3 × 3 Feldern. Erfunden hat ihn der Ungar Ernő Rubik 1974."
    },
    "source": {
     "type": "book",
@@ -629,7 +651,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -652,7 +674,8 @@
      "Metropolis",
      "Nosferatu",
      "The Gold Rush"
-    ]
+    ],
+    "explanation": "Sergei Eisenstein’s film shows a sailors’ mutiny in 1905. The pram rolling down the steps has often been copied."
    },
    "de": {
     "question": "In welchem Film von 1925 spielt die berühmte Szene auf der Treppe von Odessa?",
@@ -661,7 +684,8 @@
      "„Metropolis“",
      "„Nosferatu“",
      "„Goldrausch“"
-    ]
+    ],
+    "explanation": "Der Film von Sergei Eisenstein zeigt einen Matrosenaufstand von 1905. Der Kinderwagen auf der Treppe wurde oft zitiert."
    },
    "source": {
     "type": "book",
@@ -681,7 +705,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -704,7 +728,8 @@
      "The collarbone",
      "The tailbone",
      "The heel bone"
-    ]
+    ],
+    "explanation": "It sits at the front of the knee and protects the joint."
    },
    "de": {
     "question": "Welcher Körperteil ist die Patella?",
@@ -713,7 +738,8 @@
      "Das Schlüsselbein",
      "Das Steißbein",
      "Das Fersenbein"
-    ]
+    ],
+    "explanation": "Sie liegt vorn im Knie und schützt das Gelenk."
    },
    "source": {
     "type": "book",
@@ -733,7 +759,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -810,7 +836,8 @@
      "The zip",
      "The press stud",
      "The Swiss Army knife"
-    ]
+    ],
+    "explanation": "The idea came to him in 1941 when burrs got stuck in his dog’s fur."
    },
    "de": {
     "question": "Erfunden hat ihn der Schweizer Ingenieur George de Mestral; sein Name setzt sich aus den französischen Wörtern „velours“ (Samt) und „crochet“ (Haken) zusammen. Welcher Alltagsgegenstand ist gemeint?",
@@ -819,7 +846,8 @@
      "Der Reißverschluss",
      "Der Druckknopf",
      "Das Schweizer Taschenmesser"
-    ]
+    ],
+    "explanation": "Die Idee kam ihm 1941, als Kletten im Fell seines Hundes hängen blieben."
    },
    "source": {
     "type": "book",
@@ -837,7 +865,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -970,7 +998,8 @@
      "The at sign (@)",
      "The section sign (§)",
      "The percent sign (%)"
-    ]
+    ],
+    "explanation": "In English it is called the ampersand. In some typefaces you can still clearly see the “Et”."
    },
    "de": {
     "question": "Römische Schreiber schrieben im ersten Jahrhundert in Schreibschrift. Beim lateinischen Wort „et“ (und) verbanden sie e und t zu einem einzigen Zeichen. Welches heutige Zeichen ist daraus entstanden?",
@@ -983,7 +1012,8 @@
      "Das At-Zeichen (@)",
      "Das Paragrafenzeichen (§)",
      "Das Prozentzeichen (%)"
-    ]
+    ],
+    "explanation": "Im Englischen heißt es „ampersand“. In manchen Schriften erkennt man das „Et“ noch gut."
    },
    "source": {
     "type": "book",
@@ -1001,7 +1031,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1189,7 +1219,8 @@
      "The Nutcracker",
      "Sleeping Beauty",
      "Giselle"
-    ]
+    ],
+    "explanation": "The ballet premiered in Moscow in 1877. The black swan Odile is Odette’s evil counterpart."
    },
    "de": {
     "question": "Dieses Ballett von Tschaikowsky gehört zu den meistgespielten der Welt. Es erzählt von Odette, einer Prinzessin, die durch einen Fluch in einen Schwan verwandelt wurde. Wie heißt es?",
@@ -1198,7 +1229,8 @@
      "„Der Nussknacker“",
      "„Dornröschen“",
      "„Giselle“"
-    ]
+    ],
+    "explanation": "Das Ballett wurde 1877 in Moskau uraufgeführt. Die schwarze Schwänin Odile ist Odettes böses Gegenstück."
    },
    "source": {
     "type": "book",
@@ -1216,7 +1248,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1239,7 +1271,8 @@
      "The falcon",
      "The raven",
      "The owl"
-    ]
+    ],
+    "explanation": "The lion is king of the beasts and the eagle king of the birds. The griffin combines both."
    },
    "de": {
     "question": "Der Greif ist ein Fabelwesen – halb Löwe, halb …? Er galt als König aller Geschöpfe und als Hüter von Schätzen. Welcher Vogel bildet die andere Hälfte?",
@@ -1248,7 +1281,8 @@
      "Der Falke",
      "Der Rabe",
      "Die Eule"
-    ]
+    ],
+    "explanation": "Der Löwe gilt als König der Tiere, der Adler als König der Vögel. Der Greif vereint beide."
    },
    "source": {
     "type": "book",
@@ -1266,7 +1300,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1290,7 +1324,8 @@
      "Thomas More",
      "Oliver Cromwell",
      "Walter Raleigh"
-    ]
+    ],
+    "explanation": "He was meant to blow up Parliament and was caught in the cellar with gunpowder. His mask is now a symbol of protest."
    },
    "de": {
     "question": "Er gehörte zu einer Gruppe englischer Katholiken aus der Provinz, die 1605 mit der sogenannten Schießpulververschwörung scheiterten. Wie hieß er?",
@@ -1299,7 +1334,8 @@
      "Thomas More",
      "Oliver Cromwell",
      "Walter Raleigh"
-    ]
+    ],
+    "explanation": "Er sollte das Parlament in die Luft sprengen und wurde im Keller mit Schießpulver erwischt. Seine Maske ist heute ein Protestsymbol."
    },
    "source": {
     "type": "book",
@@ -1317,7 +1353,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1341,7 +1377,8 @@
      "The spleen",
      "The liver",
      "The gallbladder"
-    ]
+    ],
+    "explanation": "“Pan” means all and “kreas” flesh. The gland makes digestive juices and the hormone insulin."
    },
    "de": {
     "question": "Der Name welches Organs bedeutet übersetzt „ganz Fleisch“? Ein Teil liegt zwischen Magen und Wirbelsäule, ein anderer schmiegt sich in die Krümmung des Zwölffingerdarms.",
@@ -1353,7 +1390,8 @@
      "Die Milz",
      "Die Leber",
      "Die Gallenblase"
-    ]
+    ],
+    "explanation": "„Pan“ heißt ganz, „kreas“ Fleisch. Die Drüse bildet Verdauungssäfte und das Hormon Insulin."
    },
    "source": {
     "type": "book",
@@ -1371,7 +1409,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1395,7 +1433,8 @@
      "Madrid",
      "Florence",
      "Naples"
-    ]
+    ],
+    "explanation": "The square below is called Piazza di Spagna, after the Spanish embassy to the Holy See."
    },
    "de": {
     "question": "Die Spanische Treppe – eine Prachttreppe mit 135 Stufen, 1723 bis 1725 mit dem Erbe des französischen Diplomaten Étienne Gueffier erbaut – verbindet die spanische Botschaft mit der Kirche Trinità dei Monti. In welcher Stadt steht sie?",
@@ -1404,7 +1443,8 @@
      "In Madrid",
      "In Florenz",
      "In Neapel"
-    ]
+    ],
+    "explanation": "Der Platz unten heißt Piazza di Spagna, nach der spanischen Botschaft beim Heiligen Stuhl."
    },
    "source": {
     "type": "book",
@@ -1422,7 +1462,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1445,7 +1485,8 @@
      "Brunoise",
      "Chiffonade",
      "Macédoine"
-    ]
+    ],
+    "explanation": "Even finer is brunoise: tiny cubes cut from these strips."
    },
    "de": {
     "question": "So nennt man in der Küche das Schneiden in lange, dünne Streifen, ähnlich wie Streichhölzer – etwa bei Karotten, Sellerie oder Pommes frites. Wie heißt dieser Schnitt?",
@@ -1454,7 +1495,8 @@
      "Brunoise",
      "Chiffonade",
      "Macédoine"
-    ]
+    ],
+    "explanation": "Feiner als Julienne ist nur die Brunoise: winzige Würfel aus diesen Streifen."
    },
    "source": {
     "type": "book",
@@ -1472,7 +1514,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1496,7 +1538,8 @@
      "Bhutan",
      "Bangladesh",
      "Myanmar"
-    ]
+    ],
+    "explanation": "The flag is made of two stacked pennants. They stand for the Himalayas and for two religions."
    },
    "de": {
     "question": "Welches Land hat keine rechteckige Flagge? Es grenzt an China und Indien, ist die Heimat der Sherpas, liegt im Himalaya, und seine Hauptstadt ist Kathmandu.",
@@ -1505,7 +1548,8 @@
      "Bhutan",
      "Bangladesch",
      "Myanmar"
-    ]
+    ],
+    "explanation": "Die Flagge besteht aus zwei übereinanderliegenden Wimpeln. Sie stehen für den Himalaya und für zwei Religionen."
    },
    "source": {
     "type": "book",
@@ -1523,7 +1567,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false
@@ -1546,7 +1590,8 @@
      "Monterey Bay",
      "San Diego Bay",
      "Half Moon Bay"
-    ]
+    ],
+    "explanation": "Al Capone was among those held on Alcatraz Island. The prison closed in 1963."
    },
    "de": {
     "question": "Diese Bucht in Kalifornien ist die Heimat der Golden Gate Bridge. Über sie fließen rund 40 Prozent des Wassers Kaliforniens ab, und in ihr lag das fast ausbruchsichere Gefängnis, das man „The Rock“ nannte. Wie heißt die Bucht?",
@@ -1558,7 +1603,8 @@
      "Die Monterey Bay",
      "Die Bucht von San Diego",
      "Die Half Moon Bay"
-    ]
+    ],
+    "explanation": "Auf der Insel Alcatraz saß unter anderem Al Capone ein. Das Gefängnis wurde 1963 geschlossen."
    },
    "source": {
     "type": "book",
@@ -1576,7 +1622,7 @@
    },
    "editorial": {
     "wrongAnswers": "redaktion",
-    "explanation": null,
+    "explanation": "claude",
     "translation": "claude",
     "factCheck": "claude",
     "humanReviewed": false

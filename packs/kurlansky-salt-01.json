@@ -1,0 +1,6026 @@
+{
+ "id": "kurlansky-salt-01",
+ "title": "Salz",
+ "questions": [
+  {
+   "id": "sal-0001",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much salt does an adult body contain?",
+    "answer": "About 250 grams",
+    "wrong": [
+     "About 5 grams",
+     "About 25 grams",
+     "About 2.5 kilograms"
+    ],
+    "explanation": "That would fill three or four salt shakers. Because we constantly lose salt through sweat and urine, it has to be replaced."
+   },
+   "de": {
+    "question": "Wie viel Salz steckt ungefähr im Körper eines Erwachsenen?",
+    "answer": "Rund 250 Gramm",
+    "wrong": [
+     "Rund 5 Gramm",
+     "Rund 25 Gramm",
+     "Rund 2,5 Kilogramm"
+    ],
+    "explanation": "Das füllt drei bis vier Salzstreuer. Weil wir über Schweiß und Urin ständig Salz verlieren, müssen wir es laufend ersetzen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Rund 250 Gramm",
+    "location": {
+     "topic": "Kapitel 0",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0002",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Brauch",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to Haitian folk belief, what can bring a zombie back to life?",
+    "answer": "Salt",
+    "wrong": [
+     "Garlic",
+     "Holy water",
+     "Sugar"
+    ],
+    "explanation": "In many cultures salt is thought to ward off evil spirits. In traditional Japanese theatre salt was sprinkled on the stage before a performance."
+   },
+   "de": {
+    "question": "Womit kann man nach haitianischem Volksglauben einen Zombie zurück ins Leben holen?",
+    "answer": "Mit Salz",
+    "wrong": [
+     "Mit Knoblauch",
+     "Mit Weihwasser",
+     "Mit Zucker"
+    ],
+    "explanation": "Salz gilt in vielen Kulturen als Schutz gegen böse Geister. Im traditionellen japanischen Theater wurde vor der Vorstellung Salz auf die Bühne gestreut."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mit Salz",
+    "location": {
+     "topic": "Kapitel 0",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0003",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much more salt than a human does a cow need?",
+    "answer": "Up to ten times as much",
+    "wrong": [
+     "The same amount",
+     "Half as much",
+     "A hundred times as much"
+    ],
+    "explanation": "A horse needs about five times as much. Wild animals seek out salt licks; domestic animals have to be fed salt."
+   },
+   "de": {
+    "question": "Wie viel mehr Salz als ein Mensch braucht eine Kuh ungefähr?",
+    "answer": "Bis zu zehnmal so viel",
+    "wrong": [
+     "Gleich viel",
+     "Halb so viel",
+     "Hundertmal so viel"
+    ],
+    "explanation": "Ein Pferd braucht etwa fünfmal so viel. Wildtiere suchen Salzlecken; Haustiere muss man mit Salz füttern."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bis zu zehnmal so viel",
+    "location": {
+     "topic": "Kapitel 0",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0004",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Afrika",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How do the Maasai of East Africa cover part of their salt needs?",
+    "answer": "They drink the blood of their cattle",
+    "wrong": [
+     "They lick rocks",
+     "They eat seaweed",
+     "They drink seawater"
+    ],
+    "explanation": "People who eat a lot of meat and blood get enough salt. A plant-based diet lacks it, so farming peoples everywhere went looking for salt."
+   },
+   "de": {
+    "question": "Wie decken die Massai in Ostafrika einen Teil ihres Salzbedarfs?",
+    "answer": "Sie trinken das Blut ihrer Rinder",
+    "wrong": [
+     "Sie lecken Steine ab",
+     "Sie essen Meeresalgen",
+     "Sie trinken Meerwasser"
+    ],
+    "explanation": "Wer viel Fleisch und Blut zu sich nimmt, bekommt genug Salz. Bei rein pflanzlicher Kost fehlt es; deshalb suchten Ackerbauvölker überall nach Salz."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sie trinken das Blut ihrer Rinder",
+    "location": {
+     "topic": "Kapitel 0",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0005",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Geld",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to Adam Smith's “The Wealth of Nations” (1776), in which country was salt used as money?",
+    "answer": "Abyssinia (Ethiopia)",
+    "wrong": [
+     "Portugal",
+     "Japan",
+     "Peru"
+    ],
+    "explanation": "In Ethiopia salt bars, “amole”, were used as money into the 20th century. Smith still thought metal made better money because it lasts."
+   },
+   "de": {
+    "question": "In welchem Land diente Salz laut Adam Smiths „Wohlstand der Nationen“ (1776) als Zahlungsmittel?",
+    "answer": "In Abessinien (Äthiopien)",
+    "wrong": [
+     "In Portugal",
+     "In Japan",
+     "In Peru"
+    ],
+    "explanation": "In Äthiopien waren Salzbarren, „Amole“, bis ins 20. Jahrhundert Geld. Smith hielt Metall trotzdem für das bessere Geld, weil es haltbar ist."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Abessinien (Äthiopien)",
+    "location": {
+     "topic": "Kapitel 0",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0006",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "China",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was originally fermented with salt in China before it turned into soy sauce?",
+    "answer": "Fish",
+    "wrong": [
+     "Rice",
+     "Mushrooms",
+     "Pork"
+    ],
+    "explanation": "The paste was called “jiang”. Soybeans were added later, and eventually the fish was left out altogether: that is how “jiangyou”, soy sauce, came about."
+   },
+   "de": {
+    "question": "Was gärte man in China ursprünglich mit Salz, bevor daraus die Sojasauce wurde?",
+    "answer": "Fisch",
+    "wrong": [
+     "Reis",
+     "Pilze",
+     "Schweinefleisch"
+    ],
+    "explanation": "Die Würzpaste hieß „jiang“. Später kamen Sojabohnen dazu, und der Fisch fiel irgendwann ganz weg: So entstand „jiangyou“, die Sojasauce."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Fisch",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0007",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Japan",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is soy sauce called in Japanese?",
+    "answer": "Shoyu",
+    "wrong": [
+     "Miso",
+     "Mirin",
+     "Dashi"
+    ],
+    "explanation": "The soybean came to Japan from China with Buddhist monks in the 6th century; according to the book the Japanese only began making soy sauce in the 10th century."
+   },
+   "de": {
+    "question": "Wie heißt Sojasauce auf Japanisch?",
+    "answer": "Shoyu",
+    "wrong": [
+     "Miso",
+     "Mirin",
+     "Dashi"
+    ],
+    "explanation": "Die Sojabohne kam im 6. Jahrhundert mit buddhistischen Mönchen aus China nach Japan; Sojasauce machten die Japaner laut Buch erst ab dem 10. Jahrhundert."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Shoyu",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0008",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "China",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how long does it take to make a Chinese “century egg”?",
+    "answer": "A few weeks to a few months",
+    "wrong": [
+     "A thousand years",
+     "Ten years",
+     "One day"
+    ],
+    "explanation": "The egg matures in a mix of salt, ash, lye and tea. Kurlansky gives about 100 days; the name is poetic exaggeration."
+   },
+   "de": {
+    "question": "Wie lange dauert es ungefähr, ein chinesisches „tausendjähriges Ei“ herzustellen?",
+    "answer": "Einige Wochen bis wenige Monate",
+    "wrong": [
+     "Tausend Jahre",
+     "Zehn Jahre",
+     "Einen Tag"
+    ],
+    "explanation": "Das Ei reift in einer Mischung aus Salz, Asche, Lauge und Tee. Kurlansky nennt rund 100 Tage; der Name ist poetische Übertreibung."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Einige Wochen bis wenige Monate",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0009",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "China"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which irrigation system in Sichuan, more than 2,000 years old, is still in use today?",
+    "answer": "Dujiangyan",
+    "wrong": [
+     "Three Gorges Dam",
+     "Gezhouba Dam",
+     "Xiaolangdi Dam"
+    ],
+    "explanation": "It divides the Min River. It was built around 256 BC by governor Li Bing and is now a World Heritage Site."
+   },
+   "de": {
+    "question": "Welches über 2000 Jahre alte Bewässerungssystem in Sichuan ist bis heute in Betrieb?",
+    "answer": "Dujiangyan",
+    "wrong": [
+     "Drei-Schluchten-Damm",
+     "Gezhouba-Damm",
+     "Xiaolangdi-Damm"
+    ],
+    "explanation": "Es teilt den Fluss Min. Gebaut hat es um 256 v. Chr. der Gouverneur Li Bing; heute ist es Weltkulturerbe."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Dujiangyan",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0010",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "China",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did governor Li Bing have drilled in Sichuan around 250 BC, for the first time anywhere?",
+    "answer": "Wells for salt brine",
+    "wrong": [
+     "Wells for oil",
+     "Tunnels through the mountains",
+     "Irrigation tunnels for rice"
+    ],
+    "explanation": "Li Bing realised that the brine did not come from the pools themselves but seeped up from below. Later wells went hundreds of metres deep."
+   },
+   "de": {
+    "question": "Was ließ der Gouverneur Li Bing um 250 v. Chr. in Sichuan als Erster bohren?",
+    "answer": "Brunnen für Salzsole",
+    "wrong": [
+     "Brunnen für Erdöl",
+     "Tunnel durch die Berge",
+     "Bewässerungsstollen für Reis"
+    ],
+    "explanation": "Li Bing erkannte, dass die Sole nicht aus den Tümpeln selbst stammt, sondern von unten heraufsickert. Später gingen die Brunnen Hunderte Meter tief."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Brunnen für Salzsole",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0011",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "China",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What were the pipes made of that Chinese salt makers used about 2,000 years ago to carry natural gas to their pans?",
+    "answer": "Bamboo",
+    "wrong": [
+     "Lead",
+     "Clay",
+     "Copper"
+    ],
+    "explanation": "The gas rising from the brine wells was at first taken for an evil spirit. Then it was used to boil the brine: the first known use of natural gas."
+   },
+   "de": {
+    "question": "Woraus bestanden die Leitungen, durch die chinesische Salzsieder schon vor rund 2000 Jahren Erdgas zu ihren Pfannen leiteten?",
+    "answer": "Aus Bambus",
+    "wrong": [
+     "Aus Blei",
+     "Aus Ton",
+     "Aus Kupfer"
+    ],
+    "explanation": "Das Gas, das aus den Solebrunnen aufstieg, hielt man erst für einen bösen Geist. Dann kochte man damit die Sole ein: die erste bekannte Nutzung von Erdgas."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus Bambus",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0012",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "China",
+    "Chemie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which salt is the main ingredient of black powder?",
+    "answer": "Saltpetre (potassium nitrate)",
+    "wrong": [
+     "Table salt",
+     "Natron",
+     "Epsom salt"
+    ],
+    "explanation": "The Chinese mixed saltpetre with sulphur and charcoal. The powder burns to gas so quickly that it explodes."
+   },
+   "de": {
+    "question": "Welches Salz ist der Hauptbestandteil von Schwarzpulver?",
+    "answer": "Salpeter (Kaliumnitrat)",
+    "wrong": [
+     "Kochsalz",
+     "Natron",
+     "Bittersalz"
+    ],
+    "explanation": "Die Chinesen mischten Salpeter mit Schwefel und Holzkohle. Das Pulver verbrennt so schnell zu Gas, dass es explodiert."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Salpeter (Kaliumnitrat)",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0013",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "China",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did the young emperor Zhaodi have sixty scholars debate in front of him in 81 BC?",
+    "answer": "The state monopolies on salt and iron",
+    "wrong": [
+     "Building the Great Wall",
+     "A new script",
+     "The Silk Road"
+    ],
+    "explanation": "Confucians argued with Legalists about state profit, war and taxes. The debate survives as the “Yan tie lun”. The monopolies stayed."
+   },
+   "de": {
+    "question": "Worüber ließ der junge Kaiser Zhaodi 81 v. Chr. sechzig Gelehrte vor sich streiten?",
+    "answer": "Über die Staatsmonopole auf Salz und Eisen",
+    "wrong": [
+     "Über den Bau der Großen Mauer",
+     "Über eine neue Schrift",
+     "Über die Seidenstraße"
+    ],
+    "explanation": "Konfuzianer stritten mit Legalisten über Staatsgewinn, Krieg und Steuern. Die Debatte ist als „Yan tie lun“ überliefert. Die Monopole blieben."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Über die Staatsmonopole auf Salz und Eisen",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0014",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "China",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly what share of state revenue came from salt under China's Tang dynasty (618–907)?",
+    "answer": "About half",
+    "wrong": [
+     "About one hundredth",
+     "About one tenth",
+     "Almost all of it"
+    ],
+    "explanation": "The rich showed off their wealth by putting pure salt on the table in lavish salt cellars. That was unusual in China, where food was usually salted with sauces and pastes."
+   },
+   "de": {
+    "question": "Welchen Anteil der Staatseinnahmen brachte das Salz in Chinas Tang-Dynastie (618–907) ungefähr?",
+    "answer": "Etwa die Hälfte",
+    "wrong": [
+     "Etwa ein Hundertstel",
+     "Etwa ein Zehntel",
+     "Fast alles"
+    ],
+    "explanation": "Reiche zeigten ihren Wohlstand, indem sie reines Salz in prunkvollen Salzfässchen auf den Tisch stellten. In China war das ungewöhnlich; man salzte meist mit Saucen und Pasten."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa die Hälfte",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 9
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0015",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Ägypten",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which natural salt did the ancient Egyptians use to dry out their mummies?",
+    "answer": "Natron",
+    "wrong": [
+     "Saltpetre",
+     "Epsom salt",
+     "Potash"
+    ],
+    "explanation": "Natron is mainly a mix of soda ash and sodium bicarbonate. It is named after Wadi Natrun north-west of Cairo. The Egyptians called it “the divine salt”."
+   },
+   "de": {
+    "question": "Mit welchem natürlichen Salz trockneten die alten Ägypter ihre Mumien aus?",
+    "answer": "Natron",
+    "wrong": [
+     "Salpeter",
+     "Bittersalz",
+     "Pottasche"
+    ],
+    "explanation": "Natron ist vor allem eine Mischung aus Soda und Natriumhydrogencarbonat. Benannt ist es nach dem Wadi Natrun nordwestlich von Kairo. Die Ägypter nannten es „göttliches Salz“."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Natron",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0016",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Ägypten",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to Kurlansky, what were mummies taxed as when they were brought into Cairo in the 19th century?",
+    "answer": "As salted fish",
+    "wrong": [
+     "As firewood",
+     "As bales of cloth",
+     "As works of art"
+    ],
+    "explanation": "The anecdote fits: in mummification the Egyptians gutted the body and laid it in salt, just like fish and fowl."
+   },
+   "de": {
+    "question": "Als was wurden Mumien im 19. Jahrhundert laut Kurlansky bei der Einfuhr nach Kairo besteuert?",
+    "answer": "Als gesalzener Fisch",
+    "wrong": [
+     "Als Brennholz",
+     "Als Stoffballen",
+     "Als Kunstwerke"
+    ],
+    "explanation": "Die Anekdote passt: Beim Mumifizieren nahmen die Ägypter den Leichnam aus und legten ihn in Salz, ganz wie Fisch und Geflügel."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Als gesalzener Fisch",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0017",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Ägypten",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Italian name for dried, salted fish roe, which the ancient Egyptians already made?",
+    "answer": "Bottarga",
+    "wrong": [
+     "Bresaola",
+     "Burrata",
+     "Bruschetta"
+    ],
+    "explanation": "The Egyptians pressed the roe of grey mullet. Today bottarga comes mainly from Sardinia and Sicily, also from tuna."
+   },
+   "de": {
+    "question": "Wie heißt getrockneter, gesalzener Fischrogen, den schon die alten Ägypter herstellten, auf Italienisch?",
+    "answer": "Bottarga",
+    "wrong": [
+     "Bresaola",
+     "Burrata",
+     "Bruschetta"
+    ],
+    "explanation": "Die Ägypter pressten den Rogen der Meeräsche. Bottarga gibt es heute vor allem auf Sardinien und Sizilien, auch vom Thunfisch."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bottarga",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0018",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why are freshly picked olives almost inedible?",
+    "answer": "They are extremely bitter",
+    "wrong": [
+     "They are poisonous",
+     "They are rock-hard and tasteless",
+     "They are too sour"
+    ],
+    "explanation": "The bitter compound is called oleuropein. Olives are soaked in water and then put in brine; only then do they taste good."
+   },
+   "de": {
+    "question": "Warum kann man frisch gepflückte Oliven kaum essen?",
+    "answer": "Sie sind extrem bitter",
+    "wrong": [
+     "Sie sind giftig",
+     "Sie sind steinhart und geschmacklos",
+     "Sie sind zu sauer"
+    ],
+    "explanation": "Der Bitterstoff heißt Oleuropein. Man wässert die Oliven und legt sie dann in Salzlake; erst dann schmecken sie."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sie sind extrem bitter",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0019",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Spanien",
+    "Antike"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which people founded the Spanish port city of Cádiz?",
+    "answer": "The Phoenicians",
+    "wrong": [
+     "The Romans",
+     "The Greeks",
+     "The Moors"
+    ],
+    "explanation": "Cádiz is considered one of the oldest cities in Western Europe. The Phoenicians traded tin, salt fish and purple dye and set up tuna fisheries with saltworks along the coasts."
+   },
+   "de": {
+    "question": "Welches Volk gründete die spanische Hafenstadt Cádiz?",
+    "answer": "Die Phönizier",
+    "wrong": [
+     "Die Römer",
+     "Die Griechen",
+     "Die Mauren"
+    ],
+    "explanation": "Cádiz gilt als eine der ältesten Städte Westeuropas. Die Phönizier handelten mit Zinn, Salzfisch und Purpur und richteten an den Küsten Thunfischfänge mit Salinen ein."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Phönizier",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0020",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "On which continent did camels originally evolve?",
+    "answer": "North America",
+    "wrong": [
+     "Africa",
+     "Asia",
+     "Australia"
+    ],
+    "explanation": "They died out there long ago; their distant relatives, llamas and alpacas, live in South America. In the Sahara the camel carried salt from the 3rd century on."
+   },
+   "de": {
+    "question": "Auf welchem Kontinent entstanden die Kamele ursprünglich?",
+    "answer": "In Nordamerika",
+    "wrong": [
+     "In Afrika",
+     "In Asien",
+     "In Australien"
+    ],
+    "explanation": "Dort starben sie vor langer Zeit aus; heute leben dort nur ihre fernen Verwandten in Südamerika, Lamas und Alpakas. In der Sahara trug das Kamel ab dem 3. Jahrhundert das Salz."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Nordamerika",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0021",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Afrika",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to Ibn Battuta, what were the houses and even the mosque of Taghaza in the Sahara built of?",
+    "answer": "Blocks of salt",
+    "wrong": [
+     "Mud and straw",
+     "Camel bones",
+     "Palm wood"
+    ],
+    "explanation": "He visited in 1352. The salt was cut in large slabs and carried by camel to Timbuktu on the Niger. Taghaza has long been abandoned."
+   },
+   "de": {
+    "question": "Woraus waren laut Ibn Battuta die Häuser und sogar die Moschee von Taghaza in der Sahara gebaut?",
+    "answer": "Aus Salzblöcken",
+    "wrong": [
+     "Aus Lehm und Stroh",
+     "Aus Kamelknochen",
+     "Aus Palmholz"
+    ],
+    "explanation": "Er besuchte den Ort 1352. Das Salz wurde in großen Platten gebrochen und auf Kamelen nach Timbuktu am Niger getragen. Taghaza ist längst verlassen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus Salzblöcken",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0022",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Afrika",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the wordless trade called in which salt was exchanged for gold in West Africa?",
+    "answer": "Silent trade (silent barter)",
+    "wrong": [
+     "Blind trade",
+     "Night trade",
+     "Shadow exchange"
+    ],
+    "explanation": "Each side laid out a pile and changed it until both were satisfied. That is where the legend came from that salt was worth its weight in gold; the piles were probably never equal in weight."
+   },
+   "de": {
+    "question": "Wie heißt der Handel ohne Worte, bei dem in Westafrika Salz gegen Gold getauscht wurde?",
+    "answer": "Stummer Handel",
+    "wrong": [
+     "Blinder Handel",
+     "Nachthandel",
+     "Schattentausch"
+    ],
+    "explanation": "Jede Seite legte einen Haufen hin und verkleinerte oder vergrößerte ihn, bis beide zufrieden waren. Daher kam die Legende, Salz sei sein Gewicht in Gold wert gewesen; gleich schwer waren die Haufen wohl nie."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Stummer Handel",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0023",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Österreich",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did miners find in 1573 in the salt mine on the Dürrnberg near Hallein?",
+    "answer": "The salt-preserved body of a prehistoric miner",
+    "wrong": [
+     "A Roman gold hoard",
+     "The skeleton of a cave bear",
+     "A fossilised sea serpent"
+    ],
+    "explanation": "Skin, hair and the brightly coloured clothes had survived, the skin “hard as codfish”. He was displayed in front of the church until he began to rot. In 1616 a similar “man in salt” was found in Hallstatt."
+   },
+   "de": {
+    "question": "Was fanden Bergleute 1573 im Salzbergwerk am Dürrnberg bei Hallein?",
+    "answer": "Den vom Salz konservierten Leichnam eines urzeitlichen Bergmanns",
+    "wrong": [
+     "Einen Goldschatz der Römer",
+     "Das Skelett eines Höhlenbären",
+     "Eine versteinerte Seeschlange"
+    ],
+    "explanation": "Haut, Haare und die bunten Kleider waren erhalten, die Haut „hart wie Stockfisch“. Man stellte ihn vor der Kirche aus, bis er zu verwesen begann. 1616 fand man einen ähnlichen „Mann im Salz“ in Hallstatt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Den vom Salz konservierten Leichnam eines urzeitlichen Bergmanns",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0024",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Salz",
+    "Ortsnamen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do Hallein, Hallstatt, Schwäbisch Hall and Bad Reichenhall have in common?",
+    "answer": "Salt was produced there",
+    "wrong": [
+     "They lie on large lakes",
+     "They are Roman towns",
+     "Silver was mined there"
+    ],
+    "explanation": "The syllable “Hall” in many place names marks salt production. Its exact origin is disputed; Kurlansky traces it to the Greek “hals”, salt."
+   },
+   "de": {
+    "question": "Was haben Hallein, Hallstatt, Schwäbisch Hall und Bad Reichenhall gemeinsam?",
+    "answer": "Dort wurde Salz gewonnen",
+    "wrong": [
+     "Dort liegen große Seen",
+     "Es sind Römerstädte",
+     "Dort wurde Silber abgebaut"
+    ],
+    "explanation": "Die Silbe „Hall“ steht in vielen Ortsnamen für Salzgewinnung. Woher sie genau kommt, ist umstritten; Kurlansky führt sie auf das griechische „hals“ für Salz zurück."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Dort wurde Salz gewonnen",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0025",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Römer",
+    "Kelten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Near which town did Julius Caesar defeat the Gallic leader Vercingetorix in 52 BC?",
+    "answer": "Alesia",
+    "wrong": [
+     "Gergovia",
+     "Lutetia",
+     "Massilia"
+    ],
+    "explanation": "Vercingetorix had united many Celtic tribes against Rome. After the defeat, Celtic cultures survived only on the Atlantic fringe: Brittany, Galicia, Wales, Ireland, Scotland."
+   },
+   "de": {
+    "question": "Bei welcher Stadt besiegte Julius Caesar 52 v. Chr. den Gallierfürsten Vercingetorix?",
+    "answer": "Alesia",
+    "wrong": [
+     "Gergovia",
+     "Lutetia",
+     "Massilia"
+    ],
+    "explanation": "Vercingetorix hatte viele keltische Stämme gegen Rom vereint. Nach der Niederlage blieben keltische Kulturen nur am Atlantikrand: Bretagne, Galicien, Wales, Irland, Schottland."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Alesia",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0026",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Kelten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which invention, still used for wine and beer today, is often credited to the Celts?",
+    "answer": "The wooden barrel",
+    "wrong": [
+     "The glass bottle",
+     "The cork",
+     "The clay jug"
+    ],
+    "explanation": "Kurlansky also mentions the seamless iron tyre for wagon wheels and possibly the horseshoe. Salt-cured hams were a Celtic speciality as well."
+   },
+   "de": {
+    "question": "Welche Erfindung, die bis heute für Wein und Bier genutzt wird, schreibt man oft den Kelten zu?",
+    "answer": "Das Holzfass",
+    "wrong": [
+     "Die Glasflasche",
+     "Den Korken",
+     "Den Tonkrug"
+    ],
+    "explanation": "Kurlansky nennt außerdem den nahtlosen Eisenreifen für Wagenräder und vielleicht das Hufeisen. Auch gepökelte Schinken waren eine keltische Spezialität."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Holzfass",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0027",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Römer",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the Roman road called that carried salt from the mouth of the Tiber inland?",
+    "answer": "Via Salaria",
+    "wrong": [
+     "Via Appia",
+     "Via Aurelia",
+     "Via Flaminia"
+    ],
+    "explanation": "Rome grew up in the hills behind the saltworks at the mouth of the Tiber. The Salt Road was one of Italy's oldest roads."
+   },
+   "de": {
+    "question": "Wie hieß die römische Straße, auf der Salz von der Tibermündung ins Landesinnere gebracht wurde?",
+    "answer": "Via Salaria",
+    "wrong": [
+     "Via Appia",
+     "Via Aurelia",
+     "Via Flaminia"
+    ],
+    "explanation": "Rom entstand in den Hügeln hinter den Salinen an der Tibermündung. Die Salzstraße war eine der ältesten Straßen Italiens."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Via Salaria",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0028",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Wörter",
+    "Römer"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Latin word is the root of the word “salary”?",
+    "answer": "“sal”, salt",
+    "wrong": [
+     "“solidus”, gold coin",
+     "“salus”, well-being",
+     "“salire”, to jump"
+    ],
+    "explanation": "The Latin “salarium” is related to salt. Whether Roman soldiers were really paid in salt or given money to buy it is disputed among historians."
+   },
+   "de": {
+    "question": "Auf welches lateinische Wort geht das Wort „Salär“ (englisch „salary“) zurück?",
+    "answer": "Auf „sal“, Salz",
+    "wrong": [
+     "Auf „solidus“, Goldmünze",
+     "Auf „salus“, Wohl",
+     "Auf „salire“, springen"
+    ],
+    "explanation": "Das lateinische „salarium“ hängt mit Salz zusammen. Ob römische Soldaten wirklich mit Salz bezahlt wurden oder Geld dafür bekamen, ist unter Historikern umstritten."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Auf „sal“, Salz",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0029",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Römer",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What nickname did the Roman official Marcus Livius get for his salt tax during the war against Carthage?",
+    "answer": "Salinator",
+    "wrong": [
+     "Salarius",
+     "Saltator",
+     "Salutor"
+    ],
+    "explanation": "In Rome salt stayed cheap; elsewhere a surcharge was added depending on the distance to the nearest saltworks. The money went to the army."
+   },
+   "de": {
+    "question": "Welchen Beinamen bekam der römische Beamte Marcus Livius wegen seiner Salzsteuer im Krieg gegen Karthago?",
+    "answer": "Salinator",
+    "wrong": [
+     "Salarius",
+     "Saltator",
+     "Salutor"
+    ],
+    "explanation": "In Rom blieb Salz billig, anderswo kam ein Aufschlag je nach Entfernung zur nächsten Saline dazu. Der Erlös ging an das Heer."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Salinator",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0030",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Wörter",
+    "Römer"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does the word “salad” come from?",
+    "answer": "From salting: the Romans salted their greens",
+    "wrong": [
+     "From a gardener called Salatius",
+     "From the Latin word for green",
+     "From the city of Thessaloniki"
+    ],
+    "explanation": "The Romans believed salt took away the bitterness of greens; “herba salata” means salted herb. Cato already recommended cabbage with salt or vinegar."
+   },
+   "de": {
+    "question": "Woher hat der Salat seinen Namen?",
+    "answer": "Vom Salzen: Die Römer salzten ihr Blattgemüse",
+    "wrong": [
+     "Vom Gärtner Salatius",
+     "Vom lateinischen Wort für grün",
+     "Von der Stadt Saloniki"
+    ],
+    "explanation": "Die Römer glaubten, Salz nehme dem Gemüse die Bitterkeit; „herba salata“ heißt gesalzenes Kraut. Schon Cato empfahl Kohl mit Salz oder Essig."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Vom Salzen: Die Römer salzten ihr Blattgemüse",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0031",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Römer",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How has it been tested since antiquity whether a pickling brine is salty enough?",
+    "answer": "A raw egg must float in it",
+    "wrong": [
+     "A piece of wood must sink in it",
+     "The brine must turn white",
+     "A nail must rust in it"
+    ],
+    "explanation": "Cato also mentioned an anchovy as a test. The egg test is still common around the Mediterranean; in the north a potato is sometimes used."
+   },
+   "de": {
+    "question": "Wie prüft man seit der Antike, ob eine Lake zum Einlegen salzig genug ist?",
+    "answer": "Ein rohes Ei muss darin schwimmen",
+    "wrong": [
+     "Ein Stück Holz muss darin sinken",
+     "Die Lake muss weiß werden",
+     "Ein Nagel muss darin rosten"
+    ],
+    "explanation": "Cato nannte auch eine Sardelle als Probe. Der Eiertest ist rund ums Mittelmeer bis heute üblich, im Norden nimmt man manchmal eine Kartoffel."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ein rohes Ei muss darin schwimmen",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0032",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Römer",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the fermented fish sauce called that the Romans used instead of salt?",
+    "answer": "Garum",
+    "wrong": [
+     "Pesto",
+     "Moretum",
+     "Tapenade"
+    ],
+    "explanation": "Fish scraps fermented in salt in the sun. Seneca called the expensive sauce “liquid of bad fish”; there was even a kosher variety."
+   },
+   "de": {
+    "question": "Wie hieß die vergorene Fischsauce, mit der die Römer statt mit Salz würzten?",
+    "answer": "Garum",
+    "wrong": [
+     "Pesto",
+     "Moretum",
+     "Tapenade"
+    ],
+    "explanation": "Fischreste gärten in Salz in der Sonne. Seneca nannte die teure Sauce „Brühe von schlechtem Fisch“; es gab sogar eine koschere Sorte."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Garum",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0033",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Asien",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the fish sauce called that seasons almost every dish in Thailand?",
+    "answer": "Nam pla",
+    "wrong": [
+     "Sambal",
+     "Kecap",
+     "Ponzu"
+    ],
+    "explanation": "Like Roman garum, it is fermented from small fish and salt. In Vietnam it is called “nước mắm”, in the Philippines “patis”."
+   },
+   "de": {
+    "question": "Wie heißt die Fischsauce, die in Thailand fast jedes Gericht würzt?",
+    "answer": "Nam pla",
+    "wrong": [
+     "Sambal",
+     "Ketjap",
+     "Ponzu"
+    ],
+    "explanation": "Sie wird wie das römische Garum aus kleinen Fischen und Salz vergoren. In Vietnam heißt sie „nước mắm“, auf den Philippinen „patis“."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nam pla",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0034",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Chemie",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Greek name of the chemical element bromine mean?",
+    "answer": "Stench",
+    "wrong": [
+     "Brown",
+     "Fire",
+     "Sea"
+    ],
+    "explanation": "The 23-year-old Antoine Jérôme Balard found it in 1826 in the brine left over in salt marshes. He wanted to call it “muride”, after the murex sea snail."
+   },
+   "de": {
+    "question": "Was bedeutet der griechische Name des chemischen Elements Brom?",
+    "answer": "Gestank",
+    "wrong": [
+     "Braun",
+     "Feuer",
+     "Meer"
+    ],
+    "explanation": "Der 23-jährige Antoine Jérôme Balard fand es 1826 in der Restlauge von Salzwiesen. Er wollte es „Murid“ nennen, nach der Purpurschnecke Murex."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Gestank",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0035",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Römer",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Under whose name has the best-known cookbook of Roman antiquity come down to us?",
+    "answer": "Apicius",
+    "wrong": [
+     "Cato",
+     "Pliny",
+     "Seneca"
+    ],
+    "explanation": "“De re coquinaria” is probably a collection by several cooks. According to Seneca, the gourmet Apicius killed himself when his fortune would no longer pay for his kitchen."
+   },
+   "de": {
+    "question": "Unter wessen Namen ist das bekannteste Kochbuch der römischen Antike überliefert?",
+    "answer": "Apicius",
+    "wrong": [
+     "Cato",
+     "Plinius",
+     "Seneca"
+    ],
+    "explanation": "„De re coquinaria“ ist wohl eine Sammlung mehrerer Köche. Laut Seneca nahm sich der Feinschmecker Apicius das Leben, als sein Vermögen für die Küche nicht mehr reichte."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Apicius",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 9
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0036",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Wörter",
+    "Fisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which island is the sardine named after?",
+    "answer": "Sardinia",
+    "wrong": [
+     "Sicily",
+     "Corsica",
+     "Sardona"
+    ],
+    "explanation": "Sardinia was already famous for salted fish in antiquity. The Romans also made garum from sardines."
+   },
+   "de": {
+    "question": "Nach welcher Insel ist die Sardine benannt?",
+    "answer": "Sardinien",
+    "wrong": [
+     "Sizilien",
+     "Korsika",
+     "Sardona"
+    ],
+    "explanation": "Sardinien war schon in der Antike für gesalzenen Fisch berühmt. Aus Sardinen machten die Römer auch Garum."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sardinien",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 10
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0037",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Venedig",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which commodity made up 30 to 50 per cent of Venice's import tonnage in the 14th to 16th centuries?",
+    "answer": "Salt",
+    "wrong": [
+     "Pepper",
+     "Silk",
+     "Grain"
+    ],
+    "explanation": "From 1281 Venice paid merchants a subsidy for all salt they landed. That let them sell other goods such as spices more cheaply than their rivals."
+   },
+   "de": {
+    "question": "Welche Ware machte im 14. bis 16. Jahrhundert 30 bis 50 Prozent der Importmenge Venedigs aus?",
+    "answer": "Salz",
+    "wrong": [
+     "Pfeffer",
+     "Seide",
+     "Getreide"
+    ],
+    "explanation": "Ab 1281 bezahlte Venedig Händlern einen Zuschuss für jedes Salz, das sie anlandeten. So konnten sie andere Waren wie Gewürze billiger anbieten als die Konkurrenz."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Salz",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0038",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "hard",
+   "tags": [
+    "Italien",
+    "Reisen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "To whom did Marco Polo dictate his travel account while a prisoner in Genoa?",
+    "answer": "Rustichello da Pisa",
+    "wrong": [
+     "Dante Alighieri",
+     "Giovanni Boccaccio",
+     "Francesco Petrarca"
+    ],
+    "explanation": "Rustichello otherwise wrote tales of chivalry and probably embellished things. Strikingly, Polo mentions neither the Great Wall nor tea, but a lot about salt and the Khan's salt revenue."
+   },
+   "de": {
+    "question": "Wem diktierte Marco Polo in genuesischer Gefangenschaft seinen Reisebericht?",
+    "answer": "Rustichello da Pisa",
+    "wrong": [
+     "Dante Alighieri",
+     "Giovanni Boccaccio",
+     "Francesco Petrarca"
+    ],
+    "explanation": "Rustichello schrieb sonst Ritterromane und schmückte wohl manches aus. Auffällig: Polo erwähnt weder die Große Mauer noch Tee, dafür viel über Salz und die Salzsteuer des Khans."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Rustichello da Pisa",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0039",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Italien",
+    "Mythen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Did Marco Polo bring pasta to Italy?",
+    "answer": "No, pasta existed there before",
+    "wrong": [
+     "Yes, from China in 1295",
+     "Yes, but only ravioli",
+     "No, he brought rice"
+    ],
+    "explanation": "“Maccheroni” appear in a Genoese document from 1279, before his return. Pasta probably existed in Sicily under Arab rule."
+   },
+   "de": {
+    "question": "Hat Marco Polo die Nudeln nach Italien gebracht?",
+    "answer": "Nein, Nudeln gab es dort schon vorher",
+    "wrong": [
+     "Ja, 1295 aus China",
+     "Ja, aber nur Ravioli",
+     "Nein, er brachte den Reis"
+    ],
+    "explanation": "„Maccheroni“ kommen in einem Genueser Dokument von 1279 vor, also vor seiner Rückkehr. Auf Sizilien gab es Nudeln wohl schon unter den Arabern."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nein, Nudeln gab es dort schon vorher",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0040",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "hard",
+   "tags": [
+    "Italien",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which spa town near Parma is named after its brine springs?",
+    "answer": "Salsomaggiore",
+    "wrong": [
+     "Montecatini",
+     "Abano",
+     "Salò"
+    ],
+    "explanation": "The name means roughly “big salt place”. Chained men once walked a treadwheel to hoist the brine. In 1318 the city of Parma took over 31 wells."
+   },
+   "de": {
+    "question": "Welcher Kurort bei Parma verdankt seinen Namen den Solequellen?",
+    "answer": "Salsomaggiore",
+    "wrong": [
+     "Montecatini",
+     "Abano",
+     "Salò"
+    ],
+    "explanation": "Der Name bedeutet etwa „großer Salzort“. Früher trieben angekettete Männer ein Laufrad, das die Sole heraufzog. 1318 übernahm die Stadt Parma 31 Brunnen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Salsomaggiore",
+    "location": {
+     "topic": "Kapitel 6",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0041",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Italien",
+    "Käse"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What were the pigs for Parma ham traditionally fed on?",
+    "answer": "Whey from Parmesan cheese making",
+    "wrong": [
+     "Acorns",
+     "Chestnuts",
+     "Maize porridge"
+    ],
+    "explanation": "Cheese, ham, butter and salt went hand in hand in the Po Valley. The dry wind from the mountains helps the salted hams mature."
+   },
+   "de": {
+    "question": "Womit wurden die Schweine für Parmaschinken traditionell gefüttert?",
+    "answer": "Mit der Molke aus der Parmesan-Käserei",
+    "wrong": [
+     "Mit Eicheln",
+     "Mit Kastanien",
+     "Mit Maisbrei"
+    ],
+    "explanation": "Käse, Schinken, Butter und Salz ergänzten sich in der Poebene. Der trockene Wind von den Bergen hilft beim Reifen der gesalzenen Keulen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mit der Molke aus der Parmesan-Käserei",
+    "location": {
+     "topic": "Kapitel 6",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0042",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Wörter",
+    "Käse"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does the Italian word for cheese, “formaggio”, come from?",
+    "answer": "From the wooden mould for the cheese",
+    "wrong": [
+     "From a farmer called Formaggi",
+     "From the Latin word for milk",
+     "From the word for ripeness"
+    ],
+    "explanation": "Latin “forma” is the cheese mould; French “fromage” comes from it too. Afterwards Parmesan floats in brine for days."
+   },
+   "de": {
+    "question": "Wovon kommt das italienische Wort für Käse, „formaggio“?",
+    "answer": "Von der Holzform für den Käselaib",
+    "wrong": [
+     "Vom Bauern Formaggi",
+     "Vom lateinischen Wort für Milch",
+     "Vom Wort für Reife"
+    ],
+    "explanation": "Lateinisch „forma“ ist die Käseform; auch französisch „fromage“ kommt daher. Danach schwimmt der Parmesan tagelang in Salzlake."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Von der Holzform für den Käselaib",
+    "location": {
+     "topic": "Kapitel 6",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0043",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Venedig",
+    "Genua"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the war of 1378 to 1381 called in which Venice defeated its rival Genoa?",
+    "answer": "War of Chioggia",
+    "wrong": [
+     "Comacchio Salt War",
+     "War of Trapani",
+     "Lagoon War"
+    ],
+    "explanation": "Chioggia was Venice's most important salt town. The two cities competed for salt, spices and cloth; Venice could turn its merchant fleet into warships."
+   },
+   "de": {
+    "question": "Wie heißt der Krieg von 1378 bis 1381, in dem Venedig seine Rivalin Genua besiegte?",
+    "answer": "Chioggia-Krieg",
+    "wrong": [
+     "Salzkrieg von Comacchio",
+     "Krieg von Trapani",
+     "Lagunenkrieg"
+    ],
+    "explanation": "Chioggia war Venedigs wichtigster Salzort. Die beiden Städte kämpften um Salz, Gewürze und Stoffe; Venedig konnte seine Handelsflotte in Kriegsschiffe verwandeln."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Chioggia-Krieg",
+    "location": {
+     "topic": "Kapitel 6",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0044",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Spanien",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which region of Spain is there an entire mountain of salt near Cardona?",
+    "answer": "Catalonia",
+    "wrong": [
+     "Andalusia",
+     "Galicia",
+     "Castile"
+    ],
+    "explanation": "The mountain is striped pink, white and red. Salt was taken from it as early as 3500 BC; the dukes of Cardona grew rich on it."
+   },
+   "de": {
+    "question": "In welcher Region Spaniens steht bei Cardona ein ganzer Berg aus Salz?",
+    "answer": "Katalonien",
+    "wrong": [
+     "Andalusien",
+     "Galicien",
+     "Kastilien"
+    ],
+    "explanation": "Der Berg ist rosa, weiß und rot gestreift. Salz wurde dort schon um 3500 v. Chr. abgebaut; die Herzöge von Cardona wurden damit reich."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Katalonien",
+    "location": {
+     "topic": "Kapitel 6",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0045",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Basken",
+    "Fisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which people were the first to hunt whales commercially?",
+    "answer": "The Basques",
+    "wrong": [
+     "The Vikings",
+     "The Dutch",
+     "The Japanese"
+    ],
+    "explanation": "The oldest bill of sale dates from 670: 40 pots of whale oil from Labourd. Later the Basques found cod in the north and preserved it with salt."
+   },
+   "de": {
+    "question": "Welches Volk betrieb als erstes Walfang als Geschäft?",
+    "answer": "Die Basken",
+    "wrong": [
+     "Die Wikinger",
+     "Die Niederländer",
+     "Die Japaner"
+    ],
+    "explanation": "Die älteste Rechnung stammt von 670: 40 Töpfe Walöl aus dem Labourd. Später fanden die Basken im Norden den Kabeljau und machten ihn mit Salz haltbar."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Basken",
+    "location": {
+     "topic": "Kapitel 7",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0046",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Mittelalter",
+    "Kirche"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which part of the beaver was allowed to be eaten on fast days in the Middle Ages?",
+    "answer": "The tail",
+    "wrong": [
+     "The liver",
+     "The paws",
+     "None at all"
+    ],
+    "explanation": "Meat was considered “hot”, water creatures “cool”. So beaver tail, whale and porpoise were allowed. About half the days of the year were fast days."
+   },
+   "de": {
+    "question": "Welchen Teil des Bibers durfte man im Mittelalter an Fastentagen essen?",
+    "answer": "Den Schwanz",
+    "wrong": [
+     "Die Leber",
+     "Die Pfoten",
+     "Gar keinen"
+    ],
+    "explanation": "Fleisch galt als „heiß“, Wassertiere als „kühl“. Darum waren Biberschwanz, Wal und Tümmler erlaubt. Rund die Hälfte des Jahres waren Fastentage."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Den Schwanz",
+    "location": {
+     "topic": "Kapitel 7",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0047",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Wikinger",
+    "Kanada"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where were the remains of a Viking settlement in North America discovered in 1960?",
+    "answer": "L'Anse aux Meadows (Newfoundland)",
+    "wrong": [
+     "Boston",
+     "Quebec",
+     "Greenland"
+    ],
+    "explanation": "The turf houses date from around 1000, almost 500 years before Columbus. Whether Basques fished there before Columbus too has never been proved."
+   },
+   "de": {
+    "question": "Wo entdeckte man 1960 die Reste einer Wikingersiedlung in Nordamerika?",
+    "answer": "In L'Anse aux Meadows (Neufundland)",
+    "wrong": [
+     "In Boston",
+     "In Québec",
+     "In Grönland"
+    ],
+    "explanation": "Die Torfhäuser stammen aus der Zeit um 1000, fast 500 Jahre vor Kolumbus. Ob auch Basken vor Kolumbus dort fischten, ist nicht bewiesen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In L'Anse aux Meadows (Neufundland)",
+    "location": {
+     "topic": "Kapitel 7",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0048",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Fisch",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why can cod be dried and salted especially well?",
+    "answer": "Its flesh contains almost no fat",
+    "wrong": [
+     "It has no bones",
+     "It lives in fresh water",
+     "It is naturally salty"
+    ],
+    "explanation": "Fat slows the salt down and goes rancid in air. Oily fish like herring must be packed tightly in barrels; cod can simply be dried in the air."
+   },
+   "de": {
+    "question": "Warum lässt sich Kabeljau besonders gut trocknen und salzen?",
+    "answer": "Sein Fleisch enthält fast kein Fett",
+    "wrong": [
+     "Er hat keine Gräten",
+     "Er lebt in Süßwasser",
+     "Er ist von Natur aus salzig"
+    ],
+    "explanation": "Fett bremst das Salz und wird an der Luft ranzig. Fetten Fisch wie Hering muss man darum eng in Fässer pressen; Kabeljau trocknet man einfach an der Luft."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sein Fleisch enthält fast kein Fett",
+    "location": {
+     "topic": "Kapitel 7",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0049",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "hard",
+   "tags": [
+    "Frankreich",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the name of King Charles V of France's chef who wrote “Le Viandier”?",
+    "answer": "Taillevent",
+    "wrong": [
+     "Escoffier",
+     "Carême",
+     "Vatel"
+    ],
+    "explanation": "His real name was Guillaume Tirel. “Le Viandier” is considered the oldest French cookbook. Soaking the salt out of salted meat was one of a kitchen boy's first tasks."
+   },
+   "de": {
+    "question": "Wie hieß der Koch König Karls V. von Frankreich, der „Le Viandier“ schrieb?",
+    "answer": "Taillevent",
+    "wrong": [
+     "Escoffier",
+     "Carême",
+     "Vatel"
+    ],
+    "explanation": "Eigentlich hieß er Guillaume Tirel. „Le Viandier“ gilt als ältestes französisches Kochbuch. Gesalzenes Fleisch zu entsalzen gehörte zu den ersten Aufgaben eines Küchenjungen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Taillevent",
+    "location": {
+     "topic": "Kapitel 7",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0050",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Frankreich",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the fine salt called that is skimmed off the water's surface in salt pans such as Guérande?",
+    "answer": "Fleur de sel",
+    "wrong": [
+     "Sel gris",
+     "Rock salt",
+     "Evaporated salt"
+    ],
+    "explanation": "The crystals form on dry, windy evenings. Traditionally women skimmed them off; the coarser grey salt is raked from the bottom by the salt workers, the “paludiers”."
+   },
+   "de": {
+    "question": "Wie heißt das feine Salz, das in Salzgärten wie Guérande von der Wasseroberfläche abgeschöpft wird?",
+    "answer": "Fleur de Sel",
+    "wrong": [
+     "Sel gris",
+     "Steinsalz",
+     "Siedesalz"
+    ],
+    "explanation": "Die Kristalle bilden sich an trockenen, windigen Abenden. Traditionell schöpften Frauen sie ab; das gröbere graue Salz rechen die Salzbauern, die „paludiers“, vom Boden."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Fleur de Sel",
+    "location": {
+     "topic": "Kapitel 7",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0051",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Wörter",
+    "Fleisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are the “corns” that corned beef is named after?",
+    "answer": "Grains of salt",
+    "wrong": [
+     "Grains of maize",
+     "Peppercorns",
+     "Grains of cereal"
+    ],
+    "explanation": "“Corn” used to mean any small grain. Salted beef from Ireland was in demand by the 17th century because it did not spoil."
+   },
+   "de": {
+    "question": "Was sind die „corns“, nach denen das Corned Beef benannt ist?",
+    "answer": "Salzkörner",
+    "wrong": [
+     "Maiskörner",
+     "Pfefferkörner",
+     "Getreidekörner"
+    ],
+    "explanation": "„Corn“ hieß früher jedes kleine Korn. Gepökeltes Rindfleisch aus Irland war schon im 17. Jahrhundert begehrt, weil es nicht verdarb."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Salzkörner",
+    "location": {
+     "topic": "Kapitel 7",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0052",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Schweden",
+    "Brauch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to an old Swedish custom, what did a girl do to dream of her future husband?",
+    "answer": "Eat something very salty and then drink nothing",
+    "wrong": [
+     "Put an egg under her pillow",
+     "Pick nine flowers",
+     "Walk barefoot around the house"
+    ],
+    "explanation": "The “dream porridge” or pancake was made in silence. In the dream her future husband was supposed to bring her water."
+   },
+   "de": {
+    "question": "Was sollte ein Mädchen in Schweden nach altem Brauch tun, um vom künftigen Ehemann zu träumen?",
+    "answer": "Etwas sehr Salziges essen und dann nichts trinken",
+    "wrong": [
+     "Ein Ei unter das Kopfkissen legen",
+     "Neun Blumen pflücken",
+     "Barfuß um das Haus gehen"
+    ],
+    "explanation": "Den „Traumbrei“ oder Pfannkuchen machte man schweigend. Im Traum sollte der Zukünftige ihr Wasser reichen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwas sehr Salziges essen und dann nichts trinken",
+    "location": {
+     "topic": "Kapitel 8",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0053",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Niederlande",
+    "Fisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Within how many hours of being caught did herring have to be salted, according to the old rule?",
+    "answer": "24 hours",
+    "wrong": [
+     "2 hours",
+     "3 days",
+     "A week"
+    ],
+    "explanation": "Herring is oily and spoils quickly. In 1424 the Count of Holland threatened to prosecute any fisherman who cured older herring."
+   },
+   "de": {
+    "question": "Binnen wie vieler Stunden nach dem Fang musste Hering nach alter Regel gesalzen werden?",
+    "answer": "24 Stunden",
+    "wrong": [
+     "2 Stunden",
+     "3 Tagen",
+     "Einer Woche"
+    ],
+    "explanation": "Hering ist fett und verdirbt schnell. 1424 drohte der Graf von Holland jedem Fischer mit Strafe, der älteren Hering einsalzte."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "24 Stunden",
+    "location": {
+     "topic": "Kapitel 8",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0054",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Niederlande",
+    "Mythen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which fisherman from Zeeland does legend credit with pickling herring in brine in barrels?",
+    "answer": "Willem Beukelszoon",
+    "wrong": [
+     "Piet Hein",
+     "Michiel de Ruyter",
+     "Abel Tasman"
+    ],
+    "explanation": "Emperor Charles V is said to have visited his grave in 1556. Kurlansky considers the invention a legend: Scandinavians, the French and the Flemish had been brining herring long before."
+   },
+   "de": {
+    "question": "Welchem Fischer aus Zeeland schreibt die Legende das Einlegen von Hering in Salzlake in Fässern zu?",
+    "answer": "Willem Beukelszoon",
+    "wrong": [
+     "Piet Hein",
+     "Michiel de Ruyter",
+     "Abel Tasman"
+    ],
+    "explanation": "Kaiser Karl V. soll 1556 sein Grab besucht haben. Kurlansky hält die Erfindung für eine Legende: Skandinavier, Franzosen und Flamen legten Hering schon lange vorher in Lake."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Willem Beukelszoon",
+    "location": {
+     "topic": "Kapitel 8",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0055",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Hanse",
+    "Mittelalter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Middle High German word “Hanse” mean?",
+    "answer": "Fellowship, group",
+    "wrong": [
+     "Harbour",
+     "Trade",
+     "Salt"
+    ],
+    "explanation": "The Hanseatic League sold salt to the northern herring fishermen and then sold the herring all over Europe. It fought pirates, built lighthouses and guaranteed the quality of whole barrels."
+   },
+   "de": {
+    "question": "Was bedeutet das mittelhochdeutsche Wort „Hanse“?",
+    "answer": "Gemeinschaft, Schar",
+    "wrong": [
+     "Hafen",
+     "Handel",
+     "Salz"
+    ],
+    "explanation": "Die Hanse verkaufte Salz an die Heringsfischer des Nordens und den Hering dann in ganz Europa. Sie bekämpfte Piraten, baute Leuchttürme und prüfte die Qualität ganzer Fässer."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Gemeinschaft, Schar",
+    "location": {
+     "topic": "Kapitel 8",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0056",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Schweden",
+    "Fisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the fermented Baltic herring from Sweden called that is notorious for its smell?",
+    "answer": "Surströmming",
+    "wrong": [
+     "Smörgåsbord",
+     "Gravlax",
+     "Lutefisk"
+    ],
+    "explanation": "The fish ferment in a weak brine. The cans bulge until they are opened in late summer; it is eaten with potatoes on crispbread."
+   },
+   "de": {
+    "question": "Wie heißt der vergorene Ostseehering aus Schweden, der für seinen Gestank berüchtigt ist?",
+    "answer": "Surströmming",
+    "wrong": [
+     "Smörgåsbord",
+     "Gravlax",
+     "Lutefisk"
+    ],
+    "explanation": "Die Fische gären in schwacher Lake. Die Dosen wölben sich, bis sie im Spätsommer geöffnet werden; man isst ihn mit Kartoffeln auf Knäckebrot."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Surströmming",
+    "location": {
+     "topic": "Kapitel 8",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0057",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Wörter",
+    "Hanse"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is one explanation for the name of the British pound sterling?",
+    "answer": "From the “Easterlings”, the Hanseatic merchants known for reliability",
+    "wrong": [
+     "From a king called Sterling",
+     "From the starling, a bird on the coins",
+     "From the town of Stirling"
+    ],
+    "explanation": "“Sterling” stood for “of assured value”. This is one of several explanations; some trace the word to a small star on early coins."
+   },
+   "de": {
+    "question": "Welche Erklärung gibt es für den Namen des britischen Pfund Sterling?",
+    "answer": "Von den „Easterlings“, den als zuverlässig geltenden Hansekaufleuten",
+    "wrong": [
+     "Von einem König namens Sterling",
+     "Vom Star, einem Vogel auf den Münzen",
+     "Von der Stadt Stirling"
+    ],
+    "explanation": "„Sterling“ stand für „von verlässlichem Wert“. Die Herleitung ist eine von mehreren; manche führen das Wort auf einen kleinen Stern auf alten Münzen zurück."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Von den „Easterlings“, den als zuverlässig geltenden Hansekaufleuten",
+    "location": {
+     "topic": "Kapitel 8",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0058",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What shape were the lavish salt vessels called “nefs” on the tables of French kings?",
+    "answer": "The shape of a ship",
+    "wrong": [
+     "The shape of a tower",
+     "The shape of a crown",
+     "The shape of a lion"
+    ],
+    "explanation": "The ship stood for the “ship of state”. When Charles V hosted the emperor and his son in 1378, three nefs were set out so nobody would feel slighted."
+   },
+   "de": {
+    "question": "Welche Form hatten die prunkvollen Salzgefäße, die „Nefs“, an den Tafeln französischer Könige?",
+    "answer": "Die Form eines Schiffs",
+    "wrong": [
+     "Die Form eines Turms",
+     "Die Form einer Krone",
+     "Die Form eines Löwen"
+    ],
+    "explanation": "Das Schiff stand für das „Staatsschiff“. Als Karl V. 1378 den Kaiser und dessen Sohn bewirtete, ließ man drei Nefs aufstellen, damit keiner zurückgesetzt wurde."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Form eines Schiffs",
+    "location": {
+     "topic": "Kapitel 9",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0059",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "For which king did Benvenuto Cellini make his golden salt cellar, the “Saliera”?",
+    "answer": "Francis I of France",
+    "wrong": [
+     "Henry VIII of England",
+     "Charles V",
+     "Philip II of Spain"
+    ],
+    "explanation": "The sea god Neptune and an earth goddess frame the salt, since salt comes from sea and earth. The Saliera is now in the Kunsthistorisches Museum in Vienna; it was stolen in 2003 and recovered in 2006."
+   },
+   "de": {
+    "question": "Für welchen König schuf Benvenuto Cellini sein goldenes Salzfass, die „Saliera“?",
+    "answer": "Franz I. von Frankreich",
+    "wrong": [
+     "Heinrich VIII. von England",
+     "Karl V.",
+     "Philipp II. von Spanien"
+    ],
+    "explanation": "Meeresgott Neptun und Erdgöttin umrahmen das Salz, denn Salz kommt aus Meer und Erde. Die Saliera steht heute im Kunsthistorischen Museum Wien; 2003 wurde sie gestohlen und 2006 wiedergefunden."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Franz I. von Frankreich",
+    "location": {
+     "topic": "Kapitel 9",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0060",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Mittelalter",
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was usually behind the “unicorn horn” powder on medieval princes' tables?",
+    "answer": "The tusk of the narwhal",
+    "wrong": [
+     "Elephant ivory",
+     "Rhino horn",
+     "Deer antler"
+    ],
+    "explanation": "It was believed to be an antidote; some princes kept it in the table ship beside salt and pepper. “Serpent's tongues” for the same purpose were usually sharks' teeth."
+   },
+   "de": {
+    "question": "Was steckte meist hinter dem „Einhornpulver“ an mittelalterlichen Fürstentafeln?",
+    "answer": "Der Stoßzahn des Narwals",
+    "wrong": [
+     "Elfenbein vom Elefanten",
+     "Nashornhorn",
+     "Hirschgeweih"
+    ],
+    "explanation": "Es galt als Gegengift; manche Fürsten hielten es neben Salz und Pfeffer im Tafelschiff bereit. „Schlangenzungen“ für denselben Zweck waren meist Haifischzähne."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Stoßzahn des Narwals",
+    "location": {
+     "topic": "Kapitel 9",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0061",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which French king had the port of Aigues-Mortes and its salt pans built around 1246?",
+    "answer": "Louis IX (Saint Louis)",
+    "wrong": [
+     "Charlemagne",
+     "Louis XIV",
+     "Philip II Augustus"
+    ],
+    "explanation": "The name means “dead waters”. Louis wanted the salt revenue to pay for his crusade; today flamingos wade through pink salt ponds there."
+   },
+   "de": {
+    "question": "Welcher französische König ließ um 1246 den Hafen Aigues-Mortes mit seinen Salzgärten anlegen?",
+    "answer": "Ludwig IX., der Heilige",
+    "wrong": [
+     "Karl der Große",
+     "Ludwig XIV.",
+     "Philipp II. August"
+    ],
+    "explanation": "Der Name heißt „tote Wasser“. Mit dem Salzgeld wollte Ludwig seinen Kreuzzug bezahlen; heute waten dort Flamingos durch rosafarbene Salinen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ludwig IX., der Heilige",
+    "location": {
+     "topic": "Kapitel 9",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0062",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich",
+    "Käse"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where did the blue mould for Roquefort traditionally come from?",
+    "answer": "Mouldy rye bread",
+    "wrong": [
+     "Wine barrels",
+     "Forest mushrooms",
+     "Sheep's wool"
+    ],
+    "explanation": "Large loaves were kept in the same damp caves as the cheese until they turned blue, then ground to powder. Since 1411 only cheese from Roquefort-sur-Soulzon may bear the name."
+   },
+   "de": {
+    "question": "Woher kam traditionell der Edelschimmel für den Roquefort?",
+    "answer": "Aus verschimmeltem Roggenbrot",
+    "wrong": [
+     "Aus Weinfässern",
+     "Aus Pilzen im Wald",
+     "Aus Schafwolle"
+    ],
+    "explanation": "Große Brote reiften in denselben feuchten Höhlen wie der Käse, bis sie blau waren; dann rieb man sie zu Pulver. Seit 1411 darf nur Käse aus Roquefort-sur-Soulzon so heißen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus verschimmeltem Roggenbrot",
+    "location": {
+     "topic": "Kapitel 9",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0063",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "hard",
+   "tags": [
+    "Frankreich",
+    "Fisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which town on the French Mediterranean coast near Spain has been famous for salted anchovies since the Middle Ages?",
+    "answer": "Collioure",
+    "wrong": [
+     "Cassis",
+     "Menton",
+     "Sète"
+    ],
+    "explanation": "Women removed the fillets with their bare fingers; the fish matured for months in barrels with salt. The crown therefore exempted the town from the salt tax."
+   },
+   "de": {
+    "question": "Welcher Ort an der französischen Mittelmeerküste nahe Spanien ist seit dem Mittelalter für gesalzene Sardellen berühmt?",
+    "answer": "Collioure",
+    "wrong": [
+     "Cassis",
+     "Menton",
+     "Sète"
+    ],
+    "explanation": "Frauen lösten die Filets mit bloßen Fingern; die Fische reiften monatelang in Fässern mit Salz. Die Krone befreite den Ort deshalb von der Salzsteuer."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Collioure",
+    "location": {
+     "topic": "Kapitel 9",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0064",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich",
+    "Wörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which word did the French “choucroute” come from?",
+    "answer": "Alsatian “surkrut”, sauerkraut",
+    "wrong": [
+     "“Chou” and “croûte”, cabbage with a crust",
+     "The Chinese word for cabbage",
+     "The name of a cook"
+    ],
+    "explanation": "The word only appears in 1786. The French like to say cabbage was a Chinese invention; in fact the Chinese and Romans pickled cabbage in salt early on."
+   },
+   "de": {
+    "question": "Aus welchem Wort entstand das französische „choucroute“?",
+    "answer": "Aus dem elsässischen „Surkrut“, Sauerkraut",
+    "wrong": [
+     "Aus „chou“ und „croûte“, Kohl mit Kruste",
+     "Aus dem chinesischen Wort für Kohl",
+     "Aus dem Namen eines Kochs"
+    ],
+    "explanation": "Das Wort taucht erst 1786 auf. Franzosen erzählen gern, der Kohl sei eine chinesische Erfindung; tatsächlich legten Chinesen und Römer Kohl schon früh in Salz ein."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus dem elsässischen „Surkrut“, Sauerkraut",
+    "location": {
+     "topic": "Kapitel 9",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0065",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Seefahrt",
+    "Gesundheit"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What food did Captain James Cook have served to his crew to prevent scurvy?",
+    "answer": "Sauerkraut",
+    "wrong": [
+     "Lemon cake",
+     "Salted bacon",
+     "Ship's biscuit"
+    ],
+    "explanation": "A doctor had recommended sauerkraut to the Admiralty in 1753; ports had special stores for it. Sauerkraut contains some vitamin C."
+   },
+   "de": {
+    "question": "Welches Lebensmittel ließ Kapitän James Cook seiner Mannschaft gegen Skorbut auftischen?",
+    "answer": "Sauerkraut",
+    "wrong": [
+     "Zitronenkuchen",
+     "Gesalzenen Speck",
+     "Zwieback"
+    ],
+    "explanation": "Ein Arzt hatte der Admiralität 1753 Sauerkraut empfohlen; in den Häfen gab es dafür eigene Lager. Sauerkraut enthält etwas Vitamin C."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sauerkraut",
+    "location": {
+     "topic": "Kapitel 9",
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0066",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Österreich",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does “Kammergut” in the name Salzkammergut mean?",
+    "answer": "The area belonged to the ruler's treasury (Hofkammer)",
+    "wrong": [
+     "It lay in a mountain chamber",
+     "Salt was stored there in chambers",
+     "It was the estate of a valet"
+    ],
+    "explanation": "The salt was so valuable that the area was run directly by the Habsburgs' treasury. Hallstatt, Bad Ischl and Altaussee mine the same salt deposit as Berchtesgaden and Hallein."
+   },
+   "de": {
+    "question": "Was bedeutet „Kammergut“ im Namen Salzkammergut?",
+    "answer": "Das Gebiet gehörte der landesfürstlichen Hofkammer",
+    "wrong": [
+     "Es lag in einer Gebirgskammer",
+     "Dort lagerte man Salz in Kammern",
+     "Es war das Gut eines Kammerdieners"
+    ],
+    "explanation": "Das Salz war so wertvoll, dass das Gebiet direkt der Finanzverwaltung der Habsburger unterstand. Hallstatt, Bad Ischl und Altaussee bauen dasselbe Salzlager ab wie Berchtesgaden und Hallein."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Das Gebiet gehörte der landesfürstlichen Hofkammer",
+    "location": {
+     "topic": "Kapitel 10",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0067",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Österreich",
+    "Salzburg"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Prince-Archbishop of Salzburg lost a salt war against Bavaria and died a prisoner in 1617?",
+    "answer": "Wolf Dietrich von Raitenau",
+    "wrong": [
+     "Paris Lodron",
+     "Leopold Firmian",
+     "Hieronymus Colloredo"
+    ],
+    "explanation": "He tried to dominate the salt market with cheap salt from the Dürrnberg and used the profits for splendid Baroque buildings. Bavaria blocked trade and occupied Salzburg; he was deposed and held in the Hohensalzburg fortress."
+   },
+   "de": {
+    "question": "Welcher Salzburger Fürsterzbischof verlor einen Salzkrieg gegen Bayern und starb 1617 als Gefangener?",
+    "answer": "Wolf Dietrich von Raitenau",
+    "wrong": [
+     "Paris Lodron",
+     "Leopold Firmian",
+     "Hieronymus Colloredo"
+    ],
+    "explanation": "Er wollte den Salzmarkt mit Billigsalz vom Dürrnberg beherrschen und baute mit dem Gewinn prächtige Barockbauten. Bayern sperrte den Handel und besetzte Salzburg; er wurde abgesetzt und auf der Festung Hohensalzburg festgehalten."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Wolf Dietrich von Raitenau",
+    "location": {
+     "topic": "Kapitel 10",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0068",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Österreich",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How have miners in the Dürrnberg salt mine gone down to deeper tunnels for centuries, to visitors' delight today?",
+    "answer": "On wooden slides",
+    "wrong": [
+     "By cable car",
+     "On donkeys",
+     "In barrels"
+    ],
+    "explanation": "Some slides are more than 100 metres long; a rope along the side serves as a brake. Guests of the archbishops of Salzburg were already riding them in the 17th century."
+   },
+   "de": {
+    "question": "Wie fahren Bergleute im Salzbergwerk Dürrnberg seit Jahrhunderten in tiefere Stollen hinab, heute zum Vergnügen der Besucher?",
+    "answer": "Auf hölzernen Rutschen",
+    "wrong": [
+     "Mit Seilbahnen",
+     "Auf Eseln",
+     "In Fässern"
+    ],
+    "explanation": "Manche Rutschen sind über 100 Meter lang; ein Seil an der Seite dient als Bremse. Schon die Gäste der Salzburger Erzbischöfe fuhren im 17. Jahrhundert damit."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Auf hölzernen Rutschen",
+    "location": {
+     "topic": "Kapitel 10",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0069",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Brauch",
+    "Bergbau"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who is the patron saint of miners?",
+    "answer": "Saint Barbara",
+    "wrong": [
+     "Saint Agnes",
+     "Saint Catherine",
+     "Saint Notburga"
+    ],
+    "explanation": "Her feast day is 4 December. In the Salzkammergut miners celebrated it with dances in black miners' dress."
+   },
+   "de": {
+    "question": "Wer ist die Schutzpatronin der Bergleute?",
+    "answer": "Die heilige Barbara",
+    "wrong": [
+     "Die heilige Agnes",
+     "Die heilige Katharina",
+     "Die heilige Notburga"
+    ],
+    "explanation": "Ihr Fest ist am 4. Dezember. Im Salzkammergut feierten die Bergleute ihn mit Tänzen in schwarzer Bergmannstracht."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die heilige Barbara",
+    "location": {
+     "topic": "Kapitel 10",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0070",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Deutschland",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to legend, which animal discovered the salt spring of Lüneburg?",
+    "answer": "A wild boar",
+    "wrong": [
+     "A deer",
+     "A cow",
+     "A bear"
+    ],
+    "explanation": "Hunters found the boar with its bristles crusted in salt. A ham said to be from it hangs in Lüneburg town hall. The Hanseatic League shipped Lüneburg salt via Lübeck all over the Baltic."
+   },
+   "de": {
+    "question": "Welches Tier soll der Sage nach die Lüneburger Salzquelle entdeckt haben?",
+    "answer": "Ein Wildschwein",
+    "wrong": [
+     "Ein Hirsch",
+     "Eine Kuh",
+     "Ein Bär"
+    ],
+    "explanation": "Jäger fanden die Sau mit salzverkrustetem Fell. Ein Schinken der „Salzsau“ hängt im Lüneburger Rathaus. Die Hanse verschiffte Lüneburger Salz über Lübeck in die ganze Ostsee."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ein Wildschwein",
+    "location": {
+     "topic": "Kapitel 10",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0071",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Polen",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which Polish salt mine did miners carve an entire chapel, chandeliers included, out of salt?",
+    "answer": "Wieliczka",
+    "wrong": [
+     "Bochnia",
+     "Katowice",
+     "Gdańsk"
+    ],
+    "explanation": "The chapel lies about 100 metres underground. The mines of Wieliczka and Bochnia near Kraków provided a third of the Polish crown's revenue."
+   },
+   "de": {
+    "question": "In welchem polnischen Salzbergwerk haben Bergleute eine ganze Kapelle mit Kronleuchtern aus Salz geschnitzt?",
+    "answer": "Wieliczka",
+    "wrong": [
+     "Bochnia",
+     "Kattowitz",
+     "Danzig"
+    ],
+    "explanation": "Die Kapelle liegt rund 100 Meter tief. Die Bergwerke von Wieliczka und Bochnia bei Krakau brachten der polnischen Krone ein Drittel ihrer Einnahmen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Wieliczka",
+    "location": {
+     "topic": "Kapitel 10",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0072",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Polen",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Polish national dish of sauerkraut, meat and sausage called?",
+    "answer": "Bigos",
+    "wrong": [
+     "Pierogi",
+     "Żurek",
+     "Gołąbki"
+    ],
+    "explanation": "Hunters used to cook it in forest clearings, adding their game. Adam Mickiewicz praised it in his national epic “Pan Tadeusz”."
+   },
+   "de": {
+    "question": "Wie heißt das polnische Nationalgericht aus Sauerkraut, Fleisch und Wurst?",
+    "answer": "Bigos",
+    "wrong": [
+     "Pierogi",
+     "Żurek",
+     "Gołąbki"
+    ],
+    "explanation": "Früher kochten Jäger ihn auf Lichtungen im Wald und gaben ihr Wild dazu. Adam Mickiewicz besang ihn in seinem Nationalepos „Pan Tadeusz“."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bigos",
+    "location": {
+     "topic": "Kapitel 10",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0073",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Brauch",
+    "Fleisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "On which saint's day was livestock traditionally slaughtered and salted for the winter?",
+    "answer": "Martinmas (St Martin's Day)",
+    "wrong": [
+     "St John's Day",
+     "Easter",
+     "St Nicholas' Day"
+    ],
+    "explanation": "Martinmas on 11 November came after the harvest, when winter fodder was scarce. The St Martin's goose is a reminder of this."
+   },
+   "de": {
+    "question": "An welchem Heiligenfest wurde früher Vieh geschlachtet und für den Winter eingesalzen?",
+    "answer": "Am Martinstag",
+    "wrong": [
+     "Am Johannistag",
+     "Zu Ostern",
+     "Am Nikolaustag"
+    ],
+    "explanation": "Der Martinstag am 11. November lag nach der Ernte: Futter für den Winter war knapp. Davon zeugt auch die Martinsgans."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Am Martinstag",
+    "location": {
+     "topic": "Kapitel 11",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0074",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Mittelalter",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which disease did southern Europeans in the Middle Ages believe came from eating butter?",
+    "answer": "Leprosy",
+    "wrong": [
+     "Plague",
+     "Gout",
+     "Scurvy"
+    ],
+    "explanation": "Butter was a food of the north. Clergy and nobles from the south therefore took their own olive oil when travelling north."
+   },
+   "de": {
+    "question": "Welche Krankheit glaubten Südeuropäer im Mittelalter vom Butteressen zu bekommen?",
+    "answer": "Lepra",
+    "wrong": [
+     "Pest",
+     "Gicht",
+     "Skorbut"
+    ],
+    "explanation": "Butter war Speise des Nordens. Geistliche und Adelige aus dem Süden nahmen deshalb auf Reisen nach Norden ihr eigenes Olivenöl mit."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Lepra",
+    "location": {
+     "topic": "Kapitel 11",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0075",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "hard",
+   "tags": [
+    "Essen",
+    "Farbe"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which seeds do dairies often use to colour butter and cheese yellow or orange?",
+    "answer": "Annatto",
+    "wrong": [
+     "Saffron",
+     "Turmeric",
+     "Mustard"
+    ],
+    "explanation": "Annatto comes from the Americas and reached Europe after Columbus. In the Middle Ages salted yellow flowers were used to colour pale butter."
+   },
+   "de": {
+    "question": "Mit welchen Samen färben Molkereien Butter und Käse oft gelb oder orange?",
+    "answer": "Annatto",
+    "wrong": [
+     "Safran",
+     "Kurkuma",
+     "Senf"
+    ],
+    "explanation": "Annatto stammt aus Amerika und kam nach Kolumbus nach Europa. Im Mittelalter nahm man gesalzene gelbe Blüten, um blasse Butter zu färben."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Annatto",
+    "location": {
+     "topic": "Kapitel 11",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0076",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Wörter",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does the word “ketchup” probably come from?",
+    "answer": "From “kecap”, a seasoning sauce from Southeast Asia",
+    "wrong": [
+     "From the English “catch up”",
+     "From the name of a cook",
+     "From the Italian “cappuccio”"
+    ],
+    "explanation": "In the 18th century English ketchup was a salty anchovy sauce, much like Roman garum. Later mushrooms or walnuts were used, and only in America tomatoes; the first printed tomato ketchup recipe dates from 1812."
+   },
+   "de": {
+    "question": "Woher kommt das Wort „Ketchup“ vermutlich?",
+    "answer": "Von „kecap“, einer Würzsauce aus Südostasien",
+    "wrong": [
+     "Vom englischen „catch up“",
+     "Vom Namen eines Kochs",
+     "Vom italienischen „cappuccio“"
+    ],
+    "explanation": "Im 18. Jahrhundert war englischer Ketchup eine salzige Sardellensauce, fast wie das römische Garum. Später nahm man Pilze oder Walnüsse, erst in Amerika Tomaten; das erste gedruckte Rezept für Tomatenketchup stammt von 1812."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Von „kecap“, einer Würzsauce aus Südostasien",
+    "location": {
+     "topic": "Kapitel 11",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0077",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Azteken",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the name of the Aztec goddess of salt?",
+    "answer": "Huixtocihuatl",
+    "wrong": [
+     "Coatlicue",
+     "Chalchiuhtlicue",
+     "Xochiquetzal"
+    ],
+    "explanation": "According to legend her brothers, the rain gods, banished her to the salt waters. At her festival a young woman danced for ten days with women salt makers. Many peoples of the Americas had a female salt deity."
+   },
+   "de": {
+    "question": "Wie hieß die aztekische Göttin des Salzes?",
+    "answer": "Huixtocihuatl",
+    "wrong": [
+     "Coatlicue",
+     "Chalchiuhtlicue",
+     "Xochiquetzal"
+    ],
+    "explanation": "Der Sage nach verbannten ihre Brüder, die Regengötter, sie ins Salzwasser. Bei ihrem Fest tanzte eine junge Frau zehn Tage mit Salzmacherinnen. Viele Völker Amerikas kannten eine weibliche Salzgottheit."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Huixtocihuatl",
+    "location": {
+     "topic": "Kapitel 12",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0078",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kolumbien",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which country is there a cathedral inside a salt mine at Zipaquirá?",
+    "answer": "Colombia",
+    "wrong": [
+     "Mexico",
+     "Peru",
+     "Bolivia"
+    ],
+    "explanation": "The Muisca (Chibcha) around today's Bogotá were already master salt makers; their ruler owned all the brine springs. The Spanish took them over and so broke his power."
+   },
+   "de": {
+    "question": "In welchem Land steht bei Zipaquirá eine Kathedrale in einem Salzbergwerk?",
+    "answer": "Kolumbien",
+    "wrong": [
+     "Mexiko",
+     "Peru",
+     "Bolivien"
+    ],
+    "explanation": "Schon die Muisca (Chibcha) um das heutige Bogotá waren Meister im Salzsieden; ihr Herrscher besaß alle Solequellen. Die Spanier übernahmen sie und brachen damit seine Macht."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Kolumbien",
+    "location": {
+     "topic": "Kapitel 12",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0079",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "hard",
+   "tags": [
+    "Mexiko",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did the Spanish in colonial Mexico need huge amounts of salt for?",
+    "answer": "To extract silver from ore",
+    "wrong": [
+     "To cast cannonballs",
+     "To refine sugar",
+     "To colour glass"
+    ],
+    "explanation": "In the 16th-century “patio process” crushed ore was mixed with salt and mercury. That is why the Spanish built large saltworks next to the silver mines."
+   },
+   "de": {
+    "question": "Wofür brauchten die Spanier im kolonialen Mexiko riesige Mengen Salz?",
+    "answer": "Um Silber aus dem Erz zu gewinnen",
+    "wrong": [
+     "Um Kanonenkugeln zu gießen",
+     "Um Zucker zu raffinieren",
+     "Um Glas zu färben"
+    ],
+    "explanation": "Beim „Patio-Verfahren“ aus dem 16. Jahrhundert mischte man zerkleinertes Erz mit Salz und Quecksilber. Deshalb legten die Spanier große Salinen neben den Silberminen an."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Um Silber aus dem Erz zu gewinnen",
+    "location": {
+     "topic": "Kapitel 12",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0080",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kapverden",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Cape Verde island is named after the Portuguese word for salt?",
+    "answer": "Sal",
+    "wrong": [
+     "Maio",
+     "Boa Vista",
+     "Fogo"
+    ],
+    "explanation": "Sal, Maio and Boa Vista had salt marshes. British ships often spent months there scraping salt for the cod fishery on their way across the Atlantic."
+   },
+   "de": {
+    "question": "Welche Insel der Kapverden trägt das portugiesische Wort für Salz im Namen?",
+    "answer": "Sal",
+    "wrong": [
+     "Maio",
+     "Boa Vista",
+     "Fogo"
+    ],
+    "explanation": "Auf Sal, Maio und Boa Vista gab es Salzsümpfe. Britische Schiffe kratzten dort auf dem Weg über den Atlantik oft monatelang Salz für den Kabeljaufang."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sal",
+    "location": {
+     "topic": "Kapitel 12",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0081",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Niederlande",
+    "Karibik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "From which Caribbean island were the Dutch already getting salt in the 17th century?",
+    "answer": "Bonaire",
+    "wrong": [
+     "Curaçao",
+     "Aruba",
+     "Sint Maarten"
+    ],
+    "explanation": "During the Eighty Years' War against Spain the Dutch were cut off from Spanish salt. They took it from Bonaire and secretly from the coast of Venezuela. Bonaire still has large saltworks today."
+   },
+   "de": {
+    "question": "Von welcher Karibikinsel holten die Niederländer schon im 17. Jahrhundert Salz?",
+    "answer": "Bonaire",
+    "wrong": [
+     "Curaçao",
+     "Aruba",
+     "Sint Maarten"
+    ],
+    "explanation": "Im Achtzigjährigen Krieg gegen Spanien fehlte den Niederländern spanisches Salz. Sie holten es aus Bonaire und heimlich von der Küste Venezuelas. Auf Bonaire gibt es bis heute große Salinen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bonaire",
+    "location": {
+     "topic": "Kapitel 12",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0082",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Karibik",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are the Turks Islands in the Caribbean named after?",
+    "answer": "A cactus that looks like a turban",
+    "wrong": [
+     "Turkish pirates",
+     "A turkey",
+     "An explorer called Turk"
+    ],
+    "explanation": "The “Turk's cap cactus” grows there in abundance. Salt makers from Bermuda produced sea salt on Grand Turk and Salt Cay for centuries for the cod fishermen up north."
+   },
+   "de": {
+    "question": "Wonach sind die Turks-Inseln in der Karibik benannt?",
+    "answer": "Nach einem Kaktus, der an einen Turban erinnert",
+    "wrong": [
+     "Nach türkischen Seeräubern",
+     "Nach einem Truthahn",
+     "Nach dem Entdecker Turk"
+    ],
+    "explanation": "Der „Türkenkopf-Kaktus“ wächst dort häufig. Salzmacher aus Bermuda gewannen auf Grand Turk und Salt Cay jahrhundertelang Meersalz für die Kabeljaufischer im Norden."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nach einem Kaktus, der an einen Turban erinnert",
+    "location": {
+     "topic": "Kapitel 12",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0083",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "USA",
+    "Häuser"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the typical New England “saltbox” house named after?",
+    "answer": "The shape of a salt box",
+    "wrong": [
+     "The salt store in its cellar",
+     "An architect",
+     "The salty sea wind"
+    ],
+    "explanation": "The roof is short at the front and long at the back, like the wooden salt boxes that hung in every home. Settlers needed a lot of salt for meat, fish and furs."
+   },
+   "de": {
+    "question": "Wonach ist das typische „Saltbox“-Haus Neuenglands benannt?",
+    "answer": "Nach der Form einer Salzdose",
+    "wrong": [
+     "Nach dem Salzlager im Keller",
+     "Nach einem Architekten",
+     "Nach dem salzigen Seewind"
+    ],
+    "explanation": "Das Dach ist vorne kurz und hinten lang heruntergezogen, wie bei den hölzernen Salzbehältern, die in jedem Haushalt hingen. Siedler brauchten viel Salz für Fleisch, Fisch und Felle."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nach der Form einer Salzdose",
+    "location": {
+     "topic": "Kapitel 13",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0084",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich",
+    "Steuern"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the hated salt tax of old France called?",
+    "answer": "Gabelle",
+    "wrong": [
+     "Taille",
+     "Dîme",
+     "Octroi"
+    ],
+    "explanation": "In some regions everyone over eight had to buy seven kilos of salt a year at the state price. Prices differed many times over between regions, and smuggling flourished."
+   },
+   "de": {
+    "question": "Wie hieß die verhasste Salzsteuer im alten Frankreich?",
+    "answer": "Gabelle",
+    "wrong": [
+     "Taille",
+     "Dîme",
+     "Octroi"
+    ],
+    "explanation": "In manchen Regionen musste jede Person über acht Jahren jedes Jahr sieben Kilo Salz zum Staatspreis kaufen. Die Preise unterschieden sich je nach Region um ein Vielfaches; Schmuggel blühte."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Gabelle",
+    "location": {
+     "topic": "Kapitel 14",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0085",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich",
+    "Steuern"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "When was the French salt tax, the gabelle, finally abolished?",
+    "answer": "Only after the Second World War",
+    "wrong": [
+     "In the French Revolution, for good",
+     "Under Louis XIV",
+     "After Napoleon's defeat in 1815"
+    ],
+    "explanation": "The Revolution abolished it in 1790 and freed everyone convicted of salt offences. Napoleon brought it back. It finally disappeared only in 1945/46."
+   },
+   "de": {
+    "question": "Wann wurde die französische Salzsteuer Gabelle endgültig abgeschafft?",
+    "answer": "Erst nach dem Zweiten Weltkrieg",
+    "wrong": [
+     "In der Französischen Revolution, für immer",
+     "Unter Ludwig XIV.",
+     "Nach dem Sieg über Napoleon 1815"
+    ],
+    "explanation": "Die Revolution schaffte sie 1790 ab und ließ alle Salzsünder frei. Napoleon führte sie wieder ein. Endgültig fiel sie erst 1945/46."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Erst nach dem Zweiten Weltkrieg",
+    "location": {
+     "topic": "Kapitel 14",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0086",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Frankreich",
+    "Steuern"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What were the salt smugglers who dodged the French salt tax called?",
+    "answer": "Faux-sauniers",
+    "wrong": [
+     "Contrebandiers du roi",
+     "Paludiers",
+     "Gabelous"
+    ],
+    "explanation": "“Gabelous” were the hated tax collectors, “paludiers” the salt workers. On the Loire, salt cost 31 sous in Brittany and 591 in neighbouring Anjou; by 1773 some 3,000 troops were stationed there against smuggling."
+   },
+   "de": {
+    "question": "Wie nannte man in Frankreich die Salzschmuggler, die die Salzsteuer umgingen?",
+    "answer": "Faux-sauniers",
+    "wrong": [
+     "Contrebandiers du roi",
+     "Paludiers",
+     "Gabelous"
+    ],
+    "explanation": "„Gabelous“ hießen die verhassten Steuereintreiber, „paludiers“ die Salzbauern. An der Loire lag Salz in der Bretagne bei 31 Sous, im angrenzenden Anjou bei 591; dort standen 1773 rund 3000 Soldaten gegen den Schmuggel."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Faux-sauniers",
+    "location": {
+     "topic": "Kapitel 14",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0087",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "USA",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which city on the Erie Canal in New York State is nicknamed “Salt City”?",
+    "answer": "Syracuse",
+    "wrong": [
+     "Buffalo",
+     "Albany",
+     "Rochester"
+    ],
+    "explanation": "The brine springs of Onondaga were the most important saltworks in the USA in the 19th century. The Erie Canal, finished in 1825, carried the salt cheaply to New York City and the West."
+   },
+   "de": {
+    "question": "Welche Stadt am Erie-Kanal im Staat New York trägt den Spitznamen „Salt City“?",
+    "answer": "Syracuse",
+    "wrong": [
+     "Buffalo",
+     "Albany",
+     "Rochester"
+    ],
+    "explanation": "Die Solequellen von Onondaga waren im 19. Jahrhundert die wichtigsten Salzwerke der USA. Über den Erie-Kanal, 1825 fertig, kam das Salz billig nach New York und in den Westen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Syracuse",
+    "location": {
+     "topic": "Kapitel 15",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0088",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "USA",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does New York State still deliver to the Onondaga Nation every year as a treaty payment?",
+    "answer": "Salt",
+    "wrong": [
+     "Tobacco",
+     "Blankets",
+     "Maize"
+    ],
+    "explanation": "In 1795 the Onondaga gave up their rights to the salt springs in exchange for 150 bushels of salt a year. Today it is a truckload of bags of salt; some Onondaga would rather have the land back."
+   },
+   "de": {
+    "question": "Was liefert der Staat New York dem Volk der Onondaga bis heute jedes Jahr als Vertragszahlung?",
+    "answer": "Salz",
+    "wrong": [
+     "Tabak",
+     "Decken",
+     "Mais"
+    ],
+    "explanation": "1795 gaben die Onondaga ihre Rechte an den Salzquellen gegen jährlich 150 Scheffel Salz ab. Heute ist es eine Lkw-Ladung Salzsäcke; manche Onondaga hätten lieber das Land zurück."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Salz",
+    "location": {
+     "topic": "Kapitel 15",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0089",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "USA",
+    "Krieg"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which commodity did the Southern states run especially short of in the American Civil War because of the Northern naval blockade?",
+    "answer": "Salt",
+    "wrong": [
+     "Cotton",
+     "Tobacco",
+     "Sugar"
+    ],
+    "explanation": "Without salt no meat could be preserved for the army or the people. The Union deliberately destroyed saltworks; the price of a sack rose from 50 cents to 25 dollars."
+   },
+   "de": {
+    "question": "Welche Ware ging den Südstaaten im Amerikanischen Bürgerkrieg durch die Seeblockade des Nordens besonders aus?",
+    "answer": "Salz",
+    "wrong": [
+     "Baumwolle",
+     "Tabak",
+     "Zucker"
+    ],
+    "explanation": "Ohne Salz ließ sich kein Fleisch für Armee und Bevölkerung haltbar machen. Die Union zerstörte gezielt Salinen; der Preis für einen Sack stieg von 50 Cent auf 25 Dollar."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Salz",
+    "location": {
+     "topic": "Kapitel 16",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0090",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "USA",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does the salt for Tabasco sauce come from?",
+    "answer": "Avery Island in Louisiana, where it is made",
+    "wrong": [
+     "The Dead Sea",
+     "Mexico",
+     "The Great Salt Lake"
+    ],
+    "explanation": "A huge salt dome lies under the island, discovered in 1862. From 1868 Edmund McIlhenny fermented chillies there with the island's salt and added wine vinegar. The sauce is named after the Mexican state of Tabasco."
+   },
+   "de": {
+    "question": "Woher stammt das Salz für die Tabasco-Sauce?",
+    "answer": "Von Avery Island in Louisiana, wo sie hergestellt wird",
+    "wrong": [
+     "Aus dem Toten Meer",
+     "Aus Mexiko",
+     "Aus dem Großen Salzsee"
+    ],
+    "explanation": "Unter der Insel liegt ein riesiger Salzstock, 1862 entdeckt. Edmund McIlhenny vergor dort ab 1868 Chilis mit dem Inselsalz und gab Weinessig dazu. Benannt ist die Sauce nach dem mexikanischen Bundesstaat Tabasco."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Von Avery Island in Louisiana, wo sie hergestellt wird",
+    "location": {
+     "topic": "Kapitel 17",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0091",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "hard",
+   "tags": [
+    "USA",
+    "Geologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which prehistoric lake left behind the Great Salt Lake in Utah?",
+    "answer": "Lake Bonneville",
+    "wrong": [
+     "Lake Agassiz",
+     "Lake Lahontan",
+     "Lake Missoula"
+    ],
+    "explanation": "The Ice Age lake was about the size of today's Lake Michigan. Next to the Great Salt Lake lies a huge salt flat. Brigham Young led the Mormons there in 1847."
+   },
+   "de": {
+    "question": "Welcher urzeitliche See hinterließ den Großen Salzsee in Utah?",
+    "answer": "Lake Bonneville",
+    "wrong": [
+     "Lake Agassiz",
+     "Lake Lahontan",
+     "Lake Missoula"
+    ],
+    "explanation": "Der Eiszeitsee war etwa so groß wie der heutige Michigansee. Neben dem Salzsee liegt eine riesige Salzebene. Brigham Young führte die Mormonen 1847 dorthin."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Lake Bonneville",
+    "location": {
+     "topic": "Kapitel 17",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0092",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Natur",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why do salt ponds often turn pink or red just before the salt crystallises?",
+    "answer": "Because of salt-loving algae, bacteria and tiny shrimp",
+    "wrong": [
+     "Because of iron-rich clay",
+     "Because of the reflected evening sky",
+     "Because of rust from the pumps"
+    ],
+    "explanation": "The alga Dunaliella starts out green and turns red at high salt concentrations. Salt makers knew: when the water turns red, salt is coming. The colour also helps warm the pond."
+   },
+   "de": {
+    "question": "Warum färben sich Salzteiche kurz vor dem Auskristallisieren oft rosa bis rot?",
+    "answer": "Wegen salzliebender Algen, Bakterien und Krebschen",
+    "wrong": [
+     "Wegen eisenhaltigen Tons",
+     "Wegen der Spiegelung des Abendhimmels",
+     "Wegen Rost von den Pumpen"
+    ],
+    "explanation": "Die Alge Dunaliella ist erst grün und wird bei hoher Salzkonzentration rot. Salzbauern wussten: Wird das Wasser rot, kommt bald das Salz. Die Farbe heizt den Teich zusätzlich auf."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Wegen salzliebender Algen, Bakterien und Krebschen",
+    "location": {
+     "topic": "Kapitel 17",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0093",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Chemie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who first isolated the metal sodium in 1807?",
+    "answer": "Humphry Davy",
+    "wrong": [
+     "Antoine Lavoisier",
+     "Marie Curie",
+     "Robert Bunsen"
+    ],
+    "explanation": "He passed electricity through molten compounds (electrolysis). That is how he also found potassium and magnesium, and showed that chlorine is an element. He also liked experimenting with laughing gas."
+   },
+   "de": {
+    "question": "Wer stellte 1807 erstmals das Metall Natrium rein dar?",
+    "answer": "Humphry Davy",
+    "wrong": [
+     "Antoine Lavoisier",
+     "Marie Curie",
+     "Robert Bunsen"
+    ],
+    "explanation": "Er schickte Strom durch geschmolzene Verbindungen (Elektrolyse). So fand er auch Kalium, Magnesium und bewies, dass Chlor ein Element ist. Mit Lachgas experimentierte er ebenfalls gern."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Humphry Davy",
+    "location": {
+     "topic": "Kapitel 18",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0094",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Chemie",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who is Glauber's salt named after?",
+    "answer": "The chemist Johann Rudolf Glauber",
+    "wrong": [
+     "A spa town called Glaub",
+     "The German word for “believe”",
+     "A doctor called Glauberius"
+    ],
+    "explanation": "In the 17th century he extracted the salt from a mineral spring near Vienna and sold it as a wonder cure, “sal mirabile”. Chemically it is sodium sulphate."
+   },
+   "de": {
+    "question": "Nach wem ist das Glaubersalz benannt?",
+    "answer": "Nach dem Chemiker Johann Rudolf Glauber",
+    "wrong": [
+     "Nach einem Kurort namens Glaub",
+     "Nach dem Wort „glauben“",
+     "Nach dem Arzt Glauberius"
+    ],
+    "explanation": "Er gewann das Salz im 17. Jahrhundert aus einer Heilquelle bei Wien und verkaufte es als Wundermittel, „sal mirabile“. Chemisch ist es Natriumsulfat."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nach dem Chemiker Johann Rudolf Glauber",
+    "location": {
+     "topic": "Kapitel 18",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0095",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Chemie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is Epsom salt chemically?",
+    "answer": "Magnesium sulphate",
+    "wrong": [
+     "Sodium chloride",
+     "Potassium nitrate",
+     "Calcium carbonate"
+    ],
+    "explanation": "It is named “Epsom salt” in English after the spring at Epsom. It is used as a laxative and bath salt, but also in matches and explosives."
+   },
+   "de": {
+    "question": "Was ist Bittersalz chemisch?",
+    "answer": "Magnesiumsulfat",
+    "wrong": [
+     "Natriumchlorid",
+     "Kaliumnitrat",
+     "Calciumcarbonat"
+    ],
+    "explanation": "Auf Englisch heißt es nach der Quelle von Epsom „Epsom salt“. Man nutzt es als Abführmittel und Badesalz, aber auch für Streichhölzer und Sprengstoff."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Magnesiumsulfat",
+    "location": {
+     "topic": "Kapitel 18",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0096",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Chemie",
+    "Wörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where does the name potash come from?",
+    "answer": "Wood ash was boiled down with water in pots",
+    "wrong": [
+     "From a pharmacist called Pott",
+     "From potters, who used it for glazes",
+     "From a port called Pottsdam"
+    ],
+    "explanation": "Potash (potassium carbonate) was used for glass, soap and as a raising agent. In 1807 Davy named the metal he obtained from it potassium."
+   },
+   "de": {
+    "question": "Woher hat die Pottasche ihren Namen?",
+    "answer": "Man kochte Holzasche mit Wasser in Töpfen ein",
+    "wrong": [
+     "Von einem Apotheker namens Pott",
+     "Von Töpfern, die sie für Glasuren nutzten",
+     "Vom Hafen Pottsdam"
+    ],
+    "explanation": "Pottasche (Kaliumcarbonat) diente für Glas, Seife und als Backtriebmittel. Davy benannte 1807 das daraus gewonnene Metall Kalium (englisch potassium)."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Man kochte Holzasche mit Wasser in Töpfen ein",
+    "location": {
+     "topic": "Kapitel 18",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0097",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Chemie",
+    "Fleisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What gives ham and other cured meat its pink colour?",
+    "answer": "Nitrite from the curing salt",
+    "wrong": [
+     "Beetroot juice",
+     "Paprika",
+     "Smoking alone"
+    ],
+    "explanation": "Bacteria turn nitrate into nitrite, which reacts with the muscle pigment myoglobin. Saltpetre was used for this as early as the 16th century. Because nitrosamines can form, the amount is limited by law."
+   },
+   "de": {
+    "question": "Was gibt Schinken und anderem gepökeltem Fleisch die rosa Farbe?",
+    "answer": "Nitrit aus dem Pökelsalz",
+    "wrong": [
+     "Rote Rübensaft",
+     "Paprikapulver",
+     "Das Räuchern allein"
+    ],
+    "explanation": "Bakterien machen aus Nitrat Nitrit, das mit dem Muskelfarbstoff Myoglobin reagiert. Schon im 16. Jahrhundert nahm man dafür Salpeter. Weil dabei Nitrosamine entstehen können, ist die Menge gesetzlich begrenzt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nitrit aus dem Pökelsalz",
+    "location": {
+     "topic": "Kapitel 18",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0098",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Chemie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What forms chemically when an acid reacts with a base?",
+    "answer": "A salt and water",
+    "wrong": [
+     "A gas and oil",
+     "A metal",
+     "Sugar"
+    ],
+    "explanation": "This definition goes back to Guillaume François Rouelle (1744). In table salt, sodium donates an electron and chlorine accepts it."
+   },
+   "de": {
+    "question": "Was entsteht chemisch, wenn eine Säure mit einer Base reagiert?",
+    "answer": "Ein Salz und Wasser",
+    "wrong": [
+     "Ein Gas und Öl",
+     "Ein Metall",
+     "Zucker"
+    ],
+    "explanation": "Diese Definition stammt von Guillaume François Rouelle (1744). Beim Kochsalz ist Natrium der Elektronengeber und Chlor der Elektronennehmer."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Ein Salz und Wasser",
+    "location": {
+     "topic": "Kapitel 18",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0099",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Technik",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who invented, around 1800, preserving food by heating it in airtight jars?",
+    "answer": "Nicolas Appert",
+    "wrong": [
+     "Louis Pasteur",
+     "Justus von Liebig",
+     "Rudolf Diesel"
+    ],
+    "explanation": "The Paris confectioner won over Napoleon's navy in 1803. Tin cans soon followed; at first there was no can opener, and sailors used knives. Salted fish lost importance as a result."
+   },
+   "de": {
+    "question": "Wer erfand um 1800, Lebensmittel durch Erhitzen in luftdicht verschlossenen Gläsern haltbar zu machen?",
+    "answer": "Nicolas Appert",
+    "wrong": [
+     "Louis Pasteur",
+     "Justus von Liebig",
+     "Rudolf Diesel"
+    ],
+    "explanation": "Der Pariser Zuckerbäcker überzeugte 1803 Napoleons Marine. Bald kamen Blechdosen dazu; einen Dosenöffner gab es anfangs nicht, Matrosen öffneten sie mit Messern. Gesalzener Fisch verlor dadurch an Bedeutung."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nicolas Appert",
+    "location": {
+     "topic": "Kapitel 19",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0100",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Technik",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where did Clarence Birdseye learn how to flash-freeze food?",
+    "answer": "In Labrador, where fish freeze instantly in the bitter cold",
+    "wrong": [
+     "In Antarctica",
+     "In Siberia",
+     "In the Alps"
+    ],
+    "explanation": "The locals knew that such fish still tasted fresh weeks later. Rapid freezing forms small ice crystals that do not damage the tissue, just as fast-evaporating brine yields fine salt."
+   },
+   "de": {
+    "question": "Wo lernte Clarence Birdseye, wie man Lebensmittel schockgefriert?",
+    "answer": "In Labrador, wo Fische bei Eiseskälte sofort gefrieren",
+    "wrong": [
+     "In der Antarktis",
+     "In Sibirien",
+     "In den Alpen"
+    ],
+    "explanation": "Die Einheimischen wussten, dass solcher Fisch nach Wochen noch frisch schmeckt. Schnelles Gefrieren bildet kleine Eiskristalle, die das Gewebe nicht zerstören, so wie schnell verdunstende Sole feines Salz ergibt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "In Labrador, wo Fische bei Eiseskälte sofort gefrieren",
+    "location": {
+     "topic": "Kapitel 19",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0101",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "USA",
+    "Technik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What gushed out of a borehole in the Spindletop salt dome in Texas in 1901?",
+    "answer": "Oil",
+    "wrong": [
+     "Brine",
+     "Hot water",
+     "Natural gas only"
+    ],
+    "explanation": "Salt is impermeable, so oil and gas collect along its edges. Spindletop launched the oil age in Texas. Back in 1859 Edwin Drake had used the salt makers' drilling methods for the first oil well."
+   },
+   "de": {
+    "question": "Was sprudelte 1901 aus einer Bohrung im Salzstock Spindletop in Texas?",
+    "answer": "Erdöl",
+    "wrong": [
+     "Salzsole",
+     "Heißes Wasser",
+     "Erdgas allein"
+    ],
+    "explanation": "Salz ist undurchlässig; an seinen Rändern sammeln sich Öl und Gas. Spindletop begann das Ölzeitalter in Texas. Schon Edwin Drake hatte 1859 für die erste Ölquelle die Bohrtechnik der Salzsieder genutzt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Erdöl",
+    "location": {
+     "topic": "Kapitel 19",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0102",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "hard",
+   "tags": [
+    "Bergbau",
+    "USA"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which future US president translated Agricola's mining treatise “De re metallica” into English with his wife?",
+    "answer": "Herbert Hoover",
+    "wrong": [
+     "Theodore Roosevelt",
+     "Woodrow Wilson",
+     "Calvin Coolidge"
+    ],
+    "explanation": "Hoover was a mining engineer; the translation came out in 1912. The 1556 book described salt boiling much as it was still done in English saltworks in the 20th century."
+   },
+   "de": {
+    "question": "Welcher spätere US-Präsident übersetzte mit seiner Frau Agricolas Bergbauwerk „De re metallica“ ins Englische?",
+    "answer": "Herbert Hoover",
+    "wrong": [
+     "Theodore Roosevelt",
+     "Woodrow Wilson",
+     "Calvin Coolidge"
+    ],
+    "explanation": "Hoover war Bergbauingenieur; die Übersetzung erschien 1912. Das Buch von 1556 beschrieb das Salzsieden so, wie man es in englischen Salinen noch im 20. Jahrhundert betrieb."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Herbert Hoover",
+    "location": {
+     "topic": "Kapitel 20",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0103",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Indien",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did the British build right across India in the 19th century to stop salt smuggling?",
+    "answer": "A thorn hedge thousands of kilometres long",
+    "wrong": [
+     "A canal",
+     "A railway line",
+     "A wall of mud bricks"
+    ],
+    "explanation": "The customs line ran from the Himalayas to Orissa; the hedge of prickly pear, acacia and bamboo was up to four metres high. In 1870 some 12,000 people worked on it, mainly against salt smuggling."
+   },
+   "de": {
+    "question": "Was ließen die Briten im 19. Jahrhundert quer durch Indien anlegen, um Salzschmuggel zu verhindern?",
+    "answer": "Eine tausende Kilometer lange Dornenhecke",
+    "wrong": [
+     "Einen Kanal",
+     "Eine Eisenbahnlinie",
+     "Eine Mauer aus Lehmziegeln"
+    ],
+    "explanation": "Die Zolllinie reichte vom Himalaya bis Orissa; die Hecke aus Kakteen, Akazien und Bambus war bis zu vier Meter hoch. 1870 arbeiteten dort rund 12 000 Menschen, vor allem gegen Salzschmuggel."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Eine tausende Kilometer lange Dornenhecke",
+    "location": {
+     "topic": "Kapitel 21",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0104",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Indien",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "At which place on the Arabian Sea did Gandhi pick up a crust of salt in 1930 at the end of his Salt March?",
+    "answer": "Dandi",
+    "wrong": [
+     "Mumbai",
+     "Goa",
+     "Porbandar"
+    ],
+    "explanation": "He walked about 380 kilometres from his ashram near Ahmedabad with 78 companions. By the end thousands were following him, and people all over the country made salt illegally. Gandhi himself had not eaten salt for years."
+   },
+   "de": {
+    "question": "An welchem Ort am Arabischen Meer hob Gandhi 1930 nach seinem Salzmarsch eine Kruste Salz auf?",
+    "answer": "Dandi",
+    "wrong": [
+     "Mumbai",
+     "Goa",
+     "Porbandar"
+    ],
+    "explanation": "Er ging mit 78 Begleitern rund 380 Kilometer von seinem Ashram bei Ahmedabad. Am Ende folgten ihm Tausende; im ganzen Land gewannen Menschen verbotenerweise Salz. Gandhi selbst aß damals seit Jahren kein Salz."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Dandi",
+    "location": {
+     "topic": "Kapitel 21",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0105",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Israel",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Dead Sea called in Hebrew, translated literally?",
+    "answer": "Salt Sea",
+    "wrong": [
+     "Dead Sea",
+     "Bitter Sea",
+     "Sea of Lot"
+    ],
+    "explanation": "“Yam HaMelach”. Its water contains about 26 per cent dissolved minerals, almost all of them salts, compared with about three per cent in the ocean. The Romans called it the “Asphalt Lake” because of its bitumen."
+   },
+   "de": {
+    "question": "Wie heißt das Tote Meer auf Hebräisch, wörtlich übersetzt?",
+    "answer": "Salzmeer",
+    "wrong": [
+     "Totes Meer",
+     "Bitteres Meer",
+     "Meer Lots"
+    ],
+    "explanation": "„Yam HaMelach“. Sein Wasser enthält rund 26 Prozent gelöste Mineralien, fast alles Salze, das Meer nur etwa drei Prozent. Die Römer nannten es wegen des Bitumens „Asphaltsee“."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Salzmeer",
+    "location": {
+     "topic": "Kapitel 22",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0106",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Bibel",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to the Bible, what was Lot's wife turned into when she looked back at Sodom?",
+    "answer": "A pillar of salt",
+    "wrong": [
+     "Stone",
+     "A tree",
+     "Ash"
+    ],
+    "explanation": "On Mount Sodom by the Dead Sea, made almost entirely of salt, columns keep breaking off. Guides show them as “Lot's wife”; geologists expect the current one to collapse soon too."
+   },
+   "de": {
+    "question": "Wozu erstarrte Lots Frau laut der Bibel, weil sie sich nach Sodom umdrehte?",
+    "answer": "Zu einer Salzsäule",
+    "wrong": [
+     "Zu Stein",
+     "Zu einem Baum",
+     "Zu Asche"
+    ],
+    "explanation": "Am Berg Sodom am Toten Meer, fast reinem Salz, brechen immer wieder Säulen ab. Fremdenführer zeigen sie als „Lots Frau“; Geologen sagen auch der jetzigen den baldigen Einsturz voraus."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Zu einer Salzsäule",
+    "location": {
+     "topic": "Kapitel 22",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0107",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Jordanien",
+    "Antike"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which Jordanian town does a 6th-century floor mosaic show salt boats on the Dead Sea?",
+    "answer": "Madaba",
+    "wrong": [
+     "Petra",
+     "Jerash",
+     "Aqaba"
+    ],
+    "explanation": "The mosaic map was found in 1884 when a Greek Orthodox church was being built. The boats are heading for Jericho, which was trading salt almost 10,000 years ago."
+   },
+   "de": {
+    "question": "In welchem jordanischen Ort zeigt ein Bodenmosaik aus dem 6. Jahrhundert Salzschiffe auf dem Toten Meer?",
+    "answer": "Madaba",
+    "wrong": [
+     "Petra",
+     "Jerash",
+     "Akaba"
+    ],
+    "explanation": "Die Mosaikkarte wurde 1884 beim Bau einer griechisch-orthodoxen Kirche gefunden. Die Schiffe fahren Richtung Jericho, das schon vor fast 10 000 Jahren mit Salz handelte."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Madaba",
+    "location": {
+     "topic": "Kapitel 22",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0108",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Israel",
+    "Umwelt"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why does the level of the Dead Sea drop by about a metre every year?",
+    "answer": "Because almost all the water is taken from the Jordan",
+    "wrong": [
+     "Because the seabed is sinking",
+     "Because a tunnel drains water to the Mediterranean",
+     "Because salt binds the water"
+    ],
+    "explanation": "Israel takes its water from the Sea of Galilee, and Jordanian farmers divert the rest to their fields. At spas, bathers are now taken to the shore by a little train because it recedes further every year."
+   },
+   "de": {
+    "question": "Warum sinkt der Spiegel des Toten Meers jedes Jahr um etwa einen Meter?",
+    "answer": "Weil dem Jordan fast das ganze Wasser entnommen wird",
+    "wrong": [
+     "Weil der Meeresboden absinkt",
+     "Weil ein Tunnel zum Mittelmeer Wasser ableitet",
+     "Weil Salz das Wasser bindet"
+    ],
+    "explanation": "Israel versorgt sich aus dem See Genezareth, Jordaniens Bauern leiten den Rest auf ihre Felder. An Kurorten fährt man Badegäste heute mit einem Zug zum Ufer, das jedes Jahr weiter zurückweicht."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Weil dem Jordan fast das ganze Wasser entnommen wird",
+    "location": {
+     "topic": "Kapitel 22",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0109",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Israel",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Viennese journalist predicted in his novel “Old New Land” (1902) that a Jewish state would exploit the mineral wealth of the Dead Sea?",
+    "answer": "Theodor Herzl",
+    "wrong": [
+     "Stefan Zweig",
+     "Karl Kraus",
+     "Arthur Schnitzler"
+    ],
+    "explanation": "Today Israeli and Jordanian works there produce mainly potash for fertiliser, bromine and magnesium. Table salt is more of a waste product. Herzl also predicted, however, that people there would speak German."
+   },
+   "de": {
+    "question": "Welcher Wiener Journalist sagte im Roman „Altneuland“ (1902) voraus, dass ein jüdischer Staat die Bodenschätze des Toten Meers nutzen würde?",
+    "answer": "Theodor Herzl",
+    "wrong": [
+     "Stefan Zweig",
+     "Karl Kraus",
+     "Arthur Schnitzler"
+    ],
+    "explanation": "Heute gewinnen israelische und jordanische Werke dort vor allem Kali für Dünger, Brom und Magnesium. Kochsalz gilt dort eher als Abfall. Herzl sagte allerdings auch voraus, man würde dort Deutsch sprechen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Theodor Herzl",
+    "location": {
+     "topic": "Kapitel 22",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0110",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "hard",
+   "tags": [
+    "China",
+    "Technik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How deep was the Shenhai well in Zigong (Sichuan) when it became the deepest drilled well in the world in 1835?",
+    "answer": "About 1,000 metres",
+    "wrong": [
+     "About 20 metres",
+     "About 100 metres",
+     "About 5,000 metres"
+    ],
+    "explanation": "It was drilled with percussion drilling and bamboo ropes alone. By comparison, the first US oil well at Titusville in 1859 was only about 21 metres deep."
+   },
+   "de": {
+    "question": "Wie tief war der Shenhai-Brunnen in Zigong (Sichuan), als er 1835 der tiefste Bohrbrunnen der Welt war?",
+    "answer": "Rund 1000 Meter",
+    "wrong": [
+     "Rund 20 Meter",
+     "Rund 100 Meter",
+     "Rund 5000 Meter"
+    ],
+    "explanation": "Gebohrt wurde nur mit Schlagbohrung und Bambusseilen. Zum Vergleich: Die erste Ölquelle der USA in Titusville war 1859 nur rund 21 Meter tief."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Rund 1000 Meter",
+    "location": {
+     "topic": "Kapitel 23",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0111",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "China",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does “ma” mean in Sichuan's typical “ma-la” seasoning?",
+    "answer": "Numbing-tingling, from Sichuan pepper",
+    "wrong": [
+     "Sweet, from sugar",
+     "Salty, from soy sauce",
+     "Sour, from vinegar"
+    ],
+    "explanation": "“La” is the heat of chillies. Sichuan pepper comes from a shrub and is not true pepper; too much of it numbs the mouth. The salt workers of Zigong used it to season the tough meat of old oxen."
+   },
+   "de": {
+    "question": "Was bedeutet „ma“ in der typischen Sichuan-Würze „ma-la“?",
+    "answer": "Betäubend-prickelnd, vom Sichuanpfeffer",
+    "wrong": [
+     "Süß, vom Zucker",
+     "Salzig, von der Sojasauce",
+     "Sauer, vom Essig"
+    ],
+    "explanation": "„La“ ist die Schärfe der Chilis. Sichuanpfeffer sind die Früchte eines Strauchs und kein echter Pfeffer; zu viel davon betäubt den Mund. Die Salzarbeiter von Zigong würzten damit das zähe Fleisch alter Ochsen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Betäubend-prickelnd, vom Sichuanpfeffer",
+    "location": {
+     "topic": "Kapitel 23",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0112",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Gesundheit",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why is table salt fortified with iodine?",
+    "answer": "To prevent goitre and other effects of iodine deficiency",
+    "wrong": [
+     "To prevent tooth decay",
+     "To prevent high blood pressure",
+     "To stop it clumping"
+    ],
+    "explanation": "Salt is suitable because everybody eats it. As early as the 4th century a Chinese physician prescribed seaweed extract against goitre. In coastal areas, where people eat a lot of seaweed and fish, goitre is rarer than in mountain regions."
+   },
+   "de": {
+    "question": "Wogegen wird Speisesalz mit Jod angereichert?",
+    "answer": "Gegen Kropf und andere Folgen von Jodmangel",
+    "wrong": [
+     "Gegen Karies",
+     "Gegen Bluthochdruck",
+     "Gegen Verklumpen"
+    ],
+    "explanation": "Salz eignet sich, weil es alle essen. Schon im 4. Jahrhundert verschrieb ein chinesischer Arzt Algenextrakt gegen Kropf. In Küstengebieten, wo man viel Algen und Fisch isst, ist Kropf seltener als in Gebirgsgegenden."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Gegen Kropf und andere Folgen von Jodmangel",
+    "location": {
+     "topic": "Kapitel 23",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0113",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Japan",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "From which seaweed was glutamate first extracted in Japan in 1908?",
+    "answer": "Kombu",
+    "wrong": [
+     "Nori",
+     "Wakame",
+     "Spirulina"
+    ],
+    "explanation": "Glutamate has little taste of its own but enhances other flavours, saltiness included. Today it is made by fermentation."
+   },
+   "de": {
+    "question": "Aus welcher Alge wurde 1908 in Japan erstmals Glutamat gewonnen?",
+    "answer": "Kombu",
+    "wrong": [
+     "Nori",
+     "Wakame",
+     "Spirulina"
+    ],
+    "explanation": "Glutamat schmeckt kaum nach sich selbst, verstärkt aber andere Aromen, auch das Salzige. Heute stellt man es durch Gärung her."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Kombu",
+    "location": {
+     "topic": "Kapitel 24",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0114",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Schweden",
+    "Niederlande"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which salt gives Scandinavian and Dutch salty liquorice its sharp taste?",
+    "answer": "Salmiak (ammonium chloride)",
+    "wrong": [
+     "Table salt alone",
+     "Baking soda",
+     "Epsom salt"
+    ],
+    "explanation": "According to Kurlansky it is what Swedes miss most when abroad. Sweet and salty together (“sockersaltad”) runs through Swedish cooking, from herring to gravlax."
+   },
+   "de": {
+    "question": "Welches Salz macht die skandinavische und niederländische Salzlakritze so scharf?",
+    "answer": "Salmiak (Ammoniumchlorid)",
+    "wrong": [
+     "Kochsalz allein",
+     "Natron",
+     "Bittersalz"
+    ],
+    "explanation": "Schweden vermissen sie im Ausland am meisten, sagt Kurlansky. Süß und salzig zusammen („sockersaltad“) zieht sich durch die schwedische Küche, vom Hering bis zum Gravlax."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Salmiak (Ammoniumchlorid)",
+    "location": {
+     "topic": "Kapitel 25",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0115",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Schweden",
+    "Wörter"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Swedish name “gravlax” literally mean?",
+    "answer": "Buried salmon",
+    "wrong": [
+     "Grey salmon",
+     "Raw salmon",
+     "Cured salmon"
+    ],
+    "explanation": "The fish used to be buried in the ground for days or months, where it fermented and smelled strongly. Today it is cured with salt, sugar and dill."
+   },
+   "de": {
+    "question": "Was bedeutet der schwedische Name „Gravlax“ wörtlich?",
+    "answer": "Begrabener Lachs",
+    "wrong": [
+     "Grauer Lachs",
+     "Roher Lachs",
+     "Gebeizter Lachs"
+    ],
+    "explanation": "Früher vergrub man den Fisch tage- bis monatelang in der Erde, wo er gärte und kräftig roch. Heute beizt man ihn mit Salz, Zucker und Dill."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Begrabener Lachs",
+    "location": {
+     "topic": "Kapitel 25",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0116",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Frankreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which fishing village in southern France did Henri Matisse and André Derain paint the pictures in 1905 that launched Fauvism?",
+    "answer": "Collioure",
+    "wrong": [
+     "Saint-Tropez",
+     "Cassis",
+     "Arles"
+    ],
+    "explanation": "They painted the brightly coloured anchovy boats, the “catalans”. Today only one remains there as a souvenir, and just two families still salt anchovies."
+   },
+   "de": {
+    "question": "In welchem südfranzösischen Fischerort malten Henri Matisse und André Derain 1905 die Bilder, mit denen der Fauvismus begann?",
+    "answer": "Collioure",
+    "wrong": [
+     "Saint-Tropez",
+     "Cassis",
+     "Arles"
+    ],
+    "explanation": "Sie malten die knallbunten Sardellenboote, die „catalans“. Heute liegt dort nur noch ein Boot als Andenken; Sardellen salzen nur noch zwei Familien ein."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Collioure",
+    "location": {
+     "topic": "Kapitel 25",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0117",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Fisch",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which fish does the most expensive caviar, beluga, come from?",
+    "answer": "The beluga sturgeon (great sturgeon)",
+    "wrong": [
+     "The sterlet",
+     "The salmon",
+     "The lumpfish"
+    ],
+    "explanation": "A female takes about 20 years to mature and can weigh almost a tonne. The price mainly reflects rarity, not quality. For a long time nearly all real caviar came from the Caspian Sea."
+   },
+   "de": {
+    "question": "Von welchem Fisch stammt der teuerste Kaviar, der Beluga?",
+    "answer": "Vom Hausen",
+    "wrong": [
+     "Vom Sterlet",
+     "Vom Lachs",
+     "Vom Seehasen"
+    ],
+    "explanation": "Ein Weibchen braucht rund 20 Jahre bis zur Reife und kann fast eine Tonne wiegen. Der Preis spiegelt vor allem die Seltenheit, nicht die Qualität. Fast der ganze echte Kaviar kam lange aus dem Kaspischen Meer."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Vom Hausen",
+    "location": {
+     "topic": "Kapitel 25",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0118",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Sizilien",
+    "Fisch"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the ancient Sicilian tuna trap made of a series of net chambers called?",
+    "answer": "Tonnara",
+    "wrong": [
+     "Lampara",
+     "Trabucco",
+     "Paranza"
+    ],
+    "explanation": "The Phoenicians set up the first ones. The fish are guided from chamber to chamber for days, until the “mattanza” in the death chamber. Today the catch mostly goes fresh to Japan; the Sicilians turn the roe into bottarga."
+   },
+   "de": {
+    "question": "Wie heißt die uralte sizilianische Thunfischfalle aus einer Kette von Netzkammern?",
+    "answer": "Tonnara",
+    "wrong": [
+     "Lampara",
+     "Trabucco",
+     "Paranza"
+    ],
+    "explanation": "Die Phönizier legten die ersten an. Die Fische werden tagelang von Kammer zu Kammer geleitet, bis zur „mattanza“ in der Todeskammer. Heute geht der Fang meist frisch nach Japan; den Rogen machen die Sizilianer zu Bottarga."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Tonnara",
+    "location": {
+     "topic": "Kapitel 25",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0119",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "USA",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is about half of all salt in the USA used for?",
+    "answer": "De-icing roads in winter",
+    "wrong": [
+     "Seasoning food",
+     "Making glass",
+     "Feeding livestock"
+    ],
+    "explanation": "Only about eight per cent is table salt. The USA is the world's largest salt producer, ahead of China. Salt lowers the freezing point of water."
+   },
+   "de": {
+    "question": "Wofür wird in den USA rund die Hälfte des gesamten Salzes verwendet?",
+    "answer": "Zum Streuen der Straßen im Winter",
+    "wrong": [
+     "Zum Würzen von Speisen",
+     "Für die Herstellung von Glas",
+     "Als Viehfutter"
+    ],
+    "explanation": "Nur rund acht Prozent sind Speisesalz. Die USA sind der größte Salzerzeuger der Welt, vor China. Salz senkt den Gefrierpunkt des Wassers."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Zum Streuen der Straßen im Winter",
+    "location": {
+     "topic": "Kapitel 26",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0120",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Krieg",
+    "Österreich"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did US soldiers find in April 1945 in a salt mine near Merkers in Thuringia?",
+    "answer": "The Reichsbank's gold reserves and many works of art",
+    "wrong": [
+     "A secret rocket factory",
+     "A store full of tinned food",
+     "Hitler's bunker"
+    ],
+    "explanation": "Some 100 tonnes of gold and more than 1,000 paintings were stored hundreds of metres underground. Salt mines are dry and evenly cool. The Nazis also hid art treasures in the Altaussee salt mine, such as the Ghent Altarpiece."
+   },
+   "de": {
+    "question": "Was fanden US-Soldaten im April 1945 in einem Salzbergwerk bei Merkers in Thüringen?",
+    "answer": "Die Goldreserven der Reichsbank und viele Kunstwerke",
+    "wrong": [
+     "Eine geheime Raketenfabrik",
+     "Ein Lager voller Konserven",
+     "Den Bunker Hitlers"
+    ],
+    "explanation": "Rund 100 Tonnen Gold und über 1000 Gemälde lagerten in mehreren hundert Metern Tiefe. Salzbergwerke sind trocken und gleichmäßig kühl. Auch im Salzbergwerk Altaussee versteckten die Nazis Kunstschätze, etwa den Genter Altar."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Goldreserven der Reichsbank und viele Kunstwerke",
+    "location": {
+     "topic": "Kapitel 26",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0121",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Karibik",
+    "Kurioses"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did an English designer mistakenly draw into the coat of arms of the Turks and Caicos Islands in the 19th century?",
+    "answer": "Igloos instead of salt piles",
+    "wrong": [
+     "Polar bears instead of donkeys",
+     "Snow instead of sand",
+     "Penguins instead of flamingos"
+    ],
+    "explanation": "The design showed salt rakers in front of white piles of salt. In England, in the age of Arctic exploration, doors were painted on them. The badge stayed for almost 100 years until a flamingo replaced it in 1968."
+   },
+   "de": {
+    "question": "Was zeichnete ein englischer Grafiker im 19. Jahrhundert irrtümlich in das Wappen der Turks- und Caicosinseln?",
+    "answer": "Iglus statt Salzhaufen",
+    "wrong": [
+     "Eisbären statt Esel",
+     "Schnee statt Sand",
+     "Pinguine statt Flamingos"
+    ],
+    "explanation": "Die Vorlage zeigte Salzarbeiter vor weißen Salzhaufen. In England, mitten in der Zeit der Polarforschung, malte man Türen daran. Das Wappen galt fast 100 Jahre, bis 1968 ein Flamingo kam."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Iglus statt Salzhaufen",
+    "location": {
+     "topic": "Kapitel 26",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0122",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Frankreich",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the name of the Breton butter cake “kouign-amann” mean?",
+    "answer": "Butter cake",
+    "wrong": [
+     "Salt bread",
+     "King's cake",
+     "Honey cake"
+    ],
+    "explanation": "Butter makes up almost half the dough. Breton bakers say it is the salt that brings out the butter flavour. Brittany was long exempt from the salt tax and still salts its butter."
+   },
+   "de": {
+    "question": "Was bedeutet der Name des bretonischen Butterkuchens „Kouign-amann“?",
+    "answer": "Butterkuchen",
+    "wrong": [
+     "Salzbrot",
+     "Königskuchen",
+     "Honigkuchen"
+    ],
+    "explanation": "Butter macht fast die Hälfte des Teigs aus. Bretonische Bäcker sagen, erst das Salz bringe den Buttergeschmack heraus. Die Bretagne war lange von der Salzsteuer befreit und salzt ihre Butter bis heute."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Butterkuchen",
+    "location": {
+     "topic": "Kapitel 26",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "sal-0123",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Hawaii",
+    "Salz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is red Hawaiian “alaea” salt mixed with?",
+    "answer": "Red volcanic clay",
+    "wrong": [
+     "Paprika",
+     "Beetroot juice",
+     "Coral dust"
+    ],
+    "explanation": "The clay is rich in iron. Captain Cook thought the salt was dirty, but it was used for blessings, feasts and preserving. Today gourmets pay a lot precisely for coloured salt."
+   },
+   "de": {
+    "question": "Womit wird das rote hawaiianische „Alaea“-Salz gemischt?",
+    "answer": "Mit rotem vulkanischem Ton",
+    "wrong": [
+     "Mit Paprika",
+     "Mit Rote-Bete-Saft",
+     "Mit Korallenstaub"
+    ],
+    "explanation": "Der Ton ist eisenhaltig. Kapitän Cook hielt das Salz für schmutzig; es diente aber für Segnungen, Feste und zum Haltbarmachen. Heute zahlen Feinschmecker gerade für farbiges Salz viel Geld."
+   },
+   "source": {
+    "type": "book",
+    "title": "Salt: A World History (Mark Kurlansky)",
+    "file": "Salt_ A World History - Mark Kurlansky.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mit rotem vulkanischem Ton",
+    "location": {
+     "topic": "Kapitel 26",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}

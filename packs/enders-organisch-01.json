@@ -1,0 +1,1574 @@
+{
+ "id": "enders-organisch-01",
+ "title": "Organisch",
+ "questions": [
+  {
+   "id": "eor-0001",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many times a day does a person breathe?",
+    "answer": "About 20,000 times",
+    "wrong": [
+     "About 200 times",
+     "About 2,000 times",
+     "About 2 million times"
+    ],
+    "explanation": "Breathing is our most urgent need. After just one minute without air the craving is stronger than great thirst."
+   },
+   "de": {
+    "question": "Wie oft atmet ein Mensch ungefähr am Tag?",
+    "answer": "Etwa 20.000-mal",
+    "wrong": [
+     "Etwa 200-mal",
+     "Etwa 2000-mal",
+     "Etwa 2 Millionen Mal"
+    ],
+    "explanation": "Atmen ist unser dringendstes Bedürfnis. Schon nach einer Minute ohne Luft ist das Verlangen stärker als großer Durst."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 20.000-mal",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0002",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many times do the airways branch from the windpipe onwards?",
+    "answer": "About 22 times",
+    "wrong": [
+     "Twice",
+     "About five times",
+     "About 1,000 times"
+    ],
+    "explanation": "This creates the bronchial tree. On the way the air is cleaned, moistened and warmed to body temperature."
+   },
+   "de": {
+    "question": "Wie oft verzweigen sich die Atemwege ab der Luftröhre ungefähr?",
+    "answer": "Etwa 22-mal",
+    "wrong": [
+     "Zweimal",
+     "Etwa fünfmal",
+     "Etwa 1000-mal"
+    ],
+    "explanation": "So entsteht der Bronchialbaum. Unterwegs wird die Luft gereinigt, befeuchtet und auf Körpertemperatur gewärmt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 22-mal",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0003",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many air sacs (alveoli) does a person have?",
+    "answer": "About 300 million",
+    "wrong": [
+     "About 300",
+     "About 30,000",
+     "About 300 trillion"
+    ],
+    "explanation": "In the air sacs oxygen and carbon dioxide pass between air and blood."
+   },
+   "de": {
+    "question": "Wie viele Lungenbläschen hat ein Mensch ungefähr?",
+    "answer": "Etwa 300 Millionen",
+    "wrong": [
+     "Etwa 300",
+     "Etwa 30.000",
+     "Etwa 300 Billionen"
+    ],
+    "explanation": "In den Bläschen wechseln Sauerstoff und Kohlendioxid zwischen Luft und Blut."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 300 Millionen",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0004",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which lung is bigger, the right or the left?",
+    "answer": "The right",
+    "wrong": [
+     "The left",
+     "Both are exactly the same",
+     "It varies from person to person"
+    ],
+    "explanation": "The heart needs room on the left. The right lung has three lobes, the left only two."
+   },
+   "de": {
+    "question": "Welche Lunge ist größer, die rechte oder die linke?",
+    "answer": "Die rechte",
+    "wrong": [
+     "Die linke",
+     "Beide sind genau gleich",
+     "Das ist bei jedem anders"
+    ],
+    "explanation": "Links braucht das Herz Platz. Die rechte Lunge hat drei Lappen, die linke nur zwei."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die rechte",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0005",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Erde",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What triggered Earth’s first great ice age around 2.4 billion years ago?",
+    "answer": "The oxygen released by early life forms",
+    "wrong": [
+     "A meteorite impact",
+     "A weaker Moon",
+     "Huge forest fires"
+    ],
+    "explanation": "The oxygen pushed out warming gases such as methane and carbon dioxide. Only volcanic eruptions warmed the Earth up again."
+   },
+   "de": {
+    "question": "Was löste vor rund 2,4 Milliarden Jahren die erste große Eiszeit der Erde aus?",
+    "answer": "Der Sauerstoff, den frühe Lebewesen ausschieden",
+    "wrong": [
+     "Ein Meteoriteneinschlag",
+     "Ein schwächerer Mond",
+     "Riesige Waldbrände"
+    ],
+    "explanation": "Der Sauerstoff verdrängte wärmende Gase wie Methan und Kohlendioxid. Erst Vulkanausbrüche wärmten die Erde wieder auf."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Der Sauerstoff, den frühe Lebewesen ausschieden",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0006",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Umwelt",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to estimates, how many people die each year as a result of air pollution?",
+    "answer": "About 7 million",
+    "wrong": [
+     "About 700",
+     "About 70,000",
+     "About 700 million"
+    ],
+    "explanation": "That is more deaths per year than in any single year of the Covid-19 pandemic."
+   },
+   "de": {
+    "question": "Wie viele Menschen sterben laut Schätzungen jedes Jahr an den Folgen von Luftverschmutzung?",
+    "answer": "Etwa 7 Millionen",
+    "wrong": [
+     "Etwa 700",
+     "Etwa 70.000",
+     "Etwa 700 Millionen"
+    ],
+    "explanation": "Das sind mehr Tote pro Jahr als in jedem einzelnen Jahr der Covid-19-Pandemie."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 7 Millionen",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0007",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Umwelt",
+    "Deutschland"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Since when has leaded petrol been banned in Germany?",
+    "answer": "Since 1988",
+    "wrong": [
+     "Since 1938",
+     "Since 1958",
+     "Since 2008"
+    ],
+    "explanation": "After that the lead level in people’s blood fell by an average of 87 per cent."
+   },
+   "de": {
+    "question": "Seit wann ist in Deutschland bleihaltiges Benzin verboten?",
+    "answer": "Seit 1988",
+    "wrong": [
+     "Seit 1938",
+     "Seit 1958",
+     "Seit 2008"
+    ],
+    "explanation": "Danach sank der Bleigehalt im Blut der Menschen um durchschnittlich 87 Prozent."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Seit 1988",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0008",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Umwelt",
+    "Alltag"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to the German Environment Agency, what is the best way to air a flat in winter?",
+    "answer": "Open the windows wide for 3 to 5 minutes several times a day",
+    "wrong": [
+     "Leave the windows tilted open all day",
+     "Once a week for an hour",
+     "Not at all, to keep the warmth in"
+    ],
+    "explanation": "In summer it takes longer, about 20 to 25 minutes twice a day."
+   },
+   "de": {
+    "question": "Wie lüftet man eine Wohnung im Winter laut Umweltbundesamt am besten?",
+    "answer": "Mehrmals täglich 3 bis 5 Minuten Stoßlüften",
+    "wrong": [
+     "Fenster den ganzen Tag gekippt lassen",
+     "Einmal pro Woche eine Stunde",
+     "Gar nicht, damit es warm bleibt"
+    ],
+    "explanation": "Im Sommer braucht es länger, etwa zweimal am Tag 20 bis 25 Minuten."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mehrmals täglich 3 bis 5 Minuten Stoßlüften",
+    "location": {
+     "topic": "Kapitel 1",
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0009",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Natur",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many of the countless microbes on Earth are known to cause disease?",
+    "answer": "Only about 1,400",
+    "wrong": [
+     "About half",
+     "Almost all",
+     "About 10 million"
+    ],
+    "explanation": "There are an estimated ten quadrillion different microbes. The vast majority have no interest in us at all."
+   },
+   "de": {
+    "question": "Wie viele der unzähligen Mikroben auf der Welt sind als Krankheitserreger bekannt?",
+    "answer": "Nur etwa 1400",
+    "wrong": [
+     "Etwa die Hälfte",
+     "Fast alle",
+     "Etwa 10 Millionen"
+    ],
+    "explanation": "Schätzungsweise gibt es zehn Billiarden verschiedene Mikroben. Die allermeisten haben gar kein Interesse an uns."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nur etwa 1400",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0010",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Evolution"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which viruses probably enabled mammals to have a placenta?",
+    "answer": "Ancient retroviruses, relatives of HIV",
+    "wrong": [
+     "Flu viruses",
+     "Measles viruses",
+     "Cold viruses"
+    ],
+    "explanation": "Viral genes in our DNA help the mother’s immune system to tolerate the half-foreign child in the womb."
+   },
+   "de": {
+    "question": "Welchen Viren verdanken wir es vermutlich, dass Säugetiere eine Plazenta haben?",
+    "answer": "Uralten Retroviren, Verwandten von HIV",
+    "wrong": [
+     "Grippeviren",
+     "Masernviren",
+     "Schnupfenviren"
+    ],
+    "explanation": "Virusgene in unserem Erbgut helfen dabei, dass das Immunsystem der Mutter das halbfremde Kind im Bauch duldet."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Uralten Retroviren, Verwandten von HIV",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0011",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many antibodies can an activated B cell make per second?",
+    "answer": "About 2,000",
+    "wrong": [
+     "About one",
+     "About ten",
+     "About a billion"
+    ],
+    "explanation": "B cells are the immune system’s antibody factories. First the cell that matches the germ has to be found."
+   },
+   "de": {
+    "question": "Wie viele Antikörper kann eine aktivierte B-Zelle ungefähr pro Sekunde herstellen?",
+    "answer": "Etwa 2000",
+    "wrong": [
+     "Etwa einen",
+     "Etwa zehn",
+     "Etwa eine Milliarde"
+    ],
+    "explanation": "B-Zellen sind die Antikörperfabriken des Immunsystems. Vorher muss die passende Zelle zum Erreger gefunden werden."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 2000",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0012",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which cells does the immune system destroy in type 1 diabetes?",
+    "answer": "The insulin-producing cells of the pancreas",
+    "wrong": [
+     "Red blood cells",
+     "Liver cells",
+     "Nerve cells in the eye"
+    ],
+    "explanation": "Once more than 90 per cent are destroyed, insulin has to be injected. The disease often starts in childhood."
+   },
+   "de": {
+    "question": "Welche Zellen zerstört das Immunsystem bei Diabetes Typ 1?",
+    "answer": "Die Insulin-bildenden Zellen der Bauchspeicheldrüse",
+    "wrong": [
+     "Die roten Blutkörperchen",
+     "Die Leberzellen",
+     "Die Nervenzellen im Auge"
+    ],
+    "explanation": "Sind mehr als 90 Prozent davon zerstört, muss man Insulin spritzen. Die Krankheit beginnt oft schon im Kindesalter."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Die Insulin-bildenden Zellen der Bauchspeicheldrüse",
+    "location": {
+     "topic": "Kapitel 2",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0013",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Haut"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What causes most of the ageing of facial skin?",
+    "answer": "Sunlight",
+    "wrong": [
+     "Too little sleep",
+     "Laughing",
+     "Cold water"
+    ],
+    "explanation": "About 80 per cent is down to the sun. Anyone who doubts it can compare the skin on their face and thighs from about 50."
+   },
+   "de": {
+    "question": "Wodurch entsteht der größte Teil der Hautalterung im Gesicht?",
+    "answer": "Durch Sonnenlicht",
+    "wrong": [
+     "Durch zu wenig Schlaf",
+     "Durch Lachen",
+     "Durch kaltes Wasser"
+    ],
+    "explanation": "Etwa 80 Prozent gehen auf die Sonne zurück. Wer das nicht glaubt, vergleicht ab 50 die Haut von Gesicht und Oberschenkel."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Durch Sonnenlicht",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0014",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Haut"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Does putting on more sun cream extend the protection time again?",
+    "answer": "No, it only maintains the protection you already have",
+    "wrong": [
+     "Yes, it doubles",
+     "Yes, it multiplies tenfold",
+     "Only for children"
+    ],
+    "explanation": "Sun protection factor 15 extends your own protection time about fifteenfold, so 10 minutes become 150. Reapplying only replaces what has been rubbed or sweated off."
+   },
+   "de": {
+    "question": "Verlängert erneutes Eincremen mit Sonnencreme die Schutzzeit noch einmal?",
+    "answer": "Nein, es erhält nur den Schutz, der schon da ist",
+    "wrong": [
+     "Ja, sie verdoppelt sich",
+     "Ja, sie verzehnfacht sich",
+     "Nur bei Kindern"
+    ],
+    "explanation": "Lichtschutzfaktor 15 verlängert die Eigenschutzzeit etwa um das 15-Fache, aus 10 Minuten werden 150. Nachcremen ersetzt nur, was abgerieben oder abgeschwitzt wurde."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Nein, es erhält nur den Schutz, der schon da ist",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0015",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Haut"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much sun cream do you need for your face for the protection factor to be accurate?",
+    "answer": "About a teaspoon",
+    "wrong": [
+     "A single drop",
+     "A pea-sized amount",
+     "Half a tube"
+    ],
+    "explanation": "It is tested with 2 milligrams per square centimetre of skin. Most people use much less."
+   },
+   "de": {
+    "question": "Wie viel Sonnencreme braucht man ungefähr für das Gesicht, damit der Lichtschutzfaktor stimmt?",
+    "answer": "Etwa einen Teelöffel",
+    "wrong": [
+     "Einen Tropfen",
+     "Eine Erbse",
+     "Eine halbe Tube"
+    ],
+    "explanation": "Getestet wird mit 2 Milligramm pro Quadratzentimeter Haut. Die meisten Menschen nehmen viel weniger."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa einen Teelöffel",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0016",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much pulling force can an Achilles tendon withstand?",
+    "answer": "About 800 kilograms",
+    "wrong": [
+     "About 8 kilograms",
+     "About 80 kilograms",
+     "About 80 tonnes"
+    ],
+    "explanation": "It owes this to twisted collagen fibres. At the same thickness they would be stronger than steel."
+   },
+   "de": {
+    "question": "Wie viel Zugkraft hält eine Achillessehne ungefähr aus?",
+    "answer": "Etwa 800 Kilogramm",
+    "wrong": [
+     "Etwa 8 Kilogramm",
+     "Etwa 80 Kilogramm",
+     "Etwa 80 Tonnen"
+    ],
+    "explanation": "Das verdankt sie verdrillten Kollagenfasern. Bei gleicher Dicke wären sie stärker als Stahl."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 800 Kilogramm",
+    "location": {
+     "topic": "Kapitel 3",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0017",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how often do the eye muscles change direction during an hour of reading?",
+    "answer": "About 10,000 times",
+    "wrong": [
+     "About 10 times",
+     "About 100 times",
+     "About 10 million times"
+    ],
+    "explanation": "A professional basketball player manages about 3,000 changes of direction in a game. The eye muscles make the fastest movements in the body."
+   },
+   "de": {
+    "question": "Wie oft wechseln die Augenmuskeln beim Lesen in einer Stunde ungefähr die Richtung?",
+    "answer": "Etwa 10.000-mal",
+    "wrong": [
+     "Etwa 10-mal",
+     "Etwa 100-mal",
+     "Etwa 10 Millionen Mal"
+    ],
+    "explanation": "Ein Basketballprofi schafft in einem Spiel etwa 3000 Richtungswechsel. Die Augenmuskeln machen die schnellsten Bewegungen des Körpers."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 10.000-mal",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0018",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How much less energy do involuntary “smooth” muscles, for example in the gut, use compared with skeletal muscles?",
+    "answer": "Up to 99 per cent less",
+    "wrong": [
+     "About the same",
+     "Twice as much",
+     "Ten times more"
+    ],
+    "explanation": "That is why they can work for hours without tiring."
+   },
+   "de": {
+    "question": "Wie viel weniger Energie verbrauchen unbewusste „glatte“ Muskeln, etwa im Darm, im Vergleich zu Skelettmuskeln?",
+    "answer": "Bis zu 99 Prozent weniger",
+    "wrong": [
+     "Etwa gleich viel",
+     "Doppelt so viel",
+     "Zehnmal mehr"
+    ],
+    "explanation": "Deshalb können sie stundenlang arbeiten, ohne zu ermüden."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Bis zu 99 Prozent weniger",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0019",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much blood does the heart pump per minute at rest?",
+    "answer": "About 5 litres",
+    "wrong": [
+     "About a glass",
+     "About 50 litres",
+     "About 500 litres"
+    ],
+    "explanation": "That is roughly an adult’s entire blood volume."
+   },
+   "de": {
+    "question": "Wie viel Blut pumpt das Herz in Ruhe ungefähr pro Minute?",
+    "answer": "Etwa 5 Liter",
+    "wrong": [
+     "Etwa ein Glas",
+     "Etwa 50 Liter",
+     "Etwa 500 Liter"
+    ],
+    "explanation": "Das ist ungefähr die gesamte Blutmenge eines Erwachsenen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 5 Liter",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0020",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much muscle mass do you lose after two weeks of bed rest without moving?",
+    "answer": "About 10 per cent",
+    "wrong": [
+     "Almost none",
+     "About half",
+     "About 90 per cent"
+    ],
+    "explanation": "That is roughly what 30 years of normal ageing break down. People over 60 need twice as long to make it up again."
+   },
+   "de": {
+    "question": "Wie viel Muskelmasse verliert man ungefähr nach zwei Wochen Bettruhe ohne Bewegung?",
+    "answer": "Etwa 10 Prozent",
+    "wrong": [
+     "Fast nichts",
+     "Etwa die Hälfte",
+     "Etwa 90 Prozent"
+    ],
+    "explanation": "Das entspricht etwa dem Abbau von 30 Jahren normalem Altern. Über 60-Jährige brauchen doppelt so lange, um ihn wieder aufzuholen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 10 Prozent",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0021",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the giant, spring-like protein in muscles that can store force?",
+    "answer": "Titin",
+    "wrong": [
+     "Keratin",
+     "Insulin",
+     "Casein"
+    ],
+    "explanation": "It is the largest known human protein. Only in 2015 was it proposed as the explanation for many puzzling muscle forces."
+   },
+   "de": {
+    "question": "Wie heißt das riesige, federartige Eiweiß in den Muskeln, das Kraft speichern kann?",
+    "answer": "Titin",
+    "wrong": [
+     "Keratin",
+     "Insulin",
+     "Kasein"
+    ],
+    "explanation": "Es ist das größte bekannte Eiweiß des Menschen. Erst 2015 wurde vorgeschlagen, dass es viele rätselhafte Muskelkräfte erklärt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Titin",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0022",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Ernährung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did researchers find out about the Hadza of Tanzania, hunter-gatherers who walk a lot every day?",
+    "answer": "They burn hardly more calories than office workers",
+    "wrong": [
+     "They burn three times as much",
+     "They eat only meat",
+     "They sleep only four hours"
+    ],
+    "explanation": "Despite around 19,000 steps a day the men burn about 2,000 kilocalories. So exercise alone does not necessarily make you slim, though it is still healthy."
+   },
+   "de": {
+    "question": "Was fanden Forscher bei den Hadza in Tansania heraus, die als Jäger und Sammler täglich viel laufen?",
+    "answer": "Sie verbrauchen kaum mehr Kalorien als Menschen im Büro",
+    "wrong": [
+     "Sie verbrauchen dreimal so viel",
+     "Sie essen nur Fleisch",
+     "Sie schlafen nur vier Stunden"
+    ],
+    "explanation": "Trotz rund 19.000 Schritten am Tag kommen die Männer auf etwa 2000 Kilokalorien. Bewegung allein macht also nicht unbedingt schlank, ist aber trotzdem gesund."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sie verbrauchen kaum mehr Kalorien als Menschen im Büro",
+    "location": {
+     "topic": "Kapitel 4",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0023",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What makes up more than half of the brain’s dry mass?",
+    "answer": "Fat",
+    "wrong": [
+     "Protein",
+     "Sugar",
+     "Lime"
+    ],
+    "explanation": "Fresh, the brain is mostly water, and the rest is mainly fat. It wraps the nerve fibres like the insulation of a cable."
+   },
+   "de": {
+    "question": "Woraus besteht die Trockenmasse des Gehirns zu mehr als der Hälfte?",
+    "answer": "Aus Fett",
+    "wrong": [
+     "Aus Eiweiß",
+     "Aus Zucker",
+     "Aus Kalk"
+    ],
+    "explanation": "Frisch besteht das Gehirn großteils aus Wasser, der Rest vor allem aus Fett. Es umhüllt die Nervenfasern wie die Isolierung eines Kabels."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Aus Fett",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 1
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0024",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Schlaf"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "When does the brain clear away most of its waste?",
+    "answer": "In deep sleep",
+    "wrong": [
+     "While eating",
+     "During exercise",
+     "While reading"
+    ],
+    "explanation": "The spaces between brain cells widen by about half, and brain fluid flushes the waste out. This cleaning system was only discovered in 2012."
+   },
+   "de": {
+    "question": "Wann räumt das Gehirn den größten Teil seiner Abfallstoffe weg?",
+    "answer": "Im Tiefschlaf",
+    "wrong": [
+     "Beim Essen",
+     "Beim Sport",
+     "Beim Lesen"
+    ],
+    "explanation": "Die Zwischenräume der Hirnzellen weiten sich dann um etwa die Hälfte, und Hirnwasser spült den Abfall hinaus. Dieses Reinigungssystem wurde erst 2012 entdeckt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Im Tiefschlaf",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 2
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0025",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Schlaf"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What share of human sleep is dream (REM) sleep?",
+    "answer": "About a fifth",
+    "wrong": [
+     "Almost none",
+     "About half",
+     "Almost all"
+    ],
+    "explanation": "That is about an hour and a half a night. Gorillas manage only three to five per cent."
+   },
+   "de": {
+    "question": "Welchen Anteil des Schlafs macht beim Menschen der Traumschlaf (REM-Schlaf) aus?",
+    "answer": "Etwa ein Fünftel",
+    "wrong": [
+     "Fast nichts",
+     "Etwa die Hälfte",
+     "Fast alles"
+    ],
+    "explanation": "Das sind etwa anderthalb Stunden pro Nacht. Gorillas kommen nur auf drei bis fünf Prozent."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa ein Fünftel",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 3
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0026",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Wissenschaft",
+    "Schlaf"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to legend, which chemical structure did August Kekulé recognise in a dream?",
+    "answer": "The benzene ring",
+    "wrong": [
+     "The DNA double helix",
+     "The periodic table",
+     "The water molecule"
+    ],
+    "explanation": "He is said to have seen animals dancing in a circle, holding each other’s tails. The story is often told with a snake biting its own tail."
+   },
+   "de": {
+    "question": "Welche chemische Struktur erkannte August Kekulé der Legende nach im Traum?",
+    "answer": "Den Benzolring",
+    "wrong": [
+     "Die Doppelhelix der DNA",
+     "Das Periodensystem",
+     "Das Wassermolekül"
+    ],
+    "explanation": "Er soll Tiere im Kreis tanzen gesehen haben, die sich an den Schwänzen hielten. Oft wird die Geschichte mit einer Schlange erzählt, die sich in den Schwanz beißt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Den Benzolring",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 4
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0027",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Musik",
+    "Schlaf"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Beatles song is Paul McCartney said to have come up with in his sleep?",
+    "answer": "“Yesterday”",
+    "wrong": [
+     "“Help!”",
+     "“Let It Be”",
+     "“Hey Jude”"
+    ],
+    "explanation": "He woke up with the tune in his head and spent a long time asking around whether he had heard it somewhere before."
+   },
+   "de": {
+    "question": "Welcher Beatles-Song fiel Paul McCartney der Überlieferung nach im Schlaf ein?",
+    "answer": "„Yesterday“",
+    "wrong": [
+     "„Help!“",
+     "„Let It Be“",
+     "„Hey Jude“"
+    ],
+    "explanation": "Er wachte mit der Melodie im Kopf auf und fragte lange herum, ob er sie nicht irgendwo gehört hatte."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "„Yesterday“",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 5
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0028",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Schlaf"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which light in the evening most strongly suppresses the sleep hormone melatonin?",
+    "answer": "Blue light",
+    "wrong": [
+     "Red light",
+     "Orange light",
+     "Candlelight"
+    ],
+    "explanation": "Light with a wavelength below 500 nanometres, such as from screens, keeps you awake. Yellow-orange to red light hardly interferes."
+   },
+   "de": {
+    "question": "Welches Licht am Abend hemmt das müde machende Hormon Melatonin am stärksten?",
+    "answer": "Blaues Licht",
+    "wrong": [
+     "Rotes Licht",
+     "Orangefarbenes Licht",
+     "Kerzenlicht"
+    ],
+    "explanation": "Licht unter 500 Nanometer Wellenlänge, etwa von Bildschirmen, hält wach. Gelboranges bis rotes Licht stört kaum."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Blaues Licht",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 6
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0029",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "With how many other nerve cells can a single brain cell connect?",
+    "answer": "Up to 10,000",
+    "wrong": [
+     "Exactly one",
+     "About ten",
+     "All of them in the brain"
+    ],
+    "explanation": "The brain has more than 80 billion nerve cells in total."
+   },
+   "de": {
+    "question": "Mit wie vielen anderen Nervenzellen kann sich eine einzelne Hirnzelle verbinden?",
+    "answer": "Mit bis zu 10.000",
+    "wrong": [
+     "Mit genau einer",
+     "Mit etwa zehn",
+     "Mit allen im Gehirn"
+    ],
+    "explanation": "Das Gehirn hat insgesamt mehr als 80 Milliarden Nervenzellen."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Mit bis zu 10.000",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 7
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0030",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Psychologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how many typical thinking errors (“biases”) does science count today?",
+    "answer": "Over 200",
+    "wrong": [
+     "Exactly three",
+     "About twelve",
+     "Over a million"
+    ],
+    "explanation": "A well-known example is that we more readily believe what fits our own opinion."
+   },
+   "de": {
+    "question": "Wie viele typische Denkfehler („Biases“) zählt die Wissenschaft heute ungefähr?",
+    "answer": "Über 200",
+    "wrong": [
+     "Genau drei",
+     "Etwa zwölf",
+     "Über eine Million"
+    ],
+    "explanation": "Ein bekanntes Beispiel ist, dass wir eher glauben, was zu unserer Meinung passt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Über 200",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 8
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0031",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Körper",
+    "Psychologie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What happened when researchers in 2009 had people walk without landmarks in the Sahara or a dense forest?",
+    "answer": "They walked in circles without noticing",
+    "wrong": [
+     "They walked dead straight",
+     "They stopped after ten minutes",
+     "They always headed north"
+    ],
+    "explanation": "The study came from the Max Planck Institute in Tübingen. Blindfolded, the circles became even smaller."
+   },
+   "de": {
+    "question": "Was passierte, als Forscher 2009 Menschen ohne Orientierungspunkte in der Sahara oder in einem dichten Wald laufen ließen?",
+    "answer": "Sie liefen unbemerkt im Kreis",
+    "wrong": [
+     "Sie liefen genau geradeaus",
+     "Sie blieben nach zehn Minuten stehen",
+     "Sie fanden immer nach Norden"
+    ],
+    "explanation": "Die Studie kam vom Max-Planck-Institut in Tübingen. Mit verbundenen Augen wurden die Kreise noch kleiner."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Sie liefen unbemerkt im Kreis",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 9
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "eor-0032",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Körper",
+    "Medizin"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Roughly how much does a cigarette raise dopamine levels compared with chocolate?",
+    "answer": "About 2.5-fold instead of 1.5-fold",
+    "wrong": [
+     "Not at all",
+     "Exactly the same",
+     "A hundredfold"
+    ],
+    "explanation": "Cocaine reaches about five times the level. Dopamine is the messenger that makes us seek reward."
+   },
+   "de": {
+    "question": "Wie stark erhöht eine Zigarette ungefähr den Dopaminspiegel im Vergleich zu Schokolade?",
+    "answer": "Etwa 2,5-fach statt 1,5-fach",
+    "wrong": [
+     "Gar nicht",
+     "Genau gleich viel",
+     "Hundertfach"
+    ],
+    "explanation": "Kokain erreicht etwa das Fünffache. Dopamin ist der Botenstoff, der uns nach Belohnung streben lässt."
+   },
+   "source": {
+    "type": "book",
+    "title": "Organisch",
+    "file": "Organisch - Giulia Enders.epub",
+    "note": "Fakt aus dem Buch, Frage und falsche Antworten neu formuliert",
+    "bookAnswer": "Etwa 2,5-fach statt 1,5-fach",
+    "location": {
+     "topic": "Kapitel 5",
+     "number": 10
+    }
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}

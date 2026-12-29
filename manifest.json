@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": 33,
+ "version": 40,
  "generated": "2026-12-29",
  "minAppVersion": "0.5.0",
- "contentHash": "db24bd4ada9bbc4340c1d75a1c0d7d0bdbe89b00a45baaefc8f97fa80645b684",
+ "contentHash": "a2cd4dfddf502345d9240b7354bae29bcaf31be9ed90aa2ed610676cda563eca",
  "categories": {
   "file": "categories.json",
   "sha256": "feaa548fcffd9bde501c735bd39bee582bd1bf077c76339e19b77a8c093d6ee5"
@@ -14,63 +14,63 @@
    "file": "packs/buch-001.json",
    "title": "Buchfragen batch-001",
    "count": 30,
-   "sha256": "61cd27a2faa92ae88ba69264b5d3b51af0c57bb7fd37393346aa4ed0a8a319fa"
+   "sha256": "6c5d5cd5d4160d67417da5599c42552859c2c8e13cad1e36f02f22ee2e34e5d8"
   },
   {
    "id": "buch-002",
    "file": "packs/buch-002.json",
    "title": "Buchfragen batch-002",
    "count": 115,
-   "sha256": "6ab2bf99bc12403bbf5ff62280fa7d388757c28949b0c0c9f91cd0b8e343387d"
+   "sha256": "0fb4a2dad7acd0fb686dbadbd08423e8c1de062699c361f8795c98f0b5c9594d"
   },
   {
    "id": "buch-003",
    "file": "packs/buch-003.json",
    "title": "Buchfragen batch-003",
    "count": 142,
-   "sha256": "0a4e60b0ee45ec54e6627e55c2db2449baed041ee5a6807f526258cc74d01dfc"
+   "sha256": "61d957a189a9b4bca3a71780907aa297c0d0fa3460f06c56991cdfc4be24e416"
   },
   {
    "id": "buch-004",
    "file": "packs/buch-004.json",
    "title": "Buchfragen batch-004",
    "count": 133,
-   "sha256": "3d0a35853aa81ce269886d93d5374ec458337b5e4a0da38143d98ec6bb47cfb0"
+   "sha256": "d051c516aa4b5179bf34afdeb74659e61f86a1460a81710c9e03756fd36b5994"
   },
   {
    "id": "buch-005",
    "file": "packs/buch-005.json",
    "title": "Buchfragen batch-005",
    "count": 127,
-   "sha256": "f56717d5b5950ec842fd1e9244f5bc126f7f8401c244e0b7e207825515df99a2"
+   "sha256": "eac79916d7c26e8b4d51f3b61f5053e3b64b82b28c28c2806bab2a7624e7863f"
   },
   {
    "id": "buch-006",
    "file": "packs/buch-006.json",
    "title": "Buchfragen batch-006",
    "count": 109,
-   "sha256": "09cd5a9e8e0e44db660af23618a97276c3fb7f263c2a2ffca379d749befe514a"
+   "sha256": "5f5e97e90bcd8676a42c04681ba544f8da686a3583ed1214f7695edce7b4f44c"
   },
   {
    "id": "buch-007",
    "file": "packs/buch-007.json",
    "title": "Buchfragen batch-007",
    "count": 139,
-   "sha256": "1b4b62f09d3b294b2994e422ca19825cc28478c123224b48afd1b2ecea04f2c4"
+   "sha256": "27051183150783969f910c20e50f234ae724b9a516bfb8f0a15cdffccb0ec9c4"
   },
   {
    "id": "buch-008",
    "file": "packs/buch-008.json",
    "title": "Buchfragen batch-008",
    "count": 144,
-   "sha256": "df5283708916c4c4bd9248f9da7600c4605417b84b7c2028bde29385f7e19b24"
+   "sha256": "d2939f04ab991877c5d6602cb2f09b32b954016cf64690d9be0a2d3bae249e57"
   },
   {
    "id": "buch-009",
    "file": "packs/buch-009.json",
    "title": "Buchfragen batch-009",
    "count": 142,
-   "sha256": "22ab3b63d8fad5c851291c6e70c51205aeb64a8062c5a2091d5423283327a7bd"
+   "sha256": "4cdfba7cb21a50bc3ce5f902a2df4fed6c466a1d7a810bcf94912c8fbc59b8e8"
   },
   {
    "id": "allerlei-01",
@@ -92,6 +92,20 @@
    "title": "Eigene Fragen",
    "count": 13,
    "sha256": "e5f053f09342c479241bfc3d64f13f62ef835054fb42e7b160c95a11fa61ecf3"
+  },
+  {
+   "id": "enders-darm-01",
+   "file": "packs/enders-darm-01.json",
+   "title": "Darm mit Charme",
+   "count": 89,
+   "sha256": "83602fa2162ab94398c357cc511d779fcce12e9e9e651a5aa1e5dff9a283d3f9"
+  },
+  {
+   "id": "enders-organisch-01",
+   "file": "packs/enders-organisch-01.json",
+   "title": "Organisch",
+   "count": 32,
+   "sha256": "0b9107d5ac2d5789f52e9693dbe7c399d4454baae787c53d0627f678178b4a1b"
   },
   {
    "id": "geografie-01",
@@ -120,6 +134,13 @@
    "title": "Kinderfragen 3",
    "count": 271,
    "sha256": "b0d9a7648de63da1fd44bf846a69e29fc73806dd3d7e1bda226cba61489410f3"
+  },
+  {
+   "id": "kurlansky-salt-01",
+   "file": "packs/kurlansky-salt-01.json",
+   "title": "Salz",
+   "count": 123,
+   "sha256": "923571aaecd8cd49115f097dc2ce1e6e205976035d1e1c900de7507b7e3bb323"
   },
   {
    "id": "mundart-01",
