@@ -1,12 +1,12 @@
 {
  "format": 1,
- "version": 32,
- "generated": "2026-12-25",
+ "version": 33,
+ "generated": "2026-12-29",
  "minAppVersion": "0.5.0",
- "contentHash": "ac4f35bc436881b20f9c2b9a45a7e133f6090320b65aa46eb91aa4670c45b70c",
+ "contentHash": "db24bd4ada9bbc4340c1d75a1c0d7d0bdbe89b00a45baaefc8f97fa80645b684",
  "categories": {
   "file": "categories.json",
-  "sha256": "fd09510a214bf95809995bf9a16085c8244a5278aaa8dc3dbd484fef361de5e7"
+  "sha256": "feaa548fcffd9bde501c735bd39bee582bd1bf077c76339e19b77a8c093d6ee5"
  },
  "packs": [
   {
@@ -150,11 +150,25 @@
    "sha256": "8a18762f63021886cf6f2239176eafccb83650392d88190ba2213cf69a893b2c"
   },
   {
+   "id": "suedtirol-01",
+   "file": "packs/suedtirol-01.json",
+   "title": "Südtirol",
+   "count": 100,
+   "sha256": "025f157d5a675ad52493b6c68072cf00b589eb0339b7bb3824e79a9bb55fc896"
+  },
+  {
    "id": "triest-01",
    "file": "packs/triest-01.json",
    "title": "Triest & Umgebung",
    "count": 50,
    "sha256": "b60a966053398d6fe34378f341204ebf6ab749e455d89d053cd3bcb4b2c836bc"
+  },
+  {
+   "id": "vorarlberg-01",
+   "file": "packs/vorarlberg-01.json",
+   "title": "Vorarlberg",
+   "count": 100,
+   "sha256": "1d2802bcd6c31c2713a5f2ddb21165af6b5994f80f25643f152426439c4a3005"
   }
  ]
 }

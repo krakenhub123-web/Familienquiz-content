@@ -1,0 +1,4257 @@
+{
+ "id": "vorarlberg-01",
+ "title": "Vorarlberg",
+ "questions": [
+  {
+   "id": "vb-0001",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Berge",
+    "Geografie"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the highest mountain in Vorarlberg?",
+    "answer": "Piz Buin",
+    "wrong": [
+     "Zimba",
+     "Schesaplana",
+     "Hoher Ifen"
+    ],
+    "explanation": "Piz Buin in the Silvretta range is 3,312 metres high and sits on the border with Switzerland."
+   },
+   "de": {
+    "question": "Wie heißt der höchste Berg Vorarlbergs?",
+    "answer": "Piz Buin",
+    "wrong": [
+     "Zimba",
+     "Schesaplana",
+     "Hoher Ifen"
+    ],
+    "explanation": "Der Piz Buin in der Silvretta ist 3312 Meter hoch und liegt auf der Grenze zur Schweiz."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0002",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Berge",
+    "Erfindungen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which sun cream is named after Vorarlberg’s highest mountain?",
+    "answer": "Piz Buin",
+    "wrong": [
+     "Nivea",
+     "Ambre Solaire",
+     "Delial"
+    ],
+    "explanation": "Legend has it that the chemist Franz Greiter got a bad sunburn on Piz Buin in 1938. In 1946 he launched his “glacier cream”."
+   },
+   "de": {
+    "question": "Welche Sonnencreme ist nach dem höchsten Berg Vorarlbergs benannt?",
+    "answer": "Piz Buin",
+    "wrong": [
+     "Nivea",
+     "Ambre Solaire",
+     "Delial"
+    ],
+    "explanation": "Der Legende nach holte sich der Chemiker Franz Greiter 1938 am Piz Buin einen bösen Sonnenbrand. 1946 brachte er seine „Gletschercreme“ heraus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0003",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Sprache"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What do Vorarlbergers affectionately call their state?",
+    "answer": "Ländle (little land)",
+    "wrong": [
+     "Gsiberg",
+     "Bergle",
+     "Westzipfel"
+    ],
+    "explanation": "The state anthem is even called “’s Ländle, meine Heimat”."
+   },
+   "de": {
+    "question": "Wie nennen die Vorarlberger ihr Bundesland liebevoll?",
+    "answer": "Ländle",
+    "wrong": [
+     "Gsiberg",
+     "Bergle",
+     "Westzipfel"
+    ],
+    "explanation": "Auch die Landeshymne heißt „’s Ländle, meine Heimat“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0004",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the name “Vorarlberg” mean?",
+    "answer": "The land in front of the Arlberg",
+    "wrong": [
+     "The land in front of Lake Constance",
+     "The land of eagles",
+     "The land at the end of the Alps"
+    ],
+    "explanation": "The name is seen from Tyrol and Innsbruck: from there the land lies in front of the Arlberg Pass."
+   },
+   "de": {
+    "question": "Was bedeutet der Name „Vorarlberg“?",
+    "answer": "Das Land vor dem Arlberg",
+    "wrong": [
+     "Das Land vor dem Bodensee",
+     "Das Land der Adler",
+     "Das Land am Ende der Alpen"
+    ],
+    "explanation": "Der Name ist aus Sicht von Tirol und Innsbruck gedacht: Von dort aus liegt das Land vor dem Arlbergpass."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0005",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Städte",
+    "Dornbirn"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which is the largest town in Vorarlberg?",
+    "answer": "Dornbirn",
+    "wrong": [
+     "Bregenz",
+     "Feldkirch",
+     "Bludenz"
+    ],
+    "explanation": "Dornbirn is larger than the state capital Bregenz."
+   },
+   "de": {
+    "question": "Welche Stadt ist die größte Vorarlbergs?",
+    "answer": "Dornbirn",
+    "wrong": [
+     "Bregenz",
+     "Feldkirch",
+     "Bludenz"
+    ],
+    "explanation": "Dornbirn ist größer als die Landeshauptstadt Bregenz."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0006",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Dornbirn",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year was Dornbirn granted town status?",
+    "answer": "1901",
+    "wrong": [
+     "1801",
+     "1848",
+     "1955"
+    ],
+    "explanation": "At the time, with about 13,000 inhabitants, Dornbirn was considered the largest village in the monarchy."
+   },
+   "de": {
+    "question": "In welchem Jahr wurde Dornbirn zur Stadt erhoben?",
+    "answer": "1901",
+    "wrong": [
+     "1801",
+     "1848",
+     "1955"
+    ],
+    "explanation": "Damals galt Dornbirn mit rund 13.000 Einwohnern als größtes Dorf der Monarchie."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0007",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How does Vorarlberg rank by size among Austria’s states?",
+    "answer": "The second smallest",
+    "wrong": [
+     "The smallest",
+     "The third smallest",
+     "The fifth smallest"
+    ],
+    "explanation": "At about 2,600 square kilometres, only Vienna is smaller."
+   },
+   "de": {
+    "question": "Das wievieltkleinste Bundesland Österreichs ist Vorarlberg?",
+    "answer": "Das zweitkleinste",
+    "wrong": [
+     "Das kleinste",
+     "Das drittkleinste",
+     "Das fünftkleinste"
+    ],
+    "explanation": "Mit rund 2600 Quadratkilometern ist nur Wien kleiner."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0008",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Geografie",
+    "Verwaltung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many districts is Vorarlberg divided into?",
+    "answer": "Four",
+    "wrong": [
+     "Three",
+     "Six",
+     "Nine"
+    ],
+    "explanation": "Bregenz, Dornbirn, Feldkirch and Bludenz."
+   },
+   "de": {
+    "question": "In wie viele Bezirke ist Vorarlberg gegliedert?",
+    "answer": "Vier",
+    "wrong": [
+     "Drei",
+     "Sechs",
+     "Neun"
+    ],
+    "explanation": "Bregenz, Dornbirn, Feldkirch und Bludenz."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0009",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Verwaltung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many municipalities does Vorarlberg have?",
+    "answer": "96",
+    "wrong": [
+     "48",
+     "132",
+     "211"
+    ],
+    "explanation": "The largest is Dornbirn, with more than 50,000 inhabitants."
+   },
+   "de": {
+    "question": "Wie viele Gemeinden hat Vorarlberg?",
+    "answer": "96",
+    "wrong": [
+     "48",
+     "132",
+     "211"
+    ],
+    "explanation": "Die größte ist Dornbirn mit über 50.000 Einwohnern."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0010",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Verkehr",
+    "Bludenz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the number-plate code for the district of Bludenz?",
+    "answer": "BZ",
+    "wrong": [
+     "BL",
+     "BD",
+     "BU"
+    ],
+    "explanation": "Watch out: in Italy BZ stands for Bolzano."
+   },
+   "de": {
+    "question": "Welches Autokennzeichen hat der Bezirk Bludenz?",
+    "answer": "BZ",
+    "wrong": [
+     "BL",
+     "BD",
+     "BU"
+    ],
+    "explanation": "Verwechslungsgefahr: In Italien steht BZ für Bozen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0011",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Brauchtum",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who is the patron saint of Vorarlberg?",
+    "answer": "Saint Joseph",
+    "wrong": [
+     "Saint Martin",
+     "Saint Florian",
+     "Saint Leopold"
+    ],
+    "explanation": "His feast day is 19 March. On St Joseph’s Day, schools in Vorarlberg are closed."
+   },
+   "de": {
+    "question": "Wer ist der Landespatron von Vorarlberg?",
+    "answer": "Der heilige Josef",
+    "wrong": [
+     "Der heilige Martin",
+     "Der heilige Florian",
+     "Der heilige Leopold"
+    ],
+    "explanation": "Sein Tag ist der 19. März. An Josefi haben die Schulen in Vorarlberg frei."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0012",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Wappen",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which family of counts gave Vorarlberg its coat of arms, a red banner?",
+    "answer": "The Counts of Montfort",
+    "wrong": [
+     "The Counts of Habsburg",
+     "The Counts of Hohenems",
+     "The Counts of Tyrol"
+    ],
+    "explanation": "The Montforts ruled much of the region in the Middle Ages, including Feldkirch and Bregenz."
+   },
+   "de": {
+    "question": "Von welchem Grafengeschlecht stammt die rote Fahne im Vorarlberger Landeswappen?",
+    "answer": "Von den Grafen von Montfort",
+    "wrong": [
+     "Von den Grafen von Habsburg",
+     "Von den Grafen von Hohenems",
+     "Von den Grafen von Tirol"
+    ],
+    "explanation": "Die Montforter herrschten im Mittelalter über weite Teile des Landes, etwa über Feldkirch und Bregenz."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0013",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Geschichte",
+    "Napoleon"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country did Vorarlberg belong to from 1806 to 1814?",
+    "answer": "Bavaria",
+    "wrong": [
+     "France",
+     "Switzerland",
+     "Württemberg"
+    ],
+    "explanation": "After Napoleon’s victories, Austria had to cede Tyrol and Vorarlberg to Bavaria."
+   },
+   "de": {
+    "question": "Zu welchem Land gehörte Vorarlberg von 1806 bis 1814?",
+    "answer": "Zu Bayern",
+    "wrong": [
+     "Zu Frankreich",
+     "Zur Schweiz",
+     "Zu Württemberg"
+    ],
+    "explanation": "Nach Napoleons Siegen musste Österreich Tirol und Vorarlberg an Bayern abtreten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0014",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "From which city was Vorarlberg governed together with Tyrol until 1918?",
+    "answer": "Innsbruck",
+    "wrong": [
+     "Bregenz",
+     "Vienna",
+     "Salzburg"
+    ],
+    "explanation": "Only in November 1918 did Vorarlberg become a state in its own right."
+   },
+   "de": {
+    "question": "Von welcher Stadt aus wurde Vorarlberg bis 1918 gemeinsam mit Tirol verwaltet?",
+    "answer": "Innsbruck",
+    "wrong": [
+     "Bregenz",
+     "Wien",
+     "Salzburg"
+    ],
+    "explanation": "Erst im November 1918 wurde Vorarlberg ein eigenständiges Land."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0015",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which dialect group is spoken in Vorarlberg, unlike the rest of Austria?",
+    "answer": "Alemannic",
+    "wrong": [
+     "Bavarian",
+     "Franconian",
+     "Romansh"
+    ],
+    "explanation": "This makes it related to Swiss German and Swabian."
+   },
+   "de": {
+    "question": "Welche Mundart spricht man in Vorarlberg, anders als im Rest Österreichs?",
+    "answer": "Alemannisch",
+    "wrong": [
+     "Bairisch",
+     "Fränkisch",
+     "Rätoromanisch"
+    ],
+    "explanation": "Damit ist das Vorarlbergerische mit dem Schweizerdeutschen und dem Schwäbischen verwandt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0016",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte",
+    "Brauchtum"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where did poor children from Vorarlberg once go every spring to work?",
+    "answer": "To Upper Swabia",
+    "wrong": [
+     "To Vienna",
+     "To Lombardy",
+     "To Holland"
+    ],
+    "explanation": "These “Swabian children” were hired out to farmers at child markets such as the one in Ravensburg."
+   },
+   "de": {
+    "question": "Wohin zogen früher arme Kinder aus Vorarlberg jedes Frühjahr, um zu arbeiten?",
+    "answer": "Nach Oberschwaben",
+    "wrong": [
+     "Nach Wien",
+     "In die Lombardei",
+     "Nach Holland"
+    ],
+    "explanation": "Diese „Schwabenkinder“ wurden etwa auf dem Kindermarkt in Ravensburg an Bauern vermittelt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0017",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Geschichte",
+    "Lawinen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which village in the Great Walser Valley was struck by devastating avalanches in 1954?",
+    "answer": "Blons",
+    "wrong": [
+     "Raggal",
+     "Sonntag",
+     "Fontanella"
+    ],
+    "explanation": "In Blons alone, 57 people died. Reinhold Bilgeri turned the disaster into the film “Der Atem des Himmels”."
+   },
+   "de": {
+    "question": "Welches Dorf im Großen Walsertal wurde 1954 von verheerenden Lawinen getroffen?",
+    "answer": "Blons",
+    "wrong": [
+     "Raggal",
+     "Sonntag",
+     "Fontanella"
+    ],
+    "explanation": "Allein in Blons starben 57 Menschen. Reinhold Bilgeri verfilmte das Unglück als „Der Atem des Himmels“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0018",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Brauchtum"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is burned on Funkensonntag in Vorarlberg?",
+    "answer": "A tall wooden tower with a witch on top",
+    "wrong": [
+     "A straw man called Winter",
+     "An old boat",
+     "The carnival costumes"
+    ],
+    "explanation": "The bonfire burns on the first Sunday of Lent. If the witch falls quickly, it is said to mean a good year."
+   },
+   "de": {
+    "question": "Was wird am Funkensonntag in Vorarlberg verbrannt?",
+    "answer": "Ein großer Holzturm mit einer Hexe darauf",
+    "wrong": [
+     "Ein Strohmann namens Winter",
+     "Ein altes Boot",
+     "Die Fasnatkostüme"
+    ],
+    "explanation": "Der Funken brennt am ersten Sonntag der Fastenzeit. Fällt die Hexe schnell, soll das ein gutes Jahr bedeuten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0019",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Brauchtum",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which pastry is traditionally eaten in Vorarlberg on Funkensonntag?",
+    "answer": "Funkaküachle (fried dough pastries)",
+    "wrong": [
+     "Doughnuts",
+     "Gingerbread",
+     "Croissants"
+    ],
+    "explanation": "They are pastries fried in fat, often dusted with icing sugar."
+   },
+   "de": {
+    "question": "Welches Gebäck isst man in Vorarlberg traditionell am Funkensonntag?",
+    "answer": "Funkaküachle",
+    "wrong": [
+     "Krapfen",
+     "Lebkuchen",
+     "Kipferl"
+    ],
+    "explanation": "Es ist ein in Fett ausgebackenes Gebäck, oft mit Staubzucker."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0020",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Brauchtum",
+    "Fasnat"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Thursday before the carnival weekend called in Vorarlberg?",
+    "answer": "Gumpiger Donnerstag",
+    "wrong": [
+     "Unsinniger Donnerstag",
+     "Schmotziger Donnerstag",
+     "Fat Thursday"
+    ],
+    "explanation": "“Gumpa” means to hop. The other names are used in Tyrol, Switzerland and other countries."
+   },
+   "de": {
+    "question": "Wie heißt der Donnerstag vor dem Faschingswochenende in Vorarlberg?",
+    "answer": "Gumpiger Donnerstag",
+    "wrong": [
+     "Unsinniger Donnerstag",
+     "Schmotziger Donnerstag",
+     "Fetter Donnerstag"
+    ],
+    "explanation": "„Gumpa“ heißt hüpfen. Die anderen Namen sind in Tirol, in der Schweiz und in anderen Ländern üblich."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0021",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Tracht",
+    "Bregenzerwald"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the traditional costume of women in the Bregenz Forest called?",
+    "answer": "Juppe",
+    "wrong": [
+     "Dirndl",
+     "Kittel",
+     "Mieder"
+    ],
+    "explanation": "The black, finely pleated skirt shines as if lacquered and is made by hand."
+   },
+   "de": {
+    "question": "Wie heißt die Tracht der Frauen im Bregenzerwald?",
+    "answer": "Juppe",
+    "wrong": [
+     "Dirndl",
+     "Kittel",
+     "Mieder"
+    ],
+    "explanation": "Der schwarze, fein gefältelte Rock glänzt wie lackiert und wird in Handarbeit hergestellt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0022",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Essen",
+    "Käse",
+    "Montafon"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which sour, low-fat cheese comes from the Montafon?",
+    "answer": "Sura Kees",
+    "wrong": [
+     "Mountain cheese",
+     "Tilsit",
+     "Raclette"
+    ],
+    "explanation": "It is often eaten with vinegar, oil and onions and has a protected designation of origin."
+   },
+   "de": {
+    "question": "Welcher sauer gereifte, magere Käse kommt aus dem Montafon?",
+    "answer": "Sura Kees",
+    "wrong": [
+     "Bergkäse",
+     "Tilsiter",
+     "Raclette"
+    ],
+    "explanation": "Er wird gern mit Essig, Öl und Zwiebeln gegessen und ist als Herkunftsbezeichnung geschützt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0023",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is “Riebel”?",
+    "answer": "A dish made from maize semolina",
+    "wrong": [
+     "A plaited yeast loaf",
+     "A sausage",
+     "A potato pancake"
+    ],
+    "explanation": "It is fried in a pan into small crumbs and often eaten with coffee or apple sauce."
+   },
+   "de": {
+    "question": "Was ist ein „Riebel“?",
+    "answer": "Ein Gericht aus Maisgrieß",
+    "wrong": [
+     "Ein Hefezopf",
+     "Eine Wurst",
+     "Ein Kartoffelpuffer"
+    ],
+    "explanation": "Er wird in der Pfanne zu kleinen Krümeln geröstet und oft mit Kaffee oder Apfelmus gegessen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0024",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are “Mostbröckle”?",
+    "answer": "Cured, smoked beef",
+    "wrong": [
+     "Small apple cakes",
+     "Fried pieces of dough",
+     "Dried pears"
+    ],
+    "explanation": "They are eaten thinly sliced as a snack, traditionally with a glass of cider."
+   },
+   "de": {
+    "question": "Was sind „Mostbröckle“?",
+    "answer": "Geräuchertes Rindfleisch",
+    "wrong": [
+     "Kleine Apfelkuchen",
+     "Gebackene Teigstücke",
+     "Getrocknete Birnen"
+    ],
+    "explanation": "Man isst sie dünn aufgeschnitten zur Jause, früher oft zu einem Glas Most."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0025",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Essen",
+    "Käse",
+    "Bregenzerwald"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the gourmet route through the Bregenz Forest that links dairies and inns?",
+    "answer": "KäseStrasse (Cheese Road)",
+    "wrong": [
+     "Milk Trail",
+     "Alpine Route",
+     "Alpine Cheese Railway"
+    ],
+    "explanation": "Mountain cheese is still made in many small dairies in the Bregenz Forest."
+   },
+   "de": {
+    "question": "Wie heißt die Genussroute durch den Bregenzerwald, die Sennereien und Wirte verbindet?",
+    "answer": "KäseStrasse",
+    "wrong": [
+     "Milchweg",
+     "Almenroute",
+     "Alpenkäse-Bahn"
+    ],
+    "explanation": "Im Bregenzerwald wird Bergkäse noch in vielen kleinen Sennereien hergestellt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0026",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Bregenzer Festspiele",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "When was the Bregenz Festival founded?",
+    "answer": "1946",
+    "wrong": [
+     "1920",
+     "1955",
+     "1972"
+    ],
+    "explanation": "Right after the war, performances took place on the lake, still without a permanent stage."
+   },
+   "de": {
+    "question": "Wann wurden die Bregenzer Festspiele gegründet?",
+    "answer": "1946",
+    "wrong": [
+     "1920",
+     "1955",
+     "1972"
+    ],
+    "explanation": "Gleich nach dem Krieg spielte man auf dem See, noch ohne feste Bühne."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0027",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Bregenzer Festspiele",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the first opera on Lake Constance in Bregenz performed on in 1946?",
+    "answer": "Two gravel barges",
+    "wrong": [
+     "A paddle steamer",
+     "A wooden raft",
+     "An ice floe"
+    ],
+    "explanation": "One barge held the stage for Mozart’s “Bastien und Bastienne”, the other the orchestra."
+   },
+   "de": {
+    "question": "Worauf wurde 1946 die erste Oper auf dem Bodensee in Bregenz gespielt?",
+    "answer": "Auf zwei Kieskähnen",
+    "wrong": [
+     "Auf einem Raddampfer",
+     "Auf einem Holzfloß",
+     "Auf einer Eisscholle"
+    ],
+    "explanation": "Auf einem Kahn stand die Bühne für Mozarts „Bastien und Bastienne“, auf dem anderen saß das Orchester."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0028",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bregenzer Festspiele",
+    "Film"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which James Bond film features a scene on the Bregenz lake stage?",
+    "answer": "Quantum of Solace",
+    "wrong": [
+     "Skyfall",
+     "Casino Royale",
+     "Goldfinger"
+    ],
+    "explanation": "In 2008 it was filmed there during a performance of “Tosca”."
+   },
+   "de": {
+    "question": "Welcher James-Bond-Film zeigt eine Szene auf der Bregenzer Seebühne?",
+    "answer": "Ein Quantum Trost",
+    "wrong": [
+     "Skyfall",
+     "Casino Royale",
+     "Goldfinger"
+    ],
+    "explanation": "2008 wurde dort während einer Aufführung von „Tosca“ gedreht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0029",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bregenzer Festspiele",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "For which opera did a giant clown’s head stand on the Bregenz lake stage?",
+    "answer": "Rigoletto",
+    "wrong": [
+     "Carmen",
+     "Aida",
+     "Tosca"
+    ],
+    "explanation": "The head could move its eyes and mouth. It was performed in 2019 and 2021."
+   },
+   "de": {
+    "question": "Für welche Oper stand auf der Bregenzer Seebühne ein riesiger Clownskopf?",
+    "answer": "Rigoletto",
+    "wrong": [
+     "Carmen",
+     "Aida",
+     "Tosca"
+    ],
+    "explanation": "Der Kopf konnte Augen und Mund bewegen. Gespielt wurde 2019 und 2021."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0030",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bregenzer Festspiele",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which opera is on the Bregenz lake stage in 2026 and 2027?",
+    "answer": "La traviata",
+    "wrong": [
+     "Der Freischütz",
+     "Madama Butterfly",
+     "The Flying Dutchman"
+    ],
+    "explanation": "In 2026 the festival marked its 80th anniversary. “The Flying Dutchman” is planned for 2028."
+   },
+   "de": {
+    "question": "Welche Oper läuft 2026 und 2027 auf der Bregenzer Seebühne?",
+    "answer": "La traviata",
+    "wrong": [
+     "Der Freischütz",
+     "Madame Butterfly",
+     "Der fliegende Holländer"
+    ],
+    "explanation": "2026 feierten die Festspiele ihr 80-jähriges Bestehen. Für 2028 ist „Der fliegende Holländer“ geplant."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0031",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Bregenz",
+    "Berge"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Bregenz’s local mountain with a cable car and a bird of prey centre?",
+    "answer": "Pfänder",
+    "wrong": [
+     "Karren",
+     "Gebhardsberg",
+     "Hoher Freschen"
+    ],
+    "explanation": "From the summit at 1,064 metres you can see across the whole of Lake Constance."
+   },
+   "de": {
+    "question": "Wie heißt der Hausberg von Bregenz mit Seilbahn und Adlerwarte?",
+    "answer": "Pfänder",
+    "wrong": [
+     "Karren",
+     "Gebhardsberg",
+     "Hoher Freschen"
+    ],
+    "explanation": "Vom Gipfel auf 1064 Metern sieht man über den ganzen Bodensee."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0032",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Dornbirn",
+    "Berge"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of Dornbirn’s local mountain with a cable car?",
+    "answer": "Karren",
+    "wrong": [
+     "Pfänder",
+     "Staufen",
+     "Muttersberg"
+    ],
+    "explanation": "At the top, a viewing platform juts out over the cliff."
+   },
+   "de": {
+    "question": "Wie heißt der Hausberg von Dornbirn mit Seilbahn?",
+    "answer": "Karren",
+    "wrong": [
+     "Pfänder",
+     "Staufen",
+     "Muttersberg"
+    ],
+    "explanation": "Oben ragt eine Aussichtsplattform über die Felswand hinaus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0033",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Architektur",
+    "Bregenz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which architect designed the Kunsthaus Bregenz?",
+    "answer": "Peter Zumthor",
+    "wrong": [
+     "Renzo Piano",
+     "Zaha Hadid",
+     "Frank Gehry"
+    ],
+    "explanation": "The glass cube on the lakeshore opened in 1997."
+   },
+   "de": {
+    "question": "Welcher Architekt entwarf das Kunsthaus Bregenz?",
+    "answer": "Peter Zumthor",
+    "wrong": [
+     "Renzo Piano",
+     "Zaha Hadid",
+     "Frank Gehry"
+    ],
+    "explanation": "Der Glaskubus am Seeufer wurde 1997 eröffnet."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0034",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Architektur",
+    "Bregenz",
+    "Kunst"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What were the moulds for the 16,656 concrete flowers on the façade of the vorarlberg museum made from?",
+    "answer": "The bottoms of plastic bottles",
+    "wrong": [
+     "Seashells",
+     "Cake tins",
+     "Pine cones"
+    ],
+    "explanation": "The idea came from the Bolzano artist Manfred Alois Mayr."
+   },
+   "de": {
+    "question": "Woraus wurden die Formen für die 16.656 Betonblüten an der Fassade des vorarlberg museums gegossen?",
+    "answer": "Aus Böden von PET-Flaschen",
+    "wrong": [
+     "Aus Muschelschalen",
+     "Aus Kuchenformen",
+     "Aus Tannenzapfen"
+    ],
+    "explanation": "Die Idee stammt vom Bozner Künstler Manfred Alois Mayr."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0035",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bregenz",
+    "Wahrzeichen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Bregenz landmark has a mighty onion dome?",
+    "answer": "The Martinsturm",
+    "wrong": [
+     "The Katzenturm",
+     "The Clock Tower",
+     "The Powder Tower"
+    ],
+    "explanation": "It stands in the Upper Town and is said to have one of the largest onion domes in Central Europe."
+   },
+   "de": {
+    "question": "Welches Bregenzer Wahrzeichen trägt eine mächtige Zwiebelhaube?",
+    "answer": "Der Martinsturm",
+    "wrong": [
+     "Der Katzenturm",
+     "Der Uhrturm",
+     "Der Pulverturm"
+    ],
+    "explanation": "Er steht in der Oberstadt und gilt als eine der größten Zwiebelhauben Mitteleuropas."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0036",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bodensee",
+    "Schifffahrt"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which paddle steamer from 1913 has its home port in Hard?",
+    "answer": "Hohentwiel",
+    "wrong": [
+     "Hohenzollern",
+     "Gallia",
+     "Graf Zeppelin"
+    ],
+    "explanation": "It was built as a royal ship for Württemberg. Today it is the only steamship on Lake Constance."
+   },
+   "de": {
+    "question": "Welcher Raddampfer von 1913 hat seinen Heimathafen in Hard?",
+    "answer": "Hohentwiel",
+    "wrong": [
+     "Hohenzollern",
+     "Gallia",
+     "Graf Zeppelin"
+    ],
+    "explanation": "Er wurde als königliches Schiff für Württemberg gebaut. Heute ist er der einzige Dampfer auf dem Bodensee."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0037",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Bodensee",
+    "Grenzen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is unusual about Lake Constance compared with almost all other border waters?",
+    "answer": "There is no border fixed by treaty",
+    "wrong": [
+     "It belongs entirely to Switzerland",
+     "It is demilitarised",
+     "It has its own currency"
+    ],
+    "explanation": "Germany, Austria and Switzerland have never agreed on a border line for the Upper Lake."
+   },
+   "de": {
+    "question": "Was ist am Bodensee anders als an fast allen anderen Grenzgewässern?",
+    "answer": "Es gibt keine vertraglich festgelegte Grenze",
+    "wrong": [
+     "Er gehört ganz zur Schweiz",
+     "Er ist entmilitarisiert",
+     "Er hat eine eigene Währung"
+    ],
+    "explanation": "Für den Obersee haben sich Deutschland, Österreich und die Schweiz nie auf einen Grenzverlauf geeinigt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0038",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bodensee",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which neighbouring country has the shortest shoreline on Lake Constance?",
+    "answer": "Austria",
+    "wrong": [
+     "Germany",
+     "Switzerland",
+     "Liechtenstein"
+    ],
+    "explanation": "Austria’s shore between Lochau and the Rhine delta is only about 28 kilometres long."
+   },
+   "de": {
+    "question": "Welcher Anrainerstaat hat das kürzeste Ufer am Bodensee?",
+    "answer": "Österreich",
+    "wrong": [
+     "Deutschland",
+     "Die Schweiz",
+     "Liechtenstein"
+    ],
+    "explanation": "Österreichs Ufer zwischen Lochau und dem Rheindelta ist nur rund 28 Kilometer lang."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0039",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Rhein",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why was the Rhine diverted into a new bed straight into Lake Constance near Fußach around 1900?",
+    "answer": "To protect against floods",
+    "wrong": [
+     "For shipping to Basel",
+     "For a power station",
+     "As a border with Bavaria"
+    ],
+    "explanation": "The “Fußach cut” is part of the Rhine regulation run jointly by Austria and Switzerland."
+   },
+   "de": {
+    "question": "Warum wurde der Rhein um 1900 bei Fußach in einem neuen Bett direkt in den Bodensee geleitet?",
+    "answer": "Zum Schutz vor Hochwasser",
+    "wrong": [
+     "Für die Schifffahrt nach Basel",
+     "Für ein Kraftwerk",
+     "Als Grenze zu Bayern"
+    ],
+    "explanation": "Der „Fußacher Durchstich“ gehört zur Rheinregulierung, die Österreich und die Schweiz gemeinsam betreiben."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0040",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Natur",
+    "Rhein",
+    "Bodensee"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the nature reserve where the Rhine flows into Lake Constance?",
+    "answer": "Rhine Delta",
+    "wrong": [
+     "Rhine Meadows",
+     "Rhine Point",
+     "Rhine Falls"
+    ],
+    "explanation": "It is one of the most important bird sanctuaries in Central Europe."
+   },
+   "de": {
+    "question": "Wie heißt das Naturschutzgebiet, in dem der Rhein in den Bodensee mündet?",
+    "answer": "Rheindelta",
+    "wrong": [
+     "Rheinauen",
+     "Rheinspitz",
+     "Rheinfall"
+    ],
+    "explanation": "Es ist eines der wichtigsten Vogelschutzgebiete Mitteleuropas."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0041",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Lustenau",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which is the most populous market town in Austria?",
+    "answer": "Lustenau",
+    "wrong": [
+     "Hard",
+     "Götzis",
+     "Rankweil"
+    ],
+    "explanation": "With about 24,000 inhabitants, Lustenau is larger than many towns."
+   },
+   "de": {
+    "question": "Welche Gemeinde ist die einwohnerreichste Marktgemeinde Österreichs?",
+    "answer": "Lustenau",
+    "wrong": [
+     "Hard",
+     "Götzis",
+     "Rankweil"
+    ],
+    "explanation": "Mit rund 24.000 Einwohnern ist Lustenau größer als viele Städte."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0042",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Lustenau",
+    "Wirtschaft"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which craft made Lustenau grow from 1868 onwards?",
+    "answer": "Embroidery",
+    "wrong": [
+     "Watchmaking",
+     "Winemaking",
+     "Shipbuilding"
+    ],
+    "explanation": "Machine embroidery came from eastern Switzerland. Lustenau lace is still sold as far as Africa."
+   },
+   "de": {
+    "question": "Durch welches Handwerk wurde Lustenau ab 1868 groß?",
+    "answer": "Durch die Stickerei",
+    "wrong": [
+     "Durch die Uhrmacherei",
+     "Durch den Weinbau",
+     "Durch den Schiffbau"
+    ],
+    "explanation": "Die Maschinenstickerei kam aus der Ostschweiz. Lustenauer Spitzen werden bis heute bis nach Afrika verkauft."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0043",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Dornbirn",
+    "Wirtschaft",
+    "Hämmerle"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which textile company was founded in Dornbirn in 1836 and was long one of the largest in Austria?",
+    "answer": "F. M. Hämmerle",
+    "wrong": [
+     "Getzner",
+     "Wolford",
+     "Huber Tricot"
+    ],
+    "explanation": "Franz Martin Hämmerle started out as a middleman for Swiss weaving orders and is seen as the pioneer of Dornbirn’s textile industry."
+   },
+   "de": {
+    "question": "Welches Textilunternehmen wurde 1836 in Dornbirn gegründet und gehörte lange zu den größten Österreichs?",
+    "answer": "F. M. Hämmerle",
+    "wrong": [
+     "Getzner",
+     "Wolford",
+     "Huber Tricot"
+    ],
+    "explanation": "Franz Martin Hämmerle begann als Vermittler für Schweizer Webaufträge und gilt als Pionier der Dornbirner Textilindustrie."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0044",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Bludenz",
+    "Wirtschaft",
+    "Essen"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which town in Vorarlberg is Milka chocolate made?",
+    "answer": "Bludenz",
+    "wrong": [
+     "Bregenz",
+     "Hohenems",
+     "Hard"
+    ],
+    "explanation": "Suchard started production in Bludenz in 1887. Today it is one of the group’s largest chocolate factories."
+   },
+   "de": {
+    "question": "In welcher Vorarlberger Stadt wird Milka-Schokolade hergestellt?",
+    "answer": "Bludenz",
+    "wrong": [
+     "Bregenz",
+     "Hohenems",
+     "Hard"
+    ],
+    "explanation": "Suchard begann 1887 in Bludenz mit der Produktion. Heute ist es eines der größten Schokoladewerke des Konzerns."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0045",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Dornbirn",
+    "Essen",
+    "Wirtschaft"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which brewery is based in Dornbirn?",
+    "answer": "Mohrenbrauerei",
+    "wrong": [
+     "Fohrenburg",
+     "Frastanzer",
+     "Egger"
+    ],
+    "explanation": "It has existed since 1834. Fohrenburg brews in Bludenz, Frastanzer in Frastanz."
+   },
+   "de": {
+    "question": "Welche Brauerei hat ihren Sitz in Dornbirn?",
+    "answer": "Mohrenbrauerei",
+    "wrong": [
+     "Fohrenburg",
+     "Frastanzer",
+     "Egger"
+    ],
+    "explanation": "Sie besteht seit 1834. Fohrenburg braut in Bludenz, Frastanzer in Frastanz."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0046",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Wirtschaft"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does the Wolfurt company Doppelmayr make?",
+    "answer": "Cable cars",
+    "wrong": [
+     "Skis",
+     "Tractors",
+     "Bicycles"
+    ],
+    "explanation": "Doppelmayr is the world market leader and has built lifts on every continent."
+   },
+   "de": {
+    "question": "Was stellt das Unternehmen Doppelmayr aus Wolfurt her?",
+    "answer": "Seilbahnen",
+    "wrong": [
+     "Skier",
+     "Traktoren",
+     "Fahrräder"
+    ],
+    "explanation": "Doppelmayr ist Weltmarktführer und hat Bahnen auf allen Kontinenten gebaut."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0047",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Wirtschaft"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Höchst company Blum famous for worldwide?",
+    "answer": "Furniture fittings",
+    "wrong": [
+     "Fabrics",
+     "Watches",
+     "Glass"
+    ],
+    "explanation": "Blum hinges and drawer runners are found in kitchens around the world."
+   },
+   "de": {
+    "question": "Wofür ist das Unternehmen Blum aus Höchst weltbekannt?",
+    "answer": "Für Möbelbeschläge",
+    "wrong": [
+     "Für Stoffe",
+     "Für Uhren",
+     "Für Glas"
+    ],
+    "explanation": "Scharniere und Schubladenauszüge von Blum stecken in Küchen auf der ganzen Welt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0048",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Wirtschaft",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which drinks company has its headquarters in Rankweil?",
+    "answer": "Rauch",
+    "wrong": [
+     "Pfanner",
+     "Almdudler",
+     "Römerquelle"
+    ],
+    "explanation": "Rauch is known for fruit juices and also bottles energy drinks. Pfanner, by the way, is based in Lauterach."
+   },
+   "de": {
+    "question": "Welcher Getränkehersteller hat seinen Sitz in Rankweil?",
+    "answer": "Rauch",
+    "wrong": [
+     "Pfanner",
+     "Almdudler",
+     "Römerquelle"
+    ],
+    "explanation": "Rauch ist für Fruchtsäfte bekannt und füllt auch Energydrinks ab. Pfanner sitzt übrigens in Lauterach."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0049",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Wirtschaft",
+    "Bregenz"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Bregenz company Wolford known for?",
+    "answer": "Tights",
+    "wrong": [
+     "Cable cars",
+     "Cheese",
+     "Skis"
+    ],
+    "explanation": "Its luxury hosiery is sold worldwide."
+   },
+   "de": {
+    "question": "Wofür ist die Firma Wolford aus Bregenz bekannt?",
+    "answer": "Für Strumpfhosen",
+    "wrong": [
+     "Für Seilbahnen",
+     "Für Käse",
+     "Für Ski"
+    ],
+    "explanation": "Die Luxus-Strumpfwaren werden weltweit verkauft."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0050",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Wirtschaft"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What does Alpla from Hard make?",
+    "answer": "Plastic packaging",
+    "wrong": [
+     "Chocolate",
+     "Cable cars",
+     "Lights"
+    ],
+    "explanation": "Many shampoo and drinks bottles worldwide come from Alpla plants."
+   },
+   "de": {
+    "question": "Was stellt Alpla aus Hard her?",
+    "answer": "Kunststoffverpackungen",
+    "wrong": [
+     "Schokolade",
+     "Seilbahnen",
+     "Leuchten"
+    ],
+    "explanation": "Viele Shampoo- und Getränkeflaschen weltweit stammen aus Alpla-Werken."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0051",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Dornbirn",
+    "Museen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which museum in Dornbirn shows the world’s largest Rolls-Royce collection?",
+    "answer": "The Rolls-Royce Museum in the Gütle",
+    "wrong": [
+     "Inatura",
+     "The Town Museum",
+     "The Nativity Museum"
+    ],
+    "explanation": "It is housed in an old factory in the Gütle, near the Rappenloch Gorge."
+   },
+   "de": {
+    "question": "Welches Museum in Dornbirn zeigt die größte Rolls-Royce-Sammlung der Welt?",
+    "answer": "Das Rolls-Royce Museum im Gütle",
+    "wrong": [
+     "Das Inatura",
+     "Das Stadtmuseum",
+     "Das Krippenmuseum"
+    ],
+    "explanation": "Es liegt in einer alten Fabrik im Gütle, nahe der Rappenlochschlucht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0052",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Dornbirn",
+    "Museen"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the hands-on natural history museum in Dornbirn called?",
+    "answer": "Inatura",
+    "wrong": [
+     "Haus der Natur",
+     "Naturama",
+     "Biotopia"
+    ],
+    "explanation": "It is housed in the halls of a former engineering works."
+   },
+   "de": {
+    "question": "Wie heißt das Naturkundemuseum in Dornbirn zum Anfassen?",
+    "answer": "Inatura",
+    "wrong": [
+     "Haus der Natur",
+     "Naturama",
+     "Biotopia"
+    ],
+    "explanation": "Es ist in den Hallen einer ehemaligen Maschinenfabrik untergebracht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0053",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Dornbirn",
+    "Natur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which gorge near Dornbirn lost its bridge to a rockfall in 2011?",
+    "answer": "The Rappenloch Gorge",
+    "wrong": [
+     "The Rhine Gorge",
+     "The Partnach Gorge",
+     "The Liechtenstein Gorge"
+    ],
+    "explanation": "The falling rock swept the bridge over the Dornbirner Ach away. Today a new bridge crosses the gorge."
+   },
+   "de": {
+    "question": "Welche Schlucht bei Dornbirn verlor 2011 ihre Brücke durch einen Felssturz?",
+    "answer": "Die Rappenlochschlucht",
+    "wrong": [
+     "Die Rheinschlucht",
+     "Die Partnachklamm",
+     "Die Liechtensteinklamm"
+    ],
+    "explanation": "Die Felsmassen rissen die Brücke über die Dornbirner Ach in die Tiefe. Heute führt eine neue Brücke durch die Schlucht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0054",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Dornbirn",
+    "Wahrzeichen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which old timber house stands next to St Martin’s parish church in Dornbirn?",
+    "answer": "The Red House",
+    "wrong": [
+     "The Yellow House",
+     "The White Horse",
+     "The Stag House"
+    ],
+    "explanation": "The house from 1639 is a typical Rhine valley house. Its red is traditionally said to come from ox blood."
+   },
+   "de": {
+    "question": "Welches alte Holzhaus steht neben der Pfarrkirche St. Martin in Dornbirn?",
+    "answer": "Das Rote Haus",
+    "wrong": [
+     "Das Gelbe Haus",
+     "Das Weiße Rössl",
+     "Das Hirschenhaus"
+    ],
+    "explanation": "Das Haus von 1639 ist ein typisches Rheintalhaus. Sein Rot stammt der Überlieferung nach von Ochsenblut."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0055",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Dornbirn",
+    "Bregenzerwald",
+    "Verkehr"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which pass connects Dornbirn with the Bregenz Forest?",
+    "answer": "The Bödele",
+    "wrong": [
+     "The Flexen Pass",
+     "The Hochtannberg",
+     "The Faschina Pass"
+    ],
+    "explanation": "The road climbs to over 1,100 metres and down to Schwarzenberg."
+   },
+   "de": {
+    "question": "Welcher Pass verbindet Dornbirn mit dem Bregenzerwald?",
+    "answer": "Das Bödele",
+    "wrong": [
+     "Der Flexenpass",
+     "Der Hochtannberg",
+     "Das Faschinajoch"
+    ],
+    "explanation": "Die Straße führt auf über 1100 Meter hinauf nach Schwarzenberg."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0056",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Kunst",
+    "Bregenzerwald",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which village in the Bregenz Forest is closely linked with the painter Angelika Kauffmann?",
+    "answer": "Schwarzenberg",
+    "wrong": [
+     "Bezau",
+     "Egg",
+     "Andelsbuch"
+    ],
+    "explanation": "Her father came from there. She was born in Chur in 1741, and paintings by her hang in Schwarzenberg’s church."
+   },
+   "de": {
+    "question": "Mit welchem Dorf im Bregenzerwald ist die Malerin Angelika Kauffmann eng verbunden?",
+    "answer": "Schwarzenberg",
+    "wrong": [
+     "Bezau",
+     "Egg",
+     "Andelsbuch"
+    ],
+    "explanation": "Ihr Vater stammte von dort. Geboren wurde sie 1741 in Chur, in der Kirche von Schwarzenberg hängen Bilder von ihr."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0057",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Musik",
+    "Bregenzerwald",
+    "Hohenems"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which composer is at the centre of a famous music festival in Schwarzenberg and Hohenems?",
+    "answer": "Franz Schubert",
+    "wrong": [
+     "Wolfgang Amadeus Mozart",
+     "Joseph Haydn",
+     "Johannes Brahms"
+    ],
+    "explanation": "At the Schubertiade, world stars perform songs and chamber music every year."
+   },
+   "de": {
+    "question": "Welcher Komponist steht im Mittelpunkt eines berühmten Musikfestivals in Schwarzenberg und Hohenems?",
+    "answer": "Franz Schubert",
+    "wrong": [
+     "Wolfgang Amadeus Mozart",
+     "Joseph Haydn",
+     "Johannes Brahms"
+    ],
+    "explanation": "Bei der Schubertiade treten jedes Jahr Weltstars mit Liedern und Kammermusik auf."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0058",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Literatur",
+    "Hohenems",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which famous heroic epic was rediscovered in manuscripts in the palace of Hohenems?",
+    "answer": "The Nibelungenlied",
+    "wrong": [
+     "The Epic of Gilgamesh",
+     "Parzival",
+     "The Hildebrandslied"
+    ],
+    "explanation": "From 1755, two of the most important manuscripts, C and A, were found there."
+   },
+   "de": {
+    "question": "Welches berühmte Heldenepos wurde in Handschriften im Palast von Hohenems wiederentdeckt?",
+    "answer": "Das Nibelungenlied",
+    "wrong": [
+     "Das Gilgamesch-Epos",
+     "Der Parzival",
+     "Das Hildebrandslied"
+    ],
+    "explanation": "Ab 1755 wurden dort gleich zwei der wichtigsten Handschriften gefunden, die Handschriften C und A."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0059",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Hohenems",
+    "Musik",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which famous cantor of the Vienna synagogue came from Hohenems?",
+    "answer": "Salomon Sulzer",
+    "wrong": [
+     "Gustav Mahler",
+     "Arnold Schoenberg",
+     "Joseph Joachim"
+    ],
+    "explanation": "Hohenems had a large Jewish community, which the Jewish Museum commemorates today."
+   },
+   "de": {
+    "question": "Welcher berühmte Kantor der Wiener Synagoge stammte aus Hohenems?",
+    "answer": "Salomon Sulzer",
+    "wrong": [
+     "Gustav Mahler",
+     "Arnold Schönberg",
+     "Joseph Joachim"
+    ],
+    "explanation": "Hohenems hatte eine große jüdische Gemeinde. Daran erinnert heute das Jüdische Museum."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0060",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Hohenems",
+    "Geschichte",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which pleasure palace with trick fountains did Markus Sittikus of Hohenems build as Archbishop of Salzburg?",
+    "answer": "Hellbrunn Palace",
+    "wrong": [
+     "Mirabell Palace",
+     "Schönbrunn Palace",
+     "Ambras Castle"
+    ],
+    "explanation": "The trick fountains of Hellbrunn are famous for soaking visitors."
+   },
+   "de": {
+    "question": "Welches Lustschloss mit Wasserspielen ließ Markus Sittikus von Hohenems als Erzbischof von Salzburg bauen?",
+    "answer": "Schloss Hellbrunn",
+    "wrong": [
+     "Schloss Mirabell",
+     "Schloss Schönbrunn",
+     "Schloss Ambras"
+    ],
+    "explanation": "Die „Wasserspiele“ von Hellbrunn sind berühmt dafür, dass Besucher nass werden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0061",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Feldkirch",
+    "Literatur",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which creator of Sherlock Holmes went to school in Feldkirch as a teenager?",
+    "answer": "Arthur Conan Doyle",
+    "wrong": [
+     "Edgar Allan Poe",
+     "Agatha Christie",
+     "Charles Dickens"
+    ],
+    "explanation": "From 1875 to 1876 he attended the Jesuit college Stella Matutina to learn German."
+   },
+   "de": {
+    "question": "Welcher Erfinder von Sherlock Holmes ging als Jugendlicher in Feldkirch zur Schule?",
+    "answer": "Arthur Conan Doyle",
+    "wrong": [
+     "Edgar Allan Poe",
+     "Agatha Christie",
+     "Charles Dickens"
+    ],
+    "explanation": "1875 bis 1876 besuchte er das Jesuitenkolleg Stella Matutina, um Deutsch zu lernen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0062",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Feldkirch",
+    "Literatur",
+    "Triest"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which writer said the fate of his novel “Ulysses” was decided at Feldkirch station in 1915?",
+    "answer": "James Joyce",
+    "wrong": [
+     "Ernest Hemingway",
+     "Thomas Mann",
+     "Stefan Zweig"
+    ],
+    "explanation": "During the war Joyce was travelling from Trieste to Switzerland and was almost detained at the border as a spy."
+   },
+   "de": {
+    "question": "Welcher Schriftsteller sagte, am Bahnhof Feldkirch sei 1915 das Schicksal seines Romans „Ulysses“ entschieden worden?",
+    "answer": "James Joyce",
+    "wrong": [
+     "Ernest Hemingway",
+     "Thomas Mann",
+     "Stefan Zweig"
+    ],
+    "explanation": "Joyce reiste im Krieg aus Triest in die Schweiz und wäre an der Grenze beinahe als Spion festgehalten worden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0063",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "easy",
+   "tags": [
+    "Feldkirch",
+    "Burgen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the castle above Feldkirch’s old town?",
+    "answer": "Schattenburg",
+    "wrong": [
+     "Hohenems Castle",
+     "Gebhardsberg Castle",
+     "Neu-Ems Castle"
+    ],
+    "explanation": "It was the ancestral seat of the Counts of Montfort and is now a museum with a restaurant."
+   },
+   "de": {
+    "question": "Wie heißt die Burg über der Altstadt von Feldkirch?",
+    "answer": "Schattenburg",
+    "wrong": [
+     "Burg Hohenems",
+     "Burg Gebhardsberg",
+     "Burg Neu-Ems"
+    ],
+    "explanation": "Sie war Stammsitz der Grafen von Montfort und ist heute ein Museum mit Gasthaus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0064",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Feldkirch",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where has Vorarlberg’s diocese had its seat since 1968?",
+    "answer": "Feldkirch",
+    "wrong": [
+     "Bregenz",
+     "Dornbirn",
+     "Bludenz"
+    ],
+    "explanation": "Before that, Vorarlberg belonged to the Diocese of Brixen and later to Innsbruck."
+   },
+   "de": {
+    "question": "Wo hat die Diözese Vorarlbergs seit 1968 ihren Sitz?",
+    "answer": "In Feldkirch",
+    "wrong": [
+     "In Bregenz",
+     "In Dornbirn",
+     "In Bludenz"
+    ],
+    "explanation": "Davor gehörte Vorarlberg kirchlich zur Diözese Brixen und später zu Innsbruck."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0065",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Feldkirch",
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In what building does the Poolbar Festival in Feldkirch take place?",
+    "answer": "An old indoor swimming pool",
+    "wrong": [
+     "A castle",
+     "A railway station",
+     "A church"
+    ],
+    "explanation": "That is where the summer culture and music festival gets its name."
+   },
+   "de": {
+    "question": "In welchem Gebäude findet das Poolbar-Festival in Feldkirch statt?",
+    "answer": "In einem alten Hallenbad",
+    "wrong": [
+     "In einer Burg",
+     "In einem Bahnhof",
+     "In einer Kirche"
+    ],
+    "explanation": "Daher hat das Kultur- und Musikfestival im Sommer seinen Namen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0066",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Religion",
+    "Wahrzeichen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which pilgrimage church sits on a rock above Rankweil?",
+    "answer": "Rankweil Basilica",
+    "wrong": [
+     "St Nicholas Cathedral",
+     "St Gerold Provostry",
+     "Maria Bildstein Church"
+    ],
+    "explanation": "The basilica on the Liebfrauenberg is Vorarlberg’s most important place of pilgrimage."
+   },
+   "de": {
+    "question": "Welche Wallfahrtskirche thront auf einem Felsen über Rankweil?",
+    "answer": "Die Basilika Rankweil",
+    "wrong": [
+     "Der Dom St. Nikolaus",
+     "Die Propstei St. Gerold",
+     "Die Kirche Maria Bildstein"
+    ],
+    "explanation": "Die Basilika auf dem Liebfrauenberg ist der bedeutendste Wallfahrtsort Vorarlbergs."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0067",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bludenz",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which town calls itself the “Alpine town” because five valleys meet there?",
+    "answer": "Bludenz",
+    "wrong": [
+     "Feldkirch",
+     "Bregenz",
+     "Schruns"
+    ],
+    "explanation": "Around Bludenz lie the Montafon, Brandnertal, Klostertal, Great Walser Valley and Walgau."
+   },
+   "de": {
+    "question": "Welche Stadt nennt sich „Alpenstadt“, weil sich dort fünf Täler treffen?",
+    "answer": "Bludenz",
+    "wrong": [
+     "Feldkirch",
+     "Bregenz",
+     "Schruns"
+    ],
+    "explanation": "Rund um Bludenz liegen Montafon, Brandnertal, Klostertal, Großes Walsertal und Walgau."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0068",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Montafon",
+    "Literatur",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which famous American writer spent two winters at the Hotel Taube in Schruns?",
+    "answer": "Ernest Hemingway",
+    "wrong": [
+     "Mark Twain",
+     "John Steinbeck",
+     "F. Scott Fitzgerald"
+    ],
+    "explanation": "From 1924 to 1926 he learned to ski in the Montafon and worked on “The Sun Also Rises”."
+   },
+   "de": {
+    "question": "Welcher berühmte US-Schriftsteller verbrachte zwei Winter im Hotel Taube in Schruns?",
+    "answer": "Ernest Hemingway",
+    "wrong": [
+     "Mark Twain",
+     "John Steinbeck",
+     "F. Scott Fitzgerald"
+    ],
+    "explanation": "1924 bis 1926 lernte er im Montafon Skifahren und arbeitete an „Fiesta“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0069",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Montafon",
+    "Bahn"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which railway has run from Bludenz to Schruns since 1905?",
+    "answer": "The Montafon Railway",
+    "wrong": [
+     "The Arlberg Railway",
+     "The Bregenz Forest Railway",
+     "The Rhine Valley Railway"
+    ],
+    "explanation": "It is one of the few private railways in Austria."
+   },
+   "de": {
+    "question": "Welche Bahn fährt seit 1905 von Bludenz nach Schruns?",
+    "answer": "Die Montafonerbahn",
+    "wrong": [
+     "Die Arlbergbahn",
+     "Die Wälderbahn",
+     "Die Rheintalbahn"
+    ],
+    "explanation": "Sie ist eine der wenigen Privatbahnen Österreichs."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0070",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Montafon",
+    "Berge",
+    "Verkehr"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "At which pass is the Silvretta reservoir?",
+    "answer": "Bielerhöhe",
+    "wrong": [
+     "Hochtannberg",
+     "Flexen Pass",
+     "Arlberg Pass"
+    ],
+    "explanation": "The Silvretta High Alpine Road climbs to 2,032 metres and links the Montafon with the Paznaun valley in Tyrol."
+   },
+   "de": {
+    "question": "Auf welcher Passhöhe liegt der Silvretta-Stausee?",
+    "answer": "Bielerhöhe",
+    "wrong": [
+     "Hochtannberg",
+     "Flexenpass",
+     "Arlbergpass"
+    ],
+    "explanation": "Die Silvretta-Hochalpenstraße führt auf 2032 Meter hinauf und verbindet das Montafon mit dem Tiroler Paznaun."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0071",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Seen",
+    "Natur",
+    "Brandnertal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which mountain lake in the Rätikon won the ORF show “9 Places – 9 Treasures” in 2019?",
+    "answer": "Lünersee",
+    "wrong": [
+     "Formarinsee",
+     "Körbersee",
+     "Spullersee"
+    ],
+    "explanation": "Vorarlberg has won the show five times: 2015, 2017, 2019, 2021 and 2026."
+   },
+   "de": {
+    "question": "Welcher Bergsee im Rätikon gewann 2019 die ORF-Show „9 Plätze – 9 Schätze“?",
+    "answer": "Der Lünersee",
+    "wrong": [
+     "Der Formarinsee",
+     "Der Körbersee",
+     "Der Spullersee"
+    ],
+    "explanation": "Vorarlberg hat die Show schon fünfmal gewonnen: 2015, 2017, 2019, 2021 und 2026."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0072",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Natur",
+    "Montafon"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which place in Vorarlberg won the show “9 Places – 9 Treasures” in October 2026?",
+    "answer": "Tilisuna",
+    "wrong": [
+     "Wiegensee",
+     "Körbersee",
+     "Rhine Delta"
+    ],
+    "explanation": "Tilisuna lies high above Tschagguns in the Montafon. It was Vorarlberg’s fifth win."
+   },
+   "de": {
+    "question": "Welcher Ort in Vorarlberg gewann im Oktober 2026 die Show „9 Plätze – 9 Schätze“?",
+    "answer": "Die Tilisuna",
+    "wrong": [
+     "Der Wiegensee",
+     "Der Körbersee",
+     "Das Rheindelta"
+    ],
+    "explanation": "Die Tilisuna liegt hoch über Tschagguns im Montafon. Es war Vorarlbergs fünfter Sieg."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0073",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Flüsse",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which well-known river rises in Vorarlberg near the Formarinsee?",
+    "answer": "The Lech",
+    "wrong": [
+     "The Inn",
+     "The Iller",
+     "The Ill"
+    ],
+    "explanation": "The Lech flows through Tyrol and Bavaria and joins the Danube near Donauwörth."
+   },
+   "de": {
+    "question": "Welcher bekannte Fluss entspringt in Vorarlberg nahe dem Formarinsee?",
+    "answer": "Der Lech",
+    "wrong": [
+     "Der Inn",
+     "Die Iller",
+     "Die Ill"
+    ],
+    "explanation": "Der Lech fließt durch Tirol und Bayern und mündet bei Donauwörth in die Donau."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0074",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Flüsse",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river flows through Bludenz and Feldkirch and joins the Rhine?",
+    "answer": "The Ill",
+    "wrong": [
+     "The Bregenzer Ach",
+     "The Dornbirner Ach",
+     "The Lech"
+    ],
+    "explanation": "It comes from the Silvretta and runs through the whole Montafon."
+   },
+   "de": {
+    "question": "Welcher Fluss fließt durch Bludenz und Feldkirch und mündet in den Rhein?",
+    "answer": "Die Ill",
+    "wrong": [
+     "Die Bregenzer Ach",
+     "Die Dornbirner Ach",
+     "Der Lech"
+    ],
+    "explanation": "Sie kommt aus der Silvretta und durchfließt das ganze Montafon."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0075",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Kleinwalsertal",
+    "Geografie",
+    "Grenzen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How do you get by car from the rest of Austria to the Kleinwalsertal?",
+    "answer": "Only via Germany",
+    "wrong": [
+     "Through a tunnel",
+     "Only via Switzerland",
+     "Over a pass from the Bregenz Forest"
+    ],
+    "explanation": "The only road leads into the valley from Oberstdorf in the Allgäu."
+   },
+   "de": {
+    "question": "Wie kommt man mit dem Auto aus dem übrigen Österreich ins Kleinwalsertal?",
+    "answer": "Nur über Deutschland",
+    "wrong": [
+     "Durch einen Tunnel",
+     "Nur über die Schweiz",
+     "Über einen Pass aus dem Bregenzerwald"
+    ],
+    "explanation": "Die einzige Straße führt von Oberstdorf im Allgäu ins Tal."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0076",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Kleinwalsertal",
+    "Kurioses"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Besides Austrian postcodes, what else does the Kleinwalsertal have?",
+    "answer": "German postcodes",
+    "wrong": [
+     "Its own stamp",
+     "Swiss postcodes",
+     "No postcodes at all"
+    ],
+    "explanation": "Besides 6991 to 6993, the codes 87567 to 87569 also apply. Before the euro, people there mostly paid in Deutschmarks."
+   },
+   "de": {
+    "question": "Was hat das Kleinwalsertal außer österreichischen Postleitzahlen auch noch?",
+    "answer": "Deutsche Postleitzahlen",
+    "wrong": [
+     "Eine eigene Briefmarke",
+     "Schweizer Postleitzahlen",
+     "Gar keine Postleitzahlen"
+    ],
+    "explanation": "Neben 6991 bis 6993 gelten auch 87567 bis 87569. Vor dem Euro zahlte man im Tal meist mit D-Mark."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0077",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Walser",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where did the Walser, who settled in Vorarlberg in the Middle Ages, originally come from?",
+    "answer": "The Valais",
+    "wrong": [
+     "Tyrol",
+     "Bavaria",
+     "Alsace"
+    ],
+    "explanation": "They settled high valleys such as the Great and Little Walser Valleys."
+   },
+   "de": {
+    "question": "Woher stammten die Walser, die sich im Mittelalter in Vorarlberg ansiedelten?",
+    "answer": "Aus dem Wallis",
+    "wrong": [
+     "Aus Tirol",
+     "Aus Bayern",
+     "Aus dem Elsass"
+    ],
+    "explanation": "Sie besiedelten hochgelegene Täler wie das Große und das Kleine Walsertal."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0078",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Walser",
+    "Natur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which valley in Vorarlberg has been a UNESCO biosphere reserve since 2000?",
+    "answer": "The Great Walser Valley",
+    "wrong": [
+     "The Montafon",
+     "The Klostertal",
+     "The Brandnertal"
+    ],
+    "explanation": "There, nature, farming and tourism are kept in balance."
+   },
+   "de": {
+    "question": "Welches Vorarlberger Tal ist seit 2000 ein UNESCO-Biosphärenpark?",
+    "answer": "Das Große Walsertal",
+    "wrong": [
+     "Das Montafon",
+     "Das Klostertal",
+     "Das Brandnertal"
+    ],
+    "explanation": "Dort wird versucht, Natur, Landwirtschaft und Tourismus im Gleichgewicht zu halten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0079",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Schnee",
+    "Bregenzerwald",
+    "Kurioses"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which village in the Bregenz Forest received the title “snowiest village in the world” in 2006?",
+    "answer": "Damüls",
+    "wrong": [
+     "Warth",
+     "Schröcken",
+     "Bezau"
+    ],
+    "explanation": "On average, more than nine metres of fresh snow fell there each winter. The title is disputed, however."
+   },
+   "de": {
+    "question": "Welches Dorf im Bregenzerwald erhielt 2006 den Titel „schneereichstes Dorf der Welt“?",
+    "answer": "Damüls",
+    "wrong": [
+     "Warth",
+     "Schröcken",
+     "Bezau"
+    ],
+    "explanation": "Im Mittel fielen dort über neun Meter Neuschnee pro Winter. Der Titel ist allerdings umstritten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0080",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Arlberg",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which Arlberg village was the ski pioneer Hannes Schneider born?",
+    "answer": "Stuben",
+    "wrong": [
+     "Lech",
+     "Zürs",
+     "St. Anton"
+    ],
+    "explanation": "His “Arlberg technique” shaped skiing worldwide. He later taught in the USA."
+   },
+   "de": {
+    "question": "In welchem Ort am Arlberg wurde der Skipionier Hannes Schneider geboren?",
+    "answer": "Stuben",
+    "wrong": [
+     "Lech",
+     "Zürs",
+     "St. Anton"
+    ],
+    "explanation": "Seine „Arlberg-Technik“ prägte das Skifahren weltweit. Später lehrte er in den USA."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0081",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Arlberg",
+    "Verkehr"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which is Austria’s longest road tunnel?",
+    "answer": "The Arlberg road tunnel",
+    "wrong": [
+     "The Tauern Tunnel",
+     "The Plabutsch Tunnel",
+     "The Pfänder Tunnel"
+    ],
+    "explanation": "Almost 14 kilometres long, the tunnel has linked Vorarlberg with Tyrol since 1978."
+   },
+   "de": {
+    "question": "Welcher österreichische Straßentunnel ist der längste?",
+    "answer": "Der Arlberg-Straßentunnel",
+    "wrong": [
+     "Der Tauerntunnel",
+     "Der Plabutschtunnel",
+     "Der Pfändertunnel"
+    ],
+    "explanation": "Der fast 14 Kilometer lange Tunnel verbindet seit 1978 Vorarlberg mit Tirol."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0082",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Arlberg",
+    "Bahn",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "When was the railway tunnel through the Arlberg opened?",
+    "answer": "1884",
+    "wrong": [
+     "1854",
+     "1912",
+     "1938"
+    ],
+    "explanation": "Only then did Vorarlberg have a direct rail link to the rest of Austria."
+   },
+   "de": {
+    "question": "Wann wurde der Eisenbahntunnel durch den Arlberg eröffnet?",
+    "answer": "1884",
+    "wrong": [
+     "1854",
+     "1912",
+     "1938"
+    ],
+    "explanation": "Erst damit hatte Vorarlberg eine direkte Bahnverbindung ins übrige Österreich."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0083",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Bahn",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "When did the first train run through Vorarlberg, from Lindau via Bregenz to Bludenz?",
+    "answer": "1872",
+    "wrong": [
+     "1837",
+     "1899",
+     "1921"
+    ],
+    "explanation": "The Vorarlberg Railway was very important for the textile industry in the Rhine valley."
+   },
+   "de": {
+    "question": "Wann fuhr der erste Zug durch Vorarlberg, von Lindau über Bregenz nach Bludenz?",
+    "answer": "1872",
+    "wrong": [
+     "1837",
+     "1899",
+     "1921"
+    ],
+    "explanation": "Die Vorarlbergbahn war für die Textilindustrie im Rheintal sehr wichtig."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0084",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bahn",
+    "Bregenzerwald"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the name of the heritage railway that runs between Bezau and Bersbuch in the Bregenz Forest?",
+    "answer": "Wälderbähnle",
+    "wrong": [
+     "Montafonerbähnle",
+     "Rhine Valley Express",
+     "Walser Zügle"
+    ],
+    "explanation": "It is what remains of the former Bregenz Forest Railway, which ran from Bregenz to Bezau."
+   },
+   "de": {
+    "question": "Wie heißt die Museumsbahn, die im Bregenzerwald zwischen Bezau und Bersbuch fährt?",
+    "answer": "Wälderbähnle",
+    "wrong": [
+     "Montafonerbähnle",
+     "Rheintal-Express",
+     "Walser Zügle"
+    ],
+    "explanation": "Es ist ein Rest der früheren Bregenzerwaldbahn, die von Bregenz bis Bezau führte."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0085",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Architektur",
+    "Bregenzerwald"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which architect designed the Werkraum House in Andelsbuch?",
+    "answer": "Peter Zumthor",
+    "wrong": [
+     "Hermann Kaufmann",
+     "Zaha Hadid",
+     "Renzo Piano"
+    ],
+    "explanation": "In the large glass building, craftspeople from the Bregenz Forest show their work."
+   },
+   "de": {
+    "question": "Welcher Architekt entwarf das Werkraumhaus in Andelsbuch?",
+    "answer": "Peter Zumthor",
+    "wrong": [
+     "Hermann Kaufmann",
+     "Zaha Hadid",
+     "Renzo Piano"
+    ],
+    "explanation": "Im großen Glasbau zeigen Handwerker aus dem Bregenzerwald ihre Arbeiten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0086",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Architektur",
+    "Bregenzerwald",
+    "Kurioses"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did international star architects design for the village of Krumbach in 2014?",
+    "answer": "Bus stops",
+    "wrong": [
+     "Chapels",
+     "Fountains",
+     "Hunting hides"
+    ],
+    "explanation": "Architects from seven countries took part in “BUS:STOP Krumbach”, including Sou Fujimoto from Japan."
+   },
+   "de": {
+    "question": "Was haben internationale Stararchitekten 2014 für das Dorf Krumbach entworfen?",
+    "answer": "Bushaltestellen",
+    "wrong": [
+     "Kapellen",
+     "Brunnen",
+     "Hochsitze"
+    ],
+    "explanation": "Bei „BUS:STOP Krumbach“ machten Architekten aus sieben Ländern mit, darunter Sou Fujimoto aus Japan."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0087",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Architektur",
+    "Dornbirn"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the LifeCycle Tower in Dornbirn when it was completed in 2012?",
+    "answer": "The first high-rise built as a timber hybrid",
+    "wrong": [
+     "Austria’s tallest building",
+     "A wind power plant",
+     "A ski jump"
+    ],
+    "explanation": "The building by Hermann Kaufmann represents the timber architecture for which Vorarlberg is famous."
+   },
+   "de": {
+    "question": "Was war der LifeCycle Tower in Dornbirn, als er 2012 fertig wurde?",
+    "answer": "Das erste Hochhaus in Holz-Hybrid-Bauweise",
+    "wrong": [
+     "Das höchste Gebäude Österreichs",
+     "Ein Windkraftwerk",
+     "Eine Sprungschanze"
+    ],
+    "explanation": "Der Bau von Hermann Kaufmann steht für die Holzbaukunst, für die Vorarlberg berühmt ist."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0088",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Medien"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which is Vorarlberg’s largest daily newspaper?",
+    "answer": "Vorarlberger Nachrichten",
+    "wrong": [
+     "Neue Vorarlberger Tageszeitung",
+     "Tiroler Tageszeitung",
+     "Kleine Zeitung"
+    ],
+    "explanation": "The “VN” is published from the media house in Schwarzach."
+   },
+   "de": {
+    "question": "Welche Tageszeitung ist die größte Vorarlbergs?",
+    "answer": "Vorarlberger Nachrichten",
+    "wrong": [
+     "Neue Vorarlberger Tageszeitung",
+     "Tiroler Tageszeitung",
+     "Kleine Zeitung"
+    ],
+    "explanation": "Die „VN“ erscheinen im Medienhaus in Schwarzach."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0089",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Literatur",
+    "Persönlichkeiten",
+    "Hohenems"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Vorarlberg writer is married to the author Monika Helfer?",
+    "answer": "Michael Köhlmeier",
+    "wrong": [
+     "Arno Geiger",
+     "Daniel Kehlmann",
+     "Robert Menasse"
+    ],
+    "explanation": "Köhlmeier is also known for retelling legends and myths."
+   },
+   "de": {
+    "question": "Welcher Vorarlberger Schriftsteller ist mit der Autorin Monika Helfer verheiratet?",
+    "answer": "Michael Köhlmeier",
+    "wrong": [
+     "Arno Geiger",
+     "Daniel Kehlmann",
+     "Robert Menasse"
+    ],
+    "explanation": "Köhlmeier ist auch für seine Nacherzählungen von Sagen und Mythen bekannt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0090",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Literatur",
+    "Persönlichkeiten",
+    "Bregenzerwald"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which farmer from Schoppernau wrote the book “Aus meinem Leben” in the 19th century?",
+    "answer": "Franz Michael Felder",
+    "wrong": [
+     "Peter Rosegger",
+     "Ludwig Anzengruber",
+     "Jeremias Gotthelf"
+    ],
+    "explanation": "Felder was a writer and social reformer. He founded a cooperative so that farmers could sell their cheese better."
+   },
+   "de": {
+    "question": "Welcher Bauer aus Schoppernau schrieb im 19. Jahrhundert das Buch „Aus meinem Leben“?",
+    "answer": "Franz Michael Felder",
+    "wrong": [
+     "Peter Rosegger",
+     "Ludwig Anzengruber",
+     "Jeremias Gotthelf"
+    ],
+    "explanation": "Felder war Schriftsteller und Sozialreformer. Er gründete eine Genossenschaft, damit die Bauern ihren Käse besser verkaufen konnten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0091",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Musik",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which musician from Vorarlberg had a hit with “Video Life” in 1981?",
+    "answer": "Reinhold Bilgeri",
+    "wrong": [
+     "Falco",
+     "Wolfgang Ambros",
+     "Rainhard Fendrich"
+    ],
+    "explanation": "Bilgeri comes from Hohenems and also makes films."
+   },
+   "de": {
+    "question": "Welcher Musiker aus Vorarlberg landete 1981 mit „Video Life“ einen Hit?",
+    "answer": "Reinhold Bilgeri",
+    "wrong": [
+     "Falco",
+     "Wolfgang Ambros",
+     "Rainhard Fendrich"
+    ],
+    "explanation": "Bilgeri stammt aus Hohenems und dreht auch Filme."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0092",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bregenz",
+    "Religion"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which saint, later Bishop of Constance, was born in Bregenz and gave his name to a mountain?",
+    "answer": "Saint Gebhard",
+    "wrong": [
+     "Saint Gall",
+     "Saint Columbanus",
+     "Saint Martin"
+    ],
+    "explanation": "On the Gebhardsberg stand the ruins of Hohenbregenz Castle with an inn."
+   },
+   "de": {
+    "question": "Welcher Heilige, später Bischof von Konstanz, wurde in Bregenz geboren und gab einem Berg seinen Namen?",
+    "answer": "Der heilige Gebhard",
+    "wrong": [
+     "Der heilige Gallus",
+     "Der heilige Kolumban",
+     "Der heilige Martin"
+    ],
+    "explanation": "Auf dem Gebhardsberg stehen die Reste der Burg Hohenbregenz mit einem Gasthaus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0093",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Dornbirn",
+    "Wirtschaft"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which big trade fair takes place in Dornbirn every year?",
+    "answer": "The Dornbirn Fair",
+    "wrong": [
+     "Green Week",
+     "IFA",
+     "Vienna Autoshow"
+    ],
+    "explanation": "It began in 1949 as an export fair for the textile industry."
+   },
+   "de": {
+    "question": "Welche große Fachmesse findet jedes Jahr in Dornbirn statt?",
+    "answer": "Die Dornbirner Messe",
+    "wrong": [
+     "Die Grüne Woche",
+     "Die IFA",
+     "Die Vienna Autoshow"
+    ],
+    "explanation": "Sie begann 1949 als Exportmesse der Textilindustrie."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0094",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "hard",
+   "tags": [
+    "Berge",
+    "Brandnertal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which highest peak of the Rätikon towers over the Lünersee?",
+    "answer": "Schesaplana",
+    "wrong": [
+     "Zimba",
+     "Piz Buin",
+     "Rote Wand"
+    ],
+    "explanation": "It is almost 3,000 metres high and lies on the border with Switzerland."
+   },
+   "de": {
+    "question": "Welcher höchste Gipfel des Rätikon thront über dem Lünersee?",
+    "answer": "Die Schesaplana",
+    "wrong": [
+     "Die Zimba",
+     "Der Piz Buin",
+     "Die Rote Wand"
+    ],
+    "explanation": "Sie ist knapp 3000 Meter hoch und liegt an der Grenze zur Schweiz."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0095",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Wirtschaft",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which logistics company from Lauterach is considered one of the oldest transport companies in the world?",
+    "answer": "Gebrüder Weiss",
+    "wrong": [
+     "Kuehne + Nagel",
+     "Schenker",
+     "Quehenberger"
+    ],
+    "explanation": "Its roots go back to the “Milan couriers” who carried goods across the Alps."
+   },
+   "de": {
+    "question": "Welches Logistikunternehmen aus Lauterach gilt als eines der ältesten Transportunternehmen der Welt?",
+    "answer": "Gebrüder Weiss",
+    "wrong": [
+     "Kühne + Nagel",
+     "Schenker",
+     "Quehenberger"
+    ],
+    "explanation": "Seine Wurzeln reichen bis zu den „Mailänder Boten“ zurück, die Waren über die Alpen brachten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0096",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Wirtschaft",
+    "Dornbirn"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which lighting company is based in Dornbirn?",
+    "answer": "Zumtobel",
+    "wrong": [
+     "Osram",
+     "Philips",
+     "Swarovski"
+    ],
+    "explanation": "Zumtobel lights hang in museums, offices and airports around the world."
+   },
+   "de": {
+    "question": "Welches Lichtunternehmen hat seinen Sitz in Dornbirn?",
+    "answer": "Zumtobel",
+    "wrong": [
+     "Osram",
+     "Philips",
+     "Swarovski"
+    ],
+    "explanation": "Zumtobel-Leuchten hängen in Museen, Büros und Flughäfen in aller Welt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0097",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bevölkerung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "About how many people live in Vorarlberg?",
+    "answer": "About 400,000",
+    "wrong": [
+     "About 150,000",
+     "About 800,000",
+     "About 1.2 million"
+    ],
+    "explanation": "At the end of 2024 there were just over 410,000."
+   },
+   "de": {
+    "question": "Wie viele Menschen leben ungefähr in Vorarlberg?",
+    "answer": "Rund 400.000",
+    "wrong": [
+     "Rund 150.000",
+     "Rund 800.000",
+     "Rund 1,2 Millionen"
+    ],
+    "explanation": "Ende 2024 waren es gut 410.000."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0098",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Bodensee",
+    "Nachbarn"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Bavarian town lies just a few kilometres from Bregenz on Lake Constance?",
+    "answer": "Lindau",
+    "wrong": [
+     "Konstanz",
+     "Friedrichshafen",
+     "Überlingen"
+    ],
+    "explanation": "Lindau’s old town is on an island and belongs to Bavaria."
+   },
+   "de": {
+    "question": "Welche bayerische Stadt liegt nur wenige Kilometer von Bregenz entfernt am Bodensee?",
+    "answer": "Lindau",
+    "wrong": [
+     "Konstanz",
+     "Friedrichshafen",
+     "Überlingen"
+    ],
+    "explanation": "Die Lindauer Altstadt liegt auf einer Insel und gehört zu Bayern."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0099",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Essen",
+    "Käse"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the mountain cheese made only in summer on alpine pastures called?",
+    "answer": "Alpkäse (alpine cheese)",
+    "wrong": [
+     "Grey cheese",
+     "Tilsit",
+     "Emmental"
+    ],
+    "explanation": "Vorarlberg alpine cheese and mountain cheese have protected designations of origin."
+   },
+   "de": {
+    "question": "Wie heißt der Bergkäse, der nur im Sommer auf den Alpen hergestellt wird?",
+    "answer": "Alpkäse",
+    "wrong": [
+     "Graukäse",
+     "Tilsiter",
+     "Emmentaler"
+    ],
+    "explanation": "Vorarlberger Alpkäse und Bergkäse sind als Herkunftsbezeichnungen geschützt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "vb-0100",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Brauchtum",
+    "Bregenzerwald"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which autumn custom brings decorated cattle down from the alpine pasture?",
+    "answer": "The Alpabtrieb (cattle drive)",
+    "wrong": [
+     "The spring cattle drive",
+     "The cattle race",
+     "The cow dance"
+    ],
+    "explanation": "The cows wear wreaths and large bells if the summer passed without mishap."
+   },
+   "de": {
+    "question": "Welcher Volksbrauch im Herbst führt das Vieh geschmückt von der Alp ins Tal?",
+    "answer": "Der Alpabtrieb",
+    "wrong": [
+     "Der Almauftrieb",
+     "Der Viehscheid-Lauf",
+     "Der Kuhreigen"
+    ],
+    "explanation": "Die Kühe tragen Kränze und große Glocken, wenn der Sommer ohne Unglück verlief."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}

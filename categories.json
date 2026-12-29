@@ -108,6 +108,13 @@
       "special": true
     },
     {
+      "id": "suedtirol",
+      "de": "Südtirol",
+      "en": "South Tyrol",
+      "icon": "🍎",
+      "special": true
+    },
+    {
       "id": "mundart",
       "de": "Mundart",
       "en": "Dialect",
@@ -126,6 +133,7 @@
     "Lokales Wissen",
     "Rotterdam",
     "Niederlande",
-    "Triest"
+    "Triest",
+    "Südtirol"
   ]
 }

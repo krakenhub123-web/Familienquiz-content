@@ -1,0 +1,4260 @@
+{
+ "id": "suedtirol-01",
+ "title": "Südtirol",
+ "questions": [
+  {
+   "id": "st-0001",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Städte"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the capital of South Tyrol?",
+    "answer": "Bolzano",
+    "wrong": [
+     "Merano",
+     "Brixen",
+     "Trento"
+    ],
+    "explanation": "In German it is called Bozen."
+   },
+   "de": {
+    "question": "Wie heißt die Landeshauptstadt von Südtirol?",
+    "answer": "Bozen",
+    "wrong": [
+     "Meran",
+     "Brixen",
+     "Trient"
+    ],
+    "explanation": "Auf Italienisch heißt sie Bolzano."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0002",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Geschichte"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which country does South Tyrol belong to today?",
+    "answer": "Italy",
+    "wrong": [
+     "Austria",
+     "Switzerland",
+     "Germany"
+    ],
+    "explanation": "Until 1918 it belonged to Austria-Hungary."
+   },
+   "de": {
+    "question": "Zu welchem Staat gehört Südtirol heute?",
+    "answer": "Zu Italien",
+    "wrong": [
+     "Zu Österreich",
+     "Zur Schweiz",
+     "Zu Deutschland"
+    ],
+    "explanation": "Bis 1918 gehörte es zu Österreich-Ungarn."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0003",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which three languages are official in South Tyrol?",
+    "answer": "German, Italian and Ladin",
+    "wrong": [
+     "German, Italian and Romansh",
+     "German, Italian and Slovene",
+     "German, Italian and English"
+    ],
+    "explanation": "Ladin is official where the Ladins live, mainly in Val Gardena and Val Badia."
+   },
+   "de": {
+    "question": "Welche drei Sprachen sind in Südtirol Amtssprachen?",
+    "answer": "Deutsch, Italienisch und Ladinisch",
+    "wrong": [
+     "Deutsch, Italienisch und Rätoromanisch",
+     "Deutsch, Italienisch und Slowenisch",
+     "Deutsch, Italienisch und Englisch"
+    ],
+    "explanation": "Ladinisch ist dort Amtssprache, wo die Ladiner leben, vor allem in Gröden und im Gadertal."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0004",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Bevölkerung"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to the 2024 language census, what share of South Tyroleans belong to the German-speaking group?",
+    "answer": "Just over two thirds",
+    "wrong": [
+     "About a third",
+     "About half",
+     "Over 90 per cent"
+    ],
+    "explanation": "It was 68.6 per cent, along with 27 per cent Italian speakers and 4.4 per cent Ladin speakers."
+   },
+   "de": {
+    "question": "Wie viele Südtiroler gehörten 2024 laut Sprachgruppenzählung zur deutschen Sprachgruppe?",
+    "answer": "Gut zwei Drittel",
+    "wrong": [
+     "Etwa ein Drittel",
+     "Etwa die Hälfte",
+     "Über 90 Prozent"
+    ],
+    "explanation": "Es waren 68,6 Prozent. Dazu kamen 27 Prozent Italiener und 4,4 Prozent Ladiner."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0005",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Ladiner"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which two South Tyrolean valleys is Ladin mainly spoken?",
+    "answer": "Val Gardena and Val Badia",
+    "wrong": [
+     "Val Venosta and Val Passiria",
+     "Valle Aurina and Val Pusteria",
+     "Val Sarentino and Val d’Ultimo"
+    ],
+    "explanation": "Ladins also live in Val di Fassa, Livinallongo and Cortina, which are not part of South Tyrol."
+   },
+   "de": {
+    "question": "In welchen beiden Südtiroler Tälern wird vor allem Ladinisch gesprochen?",
+    "answer": "Gröden und Gadertal",
+    "wrong": [
+     "Vinschgau und Passeier",
+     "Ahrntal und Pustertal",
+     "Sarntal und Ultental"
+    ],
+    "explanation": "Ladiner leben auch im Fassatal, in Buchenstein und in Cortina, die aber nicht zu Südtirol gehören."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0006",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Politik",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which province forms the region of Trentino-South Tyrol together with South Tyrol?",
+    "answer": "Trento",
+    "wrong": [
+     "Belluno",
+     "Sondrio",
+     "Verona"
+    ],
+    "explanation": "Both provinces are autonomous and run many affairs themselves."
+   },
+   "de": {
+    "question": "Mit welcher Provinz bildet Südtirol die Region Trentino-Südtirol?",
+    "answer": "Mit Trient",
+    "wrong": [
+     "Mit Belluno",
+     "Mit Sondrio",
+     "Mit Verona"
+    ],
+    "explanation": "Beide Provinzen sind autonom und regeln vieles selbst."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0007",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Geografie",
+    "Grenzen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which two countries border South Tyrol?",
+    "answer": "Austria and Switzerland",
+    "wrong": [
+     "Austria and Germany",
+     "Switzerland and Liechtenstein",
+     "Austria and Slovenia"
+    ],
+    "explanation": "In the west, the Vinschgau borders the Swiss canton of Graubünden."
+   },
+   "de": {
+    "question": "An welche beiden Staaten grenzt Südtirol?",
+    "answer": "Österreich und die Schweiz",
+    "wrong": [
+     "Österreich und Deutschland",
+     "Die Schweiz und Liechtenstein",
+     "Österreich und Slowenien"
+    ],
+    "explanation": "Im Westen grenzt der Vinschgau an den Kanton Graubünden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0008",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Verkehr",
+    "Grenzen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which pass links South Tyrol with Tyrol’s Wipptal and is the lowest crossing of the main Alpine ridge?",
+    "answer": "The Brenner Pass",
+    "wrong": [
+     "The Reschen Pass",
+     "The Timmelsjoch",
+     "The Jaufen Pass"
+    ],
+    "explanation": "At just over 1,370 metres, it has been one of the most important Alpine routes since Roman times."
+   },
+   "de": {
+    "question": "Welcher Pass verbindet Südtirol mit dem Tiroler Wipptal und ist der niedrigste Übergang über den Alpenhauptkamm?",
+    "answer": "Der Brenner",
+    "wrong": [
+     "Der Reschenpass",
+     "Das Timmelsjoch",
+     "Der Jaufenpass"
+    ],
+    "explanation": "Mit gut 1370 Metern ist er seit der Römerzeit eine der wichtigsten Alpenrouten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0009",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Verkehr",
+    "Bahn"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which two places does the Brenner Base Tunnel, now under construction, connect?",
+    "answer": "Innsbruck and Fortezza",
+    "wrong": [
+     "Innsbruck and Bolzano",
+     "Vipiteno and Brixen",
+     "Landeck and Merano"
+    ],
+    "explanation": "Including the Innsbruck bypass, it will be the longest underground railway link in the world."
+   },
+   "de": {
+    "question": "Welche beiden Orte verbindet der Brenner-Basistunnel, der gerade gebaut wird?",
+    "answer": "Innsbruck und Franzensfeste",
+    "wrong": [
+     "Innsbruck und Bozen",
+     "Sterzing und Brixen",
+     "Landeck und Meran"
+    ],
+    "explanation": "Mit der Umfahrung von Innsbruck wird er die längste unterirdische Eisenbahnverbindung der Welt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0010",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Under which treaty did South Tyrol go to Italy in 1919?",
+    "answer": "The Treaty of Saint-Germain",
+    "wrong": [
+     "The Treaty of Versailles",
+     "The Congress of Vienna",
+     "The Peace of Pressburg"
+    ],
+    "explanation": "Italy had already been promised the territory up to the Brenner in the secret Treaty of London in 1915."
+   },
+   "de": {
+    "question": "Mit welchem Vertrag kam Südtirol 1919 zu Italien?",
+    "answer": "Mit dem Vertrag von Saint-Germain",
+    "wrong": [
+     "Mit dem Vertrag von Versailles",
+     "Mit dem Wiener Kongress",
+     "Mit dem Frieden von Pressburg"
+    ],
+    "explanation": "Italien hatte das Gebiet bis zum Brenner schon 1915 im geheimen Londoner Vertrag zugesagt bekommen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0011",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did South Tyroleans have to decide in the 1939 “Option”?",
+    "answer": "Whether to emigrate to the German Reich or stay in Italy",
+    "wrong": [
+     "Whether South Tyrol returns to Austria",
+     "Which language is used in schools",
+     "Whether to go to war"
+    ],
+    "explanation": "Hitler and Mussolini agreed on it. The vast majority opted for Germany, and some 70,000 actually emigrated."
+   },
+   "de": {
+    "question": "Was mussten die Südtiroler bei der „Option“ von 1939 entscheiden?",
+    "answer": "Ob sie ins Deutsche Reich auswandern oder in Italien bleiben",
+    "wrong": [
+     "Ob Südtirol zu Österreich zurückkehrt",
+     "Welche Sprache in den Schulen gilt",
+     "Ob sie in den Krieg ziehen"
+    ],
+    "explanation": "Hitler und Mussolini hatten das vereinbart. Die große Mehrheit optierte für Deutschland, gut 70.000 wanderten tatsächlich aus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0012",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Geschichte",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Italian nationalist invented Italian names for almost every place in South Tyrol?",
+    "answer": "Ettore Tolomei",
+    "wrong": [
+     "Gabriele D’Annunzio",
+     "Benito Mussolini",
+     "Giuseppe Garibaldi"
+    ],
+    "explanation": "Many of his names are still official today, such as Vipiteno for Sterzing."
+   },
+   "de": {
+    "question": "Welcher italienische Nationalist erfand für fast alle Südtiroler Orte italienische Namen?",
+    "answer": "Ettore Tolomei",
+    "wrong": [
+     "Gabriele D’Annunzio",
+     "Benito Mussolini",
+     "Giuseppe Garibaldi"
+    ],
+    "explanation": "Viele seiner Namen sind bis heute amtlich, etwa Vipiteno für Sterzing."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0013",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Sprache",
+    "Städte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Italian name of Sterzing?",
+    "answer": "Vipiteno",
+    "wrong": [
+     "Bressanone",
+     "Brunico",
+     "Chiusa"
+    ],
+    "explanation": "Bressanone is Brixen, Brunico is Bruneck and Chiusa is Klausen."
+   },
+   "de": {
+    "question": "Wie heißt Sterzing auf Italienisch?",
+    "answer": "Vipiteno",
+    "wrong": [
+     "Bressanone",
+     "Brunico",
+     "Chiusa"
+    ],
+    "explanation": "Bressanone ist Brixen, Brunico ist Bruneck und Chiusa ist Klausen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0014",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Geschichte",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What were the “catacomb schools” in South Tyrol?",
+    "answer": "Secret schools teaching in German",
+    "wrong": [
+     "Schools in caves",
+     "Monastery schools for priests",
+     "Schools for mountain guides"
+    ],
+    "explanation": "Under Fascism, German was banned in schools. Children learned it secretly in living rooms and cellars."
+   },
+   "de": {
+    "question": "Was waren die „Katakombenschulen“ in Südtirol?",
+    "answer": "Heimliche Schulen in deutscher Sprache",
+    "wrong": [
+     "Schulen in Höhlen",
+     "Klosterschulen für Priester",
+     "Schulen für Bergführer"
+    ],
+    "explanation": "Unter dem Faschismus war Deutsch an den Schulen verboten. Kinder lernten es heimlich in Stuben und Kellern."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0015",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Geschichte",
+    "Politik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which 1946 agreement laid the foundation for South Tyrol’s autonomy?",
+    "answer": "The Gruber–De Gasperi Agreement",
+    "wrong": [
+     "The Austrian State Treaty",
+     "The Munich Agreement",
+     "The Treaties of Rome"
+    ],
+    "explanation": "The foreign ministers of Austria and Italy signed it in Paris."
+   },
+   "de": {
+    "question": "Welches Abkommen von 1946 legte den Grundstein für die Südtiroler Autonomie?",
+    "answer": "Das Gruber-De-Gasperi-Abkommen",
+    "wrong": [
+     "Der Staatsvertrag",
+     "Das Münchner Abkommen",
+     "Die Römischen Verträge"
+    ],
+    "explanation": "Die Außenminister Österreichs und Italiens unterzeichneten es in Paris."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0016",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Geschichte",
+    "Politik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which year did the second Autonomy Statute come into force, giving South Tyrol wide self-government?",
+    "answer": "1972",
+    "wrong": [
+     "1948",
+     "1992",
+     "2001"
+    ],
+    "explanation": "In 1992 Austria and Italy declared their dispute before the United Nations settled."
+   },
+   "de": {
+    "question": "In welchem Jahr trat das zweite Autonomiestatut in Kraft, das Südtirol weitgehende Selbstverwaltung brachte?",
+    "answer": "1972",
+    "wrong": [
+     "1948",
+     "1992",
+     "2001"
+    ],
+    "explanation": "1992 erklärten Österreich und Italien den Streit vor den Vereinten Nationen für beendet."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0017",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Politik",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which governor is known as the “father of South Tyrolean autonomy”?",
+    "answer": "Silvius Magnago",
+    "wrong": [
+     "Luis Durnwalder",
+     "Arno Kompatscher",
+     "Andreas Hofer"
+    ],
+    "explanation": "Magnago governed from 1960 to 1989 and negotiated the “Package” with Rome."
+   },
+   "de": {
+    "question": "Welcher Landeshauptmann gilt als „Vater der Südtiroler Autonomie“?",
+    "answer": "Silvius Magnago",
+    "wrong": [
+     "Luis Durnwalder",
+     "Arno Kompatscher",
+     "Andreas Hofer"
+    ],
+    "explanation": "Magnago regierte von 1960 bis 1989 und handelte das „Paket“ mit Rom aus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0018",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Politik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which party has governed South Tyrol almost continuously since 1945?",
+    "answer": "The South Tyrolean People’s Party (SVP)",
+    "wrong": [
+     "The Lega",
+     "The Freedom Party",
+     "The Greens"
+    ],
+    "explanation": "The SVP has provided every governor since 1948."
+   },
+   "de": {
+    "question": "Welche Partei hat Südtirol seit 1945 fast immer regiert?",
+    "answer": "Die Südtiroler Volkspartei",
+    "wrong": [
+     "Die Lega",
+     "Die Freiheitlichen",
+     "Die Grünen"
+    ],
+    "explanation": "Die SVP stellt seit 1948 jeden Landeshauptmann."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0019",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Ötzi",
+    "Museen"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where is the glacier mummy Ötzi on display today?",
+    "answer": "The Archaeological Museum in Bolzano",
+    "wrong": [
+     "The Natural History Museum in Vienna",
+     "The University of Innsbruck",
+     "The Ötztal local museum"
+    ],
+    "explanation": "He lies there in a cold cell at minus six degrees, which you can see through a small window."
+   },
+   "de": {
+    "question": "Wo ist die Gletschermumie Ötzi heute ausgestellt?",
+    "answer": "Im Archäologiemuseum in Bozen",
+    "wrong": [
+     "Im Naturhistorischen Museum in Wien",
+     "In der Universität Innsbruck",
+     "Im Ötztaler Heimatmuseum"
+    ],
+    "explanation": "Er liegt dort in einer Kühlzelle bei minus sechs Grad, die man durch ein kleines Fenster sieht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0020",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Ötzi",
+    "Grenzen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why does Ötzi belong to Italy rather than Austria?",
+    "answer": "He lay just on the Italian side of the border",
+    "wrong": [
+     "Italy bought him",
+     "A court drew lots",
+     "He was found in Bolzano"
+    ],
+    "explanation": "At the Tisenjoch, a new survey showed that the site lies about 90 metres on the South Tyrolean side."
+   },
+   "de": {
+    "question": "Warum gehört Ötzi Italien und nicht Österreich?",
+    "answer": "Er lag knapp auf der italienischen Seite der Grenze",
+    "wrong": [
+     "Italien hat ihn gekauft",
+     "Ein Gericht hat gelost",
+     "Er wurde in Bozen gefunden"
+    ],
+    "explanation": "Am Tisenjoch zeigte eine neue Vermessung: Der Fundort liegt rund 90 Meter auf Südtiroler Seite."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0021",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Ötzi"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who found Ötzi in September 1991?",
+    "answer": "A hiking couple from Nuremberg",
+    "wrong": [
+     "A mountain guide from Merano",
+     "A research team from Innsbruck",
+     "Two shepherds"
+    ],
+    "explanation": "Erika and Helmut Simon spotted the body in the melting ice. At first he was thought to be a climber who had died in an accident."
+   },
+   "de": {
+    "question": "Wer fand Ötzi im September 1991?",
+    "answer": "Ein Wanderpaar aus Nürnberg",
+    "wrong": [
+     "Ein Bergführer aus Meran",
+     "Ein Forschungsteam aus Innsbruck",
+     "Zwei Schafhirten"
+    ],
+    "explanation": "Erika und Helmut Simon entdeckten den Körper im schmelzenden Eis. Zuerst hielt man ihn für einen verunglückten Bergsteiger."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0022",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Ötzi",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did Ötzi die of around 5,300 years ago?",
+    "answer": "An arrow shot into his shoulder",
+    "wrong": [
+     "Freezing to death",
+     "Falling into a crevasse",
+     "An avalanche"
+    ],
+    "explanation": "The arrowhead was only discovered on X-rays in 2001."
+   },
+   "de": {
+    "question": "Woran starb Ötzi vor rund 5300 Jahren?",
+    "answer": "An einem Pfeilschuss in die Schulter",
+    "wrong": [
+     "An Erfrierung",
+     "Er stürzte in eine Gletscherspalte",
+     "An einer Lawine"
+    ],
+    "explanation": "Die Pfeilspitze wurde erst 2001 auf Röntgenbildern entdeckt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0023",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Ötzi",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What meat had Ötzi eaten shortly before he died?",
+    "answer": "Ibex",
+    "wrong": [
+     "Deer",
+     "Bear",
+     "Pork"
+    ],
+    "explanation": "His stomach also contained einkorn, an ancient type of wheat."
+   },
+   "de": {
+    "question": "Welches Fleisch hatte Ötzi kurz vor seinem Tod gegessen?",
+    "answer": "Steinbock",
+    "wrong": [
+     "Hirsch",
+     "Bär",
+     "Schwein"
+    ],
+    "explanation": "In seinem Magen fand man außerdem Einkorn, eine alte Getreideart."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0024",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Ötzi",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What was the most valuable tool Ötzi carried?",
+    "answer": "An axe with a copper blade",
+    "wrong": [
+     "An iron sword",
+     "A bronze helmet",
+     "A steel knife"
+    ],
+    "explanation": "The copper came from present-day Tuscany. Iron was not yet known at the time."
+   },
+   "de": {
+    "question": "Was trug Ötzi als wertvollstes Werkzeug bei sich?",
+    "answer": "Ein Beil mit Kupferklinge",
+    "wrong": [
+     "Ein Eisenschwert",
+     "Einen Bronzehelm",
+     "Ein Messer aus Stahl"
+    ],
+    "explanation": "Das Kupfer stammte aus der heutigen Toskana. Eisen kannte man damals noch nicht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0025",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Dolomiten",
+    "Natur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Since when have the Dolomites been a UNESCO World Natural Heritage Site?",
+    "answer": "Since 2009",
+    "wrong": [
+     "Since 1972",
+     "Since 1995",
+     "Since 2019"
+    ],
+    "explanation": "Nine mountain groups in five provinces are included."
+   },
+   "de": {
+    "question": "Seit wann gehören die Dolomiten zum UNESCO-Weltnaturerbe?",
+    "answer": "Seit 2009",
+    "wrong": [
+     "Seit 1972",
+     "Seit 1995",
+     "Seit 2019"
+    ],
+    "explanation": "Neun Gebirgsgruppen in fünf Provinzen gehören dazu."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0026",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Dolomiten",
+    "Wissenschaft"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Who are the Dolomites named after?",
+    "answer": "A French geologist",
+    "wrong": [
+     "A Roman emperor",
+     "A female saint",
+     "A Ladin king"
+    ],
+    "explanation": "Déodat de Dolomieu studied the rock in the late 18th century. It was later named dolomite in his honour."
+   },
+   "de": {
+    "question": "Nach wem sind die Dolomiten benannt?",
+    "answer": "Nach einem französischen Geologen",
+    "wrong": [
+     "Nach einem römischen Kaiser",
+     "Nach einer Heiligen",
+     "Nach einem ladinischen König"
+    ],
+    "explanation": "Déodat de Dolomieu untersuchte Ende des 18. Jahrhunderts das Gestein. Später nannte man es ihm zu Ehren Dolomit."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0027",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Dolomiten",
+    "Berge"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are the three famous rock towers on the border between South Tyrol and Veneto called?",
+    "answer": "Tre Cime di Lavaredo (Three Peaks)",
+    "wrong": [
+     "Three Sisters",
+     "Three Brothers",
+     "Three Kings"
+    ],
+    "explanation": "The Cima Grande is almost 3,000 metres high. In the First World War the front line ran here."
+   },
+   "de": {
+    "question": "Wie heißen die drei berühmten Felstürme an der Grenze zwischen Südtirol und Venetien?",
+    "answer": "Drei Zinnen",
+    "wrong": [
+     "Drei Schwestern",
+     "Drei Brüder",
+     "Drei Könige"
+    ],
+    "explanation": "Die Große Zinne ist knapp 3000 Meter hoch. Im Ersten Weltkrieg verlief hier die Front."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0028",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Berge"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the highest mountain in South Tyrol?",
+    "answer": "The Ortler",
+    "wrong": [
+     "The Schlern",
+     "The Marmolada",
+     "The Wildspitze"
+    ],
+    "explanation": "At 3,905 metres it was also the highest mountain in Austria-Hungary until 1918."
+   },
+   "de": {
+    "question": "Welcher ist der höchste Berg Südtirols?",
+    "answer": "Der Ortler",
+    "wrong": [
+     "Der Schlern",
+     "Die Marmolata",
+     "Die Wildspitze"
+    ],
+    "explanation": "Mit 3905 Metern war er bis 1918 auch der höchste Berg Österreich-Ungarns."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0029",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Berge",
+    "Dolomiten",
+    "Sagen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which mountain with a striking silhouette is considered South Tyrol’s symbol, above the Seiser Alm?",
+    "answer": "The Schlern",
+    "wrong": [
+     "The Ortler",
+     "The Plattkofel",
+     "The Peitlerkofel"
+    ],
+    "explanation": "According to legend, witches used to meet on the Schlern."
+   },
+   "de": {
+    "question": "Welcher Berg mit markanter Silhouette gilt als Wahrzeichen Südtirols über der Seiser Alm?",
+    "answer": "Der Schlern",
+    "wrong": [
+     "Der Ortler",
+     "Der Plattkofel",
+     "Der Peitlerkofel"
+    ],
+    "explanation": "Der Sage nach trafen sich auf dem Schlern die Hexen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0030",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Natur",
+    "Dolomiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which South Tyrolean pasture is considered the largest high alpine pasture in Europe?",
+    "answer": "The Seiser Alm (Alpe di Siusi)",
+    "wrong": [
+     "The Villanderer Alm",
+     "The Plose",
+     "The Rodenecker Alm"
+    ],
+    "explanation": "It covers more than 50 square kilometres."
+   },
+   "de": {
+    "question": "Welche Südtiroler Alm gilt als die größte Hochalm Europas?",
+    "answer": "Die Seiser Alm",
+    "wrong": [
+     "Die Villanderer Alm",
+     "Die Plose",
+     "Die Rodenecker Alm"
+    ],
+    "explanation": "Sie ist über 50 Quadratkilometer groß."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0031",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Sagen",
+    "Dolomiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "According to legend, which dwarf king owned the Rosengarten?",
+    "answer": "King Laurin",
+    "wrong": [
+     "King Alberich",
+     "King Goldemar",
+     "King Oberon"
+    ],
+    "explanation": "Laurin cursed his garden so nobody could see it by day or by night. He forgot dusk, which is why the mountain glows red."
+   },
+   "de": {
+    "question": "Welchem Zwergenkönig gehörte der Sage nach der Rosengarten?",
+    "answer": "König Laurin",
+    "wrong": [
+     "König Alberich",
+     "König Goldemar",
+     "König Oberon"
+    ],
+    "explanation": "Laurin verfluchte seinen Garten, damit ihn weder bei Tag noch bei Nacht jemand sehe. Er vergaß die Dämmerung, deshalb glüht der Berg rot."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0032",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Dolomiten",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the Ladin word for the red glow of the Dolomites at sunset?",
+    "answer": "Enrosadira",
+    "wrong": [
+     "Alpenglühen",
+     "Rosatramonto",
+     "Fuocorosso"
+    ],
+    "explanation": "In German it is called Alpenglühen."
+   },
+   "de": {
+    "question": "Wie nennt man das rote Leuchten der Dolomiten bei Sonnenuntergang auf Ladinisch?",
+    "answer": "Enrosadira",
+    "wrong": [
+     "Alpenglühen",
+     "Rosatramonto",
+     "Fuocorosso"
+    ],
+    "explanation": "Auf Deutsch spricht man vom Alpenglühen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0033",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Dolomiten",
+    "Pässe"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which four passes do you go around on the Sellaronda?",
+    "answer": "Gardena, Sella, Pordoi and Campolongo passes",
+    "wrong": [
+     "Brenner, Reschen, Jaufen and Timmelsjoch",
+     "Stelvio, Gavia, Tonale and Mendola",
+     "Falzarego, Giau, Valparola and Staulanza"
+    ],
+    "explanation": "The circuit around the Sella massif is done on skis in winter and by bike in summer."
+   },
+   "de": {
+    "question": "Welche vier Pässe umrundet man bei der Sellaronda?",
+    "answer": "Grödner Joch, Sellajoch, Pordoijoch und Campolongo",
+    "wrong": [
+     "Brenner, Reschen, Jaufen und Timmelsjoch",
+     "Stilfser Joch, Gavia, Tonale und Mendel",
+     "Falzarego, Giau, Valparola und Staulanza"
+    ],
+    "explanation": "Die Runde um den Sellastock geht im Winter auf Ski und im Sommer mit dem Rad."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0034",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Persönlichkeiten",
+    "Berge"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which South Tyrolean valley does the mountaineer Reinhold Messner come from?",
+    "answer": "Villnöss (Val di Funes)",
+    "wrong": [
+     "Valle Aurina",
+     "Val Passiria",
+     "Val d’Ultimo"
+    ],
+    "explanation": "As a child he learned to climb on the Odle peaks above the valley."
+   },
+   "de": {
+    "question": "Aus welchem Südtiroler Tal stammt der Bergsteiger Reinhold Messner?",
+    "answer": "Aus Villnöß",
+    "wrong": [
+     "Aus dem Ahrntal",
+     "Aus dem Passeier",
+     "Aus dem Ultental"
+    ],
+    "explanation": "An den Geislerspitzen über dem Tal lernte er als Kind klettern."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0035",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Persönlichkeiten",
+    "Berge"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What did Reinhold Messner achieve for the first time on Mount Everest in 1978?",
+    "answer": "The ascent without bottled oxygen",
+    "wrong": [
+     "The winter ascent",
+     "The ski descent",
+     "The ascent via the north face"
+    ],
+    "explanation": "He climbed with the Tyrolean Peter Habeler. By 1986 he had become the first person to climb all fourteen 8,000-metre peaks."
+   },
+   "de": {
+    "question": "Was gelang Reinhold Messner 1978 am Mount Everest erstmals?",
+    "answer": "Der Aufstieg ohne Flaschensauerstoff",
+    "wrong": [
+     "Die Besteigung im Winter",
+     "Die Abfahrt mit Ski",
+     "Der Aufstieg über die Nordwand"
+    ],
+    "explanation": "Er stieg zusammen mit dem Tiroler Peter Habeler auf. 1986 hatte er als Erster alle vierzehn Achttausender bestiegen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0036",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Architektur",
+    "Museen",
+    "Messner"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which architect designed the Messner Mountain Museum on the Kronplatz?",
+    "answer": "Zaha Hadid",
+    "wrong": [
+     "Kazuyo Sejima",
+     "Lina Bo Bardi",
+     "Annabelle Selldorf"
+    ],
+    "explanation": "The museum, opened in 2015, is almost entirely inside the mountain. Only periscope-like windows stick out."
+   },
+   "de": {
+    "question": "Welche Architektin entwarf das Messner Mountain Museum auf dem Kronplatz?",
+    "answer": "Zaha Hadid",
+    "wrong": [
+     "Kazuyo Sejima",
+     "Lina Bo Bardi",
+     "Annabelle Selldorf"
+    ],
+    "explanation": "Das 2015 eröffnete Museum steckt fast ganz im Berg. Nur Fenster wie Periskope ragen heraus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0037",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Flüsse",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the main river of South Tyrol?",
+    "answer": "The Adige (Etsch)",
+    "wrong": [
+     "The Isarco (Eisack)",
+     "The Rienza (Rienz)",
+     "The Inn"
+    ],
+    "explanation": "After the Po, it is Italy’s second-longest river and flows into the Adriatic."
+   },
+   "de": {
+    "question": "Wie heißt der Hauptfluss Südtirols?",
+    "answer": "Die Etsch",
+    "wrong": [
+     "Der Eisack",
+     "Die Rienz",
+     "Der Inn"
+    ],
+    "explanation": "Nach dem Po ist sie der zweitlängste Fluss Italiens und mündet in die Adria."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0038",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Flüsse",
+    "Geografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which river rises in South Tyrol and flows through Austria to the Danube?",
+    "answer": "The Drava (Drau)",
+    "wrong": [
+     "The Mura",
+     "The Enns",
+     "The Inn"
+    ],
+    "explanation": "The Drava rises on the Toblach plain and flows through East Tyrol and Carinthia."
+   },
+   "de": {
+    "question": "Welcher Fluss entspringt in Südtirol und fließt über Österreich bis zur Donau?",
+    "answer": "Die Drau",
+    "wrong": [
+     "Die Mur",
+     "Die Enns",
+     "Der Inn"
+    ],
+    "explanation": "Die Drau entspringt am Toblacher Feld und fließt durch Osttirol und Kärnten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0039",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which village was the Tyrolean freedom fighter Andreas Hofer born?",
+    "answer": "San Leonardo in Passiria (St. Leonhard in Passeier)",
+    "wrong": [
+     "Innsbruck",
+     "Merano",
+     "Brixen"
+    ],
+    "explanation": "He ran the inn at the Sandhof and was therefore called “the Sandwirt”."
+   },
+   "de": {
+    "question": "In welchem Dorf ist der Tiroler Freiheitskämpfer Andreas Hofer geboren?",
+    "answer": "St. Leonhard in Passeier",
+    "wrong": [
+     "Innsbruck",
+     "Meran",
+     "Brixen"
+    ],
+    "explanation": "Er war Wirt am Sandhof und hieß deshalb „der Sandwirt“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0040",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Geschichte",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which city was Andreas Hofer executed by firing squad in 1810?",
+    "answer": "Mantua",
+    "wrong": [
+     "Innsbruck",
+     "Verona",
+     "Bolzano"
+    ],
+    "explanation": "He gave the order to fire himself. Today he is buried in Innsbruck’s Court Church."
+   },
+   "de": {
+    "question": "In welcher Stadt wurde Andreas Hofer 1810 erschossen?",
+    "answer": "In Mantua",
+    "wrong": [
+     "In Innsbruck",
+     "In Verona",
+     "In Bozen"
+    ],
+    "explanation": "Er befahl selbst „Feuer!“. Heute liegt er in der Innsbrucker Hofkirche begraben."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0041",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Burgen",
+    "Geschichte",
+    "Meran"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which castle near Merano gave the whole land of Tyrol its name?",
+    "answer": "Tyrol Castle",
+    "wrong": [
+     "Runkelstein Castle",
+     "Taufers Castle",
+     "Juval Castle"
+    ],
+    "explanation": "The Counts of Tyrol took their name from this castle in Dorf Tirol."
+   },
+   "de": {
+    "question": "Welche Burg bei Meran gab dem ganzen Land Tirol seinen Namen?",
+    "answer": "Schloss Tirol",
+    "wrong": [
+     "Schloss Runkelstein",
+     "Burg Taufers",
+     "Schloss Juval"
+    ],
+    "explanation": "Die Grafen von Tirol nannten sich nach dieser Burg in Dorf Tirol."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0042",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Meran",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which empress made Merano famous as a spa town through her stays?",
+    "answer": "Empress Elisabeth (Sisi)",
+    "wrong": [
+     "Maria Theresa",
+     "Empress Zita",
+     "Empress Eugénie"
+    ],
+    "explanation": "She stayed at Trauttmansdorff Castle, which is now famous for its gardens."
+   },
+   "de": {
+    "question": "Welche Kaiserin machte Meran mit ihren Aufenthalten als Kurort berühmt?",
+    "answer": "Kaiserin Elisabeth",
+    "wrong": [
+     "Maria Theresia",
+     "Kaiserin Zita",
+     "Kaiserin Eugénie"
+    ],
+    "explanation": "Sie wohnte auf Schloss Trauttmansdorff, das heute für seine Gärten berühmt ist."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0043",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Meran",
+    "Natur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are the “Waale” along which popular walking trails near Merano run?",
+    "answer": "Old irrigation channels",
+    "wrong": [
+     "Roman roads",
+     "Avalanche walls",
+     "Vineyard terraces"
+    ],
+    "explanation": "They carried water from the streams to the dry meadows and orchards."
+   },
+   "de": {
+    "question": "Was sind die „Waale“, an denen bei Meran beliebte Wanderwege entlangführen?",
+    "answer": "Alte Bewässerungskanäle",
+    "wrong": [
+     "Römische Straßen",
+     "Lawinenschutzmauern",
+     "Weinbergterrassen"
+    ],
+    "explanation": "Sie brachten Wasser von den Bächen zu den trockenen Wiesen und Obstgärten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0044",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Meran",
+    "Literatur",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which writer began his letters to Milena in 1920 while taking a cure in Merano?",
+    "answer": "Franz Kafka",
+    "wrong": [
+     "Rainer Maria Rilke",
+     "Thomas Mann",
+     "Hermann Hesse"
+    ],
+    "explanation": "Kafka had tuberculosis and hoped the mild air of Merano would help."
+   },
+   "de": {
+    "question": "Welcher Schriftsteller begann 1920 bei einem Kuraufenthalt in Meran seine Briefe an Milena?",
+    "answer": "Franz Kafka",
+    "wrong": [
+     "Rainer Maria Rilke",
+     "Thomas Mann",
+     "Hermann Hesse"
+    ],
+    "explanation": "Kafka war an Tuberkulose erkrankt und hoffte auf die milde Luft von Meran."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0045",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Meran",
+    "Literatur",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which poet of the “Gallows Songs” died in Merano in 1914?",
+    "answer": "Christian Morgenstern",
+    "wrong": [
+     "Joachim Ringelnatz",
+     "Wilhelm Busch",
+     "Frank Wedekind"
+    ],
+    "explanation": "He too had come to Merano because of a lung disease."
+   },
+   "de": {
+    "question": "Welcher Dichter der „Galgenlieder“ starb 1914 in Meran?",
+    "answer": "Christian Morgenstern",
+    "wrong": [
+     "Joachim Ringelnatz",
+     "Wilhelm Busch",
+     "Frank Wedekind"
+    ],
+    "explanation": "Auch er war wegen einer Lungenkrankheit nach Meran gekommen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0046",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Meran",
+    "Literatur",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which American poet lived for some years from 1958 at Brunnenburg Castle near Dorf Tirol?",
+    "answer": "Ezra Pound",
+    "wrong": [
+     "T. S. Eliot",
+     "Walt Whitman",
+     "Robert Frost"
+    ],
+    "explanation": "His daughter Mary de Rachewiltz lived there. The castle now houses a farming museum."
+   },
+   "de": {
+    "question": "Welcher amerikanische Dichter lebte ab 1958 einige Jahre auf der Brunnenburg bei Dorf Tirol?",
+    "answer": "Ezra Pound",
+    "wrong": [
+     "T. S. Eliot",
+     "Walt Whitman",
+     "Robert Frost"
+    ],
+    "explanation": "Seine Tochter Mary de Rachewiltz lebte dort. Auf der Burg gibt es heute ein Landwirtschaftsmuseum."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0047",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Tiere",
+    "Meran"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which horse breed comes from a village above Merano?",
+    "answer": "The Haflinger",
+    "wrong": [
+     "The Lipizzaner",
+     "The Noriker",
+     "The Fjord horse"
+    ],
+    "explanation": "Hafling is on the Tschögglberg. The chestnut horses with light manes are now found all over the world."
+   },
+   "de": {
+    "question": "Welche Pferderasse stammt aus einem Dorf oberhalb von Meran?",
+    "answer": "Der Haflinger",
+    "wrong": [
+     "Der Lipizzaner",
+     "Der Noriker",
+     "Der Fjordpony"
+    ],
+    "explanation": "Hafling liegt auf dem Tschögglberg. Die fuchsfarbenen Pferde mit heller Mähne sind heute in aller Welt verbreitet."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0048",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Städte",
+    "Geschichte",
+    "Brixen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which town is considered the oldest town in Tyrol?",
+    "answer": "Brixen (Bressanone)",
+    "wrong": [
+     "Bolzano",
+     "Merano",
+     "Innsbruck"
+    ],
+    "explanation": "Brixen was first mentioned in 901 and was the seat of the prince-bishops for centuries."
+   },
+   "de": {
+    "question": "Welche Stadt gilt als älteste Stadt Tirols?",
+    "answer": "Brixen",
+    "wrong": [
+     "Bozen",
+     "Meran",
+     "Innsbruck"
+    ],
+    "explanation": "Brixen wird 901 erstmals erwähnt und war jahrhundertelang Sitz der Fürstbischöfe."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0049",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Religion",
+    "Brixen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where was the seat of the Diocese of Brixen moved in 1964?",
+    "answer": "To Bolzano",
+    "wrong": [
+     "To Merano",
+     "To Trento",
+     "To Innsbruck"
+    ],
+    "explanation": "Since then it has been called the Diocese of Bolzano-Brixen."
+   },
+   "de": {
+    "question": "Wohin wurde 1964 der Sitz der Diözese Brixen verlegt?",
+    "answer": "Nach Bozen",
+    "wrong": [
+     "Nach Meran",
+     "Nach Trient",
+     "Nach Innsbruck"
+    ],
+    "explanation": "Seither heißt sie Diözese Bozen-Brixen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0050",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Brixen",
+    "Kurioses",
+    "Tiere"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which animal is the famous hotel in Brixen named after, because it stayed there in 1551?",
+    "answer": "An elephant",
+    "wrong": [
+     "A bear",
+     "A camel",
+     "A lion"
+    ],
+    "explanation": "The elephant Soliman was a gift for Archduke Maximilian and travelled from Portugal to Vienna."
+   },
+   "de": {
+    "question": "Nach welchem Tier ist das berühmte Hotel in Brixen benannt, weil es 1551 dort übernachtete?",
+    "answer": "Nach einem Elefanten",
+    "wrong": [
+     "Nach einem Bären",
+     "Nach einem Kamel",
+     "Nach einem Löwen"
+    ],
+    "explanation": "Der Elefant Soliman war ein Geschenk für Erzherzog Maximilian und reiste von Portugal nach Wien."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0051",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Religion",
+    "Brixen",
+    "Wein"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which monastery near Brixen is known for its library and its wine?",
+    "answer": "Neustift Abbey",
+    "wrong": [
+     "Marienberg Abbey",
+     "Säben Abbey",
+     "Stams Abbey"
+    ],
+    "explanation": "The house of Augustinian canons was founded in 1142."
+   },
+   "de": {
+    "question": "Welches Kloster bei Brixen ist für seine Bibliothek und seinen Wein bekannt?",
+    "answer": "Kloster Neustift",
+    "wrong": [
+     "Kloster Marienberg",
+     "Kloster Säben",
+     "Stift Stams"
+    ],
+    "explanation": "Das Augustiner-Chorherrenstift wurde 1142 gegründet."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0052",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Kunst",
+    "Eisacktal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which small town in the Eisack valley did Albrecht Dürer immortalise in his engraving “Nemesis”?",
+    "answer": "Klausen (Chiusa)",
+    "wrong": [
+     "Vipiteno",
+     "Brixen",
+     "Bolzano"
+    ],
+    "explanation": "Dürer probably sketched the view on his journey to Venice in 1494. Säben Abbey towers above Klausen."
+   },
+   "de": {
+    "question": "Welches Städtchen im Eisacktal hat Albrecht Dürer im Kupferstich „Das große Glück“ verewigt?",
+    "answer": "Klausen",
+    "wrong": [
+     "Sterzing",
+     "Brixen",
+     "Bozen"
+    ],
+    "explanation": "Dürer zeichnete die Ansicht wohl auf seiner Reise nach Venedig 1494. Über Klausen thront das Kloster Säben."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0053",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Burgen",
+    "Geschichte",
+    "Eisacktal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which fortress in the Eisack valley was built in the 19th century and never attacked?",
+    "answer": "Fortezza (Franzensfeste)",
+    "wrong": [
+     "Kufstein Fortress",
+     "Hohensalzburg Fortress",
+     "Fort Hochfinstermünz"
+    ],
+    "explanation": "Emperor Francis I had it built from 1833 to guard the Brenner route."
+   },
+   "de": {
+    "question": "Welche Festung im Eisacktal wurde im 19. Jahrhundert gebaut und nie angegriffen?",
+    "answer": "Franzensfeste",
+    "wrong": [
+     "Festung Kufstein",
+     "Festung Hohensalzburg",
+     "Fort Hochfinstermünz"
+    ],
+    "explanation": "Kaiser Franz I. ließ sie ab 1833 bauen, um den Brennerweg zu sichern."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0054",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Sterzing",
+    "Wahrzeichen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the landmark in the middle of Vipiteno’s old town called?",
+    "answer": "The Zwölferturm (Twelve o’clock Tower)",
+    "wrong": [
+     "The Martinsturm",
+     "The Powder Tower",
+     "The Bell Tower"
+    ],
+    "explanation": "The 15th-century tower separates the new town from the old town."
+   },
+   "de": {
+    "question": "Wie heißt das Wahrzeichen von Sterzing mitten in der Altstadt?",
+    "answer": "Der Zwölferturm",
+    "wrong": [
+     "Der Martinsturm",
+     "Der Pulverturm",
+     "Der Glockenturm"
+    ],
+    "explanation": "Der Turm aus dem 15. Jahrhundert trennt die Neustadt von der Altstadt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0055",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Musik",
+    "Persönlichkeiten",
+    "Gröden"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which film-score and disco pioneer was born in St. Ulrich in Val Gardena?",
+    "answer": "Giorgio Moroder",
+    "wrong": [
+     "Ennio Morricone",
+     "Hans Zimmer",
+     "Vangelis"
+    ],
+    "explanation": "He won three Oscars, including for “Midnight Express” and the song “Take My Breath Away”."
+   },
+   "de": {
+    "question": "Welcher Filmmusik- und Disco-Pionier ist in St. Ulrich in Gröden geboren?",
+    "answer": "Giorgio Moroder",
+    "wrong": [
+     "Ennio Morricone",
+     "Hans Zimmer",
+     "Vangelis"
+    ],
+    "explanation": "Er gewann drei Oscars, etwa für „Midnight Express“ und das Lied „Take My Breath Away“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0056",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Film",
+    "Persönlichkeiten",
+    "Gröden"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which mountain filmmaker and actor came from St. Ulrich in Val Gardena?",
+    "answer": "Luis Trenker",
+    "wrong": [
+     "Leni Riefenstahl",
+     "Arnold Fanck",
+     "Hans Albers"
+    ],
+    "explanation": "Trenker made films such as “Der verlorene Sohn” and “Der Berg ruft”."
+   },
+   "de": {
+    "question": "Welcher Bergfilmer und Schauspieler stammte aus St. Ulrich in Gröden?",
+    "answer": "Luis Trenker",
+    "wrong": [
+     "Leni Riefenstahl",
+     "Arnold Fanck",
+     "Hans Albers"
+    ],
+    "explanation": "Trenker drehte Filme wie „Der verlorene Sohn“ und „Der Berg ruft“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0057",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Handwerk",
+    "Gröden"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What has Val Gardena been famous for over the centuries?",
+    "answer": "Woodcarving",
+    "wrong": [
+     "Glassblowing",
+     "Lacemaking",
+     "Goldsmithing"
+    ],
+    "explanation": "Gardena carvers make nativity figures, statues of saints and once also wooden dolls."
+   },
+   "de": {
+    "question": "Wofür ist das Grödner Tal seit Jahrhunderten berühmt?",
+    "answer": "Für Holzschnitzerei",
+    "wrong": [
+     "Für Glasbläserei",
+     "Für Spitzenklöppeln",
+     "Für Goldschmiede"
+    ],
+    "explanation": "Grödner Schnitzer fertigen Krippenfiguren, Heiligenstatuen und früher auch Holzpuppen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0058",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Musik"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which well-known folk music band comes from Kastelruth?",
+    "answer": "Kastelruther Spatzen",
+    "wrong": [
+     "Zillertaler Schürzenjäger",
+     "Original Oberkrainer",
+     "Die Paldauer"
+    ],
+    "explanation": "The band around singer Norbert Rier has collected numerous gold records."
+   },
+   "de": {
+    "question": "Welche bekannte Volksmusikgruppe kommt aus Kastelruth?",
+    "answer": "Die Kastelruther Spatzen",
+    "wrong": [
+     "Die Zillertaler Schürzenjäger",
+     "Die Original Oberkrainer",
+     "Die Paldauer"
+    ],
+    "explanation": "Die Gruppe um Sänger Norbert Rier hat zahlreiche Goldene Schallplatten gesammelt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0059",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Literatur",
+    "Musik",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which minnesinger from South Tyrol had only one eye?",
+    "answer": "Oswald von Wolkenstein",
+    "wrong": [
+     "Walther von der Vogelweide",
+     "Neidhart von Reuental",
+     "Wolfram von Eschenbach"
+    ],
+    "explanation": "He lived at Hauenstein Castle on the Schlern and, according to his own songs, travelled as far as Persia and North Africa."
+   },
+   "de": {
+    "question": "Welcher Minnesänger aus Südtirol hatte nur ein Auge?",
+    "answer": "Oswald von Wolkenstein",
+    "wrong": [
+     "Walther von der Vogelweide",
+     "Neidhart von Reuental",
+     "Wolfram von Eschenbach"
+    ],
+    "explanation": "Er lebte auf Burg Hauenstein am Schlern und reiste nach eigenen Liedern bis Persien und Nordafrika."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0060",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Bozen",
+    "Literatur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Whose monument stands in the big square in the centre of Bolzano?",
+    "answer": "Walther von der Vogelweide",
+    "wrong": [
+     "Andreas Hofer",
+     "Oswald von Wolkenstein",
+     "Emperor Franz Joseph"
+    ],
+    "explanation": "Waltherplatz is named after him. The poet may have come from the Vogelweider farm near Lajen."
+   },
+   "de": {
+    "question": "Wessen Denkmal steht auf dem großen Platz in der Mitte von Bozen?",
+    "answer": "Walther von der Vogelweide",
+    "wrong": [
+     "Andreas Hofer",
+     "Oswald von Wolkenstein",
+     "Kaiser Franz Joseph"
+    ],
+    "explanation": "Der Waltherplatz ist nach ihm benannt. Vielleicht stammte der Dichter vom Vogelweiderhof bei Lajen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0061",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Bozen",
+    "Städte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the famous shopping street with arcades in Bolzano’s old town called?",
+    "answer": "The Lauben (Portici)",
+    "wrong": [
+     "The Arcades",
+     "The Galleries",
+     "The Colonnades"
+    ],
+    "explanation": "Merchants from north and south were already trading under the arcades in the Middle Ages."
+   },
+   "de": {
+    "question": "Wie heißt die berühmte Einkaufsstraße mit Bogengängen in der Bozner Altstadt?",
+    "answer": "Die Lauben",
+    "wrong": [
+     "Die Arkaden",
+     "Die Galerien",
+     "Die Kolonnaden"
+    ],
+    "explanation": "Unter den Lauben handelten schon im Mittelalter Kaufleute aus dem Süden und Norden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0062",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Burgen",
+    "Kunst",
+    "Bozen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which castle near Bolzano is called the “picture castle” because of its medieval murals?",
+    "answer": "Runkelstein Castle",
+    "wrong": [
+     "Tyrol Castle",
+     "Sigmundskron Castle",
+     "Taufers Castle"
+    ],
+    "explanation": "The frescoes show secular scenes such as Tristan and Isolde, tournaments and courtly games."
+   },
+   "de": {
+    "question": "Welche Burg bei Bozen nennt man wegen ihrer mittelalterlichen Wandmalereien „Bilderburg“?",
+    "answer": "Schloss Runkelstein",
+    "wrong": [
+     "Schloss Tirol",
+     "Schloss Sigmundskron",
+     "Burg Taufers"
+    ],
+    "explanation": "Die Fresken zeigen weltliche Szenen wie Tristan und Isolde, Turniere und höfische Spiele."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0063",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Natur",
+    "Bozen"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are the “earth pyramids” on the Ritten near Bolzano?",
+    "answer": "Clay pillars with a stone on top",
+    "wrong": [
+     "Roman tombs",
+     "Old charcoal kilns",
+     "Anthills"
+    ],
+    "explanation": "The stone protects the pillar from rain. When it falls off, the pillar is soon washed away."
+   },
+   "de": {
+    "question": "Was sind die „Erdpyramiden“ am Ritten bei Bozen?",
+    "answer": "Säulen aus Lehm mit einem Stein auf der Spitze",
+    "wrong": [
+     "Gräber aus der Römerzeit",
+     "Alte Kohlenmeiler",
+     "Ameisenhügel"
+    ],
+    "explanation": "Der Stein schützt die Säule vor dem Regen. Fällt er herunter, wird sie bald weggespült."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0064",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Bildung",
+    "Sprache",
+    "Bozen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "In which three languages is teaching done at the Free University of Bolzano?",
+    "answer": "German, Italian and English",
+    "wrong": [
+     "German, Italian and Ladin",
+     "German, Italian and French",
+     "Only Italian"
+    ],
+    "explanation": "The university was founded in 1997."
+   },
+   "de": {
+    "question": "In welchen drei Sprachen wird an der Freien Universität Bozen unterrichtet?",
+    "answer": "Deutsch, Italienisch und Englisch",
+    "wrong": [
+     "Deutsch, Italienisch und Ladinisch",
+     "Deutsch, Italienisch und Französisch",
+     "Nur Italienisch"
+    ],
+    "explanation": "Die Universität wurde 1997 gegründet."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0065",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Geschichte",
+    "Religion",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which Bolzano man refused to swear an oath to Hitler in 1944 and was beatified in 2017?",
+    "answer": "Josef Mayr-Nusser",
+    "wrong": [
+     "Franz Jägerstätter",
+     "Michael Gamper",
+     "Josef Ferrari"
+    ],
+    "explanation": "He had been drafted into the SS and died in 1945 on the way to Dachau concentration camp."
+   },
+   "de": {
+    "question": "Welcher Bozner verweigerte 1944 den Eid auf Hitler und wurde 2017 seliggesprochen?",
+    "answer": "Josef Mayr-Nusser",
+    "wrong": [
+     "Franz Jägerstätter",
+     "Michael Gamper",
+     "Josef Ferrari"
+    ],
+    "explanation": "Er war zur SS eingezogen worden und starb 1945 auf dem Transport ins KZ Dachau."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0066",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Erfindungen",
+    "Persönlichkeiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What invention did the carpenter Peter Mitterhofer from Partschins build?",
+    "answer": "A typewriter",
+    "wrong": [
+     "A sewing machine",
+     "A bicycle",
+     "A cuckoo clock"
+    ],
+    "explanation": "In 1866 he walked to Vienna with his model to show it to the emperor. Partschins now has a typewriter museum."
+   },
+   "de": {
+    "question": "Welche Erfindung baute der Zimmermann Peter Mitterhofer aus Partschins?",
+    "answer": "Eine Schreibmaschine",
+    "wrong": [
+     "Eine Nähmaschine",
+     "Ein Fahrrad",
+     "Eine Kuckucksuhr"
+    ],
+    "explanation": "1866 ging er mit seinem Modell zu Fuß nach Wien, um es dem Kaiser zu zeigen. In Partschins gibt es heute ein Schreibmaschinenmuseum."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0067",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Musik",
+    "Persönlichkeiten",
+    "Pustertal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which composer wrote his Ninth Symphony in a composing hut near Toblach?",
+    "answer": "Gustav Mahler",
+    "wrong": [
+     "Anton Bruckner",
+     "Johannes Brahms",
+     "Richard Strauss"
+    ],
+    "explanation": "Mahler spent the summers of 1908 to 1910 in Altschluderbach, where he also wrote “Das Lied von der Erde”."
+   },
+   "de": {
+    "question": "Welcher Komponist schrieb in einem Komponierhäuschen bei Toblach seine Neunte Sinfonie?",
+    "answer": "Gustav Mahler",
+    "wrong": [
+     "Anton Bruckner",
+     "Johannes Brahms",
+     "Richard Strauss"
+    ],
+    "explanation": "Mahler verbrachte die Sommer 1908 bis 1910 in Altschluderbach. Dort entstand auch „Das Lied von der Erde“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0068",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Seen",
+    "Film",
+    "Pustertal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "At which South Tyrolean lake was the TV series “Un passo dal cielo” with Terence Hill filmed?",
+    "answer": "Lago di Braies (Pragser Wildsee)",
+    "wrong": [
+     "Lake Caldaro",
+     "Lake Resia",
+     "Lake Carezza"
+    ],
+    "explanation": "The emerald lake with its rowing boats is now one of the most photographed places in the Alps."
+   },
+   "de": {
+    "question": "An welchem Südtiroler See wurde die Fernsehserie „Die Bergpolizei – Ganz nah am Himmel“ mit Terence Hill gedreht?",
+    "answer": "Am Pragser Wildsee",
+    "wrong": [
+     "Am Kalterer See",
+     "Am Reschensee",
+     "Am Karersee"
+    ],
+    "explanation": "Der smaragdgrüne See mit den Ruderbooten ist heute einer der meistfotografierten Orte der Alpen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0069",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Seen",
+    "Vinschgau"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What sticks out of Lake Resia in the upper Vinschgau?",
+    "answer": "A church tower",
+    "wrong": [
+     "A lighthouse",
+     "A ship’s mast",
+     "A rock shaped like a bear"
+    ],
+    "explanation": "When the reservoir was flooded in 1950, the old village of Graun sank. Only the 14th-century tower was left standing."
+   },
+   "de": {
+    "question": "Was ragt aus dem Reschensee im oberen Vinschgau?",
+    "answer": "Ein Kirchturm",
+    "wrong": [
+     "Ein Leuchtturm",
+     "Ein Schiffsmast",
+     "Ein Felsen in Form eines Bären"
+    ],
+    "explanation": "Als der Stausee 1950 geflutet wurde, versank das alte Dorf Graun. Nur der Turm aus dem 14. Jahrhundert blieb stehen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0070",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Seen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which South Tyrolean lake is considered the warmest bathing lake in the Alps?",
+    "answer": "Lake Caldaro (Kalterer See)",
+    "wrong": [
+     "Lago di Braies",
+     "Lake Resia",
+     "Lake Haider"
+    ],
+    "explanation": "It is only about five metres deep and can reach 28 degrees in summer."
+   },
+   "de": {
+    "question": "Welcher Südtiroler See gilt als wärmster Badesee der Alpen?",
+    "answer": "Der Kalterer See",
+    "wrong": [
+     "Der Pragser Wildsee",
+     "Der Reschensee",
+     "Der Haidersee"
+    ],
+    "explanation": "Er ist nur rund fünf Meter tief und wird im Sommer bis zu 28 Grad warm."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0071",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Wein",
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which white wine is named after a South Tyrolean wine village?",
+    "answer": "Gewürztraminer",
+    "wrong": [
+     "Chardonnay",
+     "Riesling",
+     "Sauvignon"
+    ],
+    "explanation": "The name comes from Tramin on the South Tyrolean Wine Road."
+   },
+   "de": {
+    "question": "Welcher Weißwein ist nach einem Südtiroler Weindorf benannt?",
+    "answer": "Gewürztraminer",
+    "wrong": [
+     "Chardonnay",
+     "Riesling",
+     "Sauvignon"
+    ],
+    "explanation": "Der Name kommt von Tramin an der Südtiroler Weinstraße."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0072",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Wein",
+    "Bozen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which red grape variety is typical of Bolzano?",
+    "answer": "Lagrein",
+    "wrong": [
+     "Barolo",
+     "Zweigelt",
+     "Merlot"
+    ],
+    "explanation": "By the way, Barolo is not a grape but a wine from Piedmont."
+   },
+   "de": {
+    "question": "Welche rote Rebsorte ist typisch für Bozen?",
+    "answer": "Lagrein",
+    "wrong": [
+     "Barolo",
+     "Zweigelt",
+     "Merlot"
+    ],
+    "explanation": "Barolo ist übrigens keine Rebsorte, sondern ein Wein aus dem Piemont."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0073",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Brauchtum",
+    "Essen",
+    "Wein"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is “Törggelen”?",
+    "answer": "An autumn custom with new wine and chestnuts",
+    "wrong": [
+     "A card game",
+     "A folk dance",
+     "A goat race"
+    ],
+    "explanation": "The name comes from “Torggl”, the wine press. It often comes with a platter of pork and sweet fritters."
+   },
+   "de": {
+    "question": "Was ist „Törggelen“?",
+    "answer": "Ein herbstlicher Brauch mit neuem Wein und Kastanien",
+    "wrong": [
+     "Ein Kartenspiel",
+     "Ein Volkstanz",
+     "Ein Wettrennen mit Ziegen"
+    ],
+    "explanation": "Der Name kommt von „Torggl“, der Weinpresse. Dazu gibt es oft Schlachtplatte und süße Krapfen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0074",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How is South Tyrolean speck traditionally made?",
+    "answer": "It is salted, lightly smoked and air-dried",
+    "wrong": [
+     "It is boiled and cured",
+     "It is marinated in wine",
+     "It is only sun-dried"
+    ],
+    "explanation": "The motto is “a little salt, a little smoke, lots of fresh air”."
+   },
+   "de": {
+    "question": "Was wird beim Südtiroler Speck traditionell gemacht?",
+    "answer": "Er wird gesalzen, mild geräuchert und luftgetrocknet",
+    "wrong": [
+     "Er wird gekocht und gepökelt",
+     "Er wird in Wein eingelegt",
+     "Er wird nur in der Sonne getrocknet"
+    ],
+    "explanation": "Das Motto lautet „wenig Salz, wenig Rauch, viel frische Luft“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0075",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Why is South Tyrolean Schüttelbrot called “shaken bread”?",
+    "answer": "Because the dough is shaken flat",
+    "wrong": [
+     "Because you shake it before eating",
+     "Because it trembles in the oven",
+     "Because it is made from loose grain"
+    ],
+    "explanation": "The crisp flatbread with caraway and fennel keeps for months."
+   },
+   "de": {
+    "question": "Warum heißt das Südtiroler Schüttelbrot so?",
+    "answer": "Weil der Teig durch Schütteln flach wird",
+    "wrong": [
+     "Weil man es vor dem Essen schüttelt",
+     "Weil es beim Backen bebt",
+     "Weil es aus Schüttgut gemacht wird"
+    ],
+    "explanation": "Das knusprige Fladenbrot mit Kümmel und Fenchel hält monatelang."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0076",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the classic filling of South Tyrolean Schlutzkrapfen?",
+    "answer": "Spinach and quark",
+    "wrong": [
+     "Meat and speck",
+     "Apple and cinnamon",
+     "Mushrooms and polenta"
+    ],
+    "explanation": "The half-moon dumplings are served with browned butter and Parmesan."
+   },
+   "de": {
+    "question": "Womit sind Südtiroler Schlutzkrapfen klassisch gefüllt?",
+    "answer": "Mit Spinat und Topfen",
+    "wrong": [
+     "Mit Fleisch und Speck",
+     "Mit Äpfeln und Zimt",
+     "Mit Pilzen und Polenta"
+    ],
+    "explanation": "Die halbmondförmigen Teigtaschen werden mit brauner Butter und Parmesan serviert."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0077",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Essen",
+    "Vinschgau"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the pair of two round flatbreads from the Vinschgau called?",
+    "answer": "Vinschger Paarl",
+    "wrong": [
+     "Onion bread",
+     "Bozner Doppel",
+     "Meraner Zwilling"
+    ],
+    "explanation": "The rye bread is flavoured with blue fenugreek."
+   },
+   "de": {
+    "question": "Wie heißt das Paar aus zwei runden Fladenbroten, das aus dem Vinschgau kommt?",
+    "answer": "Vinschger Paarl",
+    "wrong": [
+     "Zwiebelbrot",
+     "Bozner Doppel",
+     "Meraner Zwilling"
+    ],
+    "explanation": "Das Roggenbrot wird mit Brotklee gewürzt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0078",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Essen"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are South Tyrolean dumplings with speck called?",
+    "answer": "Speckknödel",
+    "wrong": [
+     "Germknödel",
+     "Apricot dumplings",
+     "Kaspressknödel"
+    ],
+    "explanation": "They are eaten in soup or with salad."
+   },
+   "de": {
+    "question": "Wie heißen die Südtiroler Knödel mit Speck?",
+    "answer": "Speckknödel",
+    "wrong": [
+     "Germknödel",
+     "Marillenknödel",
+     "Kaspressknödel"
+    ],
+    "explanation": "Man isst sie in der Suppe oder mit Salat."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0079",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Essen",
+    "Landwirtschaft"
+   ],
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen"
+   },
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which fruit is grown so widely in South Tyrol that about one in ten in Europe comes from there?",
+    "answer": "Apples",
+    "wrong": [
+     "Pears",
+     "Cherries",
+     "Peaches"
+    ],
+    "explanation": "The orchards stretch mainly through the Adige valley and the Vinschgau."
+   },
+   "de": {
+    "question": "Welches Obst wird in Südtirol so viel angebaut, dass etwa jedes zehnte davon in Europa von dort kommt?",
+    "answer": "Äpfel",
+    "wrong": [
+     "Birnen",
+     "Kirschen",
+     "Pfirsiche"
+    ],
+    "explanation": "Die Obstwiesen ziehen sich vor allem durch das Etschtal und den Vinschgau."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0080",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Essen",
+    "Vinschgau"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which stone fruit is the Vinschgau known for?",
+    "answer": "Apricots",
+    "wrong": [
+     "Plums",
+     "Cherries",
+     "Olives"
+    ],
+    "explanation": "The dry, sunny valley is especially good for apricots."
+   },
+   "de": {
+    "question": "Für welches Steinobst ist der Vinschgau bekannt?",
+    "answer": "Für Marillen",
+    "wrong": [
+     "Für Zwetschken",
+     "Für Kirschen",
+     "Für Oliven"
+    ],
+    "explanation": "Das trockene, sonnige Tal eignet sich besonders gut für Marillen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0081",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Essen",
+    "Sprache"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is a small afternoon snack called in South Tyrol?",
+    "answer": "Marende",
+    "wrong": [
+     "Brettljause",
+     "Merenda",
+     "Vesper"
+    ],
+    "explanation": "The word comes from the Latin “merenda”. In Vorarlberg too, people know the “Marend”."
+   },
+   "de": {
+    "question": "Wie nennt man in Südtirol eine kleine Zwischenmahlzeit am Nachmittag?",
+    "answer": "Marende",
+    "wrong": [
+     "Brettljause",
+     "Merenda",
+     "Vesper"
+    ],
+    "explanation": "Das Wort kommt vom lateinischen „merenda“. Auch in Vorarlberg kennt man die „Marend“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0082",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Essen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is a “Kaminwurz”?",
+    "answer": "A smoked raw sausage",
+    "wrong": [
+     "A herbal liqueur",
+     "A root vegetable soup",
+     "A chimney sweep"
+    ],
+    "explanation": "The flat sausage is traditionally sold in pairs and often taken on hikes."
+   },
+   "de": {
+    "question": "Was ist ein „Kaminwurz“?",
+    "answer": "Eine geräucherte Rohwurst",
+    "wrong": [
+     "Ein Kräuterlikör",
+     "Eine Wurzelgemüse-Suppe",
+     "Ein Schornsteinfeger"
+    ],
+    "explanation": "Die flache Wurst wird traditionell paarweise verkauft und gern zum Wandern mitgenommen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0083",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Städte",
+    "Vinschgau"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which town in the Vinschgau is the smallest town in South Tyrol?",
+    "answer": "Glurns (Glorenza)",
+    "wrong": [
+     "Mals",
+     "Schlanders",
+     "Latsch"
+    ],
+    "explanation": "It has fewer than 1,000 inhabitants and is still entirely surrounded by its medieval town wall."
+   },
+   "de": {
+    "question": "Welche Stadt im Vinschgau ist die kleinste Stadt Südtirols?",
+    "answer": "Glurns",
+    "wrong": [
+     "Mals",
+     "Schlanders",
+     "Latsch"
+    ],
+    "explanation": "Sie hat weniger als 1000 Einwohner und ist noch ganz von ihrer mittelalterlichen Stadtmauer umgeben."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0084",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Religion",
+    "Vinschgau"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which monastery in the Vinschgau is the highest Benedictine abbey in Europe?",
+    "answer": "Marienberg Abbey",
+    "wrong": [
+     "Neustift Abbey",
+     "Stams Abbey",
+     "Säben Abbey"
+    ],
+    "explanation": "The white abbey sits at 1,340 metres above Burgeis."
+   },
+   "de": {
+    "question": "Welches Kloster im Vinschgau ist die höchstgelegene Benediktinerabtei Europas?",
+    "answer": "Kloster Marienberg",
+    "wrong": [
+     "Kloster Neustift",
+     "Stift Stams",
+     "Kloster Säben"
+    ],
+    "explanation": "Die weiße Abtei liegt auf 1340 Metern über Burgeis."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0085",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Kunst",
+    "Religion",
+    "Vinschgau"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is special about the church of St Prokulus in Naturns?",
+    "answer": "It has some of the oldest frescoes in the German-speaking world",
+    "wrong": [
+     "It is made entirely of marble",
+     "It stands on a rock in the river",
+     "It has no entrance"
+    ],
+    "explanation": "Famous is the “swinger”, a saint escaping over the town wall on a rope."
+   },
+   "de": {
+    "question": "Was ist in der Kirche St. Prokulus in Naturns besonders?",
+    "answer": "Sie hat einige der ältesten Fresken im deutschen Sprachraum",
+    "wrong": [
+     "Sie ist ganz aus Marmor",
+     "Sie steht auf einem Felsen im Fluss",
+     "Sie hat keinen Eingang"
+    ],
+    "explanation": "Berühmt ist der „Schaukler“, ein Heiliger, der an einem Seil über die Stadtmauer flieht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0086",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Vinschgau",
+    "Handwerk"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which stone is the village of Laas in the Vinschgau famous for?",
+    "answer": "Marble",
+    "wrong": [
+     "Granite",
+     "Slate",
+     "Amber"
+    ],
+    "explanation": "White Laas marble is especially weather-resistant and is shipped all over the world."
+   },
+   "de": {
+    "question": "Für welchen Stein ist das Dorf Laas im Vinschgau berühmt?",
+    "answer": "Für Marmor",
+    "wrong": [
+     "Für Granit",
+     "Für Schiefer",
+     "Für Bernstein"
+    ],
+    "explanation": "Der weiße Laaser Marmor ist besonders wetterfest und wird in alle Welt geliefert."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0087",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Pässe",
+    "Vinschgau",
+    "Verkehr"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "How many hairpin bends does the road from Prad up to the Stelvio Pass have?",
+    "answer": "48",
+    "wrong": [
+     "12",
+     "26",
+     "99"
+    ],
+    "explanation": "At 2,757 metres, the Stelvio is Italy’s highest road pass."
+   },
+   "de": {
+    "question": "Wie viele Kehren hat die Straße von Prad auf das Stilfser Joch?",
+    "answer": "48",
+    "wrong": [
+     "12",
+     "26",
+     "99"
+    ],
+    "explanation": "Mit 2757 Metern ist das Stilfser Joch der höchste Straßenpass Italiens."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0088",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Geografie",
+    "Grenzen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Where is the northernmost point of Italy?",
+    "answer": "In South Tyrol, in the Ahrntal",
+    "wrong": [
+     "At the Brenner Pass",
+     "In the Aosta Valley",
+     "At the Reschen Pass"
+    ],
+    "explanation": "It is the Westliches Zwillingsköpfl near Prettau, Italy’s northernmost municipality."
+   },
+   "de": {
+    "question": "Wo liegt der nördlichste Punkt Italiens?",
+    "answer": "In Südtirol, im Ahrntal",
+    "wrong": [
+     "Am Brenner",
+     "Im Aostatal",
+     "Am Reschenpass"
+    ],
+    "explanation": "Es ist das Westliche Zwillingsköpfl bei Prettau, der nördlichsten Gemeinde Italiens."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0089",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Persönlichkeiten",
+    "Sport",
+    "Pustertal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which famous tennis player grew up in Sexten in the upper Puster valley?",
+    "answer": "Jannik Sinner",
+    "wrong": [
+     "Matteo Berrettini",
+     "Lorenzo Musetti",
+     "Dominic Thiem"
+    ],
+    "explanation": "As a child he was also a very good ski racer."
+   },
+   "de": {
+    "question": "Welcher berühmte Tennisspieler ist in Sexten im Hochpustertal aufgewachsen?",
+    "answer": "Jannik Sinner",
+    "wrong": [
+     "Matteo Berrettini",
+     "Lorenzo Musetti",
+     "Dominic Thiem"
+    ],
+    "explanation": "Als Kind war er auch ein sehr guter Skirennläufer."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0090",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Kunst",
+    "Persönlichkeiten",
+    "Pustertal"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which painter and woodcarver with a workshop in Bruneck created the famous winged altar in St. Wolfgang?",
+    "answer": "Michael Pacher",
+    "wrong": [
+     "Albrecht Dürer",
+     "Tilman Riemenschneider",
+     "Veit Stoss"
+    ],
+    "explanation": "The altar on Lake Wolfgang is considered one of the finest late Gothic altarpieces."
+   },
+   "de": {
+    "question": "Welcher Maler und Bildschnitzer mit Werkstatt in Bruneck schuf den berühmten Flügelaltar in St. Wolfgang?",
+    "answer": "Michael Pacher",
+    "wrong": [
+     "Albrecht Dürer",
+     "Tilman Riemenschneider",
+     "Veit Stoß"
+    ],
+    "explanation": "Der Altar am Wolfgangsee gilt als einer der schönsten spätgotischen Altäre."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0091",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Berge",
+    "Pustertal",
+    "Museen"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which mountain above Bruneck is a big ski area and has two museums on its summit?",
+    "answer": "The Kronplatz",
+    "wrong": [
+     "The Plose",
+     "The Speikboden",
+     "The Rittner Horn"
+    ],
+    "explanation": "At the top are the Messner Mountain Museum Corones and the mountain photography museum Lumen."
+   },
+   "de": {
+    "question": "Welcher Berg über Bruneck ist ein großes Skigebiet und trägt zwei Museen auf dem Gipfel?",
+    "answer": "Der Kronplatz",
+    "wrong": [
+     "Die Plose",
+     "Der Speikboden",
+     "Der Rittner Horn"
+    ],
+    "explanation": "Oben stehen das Messner Mountain Museum Corones und das Bergfotografie-Museum Lumen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0092",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Brauchtum",
+    "Religion",
+    "Geschichte"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What are the Sacred Heart fires that burn on South Tyrol’s mountains in June?",
+    "answer": "A custom recalling a vow made in 1796",
+    "wrong": [
+     "Signal fires for climbers",
+     "A Roman solstice celebration",
+     "A fire brigade competition"
+    ],
+    "explanation": "The Tyroleans then vowed to celebrate the Feast of the Sacred Heart if they were spared from Napoleon’s troops."
+   },
+   "de": {
+    "question": "Was sind die Herz-Jesu-Feuer, die im Juni auf Südtirols Bergen brennen?",
+    "answer": "Ein Brauch, der an ein Gelöbnis von 1796 erinnert",
+    "wrong": [
+     "Signalfeuer für Bergsteiger",
+     "Feuer zur Sonnwendfeier der Römer",
+     "Ein Wettbewerb der Feuerwehren"
+    ],
+    "explanation": "Damals gelobten die Tiroler, das Herz-Jesu-Fest zu feiern, wenn sie vor Napoleons Truppen bewahrt blieben."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0093",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "hard",
+   "tags": [
+    "Handwerk",
+    "Brauchtum"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What material do craftsmen in the Sarntal use to decorate belts and leather bags?",
+    "answer": "Split peacock quills",
+    "wrong": [
+     "Glass beads",
+     "Gold thread",
+     "Fish scales"
+    ],
+    "explanation": "Quill embroidery is a very rare craft."
+   },
+   "de": {
+    "question": "Mit welchem Material verzieren Sarntaler Handwerker Gürtel und Ranzen?",
+    "answer": "Mit gespaltenen Pfauenfederkielen",
+    "wrong": [
+     "Mit Glasperlen",
+     "Mit Goldfäden",
+     "Mit Fischschuppen"
+    ],
+    "explanation": "Die Federkielstickerei ist eine sehr seltene Handwerkskunst."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0094",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Natur",
+    "Dolomiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which gorge near Aldein is called the “Grand Canyon of South Tyrol”?",
+    "answer": "The Bletterbach Gorge",
+    "wrong": [
+     "The Gilfenklamm",
+     "The Rastenbach Gorge",
+     "The Partnach Gorge"
+    ],
+    "explanation": "It is part of the Dolomites World Heritage Site. Footprints of prehistoric reptiles have been found in its rock layers."
+   },
+   "de": {
+    "question": "Welche Schlucht bei Aldein wird „Grand Canyon Südtirols“ genannt?",
+    "answer": "Die Bletterbachschlucht",
+    "wrong": [
+     "Die Gilfenklamm",
+     "Die Rastenbachklamm",
+     "Die Partnachklamm"
+    ],
+    "explanation": "Sie gehört zum Dolomiten-Welterbe. In den Gesteinsschichten fand man Fußspuren urzeitlicher Reptilien."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0095",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "easy",
+   "tags": [
+    "Dolomiten",
+    "Fotografie"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which jagged peaks rise behind the famous photo of the little church of St Johann in Villnöss?",
+    "answer": "The Odle (Geisler peaks)",
+    "wrong": [
+     "The Three Peaks",
+     "The Rosengarten",
+     "The Marmolada"
+    ],
+    "explanation": "The view is one of the best-known images of the Dolomites."
+   },
+   "de": {
+    "question": "Welche zackigen Gipfel erheben sich auf dem berühmten Foto des Kirchleins St. Johann in Villnöß?",
+    "answer": "Die Geislerspitzen",
+    "wrong": [
+     "Die Drei Zinnen",
+     "Der Rosengarten",
+     "Die Marmolata"
+    ],
+    "explanation": "Das Motiv gehört zu den bekanntesten Bildern der Dolomiten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0096",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Verkehr"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the province code for Bolzano, as seen on number plates?",
+    "answer": "BZ",
+    "wrong": [
+     "BO",
+     "SÜD",
+     "ST"
+    ],
+    "explanation": "Careful: BO stands for Bologna, and in Vorarlberg BZ is the district of Bludenz."
+   },
+   "de": {
+    "question": "Welches Provinzkürzel hat Bozen, etwa auf Autokennzeichen?",
+    "answer": "BZ",
+    "wrong": [
+     "BO",
+     "SÜD",
+     "ST"
+    ],
+    "explanation": "Achtung: BO steht für Bologna, und in Vorarlberg ist BZ der Bezirk Bludenz."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0097",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Politik",
+    "Nachbarn"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is the European region in which Tyrol, South Tyrol and Trentino work together called?",
+    "answer": "Euregio",
+    "wrong": [
+     "Alpine League",
+     "Tirolia",
+     "Interalp"
+    ],
+    "explanation": "The three share, for example, an avalanche report and a joint office in Brussels."
+   },
+   "de": {
+    "question": "Wie heißt die Europaregion, in der Tirol, Südtirol und das Trentino zusammenarbeiten?",
+    "answer": "Euregio",
+    "wrong": [
+     "Alpenbund",
+     "Tirolia",
+     "Interalp"
+    ],
+    "explanation": "Die drei Länder teilen sich zum Beispiel einen Lawinenbericht und ein gemeinsames Büro in Brüssel."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0098",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Skifahren",
+    "Dolomiten"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "What is “Dolomiti Superski”?",
+    "answer": "A network of many ski areas with a shared ski pass",
+    "wrong": [
+     "A ski jump",
+     "A World Cup race",
+     "A ski manufacturer"
+    ],
+    "explanation": "One pass covers around 1,200 kilometres of slopes."
+   },
+   "de": {
+    "question": "Was ist der „Dolomiti Superski“?",
+    "answer": "Ein Verbund vieler Skigebiete mit einem gemeinsamen Skipass",
+    "wrong": [
+     "Eine Skisprungschanze",
+     "Ein Weltcuprennen",
+     "Ein Skihersteller"
+    ],
+    "explanation": "Mit einem Pass kann man auf rund 1200 Pistenkilometern fahren."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0099",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Meran",
+    "Natur"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which gardens near Merano were voted “International Garden of the Year” in 2013?",
+    "answer": "The Gardens of Trauttmansdorff Castle",
+    "wrong": [
+     "Bolzano Botanical Garden",
+     "The Lana rose garden",
+     "The Brunnenburg gardens"
+    ],
+    "explanation": "Plants from all over the world grow across twelve hectares."
+   },
+   "de": {
+    "question": "Welche Gärten bei Meran wurden 2013 zum „Internationalen Garten des Jahres“ gewählt?",
+    "answer": "Die Gärten von Schloss Trauttmansdorff",
+    "wrong": [
+     "Der Botanische Garten Bozen",
+     "Der Rosengarten von Lana",
+     "Die Gärten der Brunnenburg"
+    ],
+    "explanation": "Auf zwölf Hektar wachsen Pflanzen aus aller Welt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "st-0100",
+   "status": "approved",
+   "category": "suedtirol",
+   "difficulty": "medium",
+   "tags": [
+    "Berge",
+    "Bahn"
+   ],
+   "originalLanguage": "de",
+   "en": {
+    "question": "Which mountain ridge separates the Adige valley and Kaltern from the Non valley and is reached by a funicular?",
+    "answer": "The Mendola (Mendel)",
+    "wrong": [
+     "The Ritten",
+     "The Schlern",
+     "The Plose"
+    ],
+    "explanation": "The Mendola funicular from 1903 is one of the longest and steepest funiculars in Europe."
+   },
+   "de": {
+    "question": "Welches Gebirge trennt das Etschtal und Kaltern vom Nonstal und wird über einen Pass mit Standseilbahn erreicht?",
+    "answer": "Die Mendel",
+    "wrong": [
+     "Der Ritten",
+     "Der Schlern",
+     "Die Plose"
+    ],
+    "explanation": "Die Mendelbahn von 1903 zählt zu den längsten und steilsten Standseilbahnen Europas."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Frage (Redaktion)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}
