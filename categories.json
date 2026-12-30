@@ -120,6 +120,13 @@
       "en": "Dialect",
       "icon": "🗣️",
       "special": true
+    },
+    {
+      "id": "dornbirn",
+      "de": "Dornbirn",
+      "en": "Dornbirn",
+      "icon": "🍐",
+      "special": true
     }
   ],
   "regionalTags": [

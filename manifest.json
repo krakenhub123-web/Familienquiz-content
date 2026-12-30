@@ -1,12 +1,12 @@
 {
  "format": 1,
- "version": 41,
+ "version": 44,
  "generated": "2026-12-30",
  "minAppVersion": "0.5.0",
- "contentHash": "d551e2ab37ae07430bd5cbf43ec828f6639ca70a29b78c4aa2aaa63a746b8087",
+ "contentHash": "484ff3ad8bd6b571c661aec7cd646ae57e2f0e39f597b1e70d12410cd2df9c0a",
  "categories": {
   "file": "categories.json",
-  "sha256": "feaa548fcffd9bde501c735bd39bee582bd1bf077c76339e19b77a8c093d6ee5"
+  "sha256": "0f74ef0d89504c2b92dbbd2cfe368a787fce651dddca3d8d512581edd7c3b1ae"
  },
  "packs": [
   {
@@ -87,6 +87,13 @@
    "sha256": "4c64a6c6ca24adcc605a6b202b2cf652e09e887bd28a2ca531dc9df39d855330"
   },
   {
+   "id": "dornbirn-01",
+   "file": "packs/dornbirn-01.json",
+   "title": "Dornbirner Schriften",
+   "count": 220,
+   "sha256": "ed60bee93295b540fef3ae9046a274364bbb2ac817702ce9bb028dc2560ed050"
+  },
+  {
    "id": "eigene-01",
    "file": "packs/eigene-01.json",
    "title": "Eigene Fragen",
@@ -134,6 +141,20 @@
    "title": "Kinderfragen 3",
    "count": 271,
    "sha256": "b0d9a7648de63da1fd44bf846a69e29fc73806dd3d7e1bda226cba61489410f3"
+  },
+  {
+   "id": "kinder-04",
+   "file": "packs/kinder-04.json",
+   "title": "Kinderfragen 4",
+   "count": 168,
+   "sha256": "4406f92742c2b5d05b679cd8af6782f19bd6d8c674223e085bffb70a8e1f04bb"
+  },
+  {
+   "id": "kinder-05",
+   "file": "packs/kinder-05.json",
+   "title": "Kinderfragen 5",
+   "count": 154,
+   "sha256": "f83dcfd6eac992eab4ec05f6041c794a62da0fcb34c7da3c921f8a07ca7fe2b4"
   },
   {
    "id": "kurlansky-salt-01",

@@ -1,0 +1,7398 @@
+{
+ "id": "kinder-05",
+ "title": "Kinderfragen 5",
+ "questions": [
+  {
+   "id": "kids-0816",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "How many neck bones (vertebrae) does a giraffe have?",
+    "answer": "7",
+    "wrong": [
+     "70",
+     "2",
+     "30"
+    ],
+    "explanation": "Exactly as many as you! But each of a giraffe's neck bones can be up to 25 cm long."
+   },
+   "de": {
+    "question": "Wie viele Halswirbel hat eine Giraffe?",
+    "answer": "7",
+    "wrong": [
+     "70",
+     "2",
+     "30"
+    ],
+    "explanation": "Genau so viele wie du! Bei der Giraffe ist jeder Wirbel aber bis zu 25 cm lang."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0817",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What colour is a polar bear's skin under its white fur?",
+    "answer": "Black",
+    "wrong": [
+     "White",
+     "Green",
+     "Pink"
+    ],
+    "explanation": "The black skin soaks up the sun's warmth well. The hairs of the fur are actually see-through."
+   },
+   "de": {
+    "question": "Welche Farbe hat die Haut eines Eisbären unter dem weißen Fell?",
+    "answer": "Schwarz",
+    "wrong": [
+     "Weiß",
+     "Grün",
+     "Rosa"
+    ],
+    "explanation": "Die schwarze Haut nimmt die Wärme der Sonne gut auf. Die Fellhaare sind eigentlich durchsichtig."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0818",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which Australian animal lays eggs even though it is a mammal, and has a bill like a duck?",
+    "answer": "The platypus",
+    "wrong": [
+     "The kangaroo",
+     "The koala",
+     "The wombat"
+    ],
+    "explanation": "After hatching, the young drink milk, like all mammals."
+   },
+   "de": {
+    "question": "Welches Tier aus Australien legt Eier, obwohl es ein Säugetier ist, und hat einen Schnabel wie eine Ente?",
+    "answer": "Das Schnabeltier",
+    "wrong": [
+     "Das Känguru",
+     "Der Koala",
+     "Der Wombat"
+    ],
+    "explanation": "Nach dem Schlüpfen trinken die Jungen Milch, wie bei allen Säugetieren."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0819",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What does a koala eat almost exclusively?",
+    "answer": "Eucalyptus leaves",
+    "wrong": [
+     "Fish",
+     "Bananas",
+     "Grass"
+    ],
+    "explanation": "The leaves give little energy, so koalas sleep up to 20 hours a day."
+   },
+   "de": {
+    "question": "Was frisst ein Koala fast nur?",
+    "answer": "Eukalyptusblätter",
+    "wrong": [
+     "Fisch",
+     "Bananen",
+     "Gras"
+    ],
+    "explanation": "Die Blätter haben wenig Energie. Darum schlafen Koalas bis zu 20 Stunden am Tag."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0820",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the biggest fish in the world?",
+    "answer": "The whale shark",
+    "wrong": [
+     "The goldfish",
+     "The great white shark",
+     "The hammerhead shark"
+    ],
+    "explanation": "The whale shark grows over 12 metres long but eats only tiny animals from the water. The blue whale is bigger but is not a fish."
+   },
+   "de": {
+    "question": "Welcher ist der größte Fisch der Welt?",
+    "answer": "Der Walhai",
+    "wrong": [
+     "Der Goldfisch",
+     "Der Weiße Hai",
+     "Der Hammerhai"
+    ],
+    "explanation": "Der Walhai wird über 12 Meter lang, frisst aber nur winzige Tiere aus dem Wasser. Der Blauwal ist größer, ist aber kein Fisch."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0821",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Why are flamingos pink?",
+    "answer": "Because of their food of tiny shrimps and algae",
+    "wrong": [
+     "Because they are cold",
+     "Because they paint themselves",
+     "Because they bathe in mud"
+    ],
+    "explanation": "Their food contains a colouring. Flamingo chicks are grey at first."
+   },
+   "de": {
+    "question": "Warum sind Flamingos rosa?",
+    "answer": "Wegen ihres Futters aus kleinen Krebsen und Algen",
+    "wrong": [
+     "Weil sie frieren",
+     "Weil sie sich anmalen",
+     "Weil sie im Schlamm baden"
+    ],
+    "explanation": "Im Futter steckt ein Farbstoff. Flamingo-Küken sind zuerst grau."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0822",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which bird can even fly backwards?",
+    "answer": "The hummingbird",
+    "wrong": [
+     "The ostrich",
+     "The eagle",
+     "The pigeon"
+    ],
+    "explanation": "Hummingbirds beat their wings so fast that they hum. That lets them hover in front of a flower."
+   },
+   "de": {
+    "question": "Welcher Vogel kann sogar rückwärts fliegen?",
+    "answer": "Der Kolibri",
+    "wrong": [
+     "Der Strauß",
+     "Der Adler",
+     "Die Taube"
+    ],
+    "explanation": "Kolibris schlagen so schnell mit den Flügeln, dass es summt. So können sie vor einer Blüte in der Luft stehen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0823",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Does a millipede really have a thousand legs?",
+    "answer": "No, usually far fewer",
+    "wrong": [
+     "Yes, exactly a thousand",
+     "No, only six",
+     "Yes, even ten thousand"
+    ],
+    "explanation": "Most have a few dozen to a few hundred legs. Only in 2021 was a species found with over 1,300 legs."
+   },
+   "de": {
+    "question": "Hat ein Tausendfüßer wirklich tausend Beine?",
+    "answer": "Nein, meistens viel weniger",
+    "wrong": [
+     "Ja, genau tausend",
+     "Nein, nur sechs",
+     "Ja, sogar zehntausend"
+    ],
+    "explanation": "Die meisten haben einige Dutzend bis ein paar hundert Beine. Erst 2021 fand man eine Art mit über 1 300 Beinen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0824",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What is a baby kangaroo called?",
+    "answer": "Joey",
+    "wrong": [
+     "Kid",
+     "Puppy",
+     "Foal"
+    ],
+    "explanation": "A joey is only the size of a bean at birth and keeps growing in its mother's pouch."
+   },
+   "de": {
+    "question": "Wie heißt ein Känguru-Baby?",
+    "answer": "Joey",
+    "wrong": [
+     "Kitz",
+     "Welpe",
+     "Fohlen"
+    ],
+    "explanation": "Ein Joey ist bei der Geburt nur so groß wie eine Bohne und wächst im Beutel der Mutter weiter."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0825",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What does a camel store in its hump?",
+    "answer": "Fat",
+    "wrong": [
+     "Water",
+     "Milk",
+     "Air"
+    ],
+    "explanation": "The fat is a store for hard times. A camel drinks water in huge amounts at once."
+   },
+   "de": {
+    "question": "Was speichert ein Kamel in seinem Höcker?",
+    "answer": "Fett",
+    "wrong": [
+     "Wasser",
+     "Milch",
+     "Luft"
+    ],
+    "explanation": "Das Fett ist ein Vorrat für schlechte Zeiten. Wasser trinkt ein Kamel auf einmal in großen Mengen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0826",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which insect glows on summer nights?",
+    "answer": "The firefly (glow-worm)",
+    "wrong": [
+     "The bee",
+     "The ant",
+     "The ladybird"
+    ],
+    "explanation": "Fireflies are actually beetles. Males and females use the light to find each other."
+   },
+   "de": {
+    "question": "Welches Insekt leuchtet in Sommernächten?",
+    "answer": "Das Glühwürmchen",
+    "wrong": [
+     "Die Biene",
+     "Die Ameise",
+     "Der Marienkäfer"
+    ],
+    "explanation": "Glühwürmchen sind eigentlich Käfer. Mit dem Licht finden sich Männchen und Weibchen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0827",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What does a spider make its web from?",
+    "answer": "Spider silk that it makes itself",
+    "wrong": [
+     "Plant fibres",
+     "Dust",
+     "Hair"
+    ],
+    "explanation": "The silk comes from glands at the back of its body. It is very thin but amazingly strong."
+   },
+   "de": {
+    "question": "Woraus macht eine Spinne ihr Netz?",
+    "answer": "Aus Spinnenseide, die sie selbst herstellt",
+    "wrong": [
+     "Aus Pflanzenfasern",
+     "Aus Staub",
+     "Aus Haaren"
+    ],
+    "explanation": "Die Seide kommt aus Spinndrüsen am Hinterleib. Sie ist sehr dünn, aber erstaunlich reißfest."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0828",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which mammal is known as the slowest in the world?",
+    "answer": "The sloth",
+    "wrong": [
+     "The cheetah",
+     "The horse",
+     "The hare"
+    ],
+    "explanation": "Sloths hang in trees nearly all day. Algae even grow on their fur."
+   },
+   "de": {
+    "question": "Welches Säugetier gilt als das langsamste der Welt?",
+    "answer": "Das Faultier",
+    "wrong": [
+     "Der Gepard",
+     "Das Pferd",
+     "Der Hase"
+    ],
+    "explanation": "Faultiere hängen fast den ganzen Tag in Bäumen. Auf ihrem Fell wachsen sogar Algen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0829",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Lebensräume und Artenvielfalt"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Lebensräume und Artenvielfalt",
+    "only": true
+   },
+   "en": {
+    "question": "Where do wild penguins live, almost only?",
+    "answer": "In the southern half of the Earth",
+    "wrong": [
+     "In the Sahara",
+     "In Austria",
+     "At the North Pole"
+    ],
+    "explanation": "There are no penguins at the North Pole, but polar bears. Polar bears and penguins only meet in zoos."
+   },
+   "de": {
+    "question": "Wo leben Pinguine in freier Natur fast nur?",
+    "answer": "Auf der Südhalbkugel der Erde",
+    "wrong": [
+     "In der Sahara",
+     "In Österreich",
+     "Am Nordpol"
+    ],
+    "explanation": "Am Nordpol gibt es keine Pinguine, dafür Eisbären. Eisbären und Pinguine treffen sich nur im Zoo."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0830",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which trees are the tallest in the world?",
+    "answer": "Coast redwoods",
+    "wrong": [
+     "Birches",
+     "Apple trees",
+     "Oaks"
+    ],
+    "explanation": "They grow in California. The tallest known one is over 115 metres high."
+   },
+   "de": {
+    "question": "Welche Bäume sind die höchsten der Welt?",
+    "answer": "Küstenmammutbäume",
+    "wrong": [
+     "Birken",
+     "Apfelbäume",
+     "Eichen"
+    ],
+    "explanation": "Sie wachsen in Kalifornien. Der höchste bekannte ist über 115 Meter hoch."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0831",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which plant has the biggest single flower in the world?",
+    "answer": "Rafflesia",
+    "wrong": [
+     "The daisy",
+     "The tulip",
+     "The sunflower"
+    ],
+    "explanation": "The flower can be a metre wide and smells of rotten meat to attract flies."
+   },
+   "de": {
+    "question": "Welche Pflanze hat die größte einzelne Blüte der Welt?",
+    "answer": "Die Rafflesia",
+    "wrong": [
+     "Das Gänseblümchen",
+     "Die Tulpe",
+     "Die Sonnenblume"
+    ],
+    "explanation": "Die Blüte wird bis zu einem Meter breit und riecht nach verfaultem Fleisch, um Fliegen anzulocken."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0832",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the green colouring in leaves called?",
+    "answer": "Chlorophyll",
+    "wrong": [
+     "Ketchup",
+     "Ink",
+     "Melanin"
+    ],
+    "explanation": "Plants use chlorophyll to catch sunlight and turn it into food."
+   },
+   "de": {
+    "question": "Wie heißt der grüne Farbstoff in den Blättern?",
+    "answer": "Chlorophyll (Blattgrün)",
+    "wrong": [
+     "Ketchup",
+     "Tinte",
+     "Melanin"
+    ],
+    "explanation": "Mit dem Blattgrün fangen Pflanzen das Sonnenlicht ein und machen daraus Nahrung."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0833",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Why do leaves turn yellow and red in autumn?",
+    "answer": "Because the tree breaks down the green chlorophyll",
+    "wrong": [
+     "Because they freeze",
+     "Because birds paint them",
+     "Because it rains paint"
+    ],
+    "explanation": "Without the green you can see the yellow and red colours that were in the leaf all along."
+   },
+   "de": {
+    "question": "Warum werden die Blätter im Herbst gelb und rot?",
+    "answer": "Weil der Baum das grüne Blattgrün abbaut",
+    "wrong": [
+     "Weil sie frieren",
+     "Weil Vögel sie anmalen",
+     "Weil es Farbe regnet"
+    ],
+    "explanation": "Ohne das Grün sieht man die gelben und roten Farbstoffe, die schon vorher im Blatt waren."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0834",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lebensräume und Artenvielfalt"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Lebensräume und Artenvielfalt",
+    "only": true
+   },
+   "en": {
+    "question": "What is the biggest rainforest in the world?",
+    "answer": "The Amazon rainforest",
+    "wrong": [
+     "The Bregenz Forest",
+     "The Vienna Woods",
+     "The Black Forest"
+    ],
+    "explanation": "It is in South America, mostly in Brazil. Countless kinds of animals and plants live there."
+   },
+   "de": {
+    "question": "Wie heißt der größte Regenwald der Welt?",
+    "answer": "Der Amazonas-Regenwald",
+    "wrong": [
+     "Der Bregenzerwald",
+     "Der Wienerwald",
+     "Der Schwarzwald"
+    ],
+    "explanation": "Er liegt in Südamerika, zum größten Teil in Brasilien. Dort leben unzählige Tier- und Pflanzenarten."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0835",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Where does a cactus store its water?",
+    "answer": "In its thick stem",
+    "wrong": [
+     "In the air",
+     "In the clouds",
+     "In its spines"
+    ],
+    "explanation": "The spines are changed leaves. They protect the plant from thirsty animals and lose hardly any water."
+   },
+   "de": {
+    "question": "Wo speichert ein Kaktus sein Wasser?",
+    "answer": "In seinem dicken Stamm",
+    "wrong": [
+     "In der Luft",
+     "In den Wolken",
+     "In den Stacheln"
+    ],
+    "explanation": "Die Stacheln sind umgewandelte Blätter. Sie schützen vor durstigen Tieren und verdunsten kaum Wasser."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0836",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Are mushrooms plants?",
+    "answer": "No, they are a separate group of living things",
+    "wrong": [
+     "Yes, they are small trees",
+     "No, they are stones",
+     "Yes, like flowers"
+    ],
+    "explanation": "Fungi have no chlorophyll and cannot make their own food. Most of a fungus grows unseen in the ground."
+   },
+   "de": {
+    "question": "Sind Pilze Pflanzen?",
+    "answer": "Nein, sie sind eine eigene Gruppe von Lebewesen",
+    "wrong": [
+     "Ja, sie sind kleine Bäume",
+     "Nein, sie sind Steine",
+     "Ja, wie Blumen"
+    ],
+    "explanation": "Pilze haben kein Blattgrün und können sich nicht selbst ernähren. Der größte Teil wächst unsichtbar im Boden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0837",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which fruit has its little seeds on the outside?",
+    "answer": "The strawberry",
+    "wrong": [
+     "The apple",
+     "The cherry",
+     "The orange"
+    ],
+    "explanation": "The little yellow dots are actually tiny nuts."
+   },
+   "de": {
+    "question": "Welche Frucht trägt ihre kleinen Kerne außen auf der Haut?",
+    "answer": "Die Erdbeere",
+    "wrong": [
+     "Der Apfel",
+     "Die Kirsche",
+     "Die Orange"
+    ],
+    "explanation": "Die kleinen gelben Punkte sind eigentlich winzige Nüsschen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0838",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which fruit is a berry according to plant scientists?",
+    "answer": "The banana",
+    "wrong": [
+     "The walnut",
+     "The strawberry",
+     "The raspberry"
+    ],
+    "explanation": "Strawberries and raspberries are not true berries, but bananas, tomatoes and cucumbers are."
+   },
+   "de": {
+    "question": "Welche Frucht ist für Pflanzenforscher eine Beere?",
+    "answer": "Die Banane",
+    "wrong": [
+     "Die Walnuss",
+     "Die Erdbeere",
+     "Die Himbeere"
+    ],
+    "explanation": "Erdbeere und Himbeere heißen zwar Beere, sind aber keine. Banane, Tomate und Gurke dagegen schon."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0839",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "Roughly how much of your body is made of water?",
+    "answer": "More than half",
+    "wrong": [
+     "Almost none",
+     "Exactly a tenth",
+     "All of it"
+    ],
+    "explanation": "That is why drinking is so important, especially when playing and in hot weather."
+   },
+   "de": {
+    "question": "Wie viel von deinem Körper besteht ungefähr aus Wasser?",
+    "answer": "Mehr als die Hälfte",
+    "wrong": [
+     "Fast nichts",
+     "Genau ein Zehntel",
+     "Alles"
+    ],
+    "explanation": "Darum ist Trinken so wichtig, besonders beim Spielen und bei Hitze."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0840",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "How many chambers does the human heart have?",
+    "answer": "4",
+    "wrong": [
+     "1",
+     "10",
+     "2"
+    ],
+    "explanation": "Two upper and two lower chambers. The right side pumps blood to the lungs, the left side to the body."
+   },
+   "de": {
+    "question": "Wie viele Kammern hat das menschliche Herz?",
+    "answer": "4",
+    "wrong": [
+     "1",
+     "10",
+     "2"
+    ],
+    "explanation": "Zwei Vorhöfe und zwei Herzkammern. Die rechte Seite pumpt Blut zur Lunge, die linke in den Körper."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0841",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "What do red blood cells do?",
+    "answer": "They carry oxygen around the body",
+    "wrong": [
+     "They digest food",
+     "They help you think",
+     "They fight germs"
+    ],
+    "explanation": "It is the white blood cells that fight germs."
+   },
+   "de": {
+    "question": "Was machen die roten Blutkörperchen?",
+    "answer": "Sie tragen Sauerstoff durch den Körper",
+    "wrong": [
+     "Sie verdauen das Essen",
+     "Sie denken mit",
+     "Sie bekämpfen Krankheitserreger"
+    ],
+    "explanation": "Gegen Krankheitserreger kämpfen die weißen Blutkörperchen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0842",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "Where is your sense of balance?",
+    "answer": "In the inner ear",
+    "wrong": [
+     "In the stomach",
+     "In your hair",
+     "In your nose"
+    ],
+    "explanation": "The inner ear has small loops filled with fluid. If you spin for a long time, it keeps sloshing and you feel dizzy."
+   },
+   "de": {
+    "question": "Wo sitzt dein Gleichgewichtssinn?",
+    "answer": "Im Innenohr",
+    "wrong": [
+     "Im Magen",
+     "In den Haaren",
+     "In der Nase"
+    ],
+    "explanation": "Im Innenohr gibt es kleine Bögen mit Flüssigkeit. Dreht man sich lange, schwappt sie nach und einem wird schwindlig."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0843",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "How many basic tastes can your tongue recognise?",
+    "answer": "5",
+    "wrong": [
+     "2",
+     "100",
+     "3"
+    ],
+    "explanation": "Sweet, sour, salty, bitter and umami (savoury, like soup). The nose does the rest."
+   },
+   "de": {
+    "question": "Wie viele Grundgeschmäcker kann deine Zunge erkennen?",
+    "answer": "5",
+    "wrong": [
+     "2",
+     "100",
+     "3"
+    ],
+    "explanation": "Süß, sauer, salzig, bitter und umami (würzig wie Suppe). Den Rest erledigt die Nase."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0844",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "Roughly how many times does a child's heart beat per minute at rest?",
+    "answer": "About 70 to 100 times",
+    "wrong": [
+     "About 5 times",
+     "About 1,000 times",
+     "About 300 times"
+    ],
+    "explanation": "You can feel your pulse at your wrist or neck. After running, your heart beats faster."
+   },
+   "de": {
+    "question": "Wie oft schlägt das Herz eines Kindes in Ruhe ungefähr in einer Minute?",
+    "answer": "Etwa 70- bis 100-mal",
+    "wrong": [
+     "Etwa 5-mal",
+     "Etwa 1 000-mal",
+     "Etwa 300-mal"
+    ],
+    "explanation": "Den Puls kannst du am Handgelenk oder am Hals fühlen. Nach dem Laufen schlägt das Herz schneller."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0845",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "Which parts of your body can be cut without it hurting?",
+    "answer": "Hair and fingernails",
+    "wrong": [
+     "Teeth",
+     "Ears",
+     "Bones"
+    ],
+    "explanation": "Hair and nails are made of a horny material without nerves. They keep growing back."
+   },
+   "de": {
+    "question": "Welche Teile deines Körpers kann man schneiden, ohne dass es wehtut?",
+    "answer": "Haare und Fingernägel",
+    "wrong": [
+     "Zähne",
+     "Ohren",
+     "Knochen"
+    ],
+    "explanation": "Haare und Nägel bestehen aus Horn ohne Nerven. Sie wachsen immer wieder nach."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0846",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "Why do you get goose bumps when you are cold?",
+    "answer": "Tiny muscles make your little hairs stand up",
+    "wrong": [
+     "Your skin turns into feathers",
+     "You ate goose",
+     "Your bones are freezing"
+    ],
+    "explanation": "In animals with thick fur, fluffed-up fur keeps them warm. In humans only the goose bumps are left."
+   },
+   "de": {
+    "question": "Warum bekommst du Gänsehaut, wenn dir kalt ist?",
+    "answer": "Winzige Muskeln stellen deine Härchen auf",
+    "wrong": [
+     "Deine Haut wird zu Federn",
+     "Du hast Gans gegessen",
+     "Deine Knochen frieren"
+    ],
+    "explanation": "Bei Tieren mit dichtem Fell hält das aufgestellte Fell warm. Bei uns bleibt nur die Gänsehaut übrig."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0847",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "Which muscle works your whole life without a break?",
+    "answer": "The heart",
+    "wrong": [
+     "The upper arm muscle",
+     "The calf muscle",
+     "The bottom muscle"
+    ],
+    "explanation": "The heart is a muscle that contracts by itself, even while you sleep."
+   },
+   "de": {
+    "question": "Welcher Muskel arbeitet dein ganzes Leben lang ohne Pause?",
+    "answer": "Das Herz",
+    "wrong": [
+     "Der Oberarmmuskel",
+     "Der Wadenmuskel",
+     "Der Po-Muskel"
+    ],
+    "explanation": "Das Herz ist ein Muskel, der sich von selbst zusammenzieht, auch wenn du schläfst."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0848",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Mensch und Gesundheit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Mensch und Gesundheit",
+    "only": true
+   },
+   "en": {
+    "question": "Roughly how many hours of sleep do primary-school children need each night?",
+    "answer": "About 9 to 12 hours",
+    "wrong": [
+     "About 4 hours",
+     "About 20 hours",
+     "About 6 hours"
+    ],
+    "explanation": "During sleep your body grows and your brain stores what you learned during the day."
+   },
+   "de": {
+    "question": "Wie viele Stunden Schlaf brauchen Kinder im Volksschulalter ungefähr pro Nacht?",
+    "answer": "Etwa 9 bis 12 Stunden",
+    "wrong": [
+     "Etwa 4 Stunden",
+     "Etwa 20 Stunden",
+     "Etwa 6 Stunden"
+    ],
+    "explanation": "Im Schlaf wächst der Körper und das Gehirn speichert, was du tagsüber gelernt hast."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0849",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Körper und Sinne"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Körper und Sinne",
+    "only": true
+   },
+   "en": {
+    "question": "What are the teeth at the very front called, the ones you bite with?",
+    "answer": "Incisors (front teeth)",
+    "wrong": [
+     "Molars",
+     "Wisdom teeth",
+     "Canines"
+    ],
+    "explanation": "You grind your food with the molars at the back."
+   },
+   "de": {
+    "question": "Wie heißen die Zähne ganz vorne, mit denen du abbeißt?",
+    "answer": "Schneidezähne",
+    "wrong": [
+     "Backenzähne",
+     "Weisheitszähne",
+     "Eckzähne"
+    ],
+    "explanation": "Mit den Backenzähnen hinten zermahlst du das Essen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0850",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Mensch und Gesundheit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Mensch und Gesundheit",
+    "only": true
+   },
+   "en": {
+    "question": "What is a vaccination for?",
+    "answer": "It prepares the body to fight off a disease",
+    "wrong": [
+     "It makes your hair nicer",
+     "It replaces brushing your teeth",
+     "It makes you run faster"
+    ],
+    "explanation": "The body gets to know the germ without getting really ill. If the germ comes later, the defences recognise it at once."
+   },
+   "de": {
+    "question": "Wozu dient eine Impfung?",
+    "answer": "Sie bereitet den Körper darauf vor, eine Krankheit abzuwehren",
+    "wrong": [
+     "Sie macht die Haare schöner",
+     "Sie ersetzt das Zähneputzen",
+     "Sie macht schneller beim Laufen"
+    ],
+    "explanation": "Der Körper lernt den Erreger kennen, ohne richtig krank zu werden. Kommt er später, erkennt ihn die Abwehr sofort."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0851",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Phänomene und Kräfte"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Phänomene und Kräfte",
+    "only": true
+   },
+   "en": {
+    "question": "What is the Sun?",
+    "answer": "A star",
+    "wrong": [
+     "A planet",
+     "A moon",
+     "A comet"
+    ],
+    "explanation": "The Sun is quite an ordinary star. It only looks so big and bright because it is so close to us."
+   },
+   "de": {
+    "question": "Was ist die Sonne?",
+    "answer": "Ein Stern",
+    "wrong": [
+     "Ein Planet",
+     "Ein Mond",
+     "Ein Komet"
+    ],
+    "explanation": "Die Sonne ist ein ganz normaler Stern. Sie wirkt nur so groß und hell, weil sie uns so nah ist."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0852",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Erfindungen und Entdeckungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Erfindungen und Entdeckungen",
+    "only": true
+   },
+   "en": {
+    "question": "Who was the first person to fly into space, in 1961?",
+    "answer": "Yuri Gagarin",
+    "wrong": [
+     "Neil Armstrong",
+     "Christopher Columbus",
+     "Albert Einstein"
+    ],
+    "explanation": "Gagarin from the Soviet Union orbited the Earth once. Neil Armstrong walked on the Moon eight years later."
+   },
+   "de": {
+    "question": "Wer flog 1961 als erster Mensch ins Weltall?",
+    "answer": "Juri Gagarin",
+    "wrong": [
+     "Neil Armstrong",
+     "Christoph Kolumbus",
+     "Albert Einstein"
+    ],
+    "explanation": "Gagarin aus der Sowjetunion umkreiste die Erde einmal. Neil Armstrong betrat acht Jahre später den Mond."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0853",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Erfindungen und Entdeckungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Erfindungen und Entdeckungen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the big space station that has been circling the Earth for many years?",
+    "answer": "The ISS (International Space Station)",
+    "wrong": [
+     "The Moon",
+     "The Sun",
+     "The Pole Star"
+    ],
+    "explanation": "The ISS goes round the Earth about every 90 minutes. You can sometimes see it at night as a bright dot."
+   },
+   "de": {
+    "question": "Wie heißt die große Raumstation, die seit vielen Jahren um die Erde kreist?",
+    "answer": "Die ISS (Internationale Raumstation)",
+    "wrong": [
+     "Der Mond",
+     "Die Sonne",
+     "Der Polarstern"
+    ],
+    "explanation": "Die ISS umrundet die Erde etwa alle 90 Minuten. Man kann sie nachts manchmal als hellen Punkt sehen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0854",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Phänomene und Kräfte"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Phänomene und Kräfte",
+    "only": true
+   },
+   "en": {
+    "question": "What is a comet?",
+    "answer": "A lump of ice and dust that grows a tail",
+    "wrong": [
+     "A spaceship",
+     "A planet with rings",
+     "A star being born"
+    ],
+    "explanation": "When a comet comes near the Sun, ice turns to gas and the glowing tail forms."
+   },
+   "de": {
+    "question": "Was ist ein Komet?",
+    "answer": "Ein Brocken aus Eis und Staub, der einen Schweif bekommt",
+    "wrong": [
+     "Ein Raumschiff",
+     "Ein Planet mit Ringen",
+     "Ein Stern, der gerade geboren wird"
+    ],
+    "explanation": "Kommt ein Komet der Sonne nahe, verdampft Eis und es entsteht der leuchtende Schweif."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0855",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Phänomene und Kräfte"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Phänomene und Kräfte",
+    "only": true
+   },
+   "en": {
+    "question": "On which planet is the highest known volcano?",
+    "answer": "On Mars",
+    "wrong": [
+     "On Earth",
+     "On the Sun",
+     "On the Moon"
+    ],
+    "explanation": "Olympus Mons is almost three times as high as Mount Everest."
+   },
+   "de": {
+    "question": "Auf welchem Planeten steht der höchste bekannte Vulkan?",
+    "answer": "Auf dem Mars",
+    "wrong": [
+     "Auf der Erde",
+     "Auf der Sonne",
+     "Auf dem Mond"
+    ],
+    "explanation": "Der Olympus Mons ist fast dreimal so hoch wie der Mount Everest."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0856",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Phänomene und Kräfte"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Phänomene und Kräfte",
+    "only": true
+   },
+   "en": {
+    "question": "Where do the many craters on the Moon come from?",
+    "answer": "From space rocks that crashed into it",
+    "wrong": [
+     "From moon animals digging",
+     "From raindrops",
+     "From astronauts digging"
+    ],
+    "explanation": "The Moon has no air to slow the rocks down and no weather to wear the craters away."
+   },
+   "de": {
+    "question": "Woher kommen die vielen Krater auf dem Mond?",
+    "answer": "Von Gesteinsbrocken, die eingeschlagen sind",
+    "wrong": [
+     "Von Mondtieren, die graben",
+     "Von Regentropfen",
+     "Von Astronauten, die gegraben haben"
+    ],
+    "explanation": "Der Mond hat keine Lufthülle, die Brocken bremst, und kein Wetter, das die Krater abträgt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0857",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "What happens in an earthquake?",
+    "answer": "The ground shakes because huge plates of rock move",
+    "wrong": [
+     "It rains very hard",
+     "The Moon falls down",
+     "It snows in summer"
+    ],
+    "explanation": "The Earth's crust is made of huge plates that move very slowly. When they get stuck and then jerk free, the ground shakes."
+   },
+   "de": {
+    "question": "Was passiert bei einem Erdbeben?",
+    "answer": "Der Boden bebt, weil sich große Gesteinsplatten verschieben",
+    "wrong": [
+     "Es regnet sehr stark",
+     "Der Mond fällt herunter",
+     "Es schneit im Sommer"
+    ],
+    "explanation": "Die Erdkruste besteht aus riesigen Platten, die sich ganz langsam bewegen. Verhaken sie sich und rucken los, bebt die Erde."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0858",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "What is the innermost part of the Earth called?",
+    "answer": "The core",
+    "wrong": [
+     "The equator",
+     "The North Pole",
+     "The crust"
+    ],
+    "explanation": "On the outside is the thin crust, under it the mantle, and right in the middle the hot metal core."
+   },
+   "de": {
+    "question": "Wie heißt der innerste Teil der Erde?",
+    "answer": "Der Erdkern",
+    "wrong": [
+     "Der Äquator",
+     "Der Nordpol",
+     "Die Erdkruste"
+    ],
+    "explanation": "Außen ist die dünne Erdkruste, darunter der Erdmantel und ganz innen der heiße Kern aus Metall."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0859",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Klima und Wetter"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Klima und Wetter",
+    "only": true
+   },
+   "en": {
+    "question": "When can you see a rainbow?",
+    "answer": "When the sun is behind you and rain is falling in front of you",
+    "wrong": [
+     "Only at night",
+     "Only when it snows",
+     "When it is foggy and there is no sun"
+    ],
+    "explanation": "The raindrops split sunlight into its colours like tiny prisms."
+   },
+   "de": {
+    "question": "Wann siehst du einen Regenbogen?",
+    "answer": "Wenn die Sonne hinter dir scheint und vor dir Regen fällt",
+    "wrong": [
+     "Nur in der Nacht",
+     "Nur bei Schnee",
+     "Wenn es neblig ist und keine Sonne scheint"
+    ],
+    "explanation": "Die Regentropfen zerlegen das Sonnenlicht in seine Farben wie kleine Prismen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0860",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "What is a tsunami?",
+    "answer": "A giant wave, often after an earthquake under the sea",
+    "wrong": [
+     "A snowstorm",
+     "A volcano",
+     "A Japanese dish"
+    ],
+    "explanation": "The word comes from Japanese and means \"harbour wave\"."
+   },
+   "de": {
+    "question": "Was ist ein Tsunami?",
+    "answer": "Eine riesige Welle, oft nach einem Erdbeben unter dem Meer",
+    "wrong": [
+     "Ein Schneesturm",
+     "Ein Vulkan",
+     "Ein japanisches Essen"
+    ],
+    "explanation": "Das Wort kommt aus dem Japanischen und heißt „Hafenwelle“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0861",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Klima und Wetter"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Klima und Wetter",
+    "only": true
+   },
+   "en": {
+    "question": "What is a huge storm over the Atlantic Ocean called?",
+    "answer": "Hurricane",
+    "wrong": [
+     "Fog",
+     "Drizzle",
+     "Foehn"
+    ],
+    "explanation": "In the Pacific such a storm is called a typhoon. Hurricanes are given first names."
+   },
+   "de": {
+    "question": "Wie heißt ein gewaltiger Wirbelsturm über dem Atlantik?",
+    "answer": "Hurrikan",
+    "wrong": [
+     "Nebel",
+     "Nieselregen",
+     "Föhn"
+    ],
+    "explanation": "Im Pazifik heißt so ein Sturm Taifun. Hurrikane bekommen Vornamen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0862",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Klima und Wetter"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Klima und Wetter",
+    "only": true
+   },
+   "en": {
+    "question": "What is the \"Föhn\" that weather forecasts in Vorarlberg talk about?",
+    "answer": "A warm, dry wind blowing down from the mountains",
+    "wrong": [
+     "Cold rain",
+     "A snowstorm",
+     "Fog in the valley"
+    ],
+    "explanation": "During a foehn the sky is often very clear and mild. The German word for hairdryer is named after this wind."
+   },
+   "de": {
+    "question": "Was ist der Föhn, von dem der Wetterbericht in Vorarlberg spricht?",
+    "answer": "Ein warmer, trockener Wind, der von den Bergen herabweht",
+    "wrong": [
+     "Ein kalter Regen",
+     "Ein Schneesturm",
+     "Nebel im Tal"
+    ],
+    "explanation": "Bei Föhn ist es oft sehr klar und mild. Der Haartrockner ist nach diesem Wind benannt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0863",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "What is a glacier?",
+    "answer": "A huge mass of ice that slowly flows downhill",
+    "wrong": [
+     "A lake in the forest",
+     "A volcano",
+     "A cave made of wood"
+    ],
+    "explanation": "Glaciers form from snow that turns to ice over many years. In the Alps they are shrinking because of warming."
+   },
+   "de": {
+    "question": "Was ist ein Gletscher?",
+    "answer": "Eine riesige Eismasse, die langsam talwärts fließt",
+    "wrong": [
+     "Ein See im Wald",
+     "Ein Vulkan",
+     "Eine Höhle aus Holz"
+    ],
+    "explanation": "Gletscher entstehen aus Schnee, der über viele Jahre zu Eis wird. In den Alpen werden sie wegen der Erwärmung kleiner."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0864",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Klima und Wetter"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Klima und Wetter",
+    "only": true
+   },
+   "en": {
+    "question": "What is hail?",
+    "answer": "Balls of ice that fall from thunderclouds",
+    "wrong": [
+     "Warm rain",
+     "Leaves in the wind",
+     "Sand from the desert"
+    ],
+    "explanation": "In thunderclouds drops are carried up again and again by strong winds and freeze layer by layer."
+   },
+   "de": {
+    "question": "Was ist Hagel?",
+    "answer": "Eiskörner, die aus Gewitterwolken fallen",
+    "wrong": [
+     "Warmer Regen",
+     "Blätter im Wind",
+     "Sand aus der Wüste"
+    ],
+    "explanation": "In Gewitterwolken werden Tropfen von Aufwinden immer wieder hochgerissen und frieren Schicht für Schicht an."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0865",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Klima und Wetter"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Klima und Wetter",
+    "only": true
+   },
+   "en": {
+    "question": "What is the layer of air around the Earth called?",
+    "answer": "The atmosphere",
+    "wrong": [
+     "The ocean",
+     "The crust",
+     "The equator"
+    ],
+    "explanation": "The atmosphere protects us from harmful rays of the sun and keeps the warmth in."
+   },
+   "de": {
+    "question": "Wie heißt die Lufthülle rund um die Erde?",
+    "answer": "Die Atmosphäre",
+    "wrong": [
+     "Der Ozean",
+     "Die Erdkruste",
+     "Der Äquator"
+    ],
+    "explanation": "Die Atmosphäre schützt uns vor gefährlichen Sonnenstrahlen und hält die Wärme."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0866",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Stoffe und Veränderungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Stoffe und Veränderungen",
+    "only": true
+   },
+   "en": {
+    "question": "Which gas makes up most of the air?",
+    "answer": "Nitrogen",
+    "wrong": [
+     "Helium",
+     "Carbon dioxide",
+     "Oxygen"
+    ],
+    "explanation": "Air is about four fifths nitrogen and one fifth oxygen."
+   },
+   "de": {
+    "question": "Welches Gas macht den größten Teil der Luft aus?",
+    "answer": "Stickstoff",
+    "wrong": [
+     "Helium",
+     "Kohlendioxid",
+     "Sauerstoff"
+    ],
+    "explanation": "Luft ist etwa zu vier Fünfteln Stickstoff und zu einem Fünftel Sauerstoff."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0867",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "How much of the Earth's surface is covered by water?",
+    "answer": "About two thirds",
+    "wrong": [
+     "About a tenth",
+     "Almost none",
+     "About half"
+    ],
+    "explanation": "That is why the Earth looks blue from space and is called the \"blue planet\"."
+   },
+   "de": {
+    "question": "Wie viel der Erdoberfläche ist von Wasser bedeckt?",
+    "answer": "Etwa zwei Drittel",
+    "wrong": [
+     "Etwa ein Zehntel",
+     "Fast nichts",
+     "Etwa die Hälfte"
+    ],
+    "explanation": "Darum sieht die Erde aus dem Weltall blau aus und heißt auch der „blaue Planet“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0868",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "Which kind of water is there most of on Earth?",
+    "answer": "Salt water in the seas",
+    "wrong": [
+     "Bottled water",
+     "Water in swimming pools",
+     "Fresh water in rivers and lakes"
+    ],
+    "explanation": "Almost all the water on Earth is salty. Most of the fresh water is frozen in ice."
+   },
+   "de": {
+    "question": "Welches Wasser gibt es auf der Erde am meisten?",
+    "answer": "Salzwasser in den Meeren",
+    "wrong": [
+     "Wasser in Flaschen",
+     "Wasser in Schwimmbädern",
+     "Süßwasser in Flüssen und Seen"
+    ],
+    "explanation": "Fast das ganze Wasser der Erde ist salzig. Vom Süßwasser ist das meiste im Eis gefroren."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0869",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "What is the capital of the Netherlands?",
+    "answer": "Amsterdam",
+    "wrong": [
+     "Madrid",
+     "Rome",
+     "The Hague"
+    ],
+    "explanation": "But the government and the king work in The Hague."
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt der Niederlande?",
+    "answer": "Amsterdam",
+    "wrong": [
+     "Madrid",
+     "Rom",
+     "Den Haag"
+    ],
+    "explanation": "Die Regierung und der König arbeiten aber in Den Haag."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0870",
+   "status": "approved",
+   "category": "niederlande",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which Dutch city has the biggest port in Europe?",
+    "answer": "Rotterdam",
+    "wrong": [
+     "Vienna",
+     "Salzburg",
+     "Utrecht"
+    ],
+    "explanation": "Huge container ships from all over the world unload goods there, which then travel on up the Rhine."
+   },
+   "de": {
+    "question": "Welche Stadt in den Niederlanden hat den größten Hafen Europas?",
+    "answer": "Rotterdam",
+    "wrong": [
+     "Wien",
+     "Salzburg",
+     "Utrecht"
+    ],
+    "explanation": "Riesige Containerschiffe aus aller Welt laden dort Waren ab, die dann auf dem Rhein weiterfahren."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0871",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which ocean lies between Europe and America?",
+    "answer": "The Atlantic",
+    "wrong": [
+     "Lake Constance",
+     "The Mediterranean",
+     "The Pacific"
+    ],
+    "explanation": "Columbus crossed the Atlantic in 1492. Today you can fly across in about 8 to 10 hours."
+   },
+   "de": {
+    "question": "Welcher Ozean liegt zwischen Europa und Amerika?",
+    "answer": "Der Atlantik",
+    "wrong": [
+     "Der Bodensee",
+     "Das Mittelmeer",
+     "Der Pazifik"
+    ],
+    "explanation": "Kolumbus überquerte 1492 den Atlantik. Heute fliegt man in etwa 8 bis 10 Stunden hinüber."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0872",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "In which country is the Leaning Tower of Pisa?",
+    "answer": "Italy",
+    "wrong": [
+     "Japan",
+     "Canada",
+     "France"
+    ],
+    "explanation": "The tower leans because the ground beneath it is too soft. It is the bell tower of the cathedral."
+   },
+   "de": {
+    "question": "In welchem Land steht der Schiefe Turm von Pisa?",
+    "answer": "In Italien",
+    "wrong": [
+     "In Japan",
+     "In Kanada",
+     "In Frankreich"
+    ],
+    "explanation": "Der Turm neigt sich, weil der Boden darunter zu weich ist. Er ist der Glockenturm des Doms."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0873",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "In which city is the Statue of Liberty?",
+    "answer": "New York",
+    "wrong": [
+     "Vienna",
+     "Sydney",
+     "Paris"
+    ],
+    "explanation": "France gave the statue to the USA in 1886."
+   },
+   "de": {
+    "question": "In welcher Stadt steht die Freiheitsstatue?",
+    "answer": "In New York",
+    "wrong": [
+     "In Wien",
+     "In Sydney",
+     "In Paris"
+    ],
+    "explanation": "Frankreich hat die Statue den USA 1886 geschenkt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0874",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which country has the most people today?",
+    "answer": "India",
+    "wrong": [
+     "Austria",
+     "Iceland",
+     "China"
+    ],
+    "explanation": "India overtook China around 2023. Both have more than 1.4 billion people each."
+   },
+   "de": {
+    "question": "Welches Land hat heute die meisten Einwohner?",
+    "answer": "Indien",
+    "wrong": [
+     "Österreich",
+     "Island",
+     "China"
+    ],
+    "explanation": "Indien hat China um das Jahr 2023 überholt. Beide haben jeweils über 1,4 Milliarden Einwohner."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0875",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "What is the capital of Greece?",
+    "answer": "Athens",
+    "wrong": [
+     "Oslo",
+     "Lisbon",
+     "Sparta"
+    ],
+    "explanation": "On the Acropolis hill stands a temple over 2,400 years old, the Parthenon."
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt von Griechenland?",
+    "answer": "Athen",
+    "wrong": [
+     "Oslo",
+     "Lissabon",
+     "Sparta"
+    ],
+    "explanation": "Auf dem Hügel Akropolis steht ein über 2 400 Jahre alter Tempel, der Parthenon."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0876",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which country has a red maple leaf on its flag?",
+    "answer": "Canada",
+    "wrong": [
+     "Japan",
+     "Brazil",
+     "Sweden"
+    ],
+    "explanation": "The sap of the maple trees is made into sweet maple syrup there."
+   },
+   "de": {
+    "question": "Welches Land hat ein rotes Ahornblatt in der Flagge?",
+    "answer": "Kanada",
+    "wrong": [
+     "Japan",
+     "Brasilien",
+     "Schweden"
+    ],
+    "explanation": "Aus dem Saft der Ahornbäume macht man dort süßen Ahornsirup."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0877",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "In which country is the ancient Inca city of Machu Picchu, high in the mountains?",
+    "answer": "Peru",
+    "wrong": [
+     "Egypt",
+     "China",
+     "Mexico"
+    ],
+    "explanation": "The city lies at about 2,400 metres in the Andes. The Incas built it from perfectly fitted stones without mortar."
+   },
+   "de": {
+    "question": "In welchem Land liegt die alte Inka-Stadt Machu Picchu hoch in den Bergen?",
+    "answer": "In Peru",
+    "wrong": [
+     "In Ägypten",
+     "In China",
+     "In Mexiko"
+    ],
+    "explanation": "Die Stadt liegt auf etwa 2 400 Metern in den Anden. Die Inka bauten sie ohne Mörtel aus passgenauen Steinen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0878",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "What is the smallest country in the world?",
+    "answer": "Vatican City",
+    "wrong": [
+     "Russia",
+     "Australia",
+     "Liechtenstein"
+    ],
+    "explanation": "Vatican City lies in the middle of Rome. The Pope lives there."
+   },
+   "de": {
+    "question": "Welches ist das kleinste Land der Welt?",
+    "answer": "Der Vatikan",
+    "wrong": [
+     "Russland",
+     "Australien",
+     "Liechtenstein"
+    ],
+    "explanation": "Der Vatikan liegt mitten in Rom. Dort wohnt der Papst."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0879",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which river flows through Paris?",
+    "answer": "The Seine",
+    "wrong": [
+     "The Danube",
+     "The Nile",
+     "The Thames"
+    ],
+    "explanation": "More than 30 bridges cross the Seine in Paris."
+   },
+   "de": {
+    "question": "Welcher Fluss fließt durch Paris?",
+    "answer": "Die Seine",
+    "wrong": [
+     "Die Donau",
+     "Der Nil",
+     "Die Themse"
+    ],
+    "explanation": "Über die Seine führen in Paris mehr als 30 Brücken."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0880",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which is the highest mountain range in the world?",
+    "answer": "The Himalayas",
+    "wrong": [
+     "The Alps",
+     "The Pfänder",
+     "The Andes"
+    ],
+    "explanation": "Mount Everest is there too. The name means \"home of snow\"."
+   },
+   "de": {
+    "question": "Welches ist das höchste Gebirge der Welt?",
+    "answer": "Der Himalaya",
+    "wrong": [
+     "Die Alpen",
+     "Der Pfänder",
+     "Die Anden"
+    ],
+    "explanation": "Dort steht auch der Mount Everest. Der Name bedeutet „Wohnort des Schnees“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0881",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "What is the capital of Hungary, Austria's neighbour?",
+    "answer": "Budapest",
+    "wrong": [
+     "Berlin",
+     "Rome",
+     "Prague"
+    ],
+    "explanation": "Budapest grew out of two towns on the Danube: Buda and Pest."
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt von Ungarn, unserem Nachbarland?",
+    "answer": "Budapest",
+    "wrong": [
+     "Berlin",
+     "Rom",
+     "Prag"
+    ],
+    "explanation": "Budapest entstand aus zwei Städten an der Donau: Buda und Pest."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0882",
+   "status": "approved",
+   "category": "vorarlberg",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "What is the capital of Liechtenstein, Vorarlberg's neighbour?",
+    "answer": "Vaduz",
+    "wrong": [
+     "Vienna",
+     "Paris",
+     "Bern"
+    ],
+    "explanation": "Above Vaduz, on a rock, stands the castle where the prince's family lives."
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt von Liechtenstein, dem Nachbarland von Vorarlberg?",
+    "answer": "Vaduz",
+    "wrong": [
+     "Wien",
+     "Paris",
+     "Bern"
+    ],
+    "explanation": "Über Vaduz steht auf einem Felsen das Schloss, in dem die Fürstenfamilie wohnt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0883",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "In which Italian city do people ride gondolas on canals instead of cars on roads?",
+    "answer": "Venice",
+    "wrong": [
+     "Vienna",
+     "Innsbruck",
+     "Milan"
+    ],
+    "explanation": "Venice is built on more than 100 small islands linked by bridges."
+   },
+   "de": {
+    "question": "In welcher Stadt in Italien fährt man mit Gondeln auf Kanälen statt mit Autos auf Straßen?",
+    "answer": "In Venedig",
+    "wrong": [
+     "In Wien",
+     "In Innsbruck",
+     "In Mailand"
+    ],
+    "explanation": "Venedig ist auf über 100 kleinen Inseln gebaut, die durch Brücken verbunden sind."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0884",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "Which of the Seven Wonders of the Ancient World still stands today?",
+    "answer": "The Pyramids of Giza",
+    "wrong": [
+     "The Eiffel Tower",
+     "St. Stephen's Cathedral",
+     "The Colossus of Rhodes"
+    ],
+    "explanation": "The Great Pyramid is about 4,500 years old. All the other wonders have been destroyed."
+   },
+   "de": {
+    "question": "Welches der sieben Weltwunder der Antike steht heute noch?",
+    "answer": "Die Pyramiden von Gizeh",
+    "wrong": [
+     "Der Eiffelturm",
+     "Der Stephansdom",
+     "Der Koloss von Rhodos"
+    ],
+    "explanation": "Die große Pyramide ist rund 4 500 Jahre alt. Alle anderen Weltwunder sind zerstört."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0885",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "What are Viking ships called?",
+    "answer": "Longships (dragon ships)",
+    "wrong": [
+     "Steamships",
+     "Submarines",
+     "Cruise ships"
+    ],
+    "explanation": "Some ships had a carved dragon head at the front. The Vikings sailed them even as far as America."
+   },
+   "de": {
+    "question": "Wie nennt man die Schiffe der Wikinger?",
+    "answer": "Langschiffe (Drachenboote)",
+    "wrong": [
+     "Dampfschiffe",
+     "U-Boote",
+     "Kreuzfahrtschiffe"
+    ],
+    "explanation": "Am Bug hatten manche Schiffe einen geschnitzten Drachenkopf. Mit ihnen fuhren die Wikinger sogar bis nach Amerika."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0886",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "Which two metals is bronze made from?",
+    "answer": "Copper and tin",
+    "wrong": [
+     "Gold and silver",
+     "Plastic and glass",
+     "Iron and lead"
+    ],
+    "explanation": "A whole period is named after it: the Bronze Age, after the Stone Age."
+   },
+   "de": {
+    "question": "Aus welchen zwei Metallen wird Bronze gemacht?",
+    "answer": "Aus Kupfer und Zinn",
+    "wrong": [
+     "Aus Gold und Silber",
+     "Aus Plastik und Glas",
+     "Aus Eisen und Blei"
+    ],
+    "explanation": "Nach diesem Metall heißt eine ganze Zeit: die Bronzezeit, nach der Steinzeit."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0887",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "What did Stone Age people paint their cave pictures with?",
+    "answer": "Colours made from earth, charcoal and plants",
+    "wrong": [
+     "Felt-tip pens",
+     "Spray cans",
+     "Watercolours from a shop"
+    ],
+    "explanation": "Many cave paintings show animals like horses, bison and mammoths. Some are more than 30,000 years old."
+   },
+   "de": {
+    "question": "Womit malten die Menschen der Steinzeit ihre Höhlenbilder?",
+    "answer": "Mit Farben aus Erde, Kohle und Pflanzen",
+    "wrong": [
+     "Mit Filzstiften",
+     "Mit Sprühdosen",
+     "Mit Wasserfarben aus dem Geschäft"
+    ],
+    "explanation": "Viele Höhlenbilder zeigen Tiere wie Pferde, Wisente und Mammuts. Manche sind über 30 000 Jahre alt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0888",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "Who was Cleopatra?",
+    "answer": "A queen of ancient Egypt",
+    "wrong": [
+     "An inventor from America",
+     "A singer from Vienna",
+     "A knight in the Middle Ages"
+    ],
+    "explanation": "Cleopatra was the last ruler of ancient Egypt before it became part of the Roman Empire."
+   },
+   "de": {
+    "question": "Wer war Kleopatra?",
+    "answer": "Eine Königin im alten Ägypten",
+    "wrong": [
+     "Eine Erfinderin aus Amerika",
+     "Eine Sängerin aus Wien",
+     "Eine Ritterin im Mittelalter"
+    ],
+    "explanation": "Kleopatra war die letzte Herrscherin des alten Ägypten, bevor es zum Römischen Reich kam."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0889",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "Which animals did the general Hannibal take across the Alps?",
+    "answer": "Elephants",
+    "wrong": [
+     "Penguins",
+     "Kangaroos",
+     "Camels"
+    ],
+    "explanation": "Hannibal of Carthage wanted to attack Rome more than 2,200 years ago. Many elephants did not survive the cold."
+   },
+   "de": {
+    "question": "Mit welchen Tieren zog der Feldherr Hannibal über die Alpen?",
+    "answer": "Mit Elefanten",
+    "wrong": [
+     "Mit Pinguinen",
+     "Mit Kängurus",
+     "Mit Kamelen"
+    ],
+    "explanation": "Hannibal aus Karthago wollte vor über 2 200 Jahren Rom angreifen. Viele Elefanten überlebten die Kälte nicht."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0890",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "What was a knight's young helper called, who wanted to become a knight himself?",
+    "answer": "A squire",
+    "wrong": [
+     "A baker",
+     "A pirate",
+     "A jester"
+    ],
+    "explanation": "A boy first served as a page, then as a squire. At about 21 he could be knighted."
+   },
+   "de": {
+    "question": "Wie hieß der junge Gehilfe eines Ritters, der selbst Ritter werden wollte?",
+    "answer": "Knappe",
+    "wrong": [
+     "Bäcker",
+     "Pirat",
+     "Narr"
+    ],
+    "explanation": "Zuerst diente ein Junge als Page, dann als Knappe. Mit etwa 21 Jahren konnte er zum Ritter geschlagen werden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0891",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "In what year did the Second World War end?",
+    "answer": "1945",
+    "wrong": [
+     "1999",
+     "1850",
+     "1918"
+    ],
+    "explanation": "The First World War ended in 1918. After 1945 Austria became its own country again."
+   },
+   "de": {
+    "question": "In welchem Jahr endete der Zweite Weltkrieg?",
+    "answer": "1945",
+    "wrong": [
+     "1999",
+     "1850",
+     "1918"
+    ],
+    "explanation": "1918 endete der Erste Weltkrieg. Nach 1945 wurde Österreich wieder ein eigener Staat."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0892",
+   "status": "approved",
+   "category": "geschichte",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "In what year did the Berlin Wall fall?",
+    "answer": "1989",
+    "wrong": [
+     "1492",
+     "2020",
+     "1945"
+    ],
+    "explanation": "The wall divided Berlin into East and West for 28 years. In 1990 Germany became one country again."
+   },
+   "de": {
+    "question": "In welchem Jahr fiel die Berliner Mauer?",
+    "answer": "1989",
+    "wrong": [
+     "1492",
+     "2020",
+     "1945"
+    ],
+    "explanation": "Die Mauer trennte Berlin 28 Jahre lang in Ost und West. 1990 wurde Deutschland wieder ein Land."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0893",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "Roughly how old was Mozart when he wrote his first pieces of music?",
+    "answer": "About 5",
+    "wrong": [
+     "About 50",
+     "About 30",
+     "About 18"
+    ],
+    "explanation": "Mozart was a child prodigy. He toured Europe as a child with his father and sister."
+   },
+   "de": {
+    "question": "Wie alt war Mozart ungefähr, als er seine ersten Musikstücke schrieb?",
+    "answer": "Etwa 5 Jahre",
+    "wrong": [
+     "Etwa 50 Jahre",
+     "Etwa 30 Jahre",
+     "Etwa 18 Jahre"
+    ],
+    "explanation": "Mozart war ein Wunderkind. Mit seinem Vater und seiner Schwester reiste er schon als Kind durch Europa."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0894",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "Which ruling family governed Austria for over 600 years?",
+    "answer": "The Habsburgs",
+    "wrong": [
+     "The Romans",
+     "The Vikings",
+     "The Pharaohs"
+    ],
+    "explanation": "Maria Theresa and Emperor Franz Joseph were Habsburgs. Their rule ended in 1918."
+   },
+   "de": {
+    "question": "Welche Herrscherfamilie regierte über 600 Jahre lang in Österreich?",
+    "answer": "Die Habsburger",
+    "wrong": [
+     "Die Römer",
+     "Die Wikinger",
+     "Die Pharaonen"
+    ],
+    "explanation": "Zu den Habsburgern gehörten Maria Theresia und Kaiser Franz Joseph. Ihre Herrschaft endete 1918."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0895",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Vergangenheit – Gegenwart – Zukunft"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Vergangenheit – Gegenwart – Zukunft",
+    "only": true
+   },
+   "en": {
+    "question": "What was Austria's money called before the euro?",
+    "answer": "Schilling",
+    "wrong": [
+     "Dollar",
+     "Yen",
+     "Mark"
+    ],
+    "explanation": "Since 2002 people in Austria have paid with euro coins and notes. The Mark was Germany's money."
+   },
+   "de": {
+    "question": "Wie hieß das Geld in Österreich vor dem Euro?",
+    "answer": "Schilling",
+    "wrong": [
+     "Dollar",
+     "Yen",
+     "Mark"
+    ],
+    "explanation": "Seit 2002 zahlt man in Österreich mit Euro-Münzen und Scheinen. Die Mark war das Geld in Deutschland."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0896",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Erfindungen und Entdeckungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Erfindungen und Entdeckungen",
+    "only": true
+   },
+   "en": {
+    "question": "Who built the first petrol-engined car in 1886?",
+    "answer": "Carl Benz",
+    "wrong": [
+     "Leonardo da Vinci",
+     "Wolfgang Amadeus Mozart",
+     "Thomas Edison"
+    ],
+    "explanation": "His wife Bertha Benz drove it over 100 kilometres in 1888, the first long drive ever."
+   },
+   "de": {
+    "question": "Wer baute 1886 das erste Auto mit Benzinmotor?",
+    "answer": "Carl Benz",
+    "wrong": [
+     "Leonardo da Vinci",
+     "Wolfgang Amadeus Mozart",
+     "Thomas Edison"
+    ],
+    "explanation": "Seine Frau Bertha Benz fuhr 1888 als erste über 100 Kilometer weit damit."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0897",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Erfindungen und Entdeckungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Erfindungen und Entdeckungen",
+    "only": true
+   },
+   "en": {
+    "question": "What did the Frenchman Louis Braille invent?",
+    "answer": "A writing system of raised dots that blind people read by touch",
+    "wrong": [
+     "The bicycle",
+     "Glasses",
+     "The radio"
+    ],
+    "explanation": "Louis Braille was blind himself. He invented the dot writing when he was still a teenager."
+   },
+   "de": {
+    "question": "Was erfand der Franzose Louis Braille?",
+    "answer": "Eine Schrift aus Punkten zum Ertasten für blinde Menschen",
+    "wrong": [
+     "Das Fahrrad",
+     "Die Brille",
+     "Das Radio"
+    ],
+    "explanation": "Louis Braille war selbst blind. Er erfand die Punktschrift schon als Jugendlicher."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0898",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Erfindungen und Entdeckungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Erfindungen und Entdeckungen",
+    "only": true
+   },
+   "en": {
+    "question": "Which vehicle did Karl Drais invent in 1817?",
+    "answer": "The running machine, a forerunner of the bicycle",
+    "wrong": [
+     "The aeroplane",
+     "The submarine",
+     "The rocket"
+    ],
+    "explanation": "It had no pedals yet: you pushed off the ground with your feet, like on a balance bike."
+   },
+   "de": {
+    "question": "Welches Fahrzeug erfand Karl Drais 1817?",
+    "answer": "Die Laufmaschine, einen Vorläufer des Fahrrads",
+    "wrong": [
+     "Das Flugzeug",
+     "Das U-Boot",
+     "Die Rakete"
+    ],
+    "explanation": "Sie hatte noch keine Pedale: Man stieß sich mit den Füßen vom Boden ab, wie bei einem Laufrad."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0899",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Erfindungen und Entdeckungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Erfindungen und Entdeckungen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the Austrian Viktor Kaplan famous for?",
+    "answer": "A water turbine",
+    "wrong": [
+     "A piano",
+     "A cookbook",
+     "A film"
+    ],
+    "explanation": "The Kaplan turbine generates electricity in many river power stations around the world."
+   },
+   "de": {
+    "question": "Wofür ist der Österreicher Viktor Kaplan berühmt?",
+    "answer": "Für eine Wasserturbine",
+    "wrong": [
+     "Für ein Klavier",
+     "Für ein Kochbuch",
+     "Für einen Kinofilm"
+    ],
+    "explanation": "Die Kaplan-Turbine erzeugt in vielen Flusskraftwerken auf der ganzen Welt Strom."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0900",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Energie und Materie"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Energie und Materie",
+    "only": true
+   },
+   "en": {
+    "question": "What does the speedometer in a car show?",
+    "answer": "How fast the car is going",
+    "wrong": [
+     "What time it is",
+     "What the weather will be",
+     "How many people are in the car"
+    ],
+    "explanation": "The speed is shown in kilometres per hour (km/h)."
+   },
+   "de": {
+    "question": "Was zeigt der Tacho im Auto an?",
+    "answer": "Wie schnell das Auto fährt",
+    "wrong": [
+     "Wie spät es ist",
+     "Wie das Wetter wird",
+     "Wie viele Leute im Auto sitzen"
+    ],
+    "explanation": "Die Geschwindigkeit wird in Kilometern pro Stunde (km/h) angegeben."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0901",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Erfindungen und Entdeckungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Erfindungen und Entdeckungen",
+    "only": true
+   },
+   "en": {
+    "question": "What lets you jump safely out of an aeroplane?",
+    "answer": "A parachute",
+    "wrong": [
+     "An umbrella",
+     "Flippers",
+     "A sunshade"
+    ],
+    "explanation": "The big canopy slows the fall because it catches a lot of air."
+   },
+   "de": {
+    "question": "Womit kann man sicher aus einem Flugzeug springen?",
+    "answer": "Mit einem Fallschirm",
+    "wrong": [
+     "Mit einem Regenschirm",
+     "Mit Flossen",
+     "Mit einem Sonnenschirm"
+    ],
+    "explanation": "Der große Schirm bremst den Fall, weil er viel Luft auffängt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0902",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Information und Social Media"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Information und Social Media",
+    "only": true
+   },
+   "en": {
+    "question": "What is a QR code?",
+    "answer": "A pattern of small squares that a phone can read",
+    "wrong": [
+     "A secret code for safes",
+     "A dance",
+     "A musical instrument"
+    ],
+    "explanation": "The pattern usually contains a web address. Only scan codes you trust."
+   },
+   "de": {
+    "question": "Was ist ein QR-Code?",
+    "answer": "Ein Muster aus kleinen Quadraten, das ein Handy lesen kann",
+    "wrong": [
+     "Ein Geheimcode für Tresore",
+     "Ein Tanz",
+     "Ein Musikinstrument"
+    ],
+    "explanation": "Im Muster steckt meist eine Internetadresse. Scanne nur Codes, denen du vertraust."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0903",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Information und Social Media"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Information und Social Media",
+    "only": true
+   },
+   "en": {
+    "question": "What is an app?",
+    "answer": "A program for a phone or tablet",
+    "wrong": [
+     "A kind of apple",
+     "A toy car",
+     "A letter"
+    ],
+    "explanation": "\"App\" is short for the English word \"application\"."
+   },
+   "de": {
+    "question": "Was ist eine App?",
+    "answer": "Ein Programm für Handy oder Tablet",
+    "wrong": [
+     "Eine Apfelsorte",
+     "Ein Spielzeugauto",
+     "Ein Brief"
+    ],
+    "explanation": "„App“ ist die Abkürzung des englischen Wortes „application“, auf Deutsch Anwendung."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0904",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Kräfte und Wirkungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Kräfte und Wirkungen",
+    "only": true
+   },
+   "en": {
+    "question": "What keeps an aeroplane up in the air?",
+    "answer": "The shape of the wings, with air flowing past them",
+    "wrong": [
+     "A rope to the sky",
+     "Helium gas inside it",
+     "Magnets in the clouds"
+    ],
+    "explanation": "The air under and over the fast-moving wing creates an upward force called lift."
+   },
+   "de": {
+    "question": "Was hält ein Flugzeug in der Luft?",
+    "answer": "Die Form der Flügel, an denen Luft vorbeiströmt",
+    "wrong": [
+     "Ein Seil zum Himmel",
+     "Heliumgas im Bauch",
+     "Magnete in den Wolken"
+    ],
+    "explanation": "Die Luft unter und über dem schnellen Flügel erzeugt eine Kraft nach oben, den Auftrieb."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0905",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Erfindungen und Entdeckungen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Erfindungen und Entdeckungen",
+    "only": true
+   },
+   "en": {
+    "question": "What is a submarine?",
+    "answer": "A ship that can travel under water",
+    "wrong": [
+     "A wooden boat",
+     "A flying car",
+     "A train in a tunnel"
+    ],
+    "explanation": "To dive it fills tanks with water, and to come up it pushes the water out again with air."
+   },
+   "de": {
+    "question": "Was ist ein U-Boot?",
+    "answer": "Ein Schiff, das unter Wasser fahren kann",
+    "wrong": [
+     "Ein Boot aus Holz",
+     "Ein fliegendes Auto",
+     "Ein Zug im Tunnel"
+    ],
+    "explanation": "Zum Abtauchen füllt es Tanks mit Wasser, zum Auftauchen presst es das Wasser mit Luft wieder hinaus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0906",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Hören und Erfassen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Musik",
+    "thema": "Hören und Erfassen",
+    "only": true
+   },
+   "en": {
+    "question": "How many keys does a normal piano have?",
+    "answer": "88",
+    "wrong": [
+     "10",
+     "1,000",
+     "52"
+    ],
+    "explanation": "52 keys are white and 36 are black."
+   },
+   "de": {
+    "question": "Wie viele Tasten hat ein normales Klavier?",
+    "answer": "88",
+    "wrong": [
+     "10",
+     "1 000",
+     "52"
+    ],
+    "explanation": "52 Tasten sind weiß und 36 schwarz."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0907",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Hören und Erfassen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Musik",
+    "thema": "Hören und Erfassen",
+    "only": true
+   },
+   "en": {
+    "question": "Which big instrument with keys and lots of pipes is often found in churches?",
+    "answer": "The organ",
+    "wrong": [
+     "The guitar",
+     "The drum",
+     "The harp"
+    ],
+    "explanation": "The organ is also called the \"queen of instruments\". Some have thousands of pipes."
+   },
+   "de": {
+    "question": "Welches große Instrument mit Tasten und vielen Pfeifen steht oft in Kirchen?",
+    "answer": "Die Orgel",
+    "wrong": [
+     "Die Gitarre",
+     "Die Trommel",
+     "Die Harfe"
+    ],
+    "explanation": "Die Orgel wird auch „Königin der Instrumente“ genannt. Manche haben tausende Pfeifen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0908",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Hören und Erfassen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Musik",
+    "thema": "Hören und Erfassen",
+    "only": true
+   },
+   "en": {
+    "question": "Which group of instruments does the trumpet belong to?",
+    "answer": "Brass instruments",
+    "wrong": [
+     "String instruments",
+     "Keyboard instruments",
+     "Woodwind instruments"
+    ],
+    "explanation": "The sound comes from the lips buzzing in the mouthpiece. Trombone and tuba are brass instruments too."
+   },
+   "de": {
+    "question": "Zu welcher Instrumentengruppe gehört die Trompete?",
+    "answer": "Zu den Blechblasinstrumenten",
+    "wrong": [
+     "Zu den Saiteninstrumenten",
+     "Zu den Tasteninstrumenten",
+     "Zu den Holzblasinstrumenten"
+    ],
+    "explanation": "Den Ton machen die Lippen, die im Mundstück summen. Auch Posaune und Tuba sind Blechblasinstrumente."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0909",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Hören und Erfassen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Musik",
+    "thema": "Hören und Erfassen",
+    "only": true
+   },
+   "en": {
+    "question": "Who composed the famous piano piece \"Für Elise\"?",
+    "answer": "Ludwig van Beethoven",
+    "wrong": [
+     "Michael Jackson",
+     "Johann Strauss",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "explanation": "Nobody knows for sure who Elise was."
+   },
+   "de": {
+    "question": "Wer komponierte das bekannte Klavierstück „Für Elise“?",
+    "answer": "Ludwig van Beethoven",
+    "wrong": [
+     "Michael Jackson",
+     "Johann Strauss",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "explanation": "Wer Elise war, weiß man bis heute nicht sicher."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0910",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Hören und Erfassen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Musik",
+    "thema": "Hören und Erfassen",
+    "only": true
+   },
+   "en": {
+    "question": "What is a group of four musicians called?",
+    "answer": "A quartet",
+    "wrong": [
+     "A duo",
+     "A solo",
+     "A quintet"
+    ],
+    "explanation": "A duo is two, a trio three, a quartet four and a quintet five."
+   },
+   "de": {
+    "question": "Wie nennt man eine Gruppe aus vier Musikerinnen oder Musikern?",
+    "answer": "Quartett",
+    "wrong": [
+     "Duo",
+     "Solo",
+     "Quintett"
+    ],
+    "explanation": "Duo sind zwei, Trio drei, Quartett vier und Quintett fünf."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0911",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Hören und Erfassen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Musik",
+    "thema": "Hören und Erfassen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the little stick that conductors use to lead an orchestra called?",
+    "answer": "A baton",
+    "wrong": [
+     "A wooden spoon",
+     "A magic wand",
+     "A drumstick"
+    ],
+    "explanation": "The baton shows the speed and when each player should come in."
+   },
+   "de": {
+    "question": "Wie heißt das Stäbchen, mit dem Dirigentinnen und Dirigenten ein Orchester leiten?",
+    "answer": "Taktstock",
+    "wrong": [
+     "Kochlöffel",
+     "Zauberstab",
+     "Trommelstock"
+    ],
+    "explanation": "Mit dem Taktstock zeigt man das Tempo und wann wer einsetzen soll."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0912",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Farbe und Form"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Bildnerische Erziehung",
+    "thema": "Farbe und Form",
+    "only": true
+   },
+   "en": {
+    "question": "Which colours are called warm colours?",
+    "answer": "Red, orange and yellow",
+    "wrong": [
+     "Black and grey",
+     "Blue and green",
+     "White and silver"
+    ],
+    "explanation": "They remind us of fire and the sun. Blue and green feel cool, like water and ice."
+   },
+   "de": {
+    "question": "Welche Farben nennt man warme Farben?",
+    "answer": "Rot, Orange und Gelb",
+    "wrong": [
+     "Schwarz und Grau",
+     "Blau und Grün",
+     "Weiß und Silber"
+    ],
+    "explanation": "Sie erinnern an Feuer und Sonne. Blau und Grün wirken kühl, wie Wasser und Eis."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0913",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Farbe und Form"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Bildnerische Erziehung",
+    "thema": "Farbe und Form",
+    "only": true
+   },
+   "en": {
+    "question": "Which artist often painted people out of angular shapes, as if put together from pieces?",
+    "answer": "Pablo Picasso",
+    "wrong": [
+     "Albrecht Dürer",
+     "Leonardo da Vinci",
+     "Gustav Klimt"
+    ],
+    "explanation": "This style is called Cubism. Picasso came from Spain and lived in France for a long time."
+   },
+   "de": {
+    "question": "Welcher Künstler malte Menschen oft aus eckigen Formen, wie aus Stücken zusammengesetzt?",
+    "answer": "Pablo Picasso",
+    "wrong": [
+     "Albrecht Dürer",
+     "Leonardo da Vinci",
+     "Gustav Klimt"
+    ],
+    "explanation": "Diese Malweise heißt Kubismus. Picasso kam aus Spanien und lebte lange in Frankreich."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0914",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the young lion called in \"The Lion King\"?",
+    "answer": "Simba",
+    "wrong": [
+     "Nemo",
+     "Olaf",
+     "Mufasa"
+    ],
+    "explanation": "\"Simba\" means \"lion\" in Swahili. Mufasa is his father."
+   },
+   "de": {
+    "question": "Wie heißt der junge Löwe in „Der König der Löwen“?",
+    "answer": "Simba",
+    "wrong": [
+     "Nemo",
+     "Olaf",
+     "Mufasa"
+    ],
+    "explanation": "„Simba“ bedeutet auf Suaheli „Löwe“. Mufasa ist sein Vater."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0915",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What colour is Shrek the ogre?",
+    "answer": "Green",
+    "wrong": [
+     "Pink",
+     "Yellow",
+     "Blue"
+    ],
+    "explanation": "Shrek lives alone in a swamp until a donkey becomes his best friend."
+   },
+   "de": {
+    "question": "Welche Farbe hat der Oger Shrek?",
+    "answer": "Grün",
+    "wrong": [
+     "Rosa",
+     "Gelb",
+     "Blau"
+    ],
+    "explanation": "Shrek lebt allein in einem Sumpf, bis ein Esel sein bester Freund wird."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0916",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the funny snowman in \"Frozen\" called?",
+    "answer": "Olaf",
+    "wrong": [
+     "Simba",
+     "Woody",
+     "Sven"
+    ],
+    "explanation": "Olaf loves warm hugs and dreams of summer. Sven is the reindeer."
+   },
+   "de": {
+    "question": "Wie heißt der lustige Schneemann in „Die Eiskönigin“?",
+    "answer": "Olaf",
+    "wrong": [
+     "Simba",
+     "Woody",
+     "Sven"
+    ],
+    "explanation": "Olaf liebt warme Umarmungen und träumt vom Sommer. Sven ist das Rentier."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0917",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What colour is Snowy, Tintin's dog?",
+    "answer": "White",
+    "wrong": [
+     "Green",
+     "Blue",
+     "Black"
+    ],
+    "explanation": "The comics are by Hergé from Belgium. Snowy is a fox terrier."
+   },
+   "de": {
+    "question": "Welche Farbe hat Struppi, der Hund von Tim, in den Comics „Tim und Struppi“?",
+    "answer": "Weiß",
+    "wrong": [
+     "Grün",
+     "Blau",
+     "Schwarz"
+    ],
+    "explanation": "Die Comics stammen von Hergé aus Belgien. Struppi ist ein Foxterrier."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0918",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the name of the Little Witch's raven in Otfried Preussler's book?",
+    "answer": "Abraxas",
+    "wrong": [
+     "Hedwig",
+     "Rudi",
+     "Krabat"
+    ],
+    "explanation": "The Little Witch is only 127 years old, which is very young for a witch."
+   },
+   "de": {
+    "question": "Wie heißt der Rabe der kleinen Hexe von Otfried Preußler?",
+    "answer": "Abraxas",
+    "wrong": [
+     "Hedwig",
+     "Rudi",
+     "Krabat"
+    ],
+    "explanation": "Die kleine Hexe ist erst 127 Jahre alt und damit für eine Hexe noch sehr jung."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0919",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the name of Harry Potter's snowy owl?",
+    "answer": "Hedwig",
+    "wrong": [
+     "Abraxas",
+     "Scabbers",
+     "Fawkes"
+    ],
+    "explanation": "Hagrid gives her to Harry for his eleventh birthday. Scabbers is Ron's rat."
+   },
+   "de": {
+    "question": "Wie heißt die Schneeeule von Harry Potter?",
+    "answer": "Hedwig",
+    "wrong": [
+     "Abraxas",
+     "Krätze",
+     "Fawkes"
+    ],
+    "explanation": "Hagrid schenkt sie Harry zu seinem elften Geburtstag. Krätze ist die Ratte von Ron."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0920",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "Who wrote \"Lottie and Lisa\" (Das doppelte Lottchen), the book about twin sisters?",
+    "answer": "Erich Kästner",
+    "wrong": [
+     "Astrid Lindgren",
+     "The Brothers Grimm",
+     "J. K. Rowling"
+    ],
+    "explanation": "The twins meet by chance at holiday camp and swap places. Part of the story takes place in Vienna."
+   },
+   "de": {
+    "question": "Wer schrieb das Buch „Das doppelte Lottchen“ über zwei Zwillingsschwestern?",
+    "answer": "Erich Kästner",
+    "wrong": [
+     "Astrid Lindgren",
+     "Die Brüder Grimm",
+     "J. K. Rowling"
+    ],
+    "explanation": "Die Zwillinge treffen sich zufällig im Ferienlager und tauschen die Rollen. Die Geschichte spielt zum Teil in Wien."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0921",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the name of Pippi Longstocking's horse?",
+    "answer": "Little Old Man",
+    "wrong": [
+     "Fury",
+     "Black Beauty",
+     "Mr Nilsson"
+    ],
+    "explanation": "Mr Nilsson is her monkey. Pippi is so strong that she can lift the horse."
+   },
+   "de": {
+    "question": "Wie heißt das Pferd von Pippi Langstrumpf?",
+    "answer": "Kleiner Onkel",
+    "wrong": [
+     "Fury",
+     "Black Beauty",
+     "Herr Nilsson"
+    ],
+    "explanation": "Herr Nilsson ist ihr Äffchen. Pippi ist so stark, dass sie das Pferd hochheben kann."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0922",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What happens to Pinocchio's nose when he lies?",
+    "answer": "It grows longer",
+    "wrong": [
+     "It turns blue",
+     "It falls off",
+     "It gets shorter"
+    ],
+    "explanation": "Pinocchio is a wooden puppet from an Italian book who wants to become a real boy."
+   },
+   "de": {
+    "question": "Was passiert mit Pinocchios Nase, wenn er lügt?",
+    "answer": "Sie wird länger",
+    "wrong": [
+     "Sie wird blau",
+     "Sie fällt ab",
+     "Sie wird kürzer"
+    ],
+    "explanation": "Pinocchio ist eine Holzpuppe aus einem Buch aus Italien und möchte ein echter Junge werden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0923",
+   "status": "approved",
+   "category": "comics",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What colour are the Smurfs?",
+    "answer": "Blue",
+    "wrong": [
+     "Red",
+     "Green",
+     "Yellow"
+    ],
+    "explanation": "The Smurfs live in mushroom houses. Their enemy is the wizard Gargamel."
+   },
+   "de": {
+    "question": "Welche Farbe haben die Schlümpfe?",
+    "answer": "Blau",
+    "wrong": [
+     "Rot",
+     "Grün",
+     "Gelb"
+    ],
+    "explanation": "Die Schlümpfe wohnen in Pilzhäusern. Ihr Feind ist der Zauberer Gargamel."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0924",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What kind of animal is Benjamin Blümchen, the hero of the German children's stories?",
+    "answer": "An elephant",
+    "wrong": [
+     "A dog",
+     "A duck",
+     "A bear"
+    ],
+    "explanation": "Benjamin Blümchen lives in the Neustadt zoo and likes to trumpet \"Törööö\"."
+   },
+   "de": {
+    "question": "Welches Tier ist Benjamin Blümchen?",
+    "answer": "Ein Elefant",
+    "wrong": [
+     "Ein Hund",
+     "Eine Ente",
+     "Ein Bär"
+    ],
+    "explanation": "Benjamin Blümchen wohnt im Zoo von Neustadt und sagt gern „Törööö“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0925",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What kind of animal is Nemo in \"Finding Nemo\"?",
+    "answer": "A clownfish",
+    "wrong": [
+     "A shark",
+     "A dolphin",
+     "A turtle"
+    ],
+    "explanation": "Clownfish live among the tentacles of sea anemones, which do not sting them."
+   },
+   "de": {
+    "question": "Welches Tier ist Nemo im Film „Findet Nemo“?",
+    "answer": "Ein Clownfisch",
+    "wrong": [
+     "Ein Hai",
+     "Ein Delfin",
+     "Eine Schildkröte"
+    ],
+    "explanation": "Clownfische leben zwischen den Fangarmen von Seeanemonen, die sie nicht nesseln."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0926",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the cowboy in \"Toy Story\" called?",
+    "answer": "Woody",
+    "wrong": [
+     "Buzz",
+     "Olaf",
+     "Shrek"
+    ],
+    "explanation": "Woody is a toy doll. His friend Buzz Lightyear is a space hero."
+   },
+   "de": {
+    "question": "Wie heißt der Cowboy im Film „Toy Story“?",
+    "answer": "Woody",
+    "wrong": [
+     "Buzz",
+     "Olaf",
+     "Shrek"
+    ],
+    "explanation": "Woody ist eine Spielzeugpuppe. Sein Freund Buzz Lightyear ist ein Weltraumheld."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0927",
+   "status": "approved",
+   "category": "film",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What are the little yellow helpers in \"Despicable Me\" called?",
+    "answer": "Minions",
+    "wrong": [
+     "Smurfs",
+     "Hobbits",
+     "Gremlins"
+    ],
+    "explanation": "The Minions speak a funny mix of many languages and love bananas."
+   },
+   "de": {
+    "question": "Wie heißen die kleinen gelben Helfer aus dem Film „Ich – Einfach unverbesserlich“?",
+    "answer": "Minions",
+    "wrong": [
+     "Schlümpfe",
+     "Hobbits",
+     "Gremlins"
+    ],
+    "explanation": "Die Minions sprechen eine lustige Sprache aus vielen Sprachen und lieben Bananen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0928",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Produktion und Handel"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "wirtschaftlich",
+    "thema": "Produktion und Handel",
+    "only": true
+   },
+   "en": {
+    "question": "Who makes honey?",
+    "answer": "Bees, from the nectar of flowers",
+    "wrong": [
+     "Cows, from grass",
+     "Hens, from grain",
+     "Butterflies, from leaves"
+    ],
+    "explanation": "For one jar of honey, bees visit many thousands of flowers."
+   },
+   "de": {
+    "question": "Wer macht den Honig?",
+    "answer": "Bienen, aus dem Nektar von Blüten",
+    "wrong": [
+     "Kühe, aus Gras",
+     "Hühner, aus Körnern",
+     "Schmetterlinge, aus Blättern"
+    ],
+    "explanation": "Für ein Glas Honig fliegen Bienen zusammen sehr viele tausend Blüten an."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0929",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Produktion und Handel"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "wirtschaftlich",
+    "thema": "Produktion und Handel",
+    "only": true
+   },
+   "en": {
+    "question": "Which plant is the most important staple food for most people in Asia?",
+    "answer": "Rice",
+    "wrong": [
+     "Cocoa",
+     "Coffee",
+     "Maize"
+    ],
+    "explanation": "Rice often grows in flooded fields. More than half of humanity eats it every day."
+   },
+   "de": {
+    "question": "Welche Pflanze ist für die meisten Menschen in Asien das wichtigste Grundnahrungsmittel?",
+    "answer": "Reis",
+    "wrong": [
+     "Kakao",
+     "Kaffee",
+     "Mais"
+    ],
+    "explanation": "Reis wächst oft auf Feldern, die unter Wasser stehen. Mehr als die Hälfte der Menschheit isst ihn täglich."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0930",
+   "status": "approved",
+   "category": "essen",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Produktion und Handel"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "wirtschaftlich",
+    "thema": "Produktion und Handel",
+    "only": true
+   },
+   "en": {
+    "question": "What is pasta made from?",
+    "answer": "Flour or semolina and water, sometimes with eggs",
+    "wrong": [
+     "Sugar and milk",
+     "Wood",
+     "Potato peel"
+    ],
+    "explanation": "In Italy spaghetti is usually made from durum wheat semolina and water."
+   },
+   "de": {
+    "question": "Woraus macht man Nudeln?",
+    "answer": "Aus Mehl oder Grieß und Wasser, manchmal mit Eiern",
+    "wrong": [
+     "Aus Zucker und Milch",
+     "Aus Holz",
+     "Aus Kartoffelschalen"
+    ],
+    "explanation": "In Italien macht man Spaghetti meist aus Hartweizengrieß und Wasser."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0931",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Kinderrechte und Diversität"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Kinderrechte und Diversität",
+    "only": true
+   },
+   "en": {
+    "question": "What is the wild figure with horns who goes with St Nicholas in Austria called?",
+    "answer": "The Krampus",
+    "wrong": [
+     "The Easter Bunny",
+     "The Christ Child",
+     "Father Christmas"
+    ],
+    "explanation": "The Krampus run is on 5 December, the evening before St Nicholas' Day."
+   },
+   "de": {
+    "question": "Wie heißt die wilde Gestalt mit Hörnern, die in Österreich den Nikolaus begleitet?",
+    "answer": "Der Krampus",
+    "wrong": [
+     "Der Osterhase",
+     "Das Christkind",
+     "Der Weihnachtsmann"
+    ],
+    "explanation": "Der Krampuslauf ist am 5. Dezember, am Abend vor dem Nikolaustag."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0932",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Kinderrechte und Diversität"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Kinderrechte und Diversität",
+    "only": true
+   },
+   "en": {
+    "question": "Which festival do Muslims celebrate at the end of the fasting month of Ramadan?",
+    "answer": "Eid al-Fitr (the Sugar Feast)",
+    "wrong": [
+     "Easter",
+     "Christmas",
+     "Halloween"
+    ],
+    "explanation": "During Ramadan people eat and drink nothing during the day. At the festival there are sweets and family visits."
+   },
+   "de": {
+    "question": "Welches Fest feiern Musliminnen und Muslime am Ende des Fastenmonats Ramadan?",
+    "answer": "Das Zuckerfest",
+    "wrong": [
+     "Ostern",
+     "Weihnachten",
+     "Halloween"
+    ],
+    "explanation": "Im Ramadan isst und trinkt man tagsüber nichts. Zum Fest gibt es Süßigkeiten und Besuche bei der Familie."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0933",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Kinderrechte und Diversität"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Kinderrechte und Diversität",
+    "only": true
+   },
+   "en": {
+    "question": "What is the Jewish festival of lights called, when one more candle is lit each day for eight days?",
+    "answer": "Hanukkah",
+    "wrong": [
+     "Easter",
+     "Carnival",
+     "Harvest festival"
+    ],
+    "explanation": "Hanukkah recalls a miracle: a tiny amount of oil in the Temple is said to have burned for eight days."
+   },
+   "de": {
+    "question": "Wie heißt das jüdische Lichterfest, bei dem acht Tage lang jeden Tag eine Kerze mehr angezündet wird?",
+    "answer": "Chanukka",
+    "wrong": [
+     "Ostern",
+     "Fasching",
+     "Erntedank"
+    ],
+    "explanation": "Chanukka erinnert an ein Wunder: Ein kleiner Rest Öl im Tempel soll acht Tage lang gebrannt haben."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0934",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Kinderrechte und Diversität"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Kinderrechte und Diversität",
+    "only": true
+   },
+   "en": {
+    "question": "Which language do the most people speak as their mother tongue?",
+    "answer": "Chinese (Mandarin)",
+    "wrong": [
+     "German",
+     "Dutch",
+     "English"
+    ],
+    "explanation": "Lots of people speak English, but most of them learned it as a foreign language."
+   },
+   "de": {
+    "question": "Welche Sprache sprechen die meisten Menschen als Muttersprache?",
+    "answer": "Chinesisch (Mandarin)",
+    "wrong": [
+     "Deutsch",
+     "Niederländisch",
+     "Englisch"
+    ],
+    "explanation": "Englisch sprechen zwar insgesamt sehr viele, aber die meisten lernen es als Fremdsprache."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0935",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Kinderrechte und Diversität"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Kinderrechte und Diversität",
+    "only": true
+   },
+   "en": {
+    "question": "Roughly how many languages are there in the world?",
+    "answer": "About 7,000",
+    "wrong": [
+     "About 10",
+     "About a million",
+     "About 200"
+    ],
+    "explanation": "Many are spoken by only a few people. On the island of New Guinea alone there are more than 800."
+   },
+   "de": {
+    "question": "Wie viele Sprachen gibt es ungefähr auf der Welt?",
+    "answer": "Etwa 7 000",
+    "wrong": [
+     "Etwa 10",
+     "Etwa 1 Million",
+     "Etwa 200"
+    ],
+    "explanation": "Viele davon sprechen nur noch wenige Menschen. Allein auf der Insel Neuguinea sind es über 800."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0936",
+   "status": "approved",
+   "category": "sprachen",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Kinderrechte und Diversität"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Kinderrechte und Diversität",
+    "only": true
+   },
+   "en": {
+    "question": "What do deaf people use to talk in sign language?",
+    "answer": "Hands, face and body",
+    "wrong": [
+     "Whistles",
+     "Drums",
+     "Light signals"
+    ],
+    "explanation": "Austria has its own Austrian Sign Language, legally recognised since 2005."
+   },
+   "de": {
+    "question": "Womit sprechen gehörlose Menschen in der Gebärdensprache?",
+    "answer": "Mit Händen, Gesicht und Körper",
+    "wrong": [
+     "Mit Pfeifen",
+     "Mit Trommeln",
+     "Mit Lichtzeichen"
+    ],
+    "explanation": "In Österreich gibt es eine eigene Österreichische Gebärdensprache. Sie ist seit 2005 gesetzlich anerkannt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0937",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Kinderrechte und Diversität"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Kinderrechte und Diversität",
+    "only": true
+   },
+   "en": {
+    "question": "Which country does the game of chess originally come from?",
+    "answer": "India",
+    "wrong": [
+     "Austria",
+     "Australia",
+     "America"
+    ],
+    "explanation": "It reached Europe more than 1,000 years ago by way of Persia and the Arab world."
+   },
+   "de": {
+    "question": "Aus welchem Land stammt das Schachspiel ursprünglich?",
+    "answer": "Aus Indien",
+    "wrong": [
+     "Aus Österreich",
+     "Aus Australien",
+     "Aus Amerika"
+    ],
+    "explanation": "Über Persien und die arabische Welt kam es vor über 1 000 Jahren nach Europa."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0938",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Ebene und Raum"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Mathematik",
+    "thema": "Ebene und Raum",
+    "only": true
+   },
+   "en": {
+    "question": "How many squares does a chessboard have?",
+    "answer": "64",
+    "wrong": [
+     "16",
+     "100",
+     "36"
+    ],
+    "explanation": "8 rows of 8 squares: 8 times 8 is 64, half black and half white."
+   },
+   "de": {
+    "question": "Wie viele Felder hat ein Schachbrett?",
+    "answer": "64",
+    "wrong": [
+     "16",
+     "100",
+     "36"
+    ],
+    "explanation": "8 Reihen mit je 8 Feldern: 8 mal 8 ist 64, halb schwarz, halb weiß."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0939",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Produktion und Handel"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "wirtschaftlich",
+    "thema": "Produktion und Handel",
+    "only": true
+   },
+   "en": {
+    "question": "What does a \"Rauchfangkehrer\" do in Austria?",
+    "answer": "Cleans and checks chimneys",
+    "wrong": [
+     "Bakes bread",
+     "Cuts hair",
+     "Delivers letters"
+    ],
+    "explanation": "In Germany they are called \"Schornsteinfeger\". They are seen as bringing good luck, especially at New Year."
+   },
+   "de": {
+    "question": "Was macht eine Rauchfangkehrerin oder ein Rauchfangkehrer?",
+    "answer": "Kamine reinigen und prüfen",
+    "wrong": [
+     "Brot backen",
+     "Haare schneiden",
+     "Briefe austragen"
+    ],
+    "explanation": "In Deutschland sagt man Schornsteinfeger. Sie gelten als Glücksbringer, besonders zu Neujahr."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0940",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Produktion und Handel"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "wirtschaftlich",
+    "thema": "Produktion und Handel",
+    "only": true
+   },
+   "en": {
+    "question": "What is the job of someone who plans and designs houses?",
+    "answer": "Architect",
+    "wrong": [
+     "Baker",
+     "Vet",
+     "Hairdresser"
+    ],
+    "explanation": "The house is then built by bricklayers, carpenters and many other tradespeople."
+   },
+   "de": {
+    "question": "Wie heißt der Beruf von jemandem, der Häuser plant und zeichnet?",
+    "answer": "Architektin oder Architekt",
+    "wrong": [
+     "Bäckerin oder Bäcker",
+     "Tierärztin oder Tierarzt",
+     "Friseurin oder Friseur"
+    ],
+    "explanation": "Gebaut wird das Haus dann von Maurerinnen, Zimmerern und vielen anderen Handwerkern."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0941",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Sprechen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Sprechen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the month of January usually called in Austria?",
+    "answer": "Jänner",
+    "wrong": [
+     "Juni",
+     "Feber",
+     "Julei"
+    ],
+    "explanation": "Some Austrians also say \"Feber\" for February, but that is less common."
+   },
+   "de": {
+    "question": "Wie sagt man in Österreich zum Monat Januar?",
+    "answer": "Jänner",
+    "wrong": [
+     "Juni",
+     "Feber",
+     "Julei"
+    ],
+    "explanation": "Manche sagen in Österreich auch „Feber“ statt Februar, das ist aber seltener."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0942",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Jahr und Zeit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Jahr und Zeit",
+    "only": true
+   },
+   "en": {
+    "question": "Which season begins around 21 June in Austria?",
+    "answer": "Summer",
+    "wrong": [
+     "Winter",
+     "Spring",
+     "Autumn"
+    ],
+    "explanation": "Around 21 June is the longest day of the year. In Australia winter begins then."
+   },
+   "de": {
+    "question": "Welche Jahreszeit beginnt bei uns um den 21. Juni?",
+    "answer": "Der Sommer",
+    "wrong": [
+     "Der Winter",
+     "Der Frühling",
+     "Der Herbst"
+    ],
+    "explanation": "Um den 21. Juni ist der längste Tag des Jahres. In Australien beginnt dann der Winter."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0943",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "How many arms does a starfish usually have?",
+    "answer": "5",
+    "wrong": [
+     "8",
+     "2",
+     "10"
+    ],
+    "explanation": "If a starfish loses an arm, it can grow a new one."
+   },
+   "de": {
+    "question": "Wie viele Arme hat ein Seestern meistens?",
+    "answer": "5",
+    "wrong": [
+     "8",
+     "2",
+     "10"
+    ],
+    "explanation": "Verliert ein Seestern einen Arm, kann ihm ein neuer nachwachsen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0944",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "How old can giant tortoises get?",
+    "answer": "Over 100 years",
+    "wrong": [
+     "About 1 year",
+     "About 10 years",
+     "About 30 years"
+    ],
+    "explanation": "Jonathan, a giant tortoise on the island of St Helena, is almost 200 years old."
+   },
+   "de": {
+    "question": "Wie alt können Riesenschildkröten werden?",
+    "answer": "Über 100 Jahre",
+    "wrong": [
+     "Etwa 1 Jahr",
+     "Etwa 10 Jahre",
+     "Etwa 30 Jahre"
+    ],
+    "explanation": "Die Riesenschildkröte Jonathan auf der Insel St. Helena ist schon fast 200 Jahre alt."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0945",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What would you see if you shaved a tiger's fur?",
+    "answer": "Striped skin",
+    "wrong": [
+     "White skin with no pattern",
+     "Green skin",
+     "Spotted skin"
+    ],
+    "explanation": "The stripes are in the skin too. Every tiger has its own stripe pattern."
+   },
+   "de": {
+    "question": "Was sieht man, wenn man einem Tiger das Fell abrasiert?",
+    "answer": "Gestreifte Haut",
+    "wrong": [
+     "Weiße Haut ohne Muster",
+     "Grüne Haut",
+     "Gepunktete Haut"
+    ],
+    "explanation": "Die Streifen sind auch in der Haut angelegt. Jeder Tiger hat ein eigenes Streifenmuster."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0946",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "How do dolphins sleep without drowning?",
+    "answer": "With only one half of the brain at a time",
+    "wrong": [
+     "They never sleep",
+     "On the beach in the sand",
+     "Hanging upside down from rocks"
+    ],
+    "explanation": "The awake half makes sure the dolphin comes up to breathe and watches out for danger."
+   },
+   "de": {
+    "question": "Wie schlafen Delfine, ohne zu ertrinken?",
+    "answer": "Immer nur mit einer Gehirnhälfte",
+    "wrong": [
+     "Gar nicht",
+     "Am Strand im Sand",
+     "Kopfüber an Felsen hängend"
+    ],
+    "explanation": "Die wache Hälfte sorgt dafür, dass der Delfin zum Atmen auftaucht und auf Gefahren achtet."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0947",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "Which animal has the biggest eyes in the world?",
+    "answer": "The giant squid",
+    "wrong": [
+     "The mouse",
+     "The sparrow",
+     "The elephant"
+    ],
+    "explanation": "Its eyes are as big as a football, so it can still see in the dark deep sea."
+   },
+   "de": {
+    "question": "Welches Tier hat die größten Augen der Welt?",
+    "answer": "Der Riesenkalmar",
+    "wrong": [
+     "Die Maus",
+     "Der Spatz",
+     "Der Elefant"
+    ],
+    "explanation": "Seine Augen sind so groß wie ein Fußball. So sieht er in der dunklen Tiefsee noch etwas."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0948",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Tiere und Pflanzen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Tiere und Pflanzen",
+    "only": true
+   },
+   "en": {
+    "question": "What do snakes smell with?",
+    "answer": "Their tongue",
+    "wrong": [
+     "Their ears",
+     "Their tail",
+     "Their eyes"
+    ],
+    "explanation": "The forked tongue picks up scent particles from the air and carries them to a smelling organ in the roof of the mouth."
+   },
+   "de": {
+    "question": "Womit riechen Schlangen?",
+    "answer": "Mit ihrer Zunge",
+    "wrong": [
+     "Mit den Ohren",
+     "Mit dem Schwanz",
+     "Mit den Augen"
+    ],
+    "explanation": "Die gespaltene Zunge sammelt Duftteilchen aus der Luft und bringt sie zu einem Riechorgan im Gaumen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0949",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geografische Gegebenheiten und Orientierung"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Geografische Gegebenheiten und Orientierung",
+    "only": true
+   },
+   "en": {
+    "question": "Which star at night points almost exactly north?",
+    "answer": "The Pole Star (North Star)",
+    "wrong": [
+     "The Sun",
+     "The Moon",
+     "The Evening Star"
+    ],
+    "explanation": "You can find the Pole Star by extending the back edge of the Big Dipper five times."
+   },
+   "de": {
+    "question": "Welcher Stern zeigt am Nachthimmel fast genau nach Norden?",
+    "answer": "Der Polarstern",
+    "wrong": [
+     "Die Sonne",
+     "Der Mond",
+     "Der Abendstern"
+    ],
+    "explanation": "Den Polarstern findet man, wenn man die hintere Kante des Großen Wagens fünfmal verlängert."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0950",
+   "status": "approved",
+   "category": "wissenschaft",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Phänomene und Kräfte"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Phänomene und Kräfte",
+    "only": true
+   },
+   "en": {
+    "question": "Why do astronauts on the Moon wear a helmet with an air supply?",
+    "answer": "Because there is no air to breathe there",
+    "wrong": [
+     "Because it rains there",
+     "Because it is loud there",
+     "Because there are birds there"
+    ],
+    "explanation": "Without air there is no sound on the Moon either. People can only hear each other by radio."
+   },
+   "de": {
+    "question": "Warum tragen Astronautinnen und Astronauten auf dem Mond einen Helm mit Luft?",
+    "answer": "Weil es dort keine Luft zum Atmen gibt",
+    "wrong": [
+     "Weil es dort regnet",
+     "Weil es dort laut ist",
+     "Weil es dort Vögel gibt"
+    ],
+    "explanation": "Ohne Luft gibt es auf dem Mond auch keinen Schall. Man hört dort nur über Funk."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0951",
+   "status": "approved",
+   "category": "natur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Mensch und Gesundheit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "naturwissenschaftlich",
+    "thema": "Mensch und Gesundheit",
+    "only": true
+   },
+   "en": {
+    "question": "What does your body need the calcium from milk and cheese for?",
+    "answer": "Strong bones and teeth",
+    "wrong": [
+     "Colourful hair",
+     "A good mood",
+     "Long fingernails"
+    ],
+    "explanation": "Calcium is also found in green vegetables like broccoli and in some mineral waters."
+   },
+   "de": {
+    "question": "Wofür braucht dein Körper das Kalzium aus Milch und Käse?",
+    "answer": "Für starke Knochen und Zähne",
+    "wrong": [
+     "Für bunte Haare",
+     "Für gute Laune",
+     "Für lange Fingernägel"
+    ],
+    "explanation": "Kalzium steckt auch in grünem Gemüse wie Brokkoli und in manchen Mineralwässern."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0952",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "What is the capital of the Czech Republic, Austria's neighbour?",
+    "answer": "Prague",
+    "wrong": [
+     "Paris",
+     "Madrid",
+     "Budapest"
+    ],
+    "explanation": "Prague lies on the Vltava river and has a famous old bridge, the Charles Bridge."
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt von Tschechien, unserem Nachbarland?",
+    "answer": "Prag",
+    "wrong": [
+     "Paris",
+     "Madrid",
+     "Budapest"
+    ],
+    "explanation": "Prag liegt an der Moldau und hat eine berühmte alte Brücke, die Karlsbrücke."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0953",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "What is the capital of Slovenia, Austria's southern neighbour?",
+    "answer": "Ljubljana",
+    "wrong": [
+     "London",
+     "Lisbon",
+     "Zagreb"
+    ],
+    "explanation": "Ljubljana's coat of arms shows a dragon. Zagreb is the capital of Croatia."
+   },
+   "de": {
+    "question": "Wie heißt die Hauptstadt von Slowenien, unserem Nachbarland im Süden?",
+    "answer": "Ljubljana",
+    "wrong": [
+     "London",
+     "Lissabon",
+     "Zagreb"
+    ],
+    "explanation": "Im Wappen von Ljubljana ist ein Drache. Zagreb ist die Hauptstadt von Kroatien."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0954",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which continent is Kenya in, where lions and zebras roam the savannah?",
+    "answer": "Africa",
+    "wrong": [
+     "Europe",
+     "Australia",
+     "Asia"
+    ],
+    "explanation": "A savannah is a wide grassland with only a few trees."
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt Kenia, wo Löwen und Zebras durch die Savanne ziehen?",
+    "answer": "In Afrika",
+    "wrong": [
+     "In Europa",
+     "In Australien",
+     "In Asien"
+    ],
+    "explanation": "Eine Savanne ist eine weite Graslandschaft mit wenigen Bäumen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0955",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "In which country is the Taj Mahal, a white domed palace?",
+    "answer": "India",
+    "wrong": [
+     "Austria",
+     "Brazil",
+     "Egypt"
+    ],
+    "explanation": "A ruler had it built almost 400 years ago as a tomb for his late wife."
+   },
+   "de": {
+    "question": "In welchem Land steht der Taj Mahal, ein weißer Palast mit Kuppel?",
+    "answer": "In Indien",
+    "wrong": [
+     "In Österreich",
+     "In Brasilien",
+     "In Ägypten"
+    ],
+    "explanation": "Ein Herrscher ließ ihn vor fast 400 Jahren als Grabmal für seine verstorbene Frau bauen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0956",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "Which city is called the \"Eternal City\"?",
+    "answer": "Rome",
+    "wrong": [
+     "Bregenz",
+     "Berlin",
+     "Athens"
+    ],
+    "explanation": "Rome is almost 3,000 years old. Even the ancient Romans believed their city would last forever."
+   },
+   "de": {
+    "question": "Welche Stadt nennt man die „Ewige Stadt“?",
+    "answer": "Rom",
+    "wrong": [
+     "Bregenz",
+     "Berlin",
+     "Athen"
+    ],
+    "explanation": "Rom ist fast 3 000 Jahre alt. Schon die alten Römer glaubten, ihre Stadt werde ewig bestehen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0957",
+   "status": "approved",
+   "category": "geografie",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Nah und fern"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "geografisch",
+    "thema": "Nah und fern",
+    "only": true
+   },
+   "en": {
+    "question": "In which sea is the water so salty that you cannot sink?",
+    "answer": "The Dead Sea",
+    "wrong": [
+     "Lake Constance",
+     "Lake Neusiedl",
+     "The North Sea"
+    ],
+    "explanation": "The salt makes the water so heavy that you float as if on an air mattress. No fish live there."
+   },
+   "de": {
+    "question": "In welchem Meer ist das Wasser so salzig, dass man darin nicht untergehen kann?",
+    "answer": "Im Toten Meer",
+    "wrong": [
+     "Im Bodensee",
+     "Im Neusiedler See",
+     "In der Nordsee"
+    ],
+    "explanation": "Das Salz macht das Wasser so schwer, dass man wie auf einer Luftmatratze darauf liegt. Fische leben dort keine."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0958",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "hard",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "Which Austrian emperor reigned for almost 68 years?",
+    "answer": "Franz Joseph I",
+    "wrong": [
+     "Julius Caesar",
+     "Charlemagne",
+     "Napoleon"
+    ],
+    "explanation": "He reigned from 1848 to 1916. His wife was Empress Elisabeth, known as Sisi."
+   },
+   "de": {
+    "question": "Welcher österreichische Kaiser regierte fast 68 Jahre lang?",
+    "answer": "Franz Joseph I.",
+    "wrong": [
+     "Julius Cäsar",
+     "Karl der Große",
+     "Napoleon"
+    ],
+    "explanation": "Er regierte von 1848 bis 1916. Seine Frau war Kaiserin Elisabeth, genannt Sisi."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0959",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Geschichte und Ereignisse"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "historisch",
+    "thema": "Geschichte und Ereignisse",
+    "only": true
+   },
+   "en": {
+    "question": "In which large palace in the centre of Vienna did the imperial family live in winter?",
+    "answer": "The Hofburg",
+    "wrong": [
+     "The Eiffel Tower",
+     "The Colosseum",
+     "Neuschwanstein Castle"
+    ],
+    "explanation": "In summer they lived at Schönbrunn Palace. Today the federal president works in the Hofburg."
+   },
+   "de": {
+    "question": "In welchem großen Palast mitten in Wien wohnte die Kaiserfamilie im Winter?",
+    "answer": "In der Hofburg",
+    "wrong": [
+     "Im Eiffelturm",
+     "Im Kolosseum",
+     "Im Schloss Neuschwanstein"
+    ],
+    "explanation": "Im Sommer wohnten sie im Schloss Schönbrunn. Heute arbeitet in der Hofburg der Bundespräsident."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0960",
+   "status": "approved",
+   "category": "technik",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Mobilität und Sicherheit"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "technisch",
+    "thema": "Mobilität und Sicherheit",
+    "only": true
+   },
+   "en": {
+    "question": "What is a lighthouse for?",
+    "answer": "It guides ships at night with its light",
+    "wrong": [
+     "It heats the sea",
+     "It catches fish",
+     "It lights a football pitch"
+    ],
+    "explanation": "Every lighthouse flashes in its own pattern so that sailors know where they are."
+   },
+   "de": {
+    "question": "Wozu dient ein Leuchtturm?",
+    "answer": "Er zeigt Schiffen nachts mit Licht den Weg",
+    "wrong": [
+     "Er heizt das Meer",
+     "Er fängt Fische",
+     "Er beleuchtet einen Fußballplatz"
+    ],
+    "explanation": "Jeder Leuchtturm blinkt in seinem eigenen Rhythmus, damit Seeleute wissen, wo sie sind."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0961",
+   "status": "approved",
+   "category": "musik",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Hören und Erfassen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Musik",
+    "thema": "Hören und Erfassen",
+    "only": true
+   },
+   "en": {
+    "question": "Which big instrument with many strings is plucked with both hands?",
+    "answer": "The harp",
+    "wrong": [
+     "The trumpet",
+     "The drums",
+     "The recorder"
+    ],
+    "explanation": "A concert harp has 47 strings and pedals that change the notes."
+   },
+   "de": {
+    "question": "Welches große Instrument mit vielen Saiten zupft man mit beiden Händen?",
+    "answer": "Die Harfe",
+    "wrong": [
+     "Die Trompete",
+     "Das Schlagzeug",
+     "Die Blockflöte"
+    ],
+    "explanation": "Eine Konzertharfe hat 47 Saiten und Pedale, mit denen man die Töne verändert."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0962",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Farbe und Form"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Bildnerische Erziehung",
+    "thema": "Farbe und Form",
+    "only": true
+   },
+   "en": {
+    "question": "What is a picture made of lots of small coloured stones called?",
+    "answer": "A mosaic",
+    "wrong": [
+     "A watercolour",
+     "A photo",
+     "A sketch"
+    ],
+    "explanation": "Even the ancient Romans laid mosaics on their floors."
+   },
+   "de": {
+    "question": "Wie nennt man ein Bild aus vielen kleinen bunten Steinchen?",
+    "answer": "Ein Mosaik",
+    "wrong": [
+     "Ein Aquarell",
+     "Ein Foto",
+     "Eine Skizze"
+    ],
+    "explanation": "Schon die alten Römer legten Mosaike auf ihre Fußböden."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0963",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the name of the boy in \"The Jungle Book\" who grows up with wolves?",
+    "answer": "Mowgli",
+    "wrong": [
+     "Peter Pan",
+     "Pinocchio",
+     "Tarzan"
+    ],
+    "explanation": "His friends are Baloo the bear and Bagheera the panther. The book was written by Rudyard Kipling."
+   },
+   "de": {
+    "question": "Wie heißt der Junge im „Dschungelbuch“, der bei den Wölfen aufwächst?",
+    "answer": "Mogli",
+    "wrong": [
+     "Peter Pan",
+     "Pinocchio",
+     "Tarzan"
+    ],
+    "explanation": "Seine Freunde sind der Bär Balu und der Panther Baghira. Das Buch schrieb Rudyard Kipling."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0964",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "Which animal does Alice follow down a hole in \"Alice in Wonderland\"?",
+    "answer": "A white rabbit",
+    "wrong": [
+     "A red dragon",
+     "A green frog",
+     "A black cat"
+    ],
+    "explanation": "The rabbit has a pocket watch and keeps saying it is late."
+   },
+   "de": {
+    "question": "Welchem Tier folgt Alice in „Alice im Wunderland“ in einen Bau?",
+    "answer": "Einem weißen Kaninchen",
+    "wrong": [
+     "Einem roten Drachen",
+     "Einem grünen Frosch",
+     "Einer schwarzen Katze"
+    ],
+    "explanation": "Das Kaninchen hat eine Taschenuhr und ruft immer, dass es zu spät dran ist."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0965",
+   "status": "approved",
+   "category": "literatur",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Lesen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Lesen",
+    "only": true
+   },
+   "en": {
+    "question": "What is the name of the wizard in the grey cloak in \"The Hobbit\"?",
+    "answer": "Gandalf",
+    "wrong": [
+     "Merlin",
+     "Dumbledore",
+     "Abraxas"
+    ],
+    "explanation": "Gandalf brings Bilbo Baggins on an adventure with thirteen dwarves."
+   },
+   "de": {
+    "question": "Wie heißt der Zauberer mit dem grauen Mantel in „Der kleine Hobbit“?",
+    "answer": "Gandalf",
+    "wrong": [
+     "Merlin",
+     "Dumbledore",
+     "Abraxas"
+    ],
+    "explanation": "Gandalf holt Bilbo Beutlin zu einem Abenteuer mit dreizehn Zwergen."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0966",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Produktion und Handel"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "wirtschaftlich",
+    "thema": "Produktion und Handel",
+    "only": true
+   },
+   "en": {
+    "question": "What is a \"Germknödel\"?",
+    "answer": "A yeast dumpling with plum jam, poppy seeds and butter",
+    "wrong": [
+     "A dumpling with bacon",
+     "A fish from the Danube",
+     "A toy"
+    ],
+    "explanation": "\"Germ\" is the Austrian word for yeast, and \"Powidl\" is a thick plum jam."
+   },
+   "de": {
+    "question": "Was ist ein Germknödel?",
+    "answer": "Ein Knödel aus Hefeteig mit Powidl, Mohn und Butter",
+    "wrong": [
+     "Ein Knödel mit Speck",
+     "Ein Fisch aus der Donau",
+     "Ein Spielzeug"
+    ],
+    "explanation": "Germ ist das österreichische Wort für Hefe, Powidl ist ein dickes Zwetschkenmus."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0967",
+   "status": "approved",
+   "category": "allgemein",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Kinderrechte und Diversität"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Kinderrechte und Diversität",
+    "only": true
+   },
+   "en": {
+    "question": "On which day is Halloween?",
+    "answer": "31 October",
+    "wrong": [
+     "24 December",
+     "1 May",
+     "1 November"
+    ],
+    "explanation": "Halloween is the evening before All Saints' Day on 1 November. The custom comes from Ireland."
+   },
+   "de": {
+    "question": "An welchem Tag ist Halloween?",
+    "answer": "Am 31. Oktober",
+    "wrong": [
+     "Am 24. Dezember",
+     "Am 1. Mai",
+     "Am 1. November"
+    ],
+    "explanation": "Halloween ist der Abend vor Allerheiligen am 1. November. Der Brauch kommt aus Irland."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0968",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "medium",
+   "tags": [
+    "Kinder",
+    "Kinderrechte und Diversität"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "sozialwissenschaftlich",
+    "thema": "Kinderrechte und Diversität",
+    "only": true
+   },
+   "en": {
+    "question": "What do the \"Sternsinger\" (star singers) do around 6 January in Austria?",
+    "answer": "They go from house to house dressed as the Three Kings and collect donations",
+    "wrong": [
+     "They hunt for Easter eggs",
+     "They sell Christmas trees",
+     "They light bonfires"
+    ],
+    "explanation": "They sing, bless the house and chalk the year and C+M+B on the door. The donations help children in poor countries."
+   },
+   "de": {
+    "question": "Was machen die Sternsingerinnen und Sternsinger rund um den 6. Jänner?",
+    "answer": "Sie gehen als Heilige Drei Könige von Haus zu Haus und sammeln Spenden",
+    "wrong": [
+     "Sie suchen Ostereier",
+     "Sie verkaufen Christbäume",
+     "Sie zünden Funken an"
+    ],
+    "explanation": "Sie singen, segnen das Haus und schreiben mit Kreide die Jahreszahl und C+M+B an die Tür. Die Spenden helfen Kindern in armen Ländern."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  },
+  {
+   "id": "kids-0969",
+   "status": "approved",
+   "category": "oesterreich",
+   "difficulty": "easy",
+   "tags": [
+    "Kinder",
+    "Sprechen"
+   ],
+   "originalLanguage": "de",
+   "kids": {
+    "stufe": "3-4",
+    "bereich": "Deutsch",
+    "thema": "Sprechen",
+    "only": true
+   },
+   "en": {
+    "question": "What does \"Servus\" mean in Austria?",
+    "answer": "Hello or goodbye",
+    "wrong": [
+     "Thank you",
+     "Sorry",
+     "Good night"
+    ],
+    "explanation": "The word comes from Latin and actually means \"I am your servant\"."
+   },
+   "de": {
+    "question": "Was bedeutet „Servus“ in Österreich?",
+    "answer": "Hallo oder Tschüss",
+    "wrong": [
+     "Danke",
+     "Entschuldigung",
+     "Gute Nacht"
+    ],
+    "explanation": "Das Wort kommt aus dem Lateinischen und bedeutet eigentlich „Ich bin dein Diener“."
+   },
+   "source": {
+    "type": "own",
+    "title": "Eigene Kinderfragen (nach Lehrplan der Volksschule)"
+   },
+   "editorial": {
+    "wrongAnswers": "redaktion",
+    "explanation": "redaktion",
+    "translation": "redaktion",
+    "factCheck": "claude",
+    "humanReviewed": false
+   }
+  }
+ ]
+}
