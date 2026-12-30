@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": 40,
- "generated": "2026-12-29",
+ "version": 41,
+ "generated": "2026-12-30",
  "minAppVersion": "0.5.0",
- "contentHash": "a2cd4dfddf502345d9240b7354bae29bcaf31be9ed90aa2ed610676cda563eca",
+ "contentHash": "d551e2ab37ae07430bd5cbf43ec828f6639ca70a29b78c4aa2aaa63a746b8087",
  "categories": {
   "file": "categories.json",
   "sha256": "feaa548fcffd9bde501c735bd39bee582bd1bf077c76339e19b77a8c093d6ee5"
@@ -162,6 +162,13 @@
    "title": "Österreichische Geschichte",
    "count": 50,
    "sha256": "fba58b7f1037f4d77ddb0d1d4208a8edcb68f867a014887ce80ca892b488a699"
+  },
+  {
+   "id": "saladino-ete-01",
+   "file": "packs/saladino-ete-01.json",
+   "title": "Bedrohte Lebensmittel",
+   "count": 150,
+   "sha256": "03c723ecab972e0b25ec3002965603a8b6a7058b31517c58d4678ab07ec42224"
   },
   {
    "id": "sprachen-01",
