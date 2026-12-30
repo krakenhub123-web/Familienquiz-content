@@ -1,9 +1,9 @@
 {
  "format": 1,
- "version": 44,
+ "version": 45,
  "generated": "2026-12-30",
  "minAppVersion": "0.5.0",
- "contentHash": "484ff3ad8bd6b571c661aec7cd646ae57e2f0e39f597b1e70d12410cd2df9c0a",
+ "contentHash": "1048cf4cf9769ff1c0a0c65cde477a48d13a6047d700dc6549752ba88511e2cf",
  "categories": {
   "file": "categories.json",
   "sha256": "0f74ef0d89504c2b92dbbd2cfe368a787fce651dddca3d8d512581edd7c3b1ae"
@@ -190,6 +190,13 @@
    "title": "Bedrohte Lebensmittel",
    "count": 150,
    "sha256": "03c723ecab972e0b25ec3002965603a8b6a7058b31517c58d4678ab07ec42224"
+  },
+  {
+   "id": "sheldrake-entangled-01",
+   "file": "packs/sheldrake-entangled-01.json",
+   "title": "Pilze und Flechten",
+   "count": 156,
+   "sha256": "234e59eb0975cf05cc152d00d0e4b3b11f32d82aafb8b07b804ddce99fdb6a32"
   },
   {
    "id": "sprachen-01",
